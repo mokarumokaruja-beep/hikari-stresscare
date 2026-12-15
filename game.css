@@ -1209,7 +1209,8 @@ html.hm-open, html.hm-open body { overflow: hidden; }
 .hm-count { flex-shrink: 0; padding: 4px 10px; border-radius: 999px; background: var(--honey); font-size: 13px; font-weight: 600; white-space: nowrap; }
 .hm-help { flex-shrink: 0; min-height: 36px; max-width: 34%; padding: 0 10px; border: 0; border-radius: 999px; background: var(--blush); color: var(--ink); font: inherit; font-size: 13px; font-weight: 600; line-height: 1.15; cursor: pointer; }
 .hm-x { flex-shrink: 0; width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--cream); color: var(--ink); font-size: 24px; line-height: 1; cursor: pointer; }
-.hm-chips { display: flex; gap: 6px; padding: 0 12px 8px; overflow-x: auto; }
+.hm-chips { display: flex; align-items: center; gap: 6px; padding: 0 12px 8px; overflow-x: auto; }
+.hm-chips .hm-count { margin-inline-start: auto; }
 .hm-chips[hidden] { display: none; }
 .hm-chip {
     flex-shrink: 0; min-height: 38px; padding: 0 14px; border: 1.5px solid var(--line); border-radius: 999px;
@@ -1217,7 +1218,7 @@ html.hm-open, html.hm-open body { overflow: hidden; }
 }
 .hm-chip[aria-pressed="true"] { background: var(--mint); border-color: var(--sage); font-weight: 600; }
 .hm-stage { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; background: #eef3ea; }
-.hm-map { position: absolute; inset: 0; }
+.hm-stage > .hm-map { position: absolute; inset: 0; width: auto; height: auto; }   /* maplibregl-map ตั้ง position: relative ทับ */
 .hm-attr {
     position: absolute; top: 0; right: 0; z-index: 8; max-width: 100%; padding: 2px 7px; border-bottom-left-radius: 8px;
     background: rgba(255, 252, 247, .9); color: #333; font-size: 10.5px; line-height: 1.5; direction: ltr; text-align: left;
@@ -1225,7 +1226,7 @@ html.hm-open, html.hm-open body { overflow: hidden; }
 .hm-attr a { color: #2b5a8a; text-decoration: none; }
 .hm-attr[hidden] { display: none; }
 .hm-msg {
-    position: absolute; top: 30px; left: 50%; z-index: 6; transform: translateX(-50%); max-width: 86%; padding: 6px 14px; border-radius: 999px;
+    position: absolute; bottom: 18px; left: 50%; z-index: 6; transform: translateX(-50%); max-width: 86%; padding: 6px 14px; border-radius: 999px;
     background: rgba(255, 252, 247, .95); box-shadow: var(--shadow); font-size: 13px; text-align: center; pointer-events: none;
 }
 .hm-msg[hidden] { display: none; }
@@ -1291,15 +1292,15 @@ html.hm-open, html.hm-open body { overflow: hidden; }
 @keyframes hmBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
 /* ภาพเส้นทาง (ใช้เมื่อเปิดแผนที่ไม่ได้) */
 .hm-sketch { position: absolute; inset: 0; background: radial-gradient(circle at 50% 35%, #fbfff8, #e5f0e2); }
-.hm-sketch svg { position: absolute; left: 0; right: 0; top: 4%; width: 100%; height: 56%; }
+.hm-sk-box { position: relative; height: 54%; max-width: 92%; aspect-ratio: 1; margin: 34px auto 0; }
+.hm-sk-box svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hm-sketch-cap { position: absolute; top: 8px; left: 12px; margin: 0; font-size: 12px; color: var(--muted); }
 .hm-sketch:not(.on) .hm-sketch-cap { display: none; }
 .hm-sk-route { fill: none; stroke: var(--primary); stroke-width: 1.2; stroke-dasharray: 1.6 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .8; vector-effect: non-scaling-stroke; }
 .hm-sk-done { fill: none; stroke: #2f7a4f; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.hm-sketch .hm-sk-route { stroke-width: 4; }
+.hm-sketch .hm-sk-route { stroke-width: 4; vector-effect: non-scaling-stroke; }
 .hm-sketch .hm-sk-done { stroke-width: 6; vector-effect: non-scaling-stroke; }
-.hm-sk-pet { position: absolute; transform: translate(-50%, -100%); margin-top: 2.4%; }
-.hm-sketch svg ~ .hm-sk-pet { top: 0; }
+.hm-sk-pet { position: absolute; width: 44px; height: 44px; transform: translate(-50%, -100%); }
 .hm-sk-pet[hidden] { display: none; }
 /* ทางเข้า: แผนที่ทริป + ตัวเลือกที่ไป */
 .hm-entry {

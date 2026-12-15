@@ -237,7 +237,9 @@ var HikariMap = (function () {
                 const done = document.createElementNS(NS, "polyline"); done.setAttribute("class", "hm-sk-done");
                 svg.append(base, done);
                 const pet = el("div", "hm-pet hm-sk-pet"); const im = el("img"); im.src = petImg(); im.alt = ""; pet.appendChild(im); pet.hidden = true;
-                wrap.append(cap, svg, pet);
+                const sq = el("div", "hm-sk-box");
+                sq.append(svg, pet);
+                wrap.append(cap, sq);
                 box.appendChild(wrap);
                 let proj = null;
                 function project(route) {
@@ -290,14 +292,14 @@ var HikariMap = (function () {
         ui.close = el("button", "hm-x", "×"); ui.close.type = "button";
         ui.close.setAttribute("aria-label", typeof t === "function" ? t("close") : "Close");
         ui.close.addEventListener("click", close);
-        top.append(h, ui.count, ui.help, ui.close);
+        top.append(h, ui.help, ui.close);
         // ชิปเลือกภูมิภาค + สลับรายการ
         ui.chips = el("div", "hm-chips");
         ui.chips.setAttribute("role", "group");
         ui.chipTh = chip(mt("th"), function () { setRegion("th"); });
         ui.chipWorld = chip(mt("world"), function () { setRegion("world"); });
         ui.chipList = chip("☰ " + mt("list"), function () { setList(!listMode); });
-        ui.chips.append(ui.chipTh, ui.chipWorld, ui.chipList);
+        ui.chips.append(ui.chipTh, ui.chipWorld, ui.chipList, ui.count);
         // พื้นที่แผนที่
         const stage = el("div", "hm-stage");
         ui.map = el("div", "hm-map"); ui.map.setAttribute("dir", "ltr");
@@ -323,7 +325,11 @@ var HikariMap = (function () {
     function btn(text, cls, fn) { const b = el("button", "btn " + (cls || ""), text); b.type = "button"; b.addEventListener("click", fn); return b; }
 
     function renderTopbar() {
-        ui.count.textContent = "🏅 " + mt("stamps", { n: num(stampCountMap()), all: num(PLACES.length) });
+        const full = mt("stamps", { n: num(stampCountMap()), all: num(PLACES.length) });
+        ui.count.textContent = "🏅 " + num(stampCountMap()) + "/" + num(PLACES.length);
+        ui.count.title = full;
+        ui.count.setAttribute("aria-label", full);
+        ui.count.setAttribute("role", "img");
         ui.chipTh.setAttribute("aria-pressed", String(region === "th"));
         ui.chipWorld.setAttribute("aria-pressed", String(region === "world"));
         ui.chipList.setAttribute("aria-pressed", String(listMode));
