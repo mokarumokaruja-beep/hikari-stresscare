@@ -3,9 +3,11 @@
 th? วันนี้รู้สึกดาวน์
 th? วันนี้ใจหดหู่
 th? รู้สึกแย่ ๆ ทั้งวัน
+th? ท้อจัง ไม่โอเคเลย
 en? feeling down today
 en? i feel low today
 en? i've felt bad all day
+en? not okay today
 th= ขอบคุณที่บอกฉันนะ วันที่ใจหม่น ๆ แบบนี้ไม่ต้องรีบทำให้มันหายก็ได้ ลองทำเรื่องเล็ก ๆ ที่ใจดีกับตัวเองสักอย่าง เช่น ดื่มน้ำอุ่น ออกไปรับแดดสักนิด หรือเดินช้า ๆ กับฉัน อยากเล่าไหมว่าเกิดอะไรขึ้น?
 th= {s} ฉันอยู่ตรงนี้นะ ความรู้สึกดาวน์เป็นส่วนหนึ่งของการเป็นคน ไม่ได้แปลว่าคุณทำอะไรผิด วันนี้ทำแค่เท่าที่ไหวก็พอแล้ว
 en= Thank you for telling me. On low days, you don't have to rush the feeling away. Try one small kind thing for yourself: a warm drink, a bit of daylight, or a slow walk with me. Do you want to tell me what happened?
@@ -45,9 +47,11 @@ en= When joy drains out of things you used to love, it can feel lonely and confu
 th? ใจหนัก ๆ เทา ๆ
 th? รู้สึกหม่น ๆ ทั้งตัว
 th? เหมือนมีเมฆดำอยู่เหนือหัว
+th? เหนื่อยใจจัง
 en? everything feels grey
 en? i feel heavy inside
 en? like there's a dark cloud over me
+en? my heart feels so tired
 th= ฟังดูใจหนักอึ้งเหมือนอยู่ใต้เมฆเลยนะ ลองให้ร่างกายได้เจอแสงสักหน่อย เปิดม่าน หรือออกไปยืนรับแดดสัก 5 นาที แสงกับการขยับตัวเล็ก ๆ บางทีช่วยให้ใจเบาลงได้นิดนึง ไม่ต้องหวังให้หายทันทีนะ
 en= It sounds like you're living under a heavy grey cloud. Try giving your body some light: open the curtains, or stand in the sun for five minutes. Light and small movements can sometimes lift the heaviness a little. No need to expect it to vanish right away.
 

@@ -204,8 +204,9 @@ const HikariChat = (function () {
             ar: "انا انني لي في من على عن و او لكن هذا هذه جدا".split(" ")
         };
         // v31 kb: ข้อความที่พูดถึงการตี/ตบ/ข่มขู่/ทำร้ายคนอื่น → ไม่ใช้คำตอบ KB (ไปที่ระบบเดิม)
+        // v31 kb2: ชก(?!าร) — "ราชการ" มี "ชก" อยู่ข้างใน (ข้าราชการ ≠ ชกต่อย)
         const HARM = {
-            th: /(ตบ|ต่อย|เตะ|ทำร้าย|ฆ่า|ขู่|ชก|ทุบ|บีบคอ|แทง|อยากตี|ตีหัว|ตีเขา|ตีมัน|ตีแฟน|ตีลูก|ตีแม่|ตีพ่อ|ตีฉัน|ตีเรา|โดนตี|ถูกตี|ไปตี|จะตี)/,
+            th: /(ตบ|ต่อย|เตะ|ทำร้าย|ฆ่า|ขู่|ชก(?!าร)|ทุบ|บีบคอ|แทง|อยากตี|ตีหัว|ตีเขา|ตีมัน|ตีแฟน|ตีลูก|ตีแม่|ตีพ่อ|ตีฉัน|ตีเรา|โดนตี|ถูกตี|ไปตี|จะตี)/,
             en: /\b(hit|hits|hitting|slap\w*|punch\w*|kick\w*|beat|beats|beating|beaten|chok\w*|strangl\w*|stab\w*|kill\w*|murder\w*|threat\w*|hurt (him|her|them|someone|somebody|people|my|his|their)|weapon|knife|gun)\b/,
             zh: /(打我|打他|打她|打人|打死|杀|揍|威胁|伤害|掐)/, ja: /(殴|叩か|叩い|殺|蹴|脅|傷つけ)/,
             es: /\b(pegar|pego|pega|pegue|golpe\w*|matar|mato|mata|amenaz\w*|bofet\w*)\b/, fr: /\b(frapp\w*|tu(er|e|es)|menac\w*|gifl\w*|cogn\w*)\b/,
@@ -465,11 +466,27 @@ const HikariChat = (function () {
             return Object.keys(HARM).some(function (l) { return HARM[l].test(l === "th" ? raw : sp); });
         }
         return { cfg: cfg, reset: function () { [cache, keyCache].forEach(function (c) { Object.keys(c).forEach(function (k) { delete c[k]; }); }); TH_DROP_N = null; }, rank: rank, threshold: threshold, isFiller: isFiller, isHarm: isHarm, index: index, pickIndex: pickIndex, features: features,
-            MIN: MIN, MIN_AGREE: MIN_AGREE, MIN_POSITIVE: MIN_POSITIVE };
+            MIN: MIN, MIN_AGREE: MIN_AGREE, MIN_POSITIVE: MIN_POSITIVE, POSITIVE: POSITIVE };
     })();
     // v31 kb: ข้อความที่ให้ระบบเดิมตอบก่อน KB
     const KB_SKIP_INTENTS = { greeting: 1, thanks: 1, bye: 1, ask_human: 1, yes: 1, no: 1, kidding: 1, stay: 1 };
     const KB_RECENT = 12;         // จำคำตอบ KB ล่าสุดกี่อัน (ไม่ซ้ำ)
+    // v31 kb2: คำว่า "จิตแพทย์ / นักจิตวิทยา / therapist" อย่างเดียว = อยากหาความช่วยเหลือ (care_seek_help) ไม่ใช่ถามว่า "เป็นคนจริงไหม"
+    //   ตัดคำอาชีพออกแล้วตรวจใหม่: ยังเป็น ask_human (เช่น "เป็นหมอหรือเปล่า", "are you a therapist") → ระบบเดิมตอบว่าน้องไม่ใช่คน/นักบำบัด
+    const ASK_PRO = {
+        th: ["นักจิตวิทยา", "นักบำบัด", "จิตแพทย์"], en: ["therapist", "psychologist", "counselor", "counsellor", "psychiatrist"],
+        zh: ["心理医生", "咨询师", "治疗师", "心理师"], hi: ["थेरेपिस्ट", "मनोवैज्ञानिक", "काउंसलर"],
+        es: ["terapeuta", "psicologo", "psicologa", "psiquiatra", "consejero", "consejera"], fr: ["therapeute", "psychologue", "psychiatre"],
+        ar: ["معالجه نفسيه", "اخصائي نفسي", "طبيب نفسي", "معالج"], pt: ["terapeuta", "psicologo", "psicologa", "psiquiatra"],
+        ru: ["психотерапевт", "психолог", "психиатр"], ja: ["カウンセラー", "セラピスト", "心理士", "精神科医"]
+    };
+    function askingAboutPet(text, lang) {
+        let b = base(text);
+        [lang, "en"].forEach(function (l) {
+            (ASK_PRO[l] || []).forEach(function (w) { b = b.split(base(w)).join(" "); });
+        });
+        return detect(b, lang).intent === "ask_human";
+    }
 
     // ---------- สมอง (คำตอบในเครื่อง): เลือกคำตอบไม่ซ้ำ จำเรื่องล่าสุด 1 ตา ใช้แนว CBT หรือ ACT สายเดียวต่อรอบ ----------
     function createBrain(getCtx, rand) {
@@ -564,10 +581,14 @@ const HikariChat = (function () {
             const c = getCtx();
             st.turn++;
             let intent = opts.intent || detect(text, lang()).intent;
+            let miss = false;   // v31 kb2: KB ไม่มีคำตอบที่มั่นใจ → ระบบเดิมตอบ (บันทึกเป็น "คำถามที่ยังตอบไม่ได้" ได้)
             // v31 kb: ข้อความที่พิมพ์เอง (ไม่ใช่ชิป) → ลอง KB ก่อนระบบคำสำคัญเดิม
             if (!opts.intent && text) {
-                const k = kbReply(text, intent, c);
+                const kbIntent = (intent === "ask_human" && !askingAboutPet(text, lang())) ? "unknown" : intent;   // v31 kb2
+                const k = kbReply(text, kbIntent, c);
                 if (k) return finishKb(k, c);
+                miss = !KB_SKIP_INTENTS[kbIntent] && !KB.POSITIVE[kbIntent] && !KB.isFiller(text, c.lang) && !KB.isHarm(text) &&
+                    !st.risk && !!KB.pickIndex(c.lang) && forms(text).tight.length >= 2;
                 // ตอบต่อแบบคลุมเครือหลังคำตอบ KB ("ใช่ มันแย่มาก", "ก็นั่นแหละ") → ฟังต่อ + การ์ดใบเดิม
                 if (st.kbLast && st.turn - st.kbLast.turn === 1 && !KB_SKIP_INTENTS[intent] && !KB.isHarm(text) &&
                     (intent === "unknown" || intent === "vent" || intent === "mood_meh" || forms(text).tight.length <= 40)) {
@@ -605,7 +626,9 @@ const HikariChat = (function () {
             if (st.risk) actions = ["help"].concat(actions.filter(function (a) { return !/^web_/.test(a) && a !== "help"; })).slice(0, 2);
             else if (c.distress && DISTRESS_HELP[intent] && actions.indexOf("help") < 0) actions = actions.slice(0, 2).concat("help");
             st.lastActions = actions.filter(function (a) { return a !== "help"; });
-            return { text: out, actions: actions, intent: intent };
+            const res = { text: out, actions: actions, intent: intent };
+            if (miss && intent !== "kb_followup") res.miss = true;   // v31 kb2
+            return res;
         }
         function greet() {
             const c = getCtx();
@@ -710,6 +733,8 @@ const HikariChat = (function () {
             const ctxForP = Object.assign({}, c, { opts: o.intent ? { intent: o.intent } : null });
             return p.reply(history, ctxForP).catch(function () { return brain.reply(text, o); }).then(function (r) {
                 if (r.crisis && opts.onRisk && r.intent === "crisis") { try { opts.onRisk(); } catch (e) { /* */ } }
+                // v31 kb2: KB ตอบไม่ได้ → บันทึกในเครื่อง (ถ้าผู้ใช้เปิดไว้) · ข้อความเสี่ยง/ถูกทำร้ายไม่มาถึงตรงนี้ · MissLog ตรวจซ้ำอีกชั้น
+                if (r.miss && !r.crisis && !brain.state.risk && opts.onMiss) { try { opts.onMiss(text, c.lang); } catch (e) { /* */ } }
                 const out = [push(asPet(r))];
                 if (!brain.state.risk && userCount % NUDGE_EVERY === 0) out.push(push(asPet(brain.say("nudge"))));
                 return out;

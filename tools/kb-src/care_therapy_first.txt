@@ -1,0 +1,30 @@
+# care_therapy_first — First appointment (batch 1, tier A). Write 3 points; normalise awkwardness; no clinical advice.
+@01 act=sigh,step
+th? พรุ่งนี้จะไปหาจิตแพทย์ครั้งแรก ตื่นเต้นมาก
+th? กลัวไปปรึกษานักจิตวิทยาครั้งแรก
+th? นัดหมอใจครั้งแรก กังวลไปหมด
+en? nervous about my first therapy appointment
+en? i'm seeing a psychologist for the first time and i'm scared
+en? first counselling session tomorrow and i'm anxious
+th= ตื่นเต้นก่อนนัดครั้งแรกเป็นเรื่องปกติมากนะ และการตัดสินใจไปก็กล้ามากแล้ว ผู้เชี่ยวชาญเจอคนที่ประหม่าทุกวัน จะบอกเขาตรง ๆ ว่า "ตื่นเต้นมาก" ก็ได้ ก่อนเข้าห้อง ลองถอนหายใจยาว ๆ สองครั้งนะ
+en= Nerves before a first appointment are very normal, and deciding to go is already brave. Professionals meet nervous people every day, so you can simply say, "I'm really nervous." Before you go in, take two long sighs.
+
+@02 act=step,talk
+th? ไปหาหมอแล้วไม่รู้จะพูดอะไร
+th? กลัวเล่าไม่ถูก ไม่รู้จะเริ่มตรงไหน
+th? เข้าไปแล้วต้องเล่าอะไรบ้าง
+en? i don't know what to say to a therapist
+en? what do i talk about in my first session
+en? scared i won't explain myself properly
+th= ไม่ต้องเล่าให้เป๊ะก็ได้นะ ลองจดสามข้อในมือถือ อะไรที่หนักใจที่สุด เป็นมานานแค่ไหน และกระทบชีวิตยังไง แล้วอ่านจากโน้ตได้เลย ผู้เชี่ยวชาญจะช่วยถามต่อเอง ไม่ต้องรู้คำตอบทุกอย่างก่อนไปนะ
+en= You don't have to explain perfectly. Jot three things on your phone: what's weighing on you most, how long it's been going on, and how it affects your life. You can read from your notes. The professional will help with questions, so you don't need all the answers beforehand.
+
+@05 act=sigh,talk
+th? กลัวไปหาจิตแพทย์แล้วมีประวัติ
+th? กลัวที่ทำงานรู้ว่าไปปรึกษาเรื่องใจ
+th? ไปหาหมอใจแล้วข้อมูลจะเป็นความลับไหม
+en? worried about privacy if i see a therapist
+en? will my work find out if i see a psychologist
+en? is what i tell a counsellor confidential
+th= กังวลเรื่องความเป็นส่วนตัวเป็นเรื่องที่เข้าใจได้มากนะ ข้อมูลสุขภาพถือเป็นข้อมูลส่วนบุคคลที่อ่อนไหว ลองถามผู้ให้บริการตรง ๆ ตั้งแต่ครั้งแรกว่า ข้อมูลจะถูกเก็บและใช้อย่างไร ใครเห็นได้บ้าง การถามแบบนี้เป็นสิทธิ์ของคุณนะ
+en= Worrying about privacy is very understandable. Health information is sensitive personal data. Ask the service directly at the start how your information is stored and used, and who can see it. Asking is your right.

@@ -219,7 +219,7 @@ if (MD) {
     console.log(table().replace(/\|/g, " ").replace(/ ---/g, ""));
 }
 if (!QUIET && warnings.length) {
-    const show = warnings.slice(0, 60);
+    const show = process.env.KB_ALLWARN ? warnings : warnings.slice(0, 60);
     console.log("\nWarnings (" + warnings.length + ")" + (warnings.length > show.length ? ", first " + show.length : "") + ":\n  " + show.join("\n  "));
 }
 if (errors.length) console.log("\nErrors (" + errors.length + "):\n  " + errors.slice(0, 200).join("\n  ") + (errors.length > 200 ? "\n  …" : ""));

@@ -15,6 +15,7 @@ en= {s} A breakup is a real loss, and the heart needs time just like after losin
 th? โดนบอกเลิก
 th? แฟนขอเลิก
 th? เขาทิ้งเราไป
+th? โดนเทแล้ว
 en? i got dumped
 en? my partner broke up with me
 en? he left me

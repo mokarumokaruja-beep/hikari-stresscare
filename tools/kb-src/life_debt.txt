@@ -1,0 +1,42 @@
+# life_debt — Debt (batch 1, tier A). Approach the numbers; shame → self-compassion; official free help. Loan-shark threats → harm guard / abuse filter. No financial advice.
+@01 act=step,web_rootcause
+th? หนี้บัตรเครดิตเยอะมาก
+th? เป็นหนี้บัตรจนหมุนไม่ทัน
+th? หนี้บัตรพอกพูนขึ้นทุกเดือน
+en? my credit card debt keeps piling up
+en? drowning in credit card debt
+en? i can't keep up with my card payments
+th= หนี้บัตรที่พอกขึ้นทุกเดือนทำให้ใจหนักมากเลยนะ ลองเขียนหนี้ทุกก้อนพร้อมยอดและดอกเบี้ยในกระดาษแผ่นเดียว เห็นภาพรวมแล้วมักกลัวน้อยลง ถ้าหนักเกินไป มีคลินิกแก้หนี้และหน่วยงานที่ให้คำปรึกษาฟรีอยู่ ลองหาข้อมูลดูนะ
+en= Card debt that grows every month weighs so much on the mind. Write every debt with its balance and interest on one sheet. Seeing the whole picture often makes it less scary. If it's too much, there are free debt advice services you can look into.
+
+@02 act=sigh,talk
+th? โดนทวงหนี้ตลอด กลัวเสียงโทรศัพท์
+th? เจ้าหนี้โทรมาทุกวัน เครียดมาก
+th? ไม่กล้ารับสายเพราะกลัวโดนทวงหนี้
+en? debt collectors keep calling me
+en? i'm scared to answer the phone because of debt collectors
+en? collection calls every day are stressing me out
+th= ได้ยินเสียงโทรศัพท์แล้วใจหล่น เพราะกลัวโดนทวงหนี้ เครียดมากเลยนะ ลองหายใจออกยาว ๆ ก่อน แล้วเลือกเวลาที่ใจพร้อมโทรกลับเอง ขอคุยเรื่องการผ่อนที่ทำได้จริง ถ้าโดนพูดจาไม่ดีหรือโทรมารบกวนเกินควร ไม่ต้องทนคนเดียว ขอความช่วยเหลือได้นะ
+en= Your heart drops every time the phone rings because of debt calls. That's so stressful. Take a long breath first, then choose a time when you feel ready to call back yourself and discuss a payment plan you can really manage. If you're threatened or harassed, you don't have to face it alone. You can get help.
+
+@06 act=breathe,letters
+th? อายที่เป็นหนี้
+th? ไม่กล้าบอกใครว่ามีหนี้
+th? รู้สึกล้มเหลวเพราะเป็นหนี้
+th? เป็นหนี้แล้วอายคนอื่น
+en? i'm ashamed of my debt
+en? i can't tell anyone i'm in debt
+en? being in debt makes me feel like a failure
+th= ความอายทำให้เราเก็บเรื่องหนี้ไว้คนเดียว ซึ่งยิ่งหนักนะ หนี้คือสถานการณ์ ไม่ใช่ตัวตนของคุณ และคนจำนวนมากก็กำลังเจอเหมือนกัน ลองพูดกับตัวเองแบบที่พูดกับเพื่อนที่เป็นหนี้ แล้วเลือกคนหนึ่งคนที่ไว้ใจพอจะเล่าให้ฟัง
+en= Shame makes us keep debt secret, which makes it heavier. Debt is a situation, not who you are, and many people are going through it too. Speak to yourself the way you'd speak to a friend in debt, and pick one trusted person you could tell.
+
+@10 act=step,talk
+th? อยากหลุดจากหนี้
+th? จะปลดหนี้ยังไงดี
+th? อยากเริ่มจัดการหนี้แต่ไม่รู้เริ่มตรงไหน
+th? หนี้ท่วมหัว ไม่รู้จะแก้ยังไง
+en? i want to get out of debt
+en? how do i start paying off my debt
+en? i want a plan to be debt free
+th= อยากเริ่มจัดการหนี้เป็นก้าวที่กล้ามากนะ ลองเริ่มจากเรื่องเดียว เช่น จ่ายขั้นต่ำทุกก้อนให้ตรงเวลา แล้วเลือกปิดก้อนที่เล็กที่สุดก่อนเพื่อให้ใจมีกำลัง ถ้าอยากได้แผนที่ชัดขึ้น หน่วยงานให้คำปรึกษาหนี้ฟรีช่วยดูได้นะ
+en= Wanting to tackle your debt is a brave step. Start with one thing, like paying every minimum on time, and aim to clear the smallest debt first so you feel some momentum. For a clearer plan, free debt advice services can help.

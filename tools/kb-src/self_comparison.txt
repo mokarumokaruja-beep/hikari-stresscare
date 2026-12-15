@@ -1,0 +1,30 @@
+# self_comparison — Comparing yourself (batch 1, tier A). Highlight reel, own timeline, values.
+@01 act=walk,letters
+th? เพื่อนได้ดีกันหมด มีเราที่ยังย่ำอยู่ที่เดิม
+th? อิจฉาเพื่อนที่ประสบความสำเร็จ
+th? เห็นเพื่อนก้าวหน้าแล้วรู้สึกแย่
+en? all my friends are more successful than me
+en? i'm jealous of my friends' success
+en? everyone is moving ahead except me
+th= เห็นเพื่อนไปไกลแล้วรู้สึกตัวเองช้า เจ็บใจเงียบ ๆ นะ ความอิจฉาไม่ได้ทำให้คุณเป็นคนไม่ดี มันแค่บอกว่าคุณอยากได้อะไร ลองถามตัวเองว่า สิ่งที่อิจฉาคืออะไรจริง ๆ แล้วเลือกก้าวเล็ก ๆ ไปทางนั้นหนึ่งก้าว
+en= Seeing friends go further can quietly sting. Envy doesn't make you a bad person. It just shows what you want. Ask yourself what exactly you envy, then take one small step in that direction.
+
+@02 act=walk,web_selfcare
+th? เล่นไอจีแล้วรู้สึกชีวิตตัวเองแย่
+th? ดูโซเชียลแล้วรู้สึกว่าตามคนอื่นไม่ทัน
+th? เห็นชีวิตคนอื่นในเฟซแล้วเศร้า
+en? instagram makes me feel like i'm behind
+en? social media makes my life look bad
+en? scrolling makes me feel like a failure
+th= โซเชียลคือไฮไลต์ที่คนอื่นเลือกมาแล้ว ส่วนเราเห็นชีวิตตัวเองทั้งเบื้องหลังนะ เลยเทียบกันไม่ได้ ลองสังเกตว่าเปิดแอปไหนแล้วใจตก แล้วลองพักแอปนั้นสักวัน ใช้เวลานั้นออกไปเดินหรือคุยกับคนจริงแทน
+en= Social media is other people's chosen highlights, while you see all of your own behind-the-scenes, so it's not a fair comparison. Notice which app leaves you feeling low, and take a one-day break from it. Use that time for a walk or a real conversation.
+
+@08 act=letters,walk
+th? อายุเท่านี้แล้วยังไม่มีอะไรเลย
+th? รู้สึกช้ากว่าคนอื่นในชีวิต
+th? เพื่อนรุ่นเดียวกันมีบ้านมีรถแต่งงานกันหมดแล้ว
+en? i feel so behind in life for my age
+en? everyone my age has a house and a family already
+en? i'm late in life compared to others
+th= ชีวิตไม่มีตารางเวลากลางที่ทุกคนต้องตามนะ แต่ละคนมีจังหวะของตัวเอง ลองเขียนสามอย่างที่คุณผ่านหรือเรียนรู้มาในช่วงไม่กี่ปีนี้ สิ่งที่ไม่ได้อยู่ในรูปโพสต์ก็นับเป็นการเติบโตเหมือนกันนะ
+en= Life has no master timetable everyone must follow. Each person has their own pace. Write down three things you've been through or learned in the last few years. Growth that never makes it into a post still counts.

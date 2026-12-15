@@ -1,0 +1,40 @@
+# self_worth — Self-worth (batch 1, tier A). "Worthless" + death wording: risk filter. Strengths, self-compassion, evidence log.
+@02 act=letters,breathe
+th? ไม่ชอบตัวเองเลย
+th? เกลียดตัวเอง
+th? รู้สึกไม่ชอบตัวเองสักอย่าง
+en? i don't like myself
+en? i hate myself
+en? i can't stand who i am
+th= รู้สึกไม่ชอบตัวเองเป็นความเจ็บที่อยู่ใกล้ตัวที่สุดเลยนะ ขอบคุณที่กล้าบอก ลองเขียนถึงตัวเองเหมือนเขียนถึงเพื่อนที่กำลังรู้สึกแบบนี้ จะพูดอะไรกับเขา คำพูดใจดีแบบนั้น คุณก็สมควรได้รับเหมือนกันนะ
+en= Not liking yourself is a hurt that's always close by. Thank you for being brave enough to say it. Try writing to yourself as if to a friend who felt this way. Whatever kind words you'd give them, you deserve them too.
+
+@05 act=letters,talk
+th? มีคนชมแล้วรับไม่ได้ รู้สึกไม่จริง
+th? โดนชมแล้วอึดอัด ไม่เชื่อ
+th? ใครชมก็คิดว่าเขาพูดไปงั้น
+en? i can't accept compliments
+en? when people praise me i don't believe them
+en? compliments make me uncomfortable
+th= ถ้าใจเชื่อมานานว่าตัวเองไม่ดีพอ คำชมก็จะรู้สึกแปลก ๆ ได้นะ ครั้งหน้าลองตอบแค่ "ขอบคุณนะ" โดยไม่ต้องแก้ตัว แล้วจดคำชมนั้นไว้ในโน้ต วันไหนใจไม่มั่นใจ ค่อยเปิดอ่าน
+en= If you've long believed you're not good enough, compliments can feel strange. Next time, try just saying "thank you" without explaining it away, then note the compliment down. On days you doubt yourself, read the list.
+
+@08 act=breathe,web_selfcare
+th? รู้สึกมีค่าเฉพาะตอนทำงานได้เยอะ
+th? ถ้าไม่ได้ทำอะไรเลยรู้สึกตัวเองไม่มีค่า
+th? คุณค่าของเราอยู่ที่ผลงานอย่างเดียว
+en? i only feel worth something when i'm productive
+en? if i'm not achieving i feel like nothing
+en? my value is only my output
+th= ถ้าคุณค่าผูกกับผลงานอย่างเดียว วันพักก็จะกลายเป็นวันที่รู้สึกแย่นะ คุณมีค่าเพราะคุณเป็นคุณ ไม่ใช่เพราะงานเสร็จกี่ชิ้น ลองนึกถึงคนที่รัก คุณรักเขาเพราะผลงานหรือเพราะตัวเขา ลองให้ความเมตตาแบบนั้นกับตัวเองบ้าง
+en= If your worth is tied only to output, rest days start to feel bad. You matter because you're you, not because of how many tasks you finished. Think of someone you love: do you love them for their productivity, or for who they are? Offer yourself that same kindness.
+
+@10 act=step,letters
+th? อยากมั่นใจในตัวเองมากกว่านี้
+th? ขาดความมั่นใจ ทำยังไงดี
+th? อยากเลิกเป็นคนไม่มั่นใจ
+en? i want to be more confident
+en? how do i build self confidence
+en? i have no self confidence
+th= ความมั่นใจมักมาหลังการลงมือ ไม่ใช่ก่อนนะ ลองเลือกเรื่องเล็ก ๆ ที่ทำได้วันนี้แล้วทำให้เสร็จ จากนั้นจดไว้หนึ่งบรรทัด ทำแบบนี้ทุกวัน หลักฐานเล็ก ๆ ที่สะสมจะค่อย ๆ บอกใจว่า "ฉันทำได้"
+en= Confidence usually comes after action, not before. Pick one small thing you can do today, finish it, and write it down in one line. Do it daily. The little pile of evidence slowly tells your mind, "I can do this."

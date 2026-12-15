@@ -1,0 +1,41 @@
+# stress_body — Stress in the body (batch 1, tier A). Never diagnose. Severe/new symptoms → it's okay to see a doctor. No promises symptoms go away.
+@01 act=stretch,pmr
+th? ไหล่ตึงคอตึงไปหมด
+th? เครียดจนบ่าแข็งเป็นหิน
+th? ปวดคอบ่าไหล่เพราะเครียดงาน
+en? my neck and shoulders are so tight
+en? stress makes my shoulders rock hard
+en? tension in my neck from stress
+th= ไหล่กับคอมักเป็นที่ที่ความเครียดไปเกาะอยู่นะ ลองยกไหล่ขึ้นไปใกล้หูให้สุด ค้างไว้ห้าวินาที แล้วปล่อยลงพร้อมหายใจออกยาว ๆ ทำสามรอบ สังเกตดูว่าตอนปล่อยรู้สึกต่างไปไหม
+en= Shoulders and neck are where stress likes to sit. Try lifting your shoulders up toward your ears, hold for five seconds, then drop them as you breathe out slowly. Do it three times and notice how the letting go feels.
+
+@02 act=sigh,stretch
+th? เครียดจนปวดหัว
+th? ปวดหัวตึบๆทุกทีที่เครียด
+th? ปวดขมับเพราะคิดเยอะ
+en? stress gives me headaches
+en? i get a tension headache whenever i'm stressed
+en? my head hurts from all this stress
+th= ปวดหัวตอนเครียดทำให้ทุกอย่างหนักขึ้นอีกนะ ลองพักสายตาจากจอ คลายกราม ดื่มน้ำสักแก้ว แล้วนวดขมับเบา ๆ เป็นวงกลมพร้อมหายใจออกยาว ถ้าปวดแรงผิดปกติหรือเป็นแบบใหม่ ไปหาหมอได้เลยนะ
+en= Stress headaches make everything feel heavier. Try resting your eyes from the screen, unclench your jaw, drink a glass of water, and rub your temples in slow circles while breathing out. If the pain is unusually strong or new for you, it's okay to see a doctor.
+
+@03 act=pmr,sigh
+th? กัดฟันแน่นตลอดเวลาไม่รู้ตัว
+th? ตื่นมาปวดกราม เหมือนกัดฟันทั้งคืน
+th? เครียดแล้วชอบขบกราม
+th? เจ็บกรามเพราะเครียด
+en? i keep clenching my jaw
+en? i wake up with a sore jaw from grinding
+en? stress makes me grind my teeth
+th= กรามเป็นจุดที่เก็บความเครียดแบบเงียบ ๆ นะ ลองแตะลิ้นไว้ที่เพดานปากหลังฟันหน้า ปล่อยให้ฟันบนล่างห่างกันนิดนึง แล้วหายใจออกช้า ๆ ลองตั้งเตือนในมือถือให้เช็กกรามวันละสองสามครั้งดูนะ
+en= The jaw quietly holds a lot of stress. Try resting your tongue on the roof of your mouth, let your teeth part a little, and breathe out slowly. A reminder on your phone to check your jaw a few times a day can help.
+
+@04 act=sigh,walk
+th? เครียดแล้วปวดท้อง
+th? ท้องปั่นป่วนทุกครั้งที่เครียด
+th? เครียดจนกินข้าวไม่ลง ท้องเกร็งไปหมด
+en? stress makes my stomach hurt
+en? my stomach is in knots from stress
+en? i get butterflies and cramps when i'm stressed
+th= ท้องกับใจเชื่อมกันมากเลยนะ พอเครียด ท้องก็เกร็งตามได้ ลองวางมือที่ท้อง หายใจเข้าให้ท้องป่องเบา ๆ แล้วหายใจออกยาวกว่าเข้า ทำสักห้ารอบ ถ้าปวดท้องบ่อยหรือหนักขึ้น การไปให้หมอตรวจก็เป็นเรื่องดีนะ
+en= The stomach and the mind are closely linked, so stress can tighten your belly too. Rest a hand on your stomach, breathe in so it rises gently, then breathe out longer than you breathed in, about five times. If the pain is frequent or getting worse, a check-up with a doctor is a good idea.

@@ -75,9 +75,11 @@ en= "Lazy" is rarely the whole truth. More often it's tiredness, fear, or a task
 th? วันนี้ทุกอย่างดูไร้ความหมาย
 th? ทำไปก็ไม่มีประโยชน์
 th? ไม่เห็นว่าจะทำไปทำไม
+th? ท้อแท้ไปหมด
 en? everything feels pointless today
 en? what's the point of doing anything
 en? i don't see why i should bother
+en? i give up
 th= วันที่ทุกอย่างดูไร้ความหมาย ใจคงเหนื่อยมากเลยนะ ขอบคุณที่บอกฉัน ลองนึกถึงสิ่งเล็ก ๆ ที่สำคัญกับคุณ เช่น คนที่รัก สัตว์เลี้ยง หรือต้นไม้ที่ปลูก ทำอะไรเล็ก ๆ เพื่อสิ่งนั้นสักอย่าง ถ้าความรู้สึกนี้หนักขึ้น กดขอความช่วยเหลือได้เสมอนะ
 en= Days when everything feels pointless are really tiring. Thank you for telling me. Think of something small that matters to you, a person you love, a pet, a plant you're growing, and do one little thing for it. If this feeling gets heavier, the help button is always there.
 

@@ -1,0 +1,41 @@
+# work_colleagues — Coworkers (batch 1, tier A). Bullying/harassment: suggest HR or a trusted person.
+@01 act=sigh,talk
+th? เพื่อนร่วมงานไม่ทำงาน โยนให้เราหมด
+th? ทำงานกลุ่มแต่มีคนอู้ เราต้องทำแทน
+th? เพื่อนในทีมเอาเปรียบ ไม่ช่วยงานเลย
+en? my coworker doesn't do their share
+en? i'm doing my colleague's work again
+en? my teammate slacks off and i pick up the pieces
+th= ทำงานแทนคนอื่นซ้ำ ๆ ทั้งเหนื่อยทั้งเจ็บใจนะ ลองคุยตรง ๆ แต่สุภาพ เล่าแค่ข้อเท็จจริง เช่น "งานส่วน A ยังไม่เสร็จ เราช่วยได้แค่ถึงพรุ่งนี้นะ" ถ้ายังเหมือนเดิม การเล่าให้หัวหน้ารู้ก็ไม่ใช่การฟ้อง แต่คือการบอกสถานะงาน
+en= Repeatedly covering someone else's work is tiring and frustrating. Try talking directly but kindly, sticking to facts: "Part A isn't done yet. I can only help until tomorrow." If nothing changes, telling your manager isn't tattling. It's reporting where the work stands.
+
+@02 act=sigh,talk
+th? เพื่อนร่วมงานนินทาเรา
+th? โดนคนในออฟฟิศเม้าท์ลับหลัง
+th? รู้มาว่าคนในทีมพูดถึงเราไม่ดี
+en? my coworkers gossip about me
+en? people at the office talk behind my back
+en? found out a colleague is spreading stuff about me
+en? my coworkers talk about me
+th= รู้ว่าโดนพูดถึงลับหลังนี่เจ็บและไม่สบายใจเลยนะ ก่อนจะทำอะไร ลองหายใจออกยาว ๆ แล้วถามตัวเองว่า เรื่องนี้กระทบงานจริงไหม ถ้ากระทบ คุยกับคนที่ไว้ใจหรือฝ่ายบุคคลได้ ถ้าไม่ คำพูดเขาบอกเรื่องของเขามากกว่าเรื่องคุณนะ
+en= Finding out people talk about you behind your back hurts. Before you act, take a long breath out and ask: is this really affecting my work? If it is, talking to someone you trust or HR is reasonable. If not, their words say more about them than about you.
+
+@08 act=step,talk
+th? เพื่อนร่วมงานชอบโยนงานมาให้
+th? โดนฝากงานตลอด ปฏิเสธไม่เป็น
+th? พี่ในทีมเอางานตัวเองมาให้เราทำ
+en? my coworker keeps dumping work on me
+en? colleagues always hand their tasks to me
+en? i get stuck with everyone else's work
+th= ถ้าเป็นคนใจดีในทีม งานมักไหลมาหาเราง่ายเลยนะ ลองตอบแบบไม่ต้องปฏิเสธตรง ๆ ก่อน เช่น "ตอนนี้มีงาน X อยู่ ถ้ารับเพิ่มต้องเลื่อนอันไหนดี" ให้เขาเห็นภาพว่าเวลาคุณมีจำกัด แบบนี้พูดง่ายกว่าคำว่าไม่
+en= Kind people often end up with everyone's work. Instead of a flat no, try: "I'm on X right now. If I take this, which one should move?" It shows your time is limited, and it's easier to say than no.
+
+@09 act=sigh,step
+th? เพื่อนร่วมงานพิมพ์แซะในกลุ่ม
+th? โดนพูดจิกกัดแบบอ้อมๆ
+th? คนในทีมชอบประชดใส่
+en? my coworker sends passive aggressive messages
+en? a colleague keeps making snide comments
+en? passive aggressive emails at work
+th= ข้อความแซะ ๆ ทำให้ต้องเดาความหมายจนเหนื่อยใจนะ ลองไม่ตอบทันที รอให้ใจเย็นก่อน แล้วตอบเฉพาะเรื่องงานแบบชัดและสุภาพ เช่น "ขอบคุณที่บอก ส่วนนี้จะแก้ภายในวันพุธ" การไม่รับลูกอารมณ์ช่วยให้คุณคุมสถานการณ์ได้มากกว่า
+en= Passive-aggressive messages make you guess the meaning until you're worn out. Don't reply right away. Wait until you're calm, then answer only the work part, clearly and politely: "Thanks for flagging. I'll fix this by Wednesday." Not taking the emotional bait keeps you in charge.

@@ -1,0 +1,30 @@
+# anx_decision — Hard decisions (batch 1, tier A). Never decide for the user.
+@01 act=step,walk
+th? ตัดสินใจไม่ได้สักที
+th? เลือกไม่ถูกเลย ลังเลไปหมด
+th? ไม่รู้จะเลือกทางไหนดี
+en? i can't make a decision
+en? i can't decide and it's driving me crazy
+en? i don't know which option to choose
+th= ติดอยู่ระหว่างทางเลือกนี่เหนื่อยสมองมากนะ ลองเขียนแต่ละทางเลือก แล้วถามแค่ข้อเดียวว่า ทางไหนใกล้กับสิ่งที่สำคัญกับฉันที่สุด แล้วตั้งเส้นตายให้ตัวเองชัด ๆ เช่น วันศุกร์นี้ การตัดสินใจที่ดีพอก็ดีพอแล้วนะ
+en= Being stuck between options is mentally exhausting. Write each option down and ask one question: which one is closest to what matters most to me? Then set yourself a clear deadline, like this Friday. A good-enough decision is good enough.
+
+@02 act=sigh,talk
+th? กลัวตัดสินใจผิด
+th? กลัวเลือกแล้วจะเสียใจทีหลัง
+th? ไม่กล้าเลือกเพราะกลัวพลาด
+en? i'm scared of making the wrong choice
+en? afraid i'll regret whatever i choose
+en? terrified of picking the wrong option
+th= กลัวเลือกผิดเพราะคุณอยากให้ชีวิตออกมาดีนะ ลองนึกว่าทางเลือกส่วนใหญ่ไม่ได้ถาวร ถ้าเลือกแล้วไม่ใช่ ก็ยังปรับได้ ลองโยนเหรียญดู ไม่ใช่ให้เหรียญตัดสินแทน แต่ดูว่าตอนเหรียญออก ใจคุณแอบหวังให้ออกด้านไหน
+en= Fear of choosing wrong comes from wanting your life to go well. Most choices aren't permanent, and you can adjust if one doesn't fit. Try flipping a coin, not to let it decide, but to notice which side you secretly hope it lands on.
+
+@04 act=letters,walk
+th? เสียใจกับการตัดสินใจในอดีต
+th? ถ้าย้อนเวลาได้จะไม่เลือกแบบนั้น
+th? นึกถึงทางที่ไม่ได้เลือกแล้วเสียดาย
+en? i regret a decision i made
+en? if i could go back i'd choose differently
+en? i keep thinking about the path i didn't take
+th= มองย้อนกลับไปแล้วเสียดาย เป็นความรู้สึกที่หนักนะ แต่ตอนนั้นคุณตัดสินใจจากข้อมูลและแรงที่มีในตอนนั้น ลองเขียนจดหมายสั้น ๆ ถึงตัวเองในวันนั้นด้วยความเข้าใจ แล้วถามว่าวันนี้อยากทำอะไรต่อจากจุดที่ยืนอยู่
+en= Looking back with regret is heavy. But back then you decided with the information and energy you had at the time. Try writing a short, understanding letter to that past self, then ask what you'd like to do next from where you stand today.

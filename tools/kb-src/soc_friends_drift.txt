@@ -1,0 +1,30 @@
+# soc_friends_drift — Friends drifting apart (batch 1, tier A). Low-pressure message, seasons of friendship.
+@01 act=letters,talk
+th? เรียนจบแล้วเพื่อนก็ห่างกันไปหมด
+th? เพื่อนสมัยเรียนไม่ค่อยคุยกันแล้ว
+th? โตขึ้นเพื่อนก็หายไปทีละคน
+en? my friends drifted away after graduation
+en? i barely talk to my old school friends anymore
+en? as i get older my friends keep disappearing
+th= เพื่อนที่เคยสนิทค่อย ๆ ห่างกันไป ทำให้ใจโหวงได้นะ ส่วนใหญ่ไม่ใช่เพราะใครผิด แต่ชีวิตพาไปคนละทาง ลองส่งข้อความสั้น ๆ ที่ไม่ต้องตอบยาว เช่น รูปที่ทำให้นึกถึงเขา ความสัมพันธ์มักกลับมาได้จากเรื่องเล็ก ๆ
+en= Close friends slowly drifting away can leave an empty feeling. Usually no one did anything wrong; life just took you in different directions. Send a short, low-pressure message, like a photo that reminded you of them. Friendships often come back through small things.
+
+@04 act=step,talk
+th? ต้องเป็นฝ่ายทักเพื่อนก่อนตลอด
+th? ถ้าเราไม่ทักไปก็ไม่มีใครทักมาเลย
+th? เหนื่อยที่ต้องเป็นคนชวนเพื่อนตลอด
+en? i'm always the one who texts first
+en? if i don't reach out nobody does
+en? tired of always being the one making plans
+th= เป็นฝ่ายเริ่มตลอดแล้วเหนื่อย และน้อยใจได้นะ ลองบอกเพื่อนที่สนิทตรง ๆ แบบไม่ต่อว่า เช่น "บางทีอยากให้ทักมาก่อนบ้างนะ ดีใจทุกครั้งที่ได้คุย" แล้วสังเกตว่าใครตอบรับ เพื่อนที่ใช่มักอยากรู้ว่าคุณรู้สึกยังไง
+en= Always being the one who starts can feel tiring and a bit hurtful. Try telling a close friend kindly and directly: "Sometimes I'd love it if you messaged first. I'm always happy when we talk." Then notice who responds. The right friends usually want to know how you feel.
+
+@10 act=letters,step
+th? อยากกลับไปสนิทกับเพื่อนเก่า
+th? คิดถึงเพื่อนเก่า แต่ไม่กล้าทักไป
+th? ไม่ได้คุยกันนานแล้ว จะทักไปแปลกไหม
+en? i want to reconnect with an old friend
+en? i miss an old friend but i'm afraid to message
+en? is it weird to text a friend after years
+th= ไม่แปลกเลยนะ คนส่วนใหญ่ดีใจเมื่อมีเพื่อนเก่าทักมา ลองเริ่มง่าย ๆ ว่า "นึกถึงขึ้นมาเลยทัก สบายดีไหม" ไม่ต้องอธิบายว่าทำไมหายไป ถ้าเขาตอบช้า ก็ไม่ได้แปลว่าไม่อยากคุยนะ
+en= It's not weird at all. Most people are glad when an old friend reaches out. Start simply: "You crossed my mind, so I wanted to say hi. How are you?" No need to explain the gap. A slow reply doesn't mean they don't want to talk.

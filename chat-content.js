@@ -490,7 +490,7 @@ CHAT_KEYS.en = {
     mood_meh: ["meh", "so so", "okay ish", "ok ish", "not bad", "nothing special", "whatever", "blah", "average"],
     mood_sad: ["sad", "down", "depressed", "unhappy", "cry*", "cried", "upset", "heartbroken", "miserable", "hurt", "feel bad", "feeling bad",
         "awful", "terrible", "not good", "not ok", "not okay", "not great", "not happy", "feeling low", "feel low", "blue", "gloomy", "disappointed",
-        "tears", "bad day"],
+        "tears", "bad day", "passed away", "pass away"],   // v31 kb2: "passed away" must not read as good news ("passed")
     mood_anxious: ["anxious", "anxiety", "nervous", "worried", "worry", "worrying", "panic*", "scared", "afraid", "fear", "uneasy", "on edge",
         "restless", "heart racing", "tense", "freaking out"],
     stressed: ["stress*", "pressure", "overwhelm*", "too much", "swamped", "frazzled", "headache", "can t cope", "can t handle"],

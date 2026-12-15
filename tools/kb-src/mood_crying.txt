@@ -1,0 +1,50 @@
+# mood_crying — Crying (batch 1, tier A). Permission to cry, self-soothing. Crying daily for weeks: 2Q gently.
+@01 act=breathe,talk
+th? อยากร้องไห้
+th? อยากร้องไห้ออกมาดังๆ
+th? น้ำตาจะไหลแล้ว
+en? i want to cry
+en? i feel like crying
+en? i'm about to burst into tears
+th= อยากร้องก็ร้องได้เลยนะ น้ำตาเป็นวิธีหนึ่งที่ร่างกายช่วยปล่อยความหนักออกมา ไม่ใช่ความอ่อนแอ ฉันอยู่ตรงนี้ หลังร้องเสร็จ ลองดื่มน้ำสักแก้ว แล้วหายใจช้า ๆ ให้ร่างกายได้พัก
+en= If you want to cry, it's okay to cry. Tears are one way your body lets heaviness out, not a weakness. I'm right here. Afterwards, drink a glass of water and breathe slowly so your body can rest.
+
+@03 act=sigh,talk
+th? ร้องไห้ที่ทำงาน อายมาก
+th? เผลอร้องไห้ต่อหน้าคนในออฟฟิศ
+th? น้ำตาไหลตอนโดนหัวหน้าว่า
+en? i cried at work
+en? i broke down crying in the office
+en? i teared up in front of my boss and i'm so embarrassed
+th= ร้องไห้ที่ทำงานทำให้อายได้นะ แต่มันแปลว่าคุณแบกอะไรไว้มาก ไม่ได้แปลว่าไม่เป็นมืออาชีพ คนส่วนใหญ่เข้าใจมากกว่าที่คิด ตอนนี้ลองหายใจออกยาว ๆ แล้วถามตัวเองว่า อะไรที่หนักที่สุดในช่วงนี้
+en= Crying at work can feel embarrassing, but it means you've been carrying a lot, not that you're unprofessional. Most people understand more than you'd think. For now, take a long breath out and ask yourself what's been the heaviest thing lately.
+
+@04 act=breathe,talk
+th? ร้องไห้ไม่หยุดเลย
+th? หยุดร้องไห้ไม่ได้
+th? น้ำตาไหลไม่หยุดตั้งแต่เมื่อคืน
+en? i can't stop crying
+en? i've been crying for hours
+en? the tears just won't stop
+th= ร้องไห้จนหยุดไม่ได้ เหนื่อยทั้งตัวทั้งใจเลยนะ ไม่ต้องบังคับให้หยุด ลองวางมือที่อก หายใจออกยาวกว่าหายใจเข้า แล้วจิบน้ำเย็นช้า ๆ ร่างกายจะค่อย ๆ สงบลงเอง ฉันอยู่ตรงนี้ ถ้าไหว ทักคนที่ไว้ใจให้มาอยู่ด้วยนะ
+en= Crying so hard you can't stop is exhausting for body and heart. You don't have to force it to stop. Rest a hand on your chest, breathe out longer than you breathe in, and sip cool water slowly. Your body will settle in its own time. I'm here, and if you can, ask someone you trust to be with you.
+
+@05 act=breathe,letters
+th? ร้องไห้โดยไม่รู้สาเหตุ
+th? อยู่ดีๆน้ำตาก็ไหล
+th? ช่วงนี้ร้องไห้ง่ายมาก ไม่รู้เป็นอะไร
+en? i'm crying for no reason
+en? i keep crying and i don't know why
+en? i cry so easily lately
+th= น้ำตาที่มาโดยไม่รู้สาเหตุ มักเป็นความเหนื่อยที่สะสมจนล้นออกมานะ ไม่ต้องหาคำตอบตอนนี้ก็ได้ ลองกอดหมอนหรือห่มผ้าอุ่น ๆ ให้ร่างกายรู้สึกปลอดภัย ถ้าร้องไห้แทบทุกวันนานเกินสองสัปดาห์ ลองเล่าให้คนที่ไว้ใจฟังนะ
+en= Tears with no clear reason are often built-up tiredness spilling over. You don't need the answer right now. Hug a pillow or wrap up in a warm blanket so your body feels safe. If you've been crying most days for more than two weeks, please share it with someone you trust.
+
+@07 act=breathe,talk
+th? ร้องไห้ทุกคืนก่อนนอน
+th? กลางคืนทีไรน้ำตาไหลทุกที
+th? นอนร้องไห้คนเดียวบ่อยมาก
+en? i cry every night before bed
+en? i end up crying alone at night
+en? i cry myself to sleep a lot
+th= ร้องไห้คนเดียวทุกคืน ฟังแล้วเหนื่อยใจแทนเลยนะ กลางคืนเป็นเวลาที่ความรู้สึกที่เก็บไว้ทั้งวันออกมา ลองหายใจเข้านับสี่ ออกนับหก แล้วบอกตัวเองว่าไม่เป็นไรนะ และถ้าพอไหว ลองเล่าเรื่องนี้ให้ใครสักคนฟังด้วยนะ
+en= Crying alone every night sounds so tiring. Night is when feelings held in all day come out. Breathe in for four and out for six, and tell yourself it's okay. And if you can, please let someone in your life know about this.
