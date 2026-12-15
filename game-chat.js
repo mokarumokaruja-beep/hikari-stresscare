@@ -179,10 +179,255 @@ const HikariChat = (function () {
         return String(text == null ? "" : text).replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, "").replace(/\s+/g, " ").trim().slice(0, MAX_IN);
     }
 
+    // =================================================================
+    // v31 kb: คลังคำถาม-คำตอบ (chat-kb/<lang>.js → window.HIKARI_KB[lang]) · ดู docs/CHAT-KB.md
+    //   ลำดับต่อข้อความ: เสี่ยง → การ์ดวิกฤต · ถูกทำร้าย → การ์ด 1300/191 (createSession) · ทักทาย/ขอบคุณ/บาย/ถามว่าเป็นคนไหม/
+    //   ใช่/ไม่/ล้อเล่น → ระบบเดิม · KB · ระบบคำสำคัญเดิม (fallback)
+    //   คะแนน = 0.5 × ความคล้าย (Dice ถ่วง IDF) + 0.5 × ส่วนของข้อความผู้ใช้ที่ครอบคลุม · +0.12 ถ้า intent เดิมชี้หมวดเดียวกัน
+    //   +0.04 ถ้าเป็นหัวข้อเดียวกับคำตอบ KB ก่อนหน้า · ผ่านเกณฑ์ 0.40 (0.32 ถ้า intent ตรง · 0.70 ถ้า intent เป็นเรื่องบวก)
+    // =================================================================
+    const KB = (function () {
+        const MIN = 0.40, MIN_AGREE = 0.32, MIN_POSITIVE = 0.70, AGREE_BONUS = 0.12, PREV_BONUS = 0.04;
+        const POSITIVE = { mood_good: 1, good_news: 1, gratitude: 1 };
+        const CJK = { zh: true, ja: true };
+        const G_WEIGHT = 0.35;          // น้ำหนัก char-trigram เทียบกับคำเต็ม (ภาษาที่เว้นวรรค)
+        // คำเติม/ลงท้ายภาษาไทยที่ตัดก่อนแบ่งชิ้น (เลือกเฉพาะคำที่ไม่ใช่ส่วนของคำอื่นบ่อย ๆ)
+        const TH_DROP = ["ครับ", "ค่ะ", "ค้าบ", "จ้า", "จังเลย", "เลย", "มากๆ", "มาก", "รู้สึก", "หน่อย", "ตอนนี้"];
+        const STOP = {
+            en: "i me my im ive id a an the to and or but is am are was were be been being so really just of in on at for it its this that with about do does did dont have has had very too all what how why can could would should you your we our they them he she his her him there here then than if when out up get got some any one thing things feel feeling felt lot lots much also again still even now today right keep keeps".split(" "),
+            es: "yo me mi mis el la los las un una y o pero es soy estoy esta de del en con por para que lo muy mas ya".split(" "),
+            fr: "je me moi mon ma mes le la les un une et ou mais est suis de du des en avec pour que qui tres ne pas".split(" "),
+            pt: "eu me meu minha o a os as um uma e ou mas e sou estou de do da em com por para que muito ja".split(" "),
+            ru: "я меня мне мой моя и а но в на с по для что это очень уже не".split(" "),
+            hi: "मैं मुझे मेरा मेरी है हूँ हूं हैं और का की के को में से पर बहुत भी".split(" "),
+            ar: "انا انني لي في من على عن و او لكن هذا هذه جدا".split(" ")
+        };
+        // v31 kb: ข้อความที่พูดถึงการตี/ตบ/ข่มขู่/ทำร้ายคนอื่น → ไม่ใช้คำตอบ KB (ไปที่ระบบเดิม)
+        const HARM = {
+            th: /(ตบ|ต่อย|เตะ|ทำร้าย|ฆ่า|ขู่|ชก|ทุบ|บีบคอ|แทง|อยากตี|ตีหัว|ตีเขา|ตีมัน|ตีแฟน|ตีลูก|ตีแม่|ตีพ่อ|ตีฉัน|ตีเรา|โดนตี|ถูกตี|ไปตี|จะตี)/,
+            en: /\b(hit|hits|hitting|slap\w*|punch\w*|kick\w*|beat|beats|beating|beaten|chok\w*|strangl\w*|stab\w*|kill\w*|murder\w*|threat\w*|hurt (him|her|them|someone|somebody|people|my|his|their)|weapon|knife|gun)\b/,
+            zh: /(打我|打他|打她|打人|打死|杀|揍|威胁|伤害|掐)/, ja: /(殴|叩か|叩い|殺|蹴|脅|傷つけ)/,
+            es: /\b(pegar|pego|pega|pegue|golpe\w*|matar|mato|mata|amenaz\w*|bofet\w*)\b/, fr: /\b(frapp\w*|tu(er|e|es)|menac\w*|gifl\w*|cogn\w*)\b/,
+            pt: /\b(bat(er|e|i|eu)|matar|mato|matei|ameac\w*|socar|soco|agred\w*)\b/, ru: /(бь|бить|ударь|удар|убь|убить|угрож)/,
+            hi: /(मारता|मारती|मारना|मारूं|मारूँ|पीट|धमकी|maar|peet)/, ar: /(يضرب|اضرب|ضرب|اقتل|يقتل|يهدد|تهديد)/
+        };
+        // v31 kb: คำสั้น ๆ ที่ไม่มีเนื้อหา → ไม่ใช้คำตอบ KB
+        const FILLER_RAW = {
+            th: ["จ้า", "จ้ะ", "ค่ะ", "ครับ", "คับ", "ก็ได้", "แล้วไง", "อืม", "อือ", "อ๋อ", "โอเค", "โอเคค่ะ", "โอเคครับ", "ไม่รู้สิ", "ไม่รู้", "เฉยๆ", "ช่างมัน", "555", "55", "ฮ่าๆ", "งั้นเหรอ", "เหรอ", "จริงดิ", "ok"],
+            en: ["idk", "i dont know", "dunno", "so what", "fine", "whatever", "ok", "okay", "k", "sure", "maybe", "hmm", "hm", "yeah", "yea", "nah", "lol", "lmao", "meh", "cool", "right", "true", "i see", "oh", "ah", "huh", "what", "really"],
+            zh: ["嗯", "哦", "好", "好吧", "随便", "不知道", "哈哈", "是吗", "然后呢"], ja: ["うん", "へえ", "そう", "そっか", "別に", "わからない", "まあ", "はい", "笑"],
+            es: ["vale", "bueno", "no se", "pues", "jaja", "ok", "da igual"], fr: ["bof", "ouais", "ok", "je sais pas", "mouais", "mdr", "bah"],
+            pt: ["ta", "sei la", "kkk", "ok", "tanto faz", "beleza"], ru: ["ну", "ок", "ладно", "не знаю", "хм", "ага", "пофиг"],
+            hi: ["ठीक", "हम्म", "पता नहीं", "ok", "acha", "theek"], ar: ["طيب", "اوكي", "مش عارف", "يمكن", "هههه", "تمام"]
+        };
+        let FILLER = null;
+        const cache = {};          // lang → index
+        function norm(s) {
+            try { if (typeof HikariSafety !== "undefined" && HikariSafety.normalize) return HikariSafety.normalize(s); } catch (e) { /* */ }
+            return forms(s).tight;
+        }
+        function stemEn(w) {
+            if (w.length >= 5 && /ies$/.test(w)) return w.slice(0, -3) + "y";
+            if (/ied$/.test(w)) return w.slice(0, -3) + "y";
+            if (/sses$/.test(w)) return w.slice(0, -2);
+            if (w.length >= 5 && /ing$/.test(w)) return w.slice(0, -3);
+            if (w.length >= 5 && /ed$/.test(w)) return w.slice(0, -2);
+            if (w.length >= 6 && /(ful|ness)$/.test(w)) return w.replace(/(ful|ness)$/, "");
+            if (w.length >= 5 && /ly$/.test(w)) return w.slice(0, -2);
+            if (w.length >= 4 && /s$/.test(w) && !/(ss|us|is)$/.test(w)) return w.slice(0, -1);
+            return w;
+        }
+        const stopN = {};
+        function stops(lang) {
+            if (stopN[lang]) return stopN[lang];
+            const o = {};
+            (STOP[lang] || []).forEach(function (w) { o[norm(lang === "en" ? stemEn(w) : w)] = 1; });
+            return (stopN[lang] = o);
+        }
+        // ข้อความ → { feature: น้ำหนักชนิด } (ยังไม่คูณ IDF)
+        // ระยะแก้คำ ≤ 1 (แทน/ตก/เกิน/สลับตัวติดกัน) · คืนรากคำ (stem) ของคำในคลัง
+        function within1(a, b) {
+            const la = a.length, lb = b.length;
+            if (Math.abs(la - lb) > 1 || a === b) return a === b;
+            let i = 0;
+            while (i < la && i < lb && a[i] === b[i]) i++;
+            if (la === lb) return a.slice(i + 1) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2));
+            return la > lb ? a.slice(i + 1) === b.slice(i) : a.slice(i) === b.slice(i + 1);
+        }
+        function nearWord(w, vocab) {
+            if (w.length < 4) return null;
+            if (Object.prototype.hasOwnProperty.call(vocab.fix, w)) return vocab.fix[w];
+            // ชอบแบบ "ตกตัวอักษร" ก่อน (พิมพ์ผิดบ่อยที่สุด) → สลับ → แทน → เกิน
+            let hit = null, rank = 9;
+            for (let i = 0; i < vocab.words.length; i++) {
+                const v = vocab.words[i];
+                if (!within1(w, v[0])) continue;
+                const d = v[0].length - w.length;
+                const r = d === 1 ? 0 : d === -1 ? 3 : (w.split("").sort().join("") === v[0].split("").sort().join("") ? 1 : 2);
+                if (r < rank) { rank = r; hit = v[1]; if (r === 0) break; }
+            }
+            vocab.fix[w] = hit;
+            return hit;
+        }
+        let TH_DROP_N = null;
+        function features(text, lang, vocab) {
+            const out = {};
+            const raw = String(text || "").toLowerCase().replace(/['’`´]/g, "");
+            if (lang === "th") {
+                let s = norm(raw);
+                if (!TH_DROP_N) TH_DROP_N = TH_DROP.map(norm).filter(Boolean);
+                TH_DROP_N.forEach(function (n) { s = s.split(n).join(" "); });
+                s.split(" ").forEach(function (part) {
+                    for (let i = 0; i < part.length - 1; i++) {
+                        out["2" + part.substr(i, 2)] = 0.5;
+                        if (i < part.length - 2) out["3" + part.substr(i, 3)] = 1;
+                    }
+                    if (part.length === 1) out["1" + part] = 0.3;
+                });
+                return out;
+            }
+            if (CJK[lang]) {
+                const s = norm(raw);
+                for (let i = 0; i < s.length; i++) {
+                    if (!/[\s\d]/.test(s[i])) out["1" + s[i]] = 0.4;
+                    if (i < s.length - 1) out["2" + s.substr(i, 2)] = 1;
+                }
+                return out;
+            }
+            const st = stops(lang);
+            raw.split(NONWORD).forEach(function (w0) {
+                if (!w0) return;
+                let w = norm(lang === "en" ? stemEn(w0) : w0);
+                if (!w || st[w]) return;
+                // คำที่สะกดผิดเล็กน้อย (ตกหล่น/สลับ/เกิน 1 ตัว) → ใช้คำในคลังที่ใกล้ที่สุด
+                if (vocab && !vocab.has["w" + w]) {
+                    const fix = nearWord(norm(w0), vocab);
+                    if (fix && !st[fix]) { out["w" + fix] = 0.8; w = fix; }
+                }
+                out["w" + w] = out["w" + w] || 1;
+                if (w.length >= 3) {
+                    const p = "^" + w + "$";
+                    for (let i = 0; i < p.length - 2; i++) out["g" + p.substr(i, 3)] = Math.max(out["g" + p.substr(i, 3)] || 0, G_WEIGHT);
+                }
+            });
+            return out;
+        }
+        function intentsMeta() {
+            try { return (typeof HIKARI_KB_META !== "undefined" && HIKARI_KB_META.intents) || {}; } catch (e) { return {}; }
+        }
+        function build(lang) {
+            const list = (typeof HIKARI_KB !== "undefined" && HIKARI_KB[lang]) || [];
+            const t0 = Date.now();
+            const df = {}, rows = [];
+            const words = {};
+            list.forEach(function (e, ei) {
+                (e.q || []).forEach(function (q, qi) {
+                    const f = features(q, lang);
+                    if (lang !== "th" && !CJK[lang]) {
+                        String(q).toLowerCase().replace(/['’`´]/g, "").split(NONWORD).forEach(function (w0) {
+                            if (w0.length >= 4) words[norm(w0)] = norm(lang === "en" ? stemEn(w0) : w0);
+                        });
+                    }
+                    rows.push({ ei: ei, qi: qi, f: f });
+                    Object.keys(f).forEach(function (k) { df[k] = (df[k] || 0) + 1; });
+                });
+            });
+            const N = rows.length || 1;
+            const idf = {};
+            Object.keys(df).forEach(function (k) { idf[k] = Math.log(1 + N / df[k]); });
+            const unseen = Math.log(1 + N);
+            const inv = {};
+            rows.forEach(function (r, ri) {
+                let W = 0;
+                Object.keys(r.f).forEach(function (k) {
+                    const w = r.f[k] * idf[k];
+                    W += w;
+                    (inv[k] || (inv[k] = [])).push(ri, w);
+                });
+                r.W = W;
+                delete r.f;
+            });
+            const vocab = { has: {}, fix: {}, raw: {}, words: Object.keys(words).map(function (w) { return [w, words[w]]; }) };
+            Object.keys(idf).forEach(function (k) { if (k[0] === "w") vocab.has[k] = 1; });
+            return { lang: lang, list: list, rows: rows, inv: inv, idf: idf, unseen: unseen, size: list.length, vocab: vocab, ms: Date.now() - t0 };
+        }
+        function index(lang) {
+            const list = (typeof HIKARI_KB !== "undefined" && HIKARI_KB[lang]) || null;
+            if (!list || !list.length) return null;
+            const ix = cache[lang];
+            if (ix && ix.list === list && ix.size === list.length) return ix;
+            return (cache[lang] = build(lang));
+        }
+        function pickIndex(lang) { return index(lang) || (lang !== "en" ? index("en") : null); }
+        // ข้อความผู้ใช้ → รายการ { e, score, raw } เรียงจากมากไปน้อย (หนึ่งแถวต่อรายการ KB) · opts.exclude = "ei:qi" (ใช้ทดสอบ)
+        function rank(text, lang, opts) {
+            opts = opts || {};
+            const ix = pickIndex(lang);
+            if (!ix) return [];
+            const f = features(text, ix.lang, ix.vocab);
+            let WU = 0;
+            const acc = {};
+            Object.keys(f).forEach(function (k) {
+                const idf = ix.idf[k];
+                const w = f[k] * (idf === undefined ? ix.unseen * 0.5 : idf);
+                WU += w;
+                const post = ix.inv[k];
+                if (!post) return;
+                for (let i = 0; i < post.length; i += 2) {
+                    const ri = post[i];
+                    acc[ri] = (acc[ri] || 0) + Math.min(w, post[i + 1]);
+                }
+            });
+            if (!WU) return [];
+            const best = {};
+            Object.keys(acc).forEach(function (ri) {
+                const r = ix.rows[ri];
+                if (opts.exclude && opts.exclude === r.ei + ":" + r.qi) return;
+                const inter = acc[ri];
+                const s = 0.5 * (2 * inter / (WU + r.W)) + 0.5 * (inter / WU);
+                if (!best[r.ei] || s > best[r.ei]) best[r.ei] = s;
+            });
+            const meta = intentsMeta();
+            const out = Object.keys(best).map(function (ei) {
+                const e = ix.list[ei];
+                let score = best[ei];
+                const agree = !!(opts.intent && meta[e.t] && meta[e.t].indexOf(opts.intent) >= 0);
+                if (agree) score += AGREE_BONUS;
+                if (opts.prevTopic && opts.prevTopic === e.t) score += PREV_BONUS;
+                return { e: e, score: score, raw: best[ei], agree: agree };
+            });
+            out.sort(function (a, b) { return b.score - a.score; });
+            return out;
+        }
+        function threshold(c, intent) {
+            if (intent && POSITIVE[intent]) return MIN_POSITIVE;
+            return c.agree ? MIN_AGREE : MIN;
+        }
+        function isFiller(text, lang) {
+            if (!FILLER) {
+                FILLER = {};
+                Object.keys(FILLER_RAW).forEach(function (l) { FILLER_RAW[l].forEach(function (w) { FILLER[norm(w)] = 1; }); });
+            }
+            const s = norm(text);
+            return s.length < 2 || !!FILLER[s];
+        }
+        function isHarm(text) {
+            const raw = String(text || "").toLowerCase();
+            const sp = forms(text).spaced;
+            return Object.keys(HARM).some(function (l) { return HARM[l].test(l === "th" ? raw : sp); });
+        }
+        return { rank: rank, threshold: threshold, isFiller: isFiller, isHarm: isHarm, index: index, pickIndex: pickIndex, features: features,
+            MIN: MIN, MIN_AGREE: MIN_AGREE, MIN_POSITIVE: MIN_POSITIVE };
+    })();
+    // v31 kb: ข้อความที่ให้ระบบเดิมตอบก่อน KB
+    const KB_SKIP_INTENTS = { greeting: 1, thanks: 1, bye: 1, ask_human: 1, yes: 1, no: 1, kidding: 1, stay: 1 };
+    const KB_RECENT = 12;         // จำคำตอบ KB ล่าสุดกี่อัน (ไม่ซ้ำ)
+
     // ---------- สมอง (คำตอบในเครื่อง): เลือกคำตอบไม่ซ้ำ จำเรื่องล่าสุด 1 ตา ใช้แนว CBT หรือ ACT สายเดียวต่อรอบ ----------
     function createBrain(getCtx, rand) {
         rand = rand || Math.random;
-        const st = { recent: {}, strand: null, lastTopic: null, lastTopicTurn: -9, lastActions: [], turn: 0, vent: false, risk: false };
+        const st = { recent: {}, strand: null, lastTopic: null, lastTopicTurn: -9, lastActions: [], turn: 0, vent: false, risk: false,
+            kbRecent: [], kbLast: null };   // v31 kb
         function lang() { const l = getCtx().lang; return CHAT[l] ? l : "en"; }
         function variants(l, key) {
             const p = CHAT[l] && CHAT[l][key];
@@ -230,11 +475,56 @@ const HikariChat = (function () {
             st.lastActions = [];
             return { text: pack[kind] || pack.text, actions: CHAT_HELP_ACTIONS.slice(), intent: "crisis" + (kind === "text" ? "" : "_" + kind), crisis: true };
         }
+        // v31 kb: ลองตอบจากคลัง KB · คืน null ถ้าไม่มีรายการที่ผ่านเกณฑ์ (ให้ระบบเดิมตอบ)
+        function kbReply(text, intent, c) {
+            if (KB_SKIP_INTENTS[intent] || KB.isFiller(text, c.lang) || KB.isHarm(text)) return null;
+            const ranked = KB.rank(text, c.lang, { intent: intent, prevTopic: st.kbLast && st.kbLast.t });
+            for (let i = 0; i < ranked.length && i < 6; i++) {
+                const cand = ranked[i];
+                if (cand.score < KB.threshold(cand, intent)) break;
+                const e = cand.e;
+                let opts2 = (e.a || []).map(function (v, ai) {
+                    const m = /^~([ac]) /.exec(v);
+                    return { ai: ai, tag: m ? m[1] : null, v: m ? v.slice(3) : v };
+                }).filter(function (x) { return st.kbRecent.indexOf(e.id + "#" + x.ai) < 0; });
+                if (st.strand) opts2 = opts2.filter(function (x) { return !x.tag || x.tag === st.strand; });
+                if (!opts2.length) continue;
+                const ch = opts2[Math.floor(rand() * opts2.length) % opts2.length];
+                if (ch.tag && !st.strand) st.strand = ch.tag;
+                st.kbRecent.push(e.id + "#" + ch.ai);
+                if (st.kbRecent.length > KB_RECENT) st.kbRecent.shift();
+                st.kbLast = { id: e.id, t: e.t, act: (e.act || []).slice(), turn: st.turn };
+                return { text: fill(ch.v), actions: (e.act || []).filter(function (a) { return CHAT_ACTIONS[a]; }).slice(0, 3), intent: "kb", kb: e.id, topic: e.t, score: cand.score };
+            }
+            return null;
+        }
+        function finishKb(r, c) {
+            let actions = r.actions;
+            if (st.risk) actions = ["help"].concat(actions.filter(function (a) { return !/^web_/.test(a) && a !== "help"; })).slice(0, 2);
+            else if (c.distress && actions.indexOf("help") < 0) actions = actions.slice(0, 2).concat("help");
+            st.lastActions = actions.filter(function (a) { return a !== "help"; });
+            st.lastTopic = null;           // ระบบเดิมไม่ต้องตอบต่อเรื่องเดิม (KB ดูแล follow-up เอง)
+            st.vent = false;
+            r.actions = actions;
+            return r;
+        }
         function reply(text, opts) {
             opts = opts || {};
             const c = getCtx();
             st.turn++;
             let intent = opts.intent || detect(text, lang()).intent;
+            // v31 kb: ข้อความที่พิมพ์เอง (ไม่ใช่ชิป) → ลอง KB ก่อนระบบคำสำคัญเดิม
+            if (!opts.intent && text) {
+                const k = kbReply(text, intent, c);
+                if (k) return finishKb(k, c);
+                // ตอบต่อแบบคลุมเครือหลังคำตอบ KB ("ใช่ มันแย่มาก", "ก็นั่นแหละ") → ฟังต่อ + การ์ดใบเดิม
+                if (st.kbLast && st.turn - st.kbLast.turn === 1 && (intent === "unknown" || intent === "vent" || intent === "mood_meh") &&
+                    !KB.isHarm(text)) {
+                    const last = st.kbLast;
+                    st.kbLast = Object.assign({}, last, { turn: st.turn });
+                    return finishKb({ text: fill(pick("listen")), actions: last.act.slice(0, 1), intent: "kb_followup", topic: last.t }, c);
+                }
+            }
             if (intent === "stay") return crisis("stay");
             if (intent === "kidding") {
                 if (st.risk) return crisis("kidding");           // ไม่ถอนความช่วยเหลือ
@@ -274,6 +564,7 @@ const HikariChat = (function () {
         function say(key) { return { text: fill(pick(key)), actions: (CHAT_INTENT_ACTIONS[key] || []).slice(), intent: key }; }
         function reset() {
             st.recent = {}; st.strand = null; st.lastTopic = null; st.lastTopicTurn = -9; st.lastActions = []; st.turn = 0; st.vent = false; st.risk = false;
+            st.kbRecent = []; st.kbLast = null;   // v31 kb
         }
         return { reply: reply, crisis: crisis, greet: greet, say: say, fill: fill, reset: reset, state: st };
     }
@@ -384,7 +675,31 @@ const HikariChat = (function () {
             get risk() { return brain.state.risk; }, get count() { return userCount; }, providerName: function () { return provider().name; } };
     }
 
-    const core = { forms: forms, detect: detect, isRisk: isRisk, createBrain: createBrain, createSession: createSession,
+    // v31 kb: โหลด chat-kb/<lang>.js ตอนเปิดแชตครั้งแรก (ไม่มีไฟล์/ว่าง → en) · ไม่โหลดซ้ำ
+    const kbLoading = {};
+    function loadKb(lang, done) {
+        done = done || function () {};
+        if (typeof document === "undefined") { done(); return; }
+        function has(l) { return typeof HIKARI_KB !== "undefined" && HIKARI_KB[l] && HIKARI_KB[l].length; }
+        function one(l, next) {
+            if (has(l) || kbLoading[l] === "fail") { next(); return; }
+            if (kbLoading[l]) { kbLoading[l].push(next); return; }
+            kbLoading[l] = [next];
+            const s = document.createElement("script");
+            s.src = "chat-kb/" + l + ".js";
+            s.async = true;
+            function fin(ok) { const q = kbLoading[l]; kbLoading[l] = ok ? "done" : "fail"; (Array.isArray(q) ? q : []).forEach(function (f) { f(); }); }
+            s.onload = function () { fin(true); };
+            s.onerror = function () { fin(false); };
+            document.head.appendChild(s);
+        }
+        one(lang, function () {
+            if (has(lang) || lang === "en") { try { KB.index(lang); } catch (e) { /* */ } done(); return; }
+            one("en", function () { try { KB.index("en"); } catch (e) { /* */ } done(); });
+        });
+    }
+
+    const core = { forms: forms, detect: detect, isRisk: isRisk, createBrain: createBrain, createSession: createSession, kb: KB, loadKb: loadKb,
         createLocalProvider: createLocalProvider, createRemoteProvider: createRemoteProvider, cleanInput: cleanInput,
         MAX_IN: MAX_IN, NUDGE_EVERY: NUDGE_EVERY, KEEP_MAX: KEEP_MAX };
 
@@ -684,6 +999,7 @@ const HikariChat = (function () {
             $id("chatSub").textContent = U.sub;
             input.placeholder = f(U.placeholder);
             sheet.hidden = false;
+            loadKb(LG);            // v31 kb: โหลดคลังคำตอบครั้งแรกที่เปิดแชต
             start();
             renderChips();
             scroll();

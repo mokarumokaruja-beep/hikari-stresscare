@@ -104,6 +104,8 @@ baseFiles.forEach(function (f) {
 });
 
 // ----- write chat-kb/<lang>.js -----
+// topic → engine intents (game-chat.js gives +0.12 when the keyword engine points to the same area)
+const META = JSON.stringify({ intents: TAX.topics.reduce(function (o, t) { o[t.id] = t.intents; return o; }, {}) });
 function js(v) { return JSON.stringify(v); }
 let total = {};
 LANGS.forEach(function (l) {
@@ -115,6 +117,7 @@ LANGS.forEach(function (l) {
         "// Answers may start with \"~a \" (ACT) or \"~c \" (CBT); placeholders {pet} and {s} only. See docs/CHAT-KB.md.",
         "// =====================================================================",
         "window.HIKARI_KB = window.HIKARI_KB || {};",
+        "window.HIKARI_KB_META = window.HIKARI_KB_META || " + META + ";",
         "HIKARI_KB." + l + " = ["
     ];
     let n = 0;
