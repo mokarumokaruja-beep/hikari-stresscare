@@ -9,10 +9,10 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 | Batch | Topics | Entries | Topic ids |
 |---|---|---|---|
 | 0 | 20 | 200 | `stress_general` `stress_overwhelm` `stress_relax` `work_overload` `work_boss` `work_burnout` `sleep_insomnia` `sleep_night_thoughts` `anx_worry` `anx_overthinking` `anx_panic` `mood_low` `mood_motivation` `mood_anger` `self_critic` `love_conflict` `love_breakup` `fam_parents` `soc_lonely` `life_money` |
-| 1 | 9 | 90 | `stress_body` `stress_cant_switch_off` `work_colleagues` `work_after_hours` `work_mistake` `study_exam` `study_procrast` `mood_bad_day` `soc_friends_drift` |
-| 2 | 68 | 648 | `stress_news` `work_presentation` `work_job_insecurity` `work_job_search` `work_career_doubt` `work_boundaries_no` `work_toxic` `work_customers` `study_focus` `study_grades_pressure` `study_thesis` `study_future` `study_group` `sleep_revenge` `sleep_wake_night` `sleep_nightmares` `sleep_tired_day` `anx_health` `anx_social` `anx_future` `anx_decision` `anx_perfection` `anx_others_opinion` `mood_irritable` `mood_guilt` `mood_sunday` `self_impostor` `self_body_image` `self_people_pleasing` `self_failure` `self_identity` `self_care_guilt` `love_single` `love_jealousy` `love_long_distance` `love_unrequited` `love_moving_on` `love_cheated` `love_marriage_pressure` `fam_inlaws` `fam_siblings` `fam_caregiving` `fam_parenting` `fam_home_tension` `soc_making_friends` `soc_left_out` `soc_conflict_friend` `soc_say_no` `soc_social_media` `soc_introvert_drain` `soc_new_city` `life_cost_living` `life_big_change` `life_quarter_crisis` `life_purpose` `life_health_issue` `life_time` `care_seek_help` `care_therapy_first` `care_support_friend` `care_substance` `care_eating` `care_trauma` `care_severe_low` `care_past_abuse` `care_unreal` `care_gambling` `care_meds` |
-| 3 | 7 | 70 | `mood_numb` `mood_crying` `self_worth` `self_comparison` `fam_grief` `life_debt` `life_pet_loss` |
-| 4 | 3 | 26 | `fam_money_home` `fam_expectations` `care_friend_risk` |
+| 1 | 28 | 276 | `stress_body` `stress_cant_switch_off` `work_colleagues` `work_after_hours` `work_mistake` `study_exam` `study_procrast` `sleep_wake_night` `sleep_tired_day` `anx_social` `anx_future` `anx_decision` `mood_numb` `mood_crying` `mood_bad_day` `self_worth` `self_comparison` `fam_money_home` `fam_expectations` `fam_grief` `soc_friends_drift` `soc_say_no` `life_debt` `life_pet_loss` `care_seek_help` `care_therapy_first` `care_support_friend` `care_friend_risk` |
+| 2 | 59 | 558 | `stress_news` `work_presentation` `work_job_insecurity` `work_job_search` `work_career_doubt` `work_boundaries_no` `work_toxic` `work_customers` `study_focus` `study_grades_pressure` `study_thesis` `study_future` `study_group` `sleep_revenge` `sleep_nightmares` `anx_health` `anx_perfection` `anx_others_opinion` `mood_irritable` `mood_guilt` `mood_sunday` `self_impostor` `self_body_image` `self_people_pleasing` `self_failure` `self_identity` `self_care_guilt` `love_single` `love_jealousy` `love_long_distance` `love_unrequited` `love_moving_on` `love_cheated` `love_marriage_pressure` `fam_inlaws` `fam_siblings` `fam_caregiving` `fam_parenting` `fam_home_tension` `soc_making_friends` `soc_left_out` `soc_conflict_friend` `soc_social_media` `soc_introvert_drain` `soc_new_city` `life_cost_living` `life_big_change` `life_quarter_crisis` `life_purpose` `life_health_issue` `life_time` `care_substance` `care_eating` `care_trauma` `care_severe_low` `care_past_abuse` `care_unreal` `care_gambling` `care_meds` |
+| 3 | 0 | 0 |  |
+| 4 | 0 | 0 |  |
 
 ## Stress / ความเครียด (`stress`, 6 topics)
 
@@ -573,7 +573,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `sleep_revenge.09` alarm snoozed again and again
 10. `sleep_revenge.10` wants a better bedtime routine
 
-### `sleep_wake_night` Waking at night / ตื่นกลางดึก/ตื่นเช้าเกิน — tier A, batch 2
+### `sleep_wake_night` Waking at night / ตื่นกลางดึก/ตื่นเช้าเกิน — tier A, batch 1
 
 - Engine intents: `sleep`
 - Suggested cards: `b48`, `pmr`, `web_sleep`
@@ -611,7 +611,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `sleep_nightmares.09` nightmares after a stressful event
 10. `sleep_nightmares.10` wants calmer sleep
 
-### `sleep_tired_day` Tired all day / ง่วงทั้งวัน/นอนเท่าไหร่ก็ไม่พอ — tier A, batch 2
+### `sleep_tired_day` Tired all day / ง่วงทั้งวัน/นอนเท่าไหร่ก็ไม่พอ — tier A, batch 1
 
 - Engine intents: `burnout_tired`, `sleep`
 - Suggested cards: `walk`, `stretch`, `web_sleep`
@@ -708,7 +708,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `anx_health.09` health news makes them anxious
 10. `anx_health.10` wants reassurance
 
-### `anx_social` Social anxiety / กังวลเวลาเข้าสังคม — tier A, batch 2
+### `anx_social` Social anxiety / กังวลเวลาเข้าสังคม — tier A, batch 1
 
 - Engine intents: `mood_anxious`
 - Suggested cards: `sigh`, `step`, `web_selfcare`
@@ -727,7 +727,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `anx_social.09` nervous about a date
 10. `anx_social.10` wants to feel more at ease
 
-### `anx_future` Uncertain future / กังวลอนาคต — tier A, batch 2
+### `anx_future` Uncertain future / กังวลอนาคต — tier A, batch 1
 
 - Engine intents: `mood_anxious`
 - Suggested cards: `step`, `sigh`, `web_selfcare`
@@ -746,7 +746,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `anx_future.09` afraid of change
 10. `anx_future.10` wants to feel more secure
 
-### `anx_decision` Can't decide / ตัดสินใจไม่ได้ — tier A, batch 2
+### `anx_decision` Can't decide / ตัดสินใจไม่ได้ — tier A, batch 1
 
 - Engine intents: `overthinking`
 - Suggested cards: `step`, `walk`, `talk`
@@ -862,7 +862,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `mood_anger.09` small things make them furious
 10. `mood_anger.10` asks how to control anger
 
-### `mood_numb` Numb and empty / รู้สึกว่างเปล่า ชา — tier B, batch 3
+### `mood_numb` Numb and empty / รู้สึกว่างเปล่า ชา — tier B, batch 1
 
 - Engine intents: `mood_sad`, `mood_meh`
 - Suggested cards: `walk`, `talk`, `web_moodscreen`
@@ -881,7 +881,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `mood_numb.09` numb after a hard time
 10. `mood_numb.10` wants to feel something again
 
-### `mood_crying` Crying / อยากร้องไห้ — tier A, batch 3
+### `mood_crying` Crying / อยากร้องไห้ — tier A, batch 1
 
 - Engine intents: `mood_sad`
 - Suggested cards: `breathe`, `talk`, `letters`
@@ -997,7 +997,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `self_critic.09` never proud of themselves
 10. `self_critic.10` asks how to be kinder to self
 
-### `self_worth` Low self-worth / ไม่มั่นใจในตัวเอง — tier A, batch 3
+### `self_worth` Low self-worth / ไม่มั่นใจในตัวเอง — tier A, batch 1
 
 - Engine intents: `self_criticism`
 - Suggested cards: `letters`, `breathe`, `talk`
@@ -1016,7 +1016,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `self_worth.09` feels invisible
 10. `self_worth.10` wants more confidence
 
-### `self_comparison` Comparison / เปรียบเทียบกับคนอื่น — tier A, batch 3
+### `self_comparison` Comparison / เปรียบเทียบกับคนอื่น — tier A, batch 1
 
 - Engine intents: `self_criticism`
 - Suggested cards: `walk`, `letters`, `web_selfcare`
@@ -1343,7 +1343,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `fam_parents.09` feels guilty after arguing with parents
 10. `fam_parents.10` wants a better relationship with parents
 
-### `fam_money_home` Sending money home / ส่งเงินให้ที่บ้าน (กตัญญู) — tier A, batch 4
+### `fam_money_home` Sending money home / ส่งเงินให้ที่บ้าน (กตัญญู) — tier A, batch 1
 
 - Engine intents: `relationship`, `stressed`
 - Suggested cards: `step`, `talk`, `web_rootcause`
@@ -1381,7 +1381,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `fam_inlaws.09` in-laws compare them
 10. `fam_inlaws.10` wants peace with in-laws
 
-### `fam_expectations` Family expectations / ความคาดหวังของครอบครัว — tier A, batch 4
+### `fam_expectations` Family expectations / ความคาดหวังของครอบครัว — tier A, batch 1
 
 - Engine intents: `relationship`, `stressed`
 - Suggested cards: `talk`, `step`, `web_rootcause`
@@ -1476,7 +1476,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `fam_home_tension.09` returned home after job loss
 10. `fam_home_tension.10` home doesn't feel safe emotionally
 
-### `fam_grief` Grief / สูญเสียคนในครอบครัว — tier B, batch 3
+### `fam_grief` Grief / สูญเสียคนในครอบครัว — tier B, batch 1
 
 - Engine intents: `mood_sad`
 - Suggested cards: `talk`, `letters`, `breathe`
@@ -1592,7 +1592,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `soc_conflict_friend.09` should they end the friendship
 10. `soc_conflict_friend.10` wants to talk it out
 
-### `soc_say_no` Saying no to friends / ปฏิเสธเพื่อนไม่เป็น (เกรงใจ) — tier A, batch 2
+### `soc_say_no` Saying no to friends / ปฏิเสธเพื่อนไม่เป็น (เกรงใจ) — tier A, batch 1
 
 - Engine intents: `relationship`
 - Suggested cards: `step`, `sigh`, `talk`
@@ -1689,7 +1689,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `life_money.09` worried about bills this month
 10. `life_money.10` asks how to stop worrying about money
 
-### `life_debt` Debt / หนี้สิน — tier A, batch 3
+### `life_debt` Debt / หนี้สิน — tier A, batch 1
 
 - Engine intents: `stressed`
 - Suggested cards: `step`, `talk`, `web_rootcause`
@@ -1803,7 +1803,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `life_health_issue.09` frustrated with slow recovery
 10. `life_health_issue.10` wants to cope day to day
 
-### `life_pet_loss` Pet loss / สูญเสียสัตว์เลี้ยง — tier B, batch 3
+### `life_pet_loss` Pet loss / สูญเสียสัตว์เลี้ยง — tier B, batch 1
 
 - Engine intents: `mood_sad`
 - Suggested cards: `letters`, `talk`, `breathe`
@@ -1843,7 +1843,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 
 ## Getting help / ขอความช่วยเหลือ (`care`, 12 topics)
 
-### `care_seek_help` Asking for help / อยากขอความช่วยเหลือ — tier A, batch 2
+### `care_seek_help` Asking for help / อยากขอความช่วยเหลือ — tier A, batch 1
 
 - Engine intents: `ask_human`
 - Suggested cards: `talk`, `help`, `web_moodscreen`
@@ -1862,7 +1862,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `care_seek_help.09` tried help before and it didn't work
 10. `care_seek_help.10` asks if online counselling is okay
 
-### `care_therapy_first` First counselling visit / ไปหาจิตแพทย์/นักจิตวิทยาครั้งแรก — tier A, batch 2
+### `care_therapy_first` First counselling visit / ไปหาจิตแพทย์/นักจิตวิทยาครั้งแรก — tier A, batch 1
 
 - Engine intents: `mood_anxious`
 - Suggested cards: `step`, `sigh`, `talk`
@@ -1881,7 +1881,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `care_therapy_first.09` family against therapy
 10. `care_therapy_first.10` wants to prepare
 
-### `care_support_friend` Supporting someone / เพื่อนเศร้า อยากช่วย — tier B, batch 2
+### `care_support_friend` Supporting someone / เพื่อนเศร้า อยากช่วย — tier B, batch 1
 
 - Engine intents: `relationship`
 - Suggested cards: `talk`, `letters`, `help`
@@ -1900,7 +1900,7 @@ Entry `<topic>.NN` covers sub-situation NN. Tier A = safe self-help; B = opt-in 
 9. `care_support_friend.09` colleague burnt out
 10. `care_support_friend.10` wants to be a good listener
 
-### `care_friend_risk` Worried someone is unsafe / ห่วงว่าเพื่อนจะไม่ปลอดภัย — tier C, batch 4
+### `care_friend_risk` Worried someone is unsafe / ห่วงว่าเพื่อนจะไม่ปลอดภัย — tier C, batch 1
 
 - Engine intents: `relationship` · allowRisk
 - Suggested cards: `help`, `talk`

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- v31 kb2: หน้าเครื่องมือสำหรับทีม (ไม่ลิงก์จากเว็บ/เกม) · ทำงานในเบราว์เซอร์อย่างเดียว ไม่โหลดอะไรจากเน็ต ไม่ส่งข้อมูลไปไหน -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<meta name="robots" content="noindex">
+<title>Hikari · จัดกลุ่มคำถามที่น้องยังตอบไม่ได้ (kb-misses)</title>
+<style>
+    :root { --ink: #3d3a36; --muted: #7b746b; --line: #e8dccb; --cream: #fffaf2; --primary: #e0896b; --primary-dark: #b85f43; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.55 system-ui, -apple-system, "Segoe UI", "Noto Sans Thai", sans-serif; color: var(--ink); background: var(--cream); }
+    main { max-width: 980px; margin: 0 auto; padding: 20px 16px 60px; }
+    h1 { font-size: 22px; margin: 0 0 4px; }
+    p.lead { margin: 0 0 14px; color: var(--muted); }
+    textarea { width: 100%; min-height: 180px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; font: 14px/1.5 ui-monospace, Menlo, Consolas, monospace; background: #fff; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin: 10px 0 16px; }
+    button { min-height: 40px; padding: 0 16px; border-radius: 999px; border: 2px solid var(--primary); background: var(--primary); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+    button.ghost { background: #fff; color: var(--primary-dark); }
+    label { display: inline-flex; align-items: center; gap: 6px; }
+    label[for=src] { display: block; margin-bottom: 4px; }
+    .stats { color: var(--muted); font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: #f6eee2; font-size: 13px; }
+    td.n { font-weight: 700; font-size: 18px; text-align: center; width: 56px; }
+    td small, .muted { color: var(--muted); font-size: 12.5px; }
+    details summary { cursor: pointer; color: var(--primary-dark); font-size: 13px; }
+    details ul { margin: 6px 0 0; padding-left: 18px; }
+    .note { margin-top: 18px; padding: 10px 12px; border-radius: 12px; background: #f3ebe0; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+    <h1>จัดกลุ่มคำถามที่น้องยังตอบไม่ได้</h1>
+    <p class="lead">วางข้อความที่ผู้ใช้กด "แชร์รายการ" ในแชตส่งมา (วางได้หลายคนต่อกัน) แล้วกด "จัดกลุ่ม" · หน้านี้ทำงานในเครื่องอย่างเดียว ไม่ส่งข้อมูลไปไหน</p>
+    <label for="src" class="muted">ข้อความที่ส่งออกจากแชต (บรรทัดละข้อ: <code>YYYY-MM-DD [th] ข้อความ</code>)</label>
+    <textarea id="src" spellcheck="false" placeholder="Hikari: คำถามที่น้องยังตอบไม่ได้ (3)&#10;2026-12-16 [th] แมวที่บ้านชอบกินผักบุ้งไหม&#10;2026-12-15 [th] ทำงานกะดึกแล้วกินข้าวไม่เป็นเวลา&#10;2026-12-15 [en] how do i deal with a noisy neighbour"></textarea>
+    <div class="row">
+        <button type="button" id="go">จัดกลุ่ม</button>
+        <button type="button" class="ghost" id="copy">คัดลอกผลเป็นข้อความ</button>
+        <label>ความคล้ายขั้นต่ำ <input type="range" id="th" min="0.15" max="0.8" step="0.05" value="0.35"> <b id="thv">0.35</b></label>
+        <label><input type="checkbox" id="bylang" checked> แยกตามภาษา</label>
+        <span class="stats" id="stats"></span>
+    </div>
+    <table id="out" hidden>
+        <thead><tr><th>จำนวน</th><th>คำถามตัวแทน (ข้อความที่พบบ่อยที่สุดในกลุ่ม)</th><th>ภาษา · ช่วงวันที่</th></tr></thead>
+        <tbody></tbody>
+    </table>
+    <p class="note">วิธีใช้ผล: กลุ่มที่มีจำนวนมากที่สุด = เรื่องที่ผู้ใช้ถามบ่อยแต่คลังยังไม่มีคำตอบ ให้เขียนเป็นรายการใหม่ใน <code>tools/kb-src/&lt;หัวข้อ&gt;.txt</code>
+        (ดู docs/CHAT-KB.md) หรือเพิ่มเป็นวิธีพิมพ์ (<code>th?</code>/<code>en?</code>) ในรายการที่มีอยู่แล้ว ถ้าความหมายตรงกัน ·
+        วิธีจัดกลุ่ม: ทำข้อความให้เป็นรูปเดียวกัน (ตัวพิมพ์เล็ก ตัดเครื่องหมาย ตัดคำลงท้ายภาษาไทย) แล้วเทียบชิ้นคำแบบ Jaccard
+        (ไทย/จีน/ญี่ปุ่น = ชิ้นละ 2 ตัวอักษร · ภาษาอื่น = คำ) ไม่ต้องแม่นมาก แค่ช่วยให้เห็นภาพรวม</p>
+</main>
+<script>
+"use strict";
+(function () {
+    const $ = function (id) { return document.getElementById(id); };
+    const LINE = /^\s*(\d{4}-\d{2}-\d{2})\s+\[([a-z]{2,5})\]\s+(.+?)\s*$/;
+    const TH_DROP = ["ครับ", "ค่ะ", "คะ", "ค้าบ", "จ้า", "จ้ะ", "นะ", "เลย", "มากๆ", "มาก", "จังเลย", "จัง", "หน่อย", "ด้วย", "อะ", "อ่ะ", "แล้ว", "ไหม", "มั้ย", "หรอ", "เหรอ"];
+    const STOP = new Set("i me my im ive a an the to and or but is am are was were be been so really just of in on at for it its this that with about do does did dont have has had very too what how why can could would should you your we they he she there then if when out up get got some any one thing feel feeling".split(" "));
+    const SPACELESS = { th: 1, zh: 1, ja: 1 };
+
+    function parse(text) {
+        const items = [];
+        String(text || "").split(/\r?\n/).forEach(function (raw) {
+            const m = LINE.exec(raw);
+            if (m) items.push({ day: m[1], lang: m[2], text: m[3] });
+        });
+        return items;
+    }
+    function norm(s) {
+        try { s = s.normalize("NFKC"); } catch (e) { /* */ }
+        s = s.toLowerCase().replace(/['’`]/g, "");
+        try { s = s.replace(/[^\p{L}\p{M}\p{N}]+/gu, " "); } catch (e) { s = s.replace(/[.,!?;:"()\[\]{}\-_~*+=\/\\|<>@#$%^&…。、！？]+/g, " "); }
+        return s.replace(/(.)\1{2,}/g, "$1").replace(/\s+/g, " ").trim();
+    }
+    function tokens(text, lang) {
+        let s = norm(text);
+        const set = new Set();
+        const thaiLike = SPACELESS[lang] || /[฀-๿぀-ヿ一-鿿]/.test(s);
+        if (thaiLike) {
+            TH_DROP.forEach(function (w) { s = s.split(w).join(" "); });
+            s.split(" ").forEach(function (part) {
+                const ch = Array.from(part);
+                if (ch.length === 1) set.add(ch[0]);
+                for (let i = 0; i + 1 < ch.length; i++) set.add(ch[i] + ch[i + 1]);
+            });
+        } else {
+            s.split(" ").forEach(function (w) {
+                if (!w || STOP.has(w)) return;
+                set.add(w.length > 4 ? w.replace(/(ing|ed|es|s)$/, "") : w);   // very light stemming
+            });
+        }
+        return set;
+    }
+    function jaccard(a, b) {
+        if (!a.size || !b.size) return 0;
+        let inter = 0;
+        a.forEach(function (x) { if (b.has(x)) inter++; });
+        return inter / (a.size + b.size - inter);
+    }
+    function group(items, min, byLang) {
+        const clusters = [];
+        items.forEach(function (it) {
+            it.tok = tokens(it.text, it.lang);
+            let best = null, bestS = 0;
+            clusters.forEach(function (c) {
+                if (byLang && c.lang !== it.lang) return;
+                const s = jaccard(it.tok, c.tok);
+                if (s > bestS) { bestS = s; best = c; }
+            });
+            if (best && bestS >= min) {
+                best.items.push(it);
+                it.tok.forEach(function (x) { best.count[x] = (best.count[x] || 0) + 1; });
+                // the cluster's token set = tokens found in at least half of its questions (keeps it from drifting)
+                const need = Math.max(1, Math.floor(best.items.length / 2));
+                best.tok = new Set(Object.keys(best.count).filter(function (x) { return best.count[x] >= need; }));
+            } else {
+                const count = {};
+                it.tok.forEach(function (x) { count[x] = 1; });
+                clusters.push({ lang: it.lang, tok: new Set(it.tok), count: count, items: [it] });
+            }
+        });
+        clusters.forEach(function (c) {
+            const freq = {};
+            c.items.forEach(function (it) { const k = norm(it.text); freq[k] = (freq[k] || 0) + 1; });
+            let rep = c.items[0];
+            c.items.forEach(function (it) { if (freq[norm(it.text)] > freq[norm(rep.text)]) rep = it; });
+            c.rep = rep.text;
+            const days = c.items.map(function (it) { return it.day; }).sort();
+            c.from = days[0]; c.to = days[days.length - 1];
+            c.langs = Array.from(new Set(c.items.map(function (it) { return it.lang; }))).join(", ");
+        });
+        clusters.sort(function (a, b) { return b.items.length - a.items.length || (a.rep < b.rep ? -1 : 1); });
+        return clusters;
+    }
+    let last = [];
+    function run() {
+        const items = parse($("src").value);
+        const min = parseFloat($("th").value);
+        last = group(items, min, $("bylang").checked);
+        const body = $("out").querySelector("tbody");
+        body.textContent = "";
+        last.forEach(function (c) {
+            const tr = document.createElement("tr");
+            const n = document.createElement("td"); n.className = "n"; n.textContent = String(c.items.length);
+            const q = document.createElement("td");
+            const strong = document.createElement("div"); strong.textContent = c.rep; q.appendChild(strong);
+            const variants = Array.from(new Set(c.items.map(function (it) { return it.text; }))).filter(function (t) { return t !== c.rep; });
+            if (variants.length) {
+                const d = document.createElement("details");
+                const s = document.createElement("summary"); s.textContent = "อีก " + variants.length + " แบบที่คล้ายกัน";
+                const ul = document.createElement("ul");
+                variants.forEach(function (t) { const li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
+                d.append(s, ul); q.appendChild(d);
+            }
+            const meta = document.createElement("td");
+            const sm = document.createElement("small"); sm.textContent = c.langs + " · " + (c.from === c.to ? c.from : c.from + " – " + c.to);
+            meta.appendChild(sm);
+            tr.append(n, q, meta);
+            body.appendChild(tr);
+        });
+        $("out").hidden = !last.length;
+        $("stats").textContent = items.length ? items.length + " คำถาม → " + last.length + " กลุ่ม" : "ไม่พบบรรทัดในรูปแบบ YYYY-MM-DD [ภาษา] ข้อความ";
+    }
+    function asText() {
+        return last.map(function (c) {
+            return c.items.length + "\t[" + c.langs + "]\t" + c.rep;
+        }).join("\n");
+    }
+    $("go").addEventListener("click", run);
+    $("th").addEventListener("input", function () { $("thv").textContent = this.value; if (last.length) run(); });
+    $("bylang").addEventListener("change", function () { if (last.length) run(); });
+    $("copy").addEventListener("click", function () {
+        const t = asText();
+        if (!t) return;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { $("stats").textContent = "คัดลอกแล้ว"; });
+        else { $("src").value = t; }
+    });
+    window.KbMisses = { parse: parse, tokens: tokens, jaccard: jaccard, group: group };   // for quick checks in the console
+})();
+</script>
+</body>
+</html>
