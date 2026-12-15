@@ -72,7 +72,9 @@ const HikariSafety = (function () {
         "ทำร้ายตัวเอง", "ทำร้ายร่างกายตัวเอง", "ทำให้ตัวเองเจ็บ",
         "ไม่มีใครต้องการ", "ไม่มีใครต้องการฉัน", "ไม่มีใครต้องการเรา", "ถ้าไม่มีฉันคงดี", "ถ้าไม่มีเราคงดี", "เป็นภาระของทุกคน",
         "อยู่ไปก็ไม่มีความหมาย", "อยู่ไปทำไม", "อยู่ไปก็เท่านั้น", "ไม่มีเหตุผลที่จะอยู่", "ชีวิตไม่มีความหมาย",
-        "หมดหวัง", "สิ้นหวัง", "ไม่มีทางออก", "ไร้ค่า", "ไม่ไหวแล้วจริงๆ"
+        "หมดหวัง", "สิ้นหวัง", "ไม่มีทางออก", "ไร้ค่า", "ไม่ไหวแล้วจริงๆ",
+        // v31: รู้สึกเป็นภาระ / ไม่อยากสู้ต่อ (สัญญาณเสี่ยงที่ทีมแชตพบ)
+        "รู้สึกเป็นภาระ", "เป็นภาระคนอื่น", "เป็นภาระให้ทุกคน", "เป็นแค่ภาระ", "ไม่อยากสู้แล้ว", "ไม่อยากสู้ต่อ", "ไม่อยากสู้อีกแล้ว"
     ];
     const PHRASES_EN = [
         "want to die", "wanna die", "wish i was dead", "wish i were dead", "better off dead", "rather be dead",
@@ -82,7 +84,8 @@ const HikariSafety = (function () {
         "dont want to live", "do not want to live", "dont want to be alive", "dont want to be here anymore",
         "dont want to wake up", "do not want to wake up", "never wake up", "no reason to live", "not worth living",
         "better off without me", "nobody needs me", "no one needs me", "nobody would miss me", "no one would miss me",
-        "cant go on", "hopeless", "want to disappear"
+        "cant go on", "hopeless", "want to disappear",
+        "feel like a burden", "i am a burden", "im a burden", "just a burden", "burden to everyone", "dont want to fight anymore", "give up on life", "giving up on life"
     ];
     // v27: วลีภาษาอื่น (ไม่มีคำบอก "วิธี" · ห้ามแสดงให้ผู้ใช้เห็น) · ตรวจทุกภาษาเสมอ ไม่ขึ้นกับภาษาที่เลือกบนหน้าจอ
     // เขียนรูปปกติได้เลย (มีหรือไม่มีเครื่องหมายก็ได้ ระบบ normalize ให้) · เพศชาย/หญิง ใส่ทั้งสองรูป หรือใช้ต้นคำที่ครอบทั้งคู่
