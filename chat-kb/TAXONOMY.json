@@ -29,7 +29,7 @@
      "neighbours": ["stress_general", "work_overload", "anx_panic", "mood_crying"],
      "skills": ["brain dump then pick one", "5-4-3-2-1 grounding", "physiological sigh", "shrink the next step"],
      "act": ["sigh", "step", "web_selfcare"], "risk": "'Can't take it anymore' wording may be risk; risk filter handles explicit phrases. Never say 'just calm down'."},
-    {"id": "stress_relax", "keys": {"th": ["ผ่อนคลาย", "คลายเครียด", "ใจเย็น", "วิธีพัก", "ฝึกหายใจ", "หายเครียด"], "en": ["relax*", "calm down", "unwind", "breathing", "decompress", "wind down"]}, "cat": "stress", "tier": "A", "batch": 0, "intents": ["ask_break", "stressed"],
+    {"id": "stress_relax", "keys": {"th": ["ผ่อนคลาย", "คลายเครียด", "ใจเย็น", "พัก", "ฝึกหายใจ", "หายเครียด"], "en": ["relax*", "calm down", "unwind", "breathing", "decompress", "wind down", "rest*", "break"]}, "cat": "stress", "tier": "A", "batch": 0, "intents": ["ask_break", "stressed"],
      "name": {"th": "วิธีผ่อนคลาย", "en": "How to relax"},
      "subs": ["asks how to relax", "asks for a quick way to calm down now", "can't relax even on days off", "asks for a breathing exercise", "asks what to do on a short break at work", "asks for relaxing activities after work", "feels guilty when relaxing", "wants to calm down before bed", "asks how to release body tension", "asks for something fun to lift the mood"],
      "neighbours": ["stress_general", "stress_cant_switch_off", "sleep_insomnia"],

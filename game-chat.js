@@ -529,7 +529,10 @@ const HikariChat = (function () {
             const ranked = KB.rank(text, c.lang, { intent: intent, prevTopic: st.kbLast && st.kbLast.t });
             for (let i = 0; i < ranked.length && i < 6; i++) {
                 const cand = ranked[i];
-                if (cand.score < KB.threshold(cand, intent)) break;
+                // ข้อความถัดจากคำตอบ KB: จะเปลี่ยนหัวข้อต้องได้อย่างน้อย 0.60 (ข้อความตอบต่อสั้น ๆ มักยังเป็นเรื่องเดิม)
+                const sticky = st.kbLast && st.turn - st.kbLast.turn === 1 && cand.e.t !== st.kbLast.t;
+                const need = sticky ? Math.max(KB.threshold(cand, intent), KB.MIN + 0.20) : KB.threshold(cand, intent);
+                if (cand.score < need) { if (sticky) continue; break; }
                 const e = cand.e;
                 let opts2 = (e.a || []).map(function (v, ai) {
                     const m = /^~([ac]) /.exec(v);
@@ -566,8 +569,8 @@ const HikariChat = (function () {
                 const k = kbReply(text, intent, c);
                 if (k) return finishKb(k, c);
                 // ตอบต่อแบบคลุมเครือหลังคำตอบ KB ("ใช่ มันแย่มาก", "ก็นั่นแหละ") → ฟังต่อ + การ์ดใบเดิม
-                if (st.kbLast && st.turn - st.kbLast.turn === 1 && (intent === "unknown" || intent === "vent" || intent === "mood_meh") &&
-                    !KB.isHarm(text)) {
+                if (st.kbLast && st.turn - st.kbLast.turn === 1 && !KB_SKIP_INTENTS[intent] && !KB.isHarm(text) &&
+                    (intent === "unknown" || intent === "vent" || intent === "mood_meh" || forms(text).tight.length <= 40)) {
                     const last = st.kbLast;
                     st.kbLast = Object.assign({}, last, { turn: st.turn });
                     return finishKb({ text: fill(pick("listen")), actions: last.act.slice(0, 1), intent: "kb_followup", topic: last.t }, c);
@@ -713,7 +716,9 @@ const HikariChat = (function () {
             });
         }
         function asPet(r) {
-            return { who: "pet", text: r.text, actions: (r.actions || []).slice(), intent: r.intent, crisis: !!r.crisis, abuse: !!r.abuse, noStore: !!r.crisis || brain.state.risk };
+            const m = { who: "pet", text: r.text, actions: (r.actions || []).slice(), intent: r.intent, crisis: !!r.crisis, abuse: !!r.abuse, noStore: !!r.crisis || brain.state.risk };
+            if (r.kb || r.topic) { m.kb = r.kb; m.topic = r.topic; m.score = r.score; }   // v31 kb
+            return m;
         }
         function greet() { return push(asPet(brain.greet())); }
         function intro() { return push(asPet(brain.say("intro"))); }
