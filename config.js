@@ -47,3 +47,7 @@ const HOTLINES = { mental: "1323", emergency: "1669", samaritans: "02-113-6789",
 // v28 คุยกับน้อง: ค่าเริ่มต้นตอบในเครื่องเท่านั้น (ไม่มีเซิร์ฟเวอร์ ไม่ส่งข้อความไปไหน)
 // ถ้าจะต่อ AI ในอนาคต ให้ดู docs/AI-CHAT.md ก่อน (ต้องผ่านเช็กลิสต์ความปลอดภัย + PDPA) แล้วเปิดบรรทัดนี้ด้วยที่อยู่ Worker ของคุณ (https เท่านั้น)
 // const CHAT_ENDPOINT = "https://hikari-chat.<your-subdomain>.workers.dev/chat";
+
+// v31 map: แผนที่โลก "osm" = OpenStreetMap ผ่าน OpenFreeMap (ฟรี ไม่ต้องใช้คีย์) · "google" ยังเป็นแค่โครง (ดู docs/MAPS.md ก่อนเปลี่ยน)
+const MAP_PROVIDER = "osm";
+const GOOGLE_MAPS_KEY = "";   // v31 map: เว้นว่างไว้ ใช้เฉพาะเมื่อเปลี่ยนเป็น Google ตาม docs/MAPS.md (จำกัดคีย์ตามโดเมน GitHub Pages)

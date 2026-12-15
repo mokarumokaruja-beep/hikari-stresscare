@@ -1196,3 +1196,123 @@ a.tel { color: var(--primary-dark); font-weight: 600; text-decoration: underline
     .fr-pet-body, .fr-pet-body.hop, .fr-comp-body, .fr-comp-body.walk, .fr-comp-body.hop, .fr-letter { animation: none !important; }
     .fr-comp, .fr-comp-flip, .fr-sticker { transition: none !important; }
 }
+
+/* ===== v31 map ===== */
+html.hm-open, html.hm-open body { overflow: hidden; }
+.hm-sheet { align-items: stretch; background: rgba(79, 63, 56, .55); }
+.hm-box {
+    position: relative; display: flex; flex-direction: column; width: 100%; max-width: 480px; height: 100vh; height: 100dvh;
+    background: var(--white); overflow: hidden; padding-bottom: env(safe-area-inset-bottom);
+}
+.hm-top { display: flex; align-items: center; gap: 6px; padding: 10px 10px 6px 14px; }
+.hm-title { flex: 1 1 auto; min-width: 0; margin: 0; font-family: "Itim", "Prompt", sans-serif; font-weight: 400; font-size: 21px; line-height: 1.2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hm-count { flex-shrink: 0; padding: 4px 10px; border-radius: 999px; background: var(--honey); font-size: 13px; font-weight: 600; white-space: nowrap; }
+.hm-help { flex-shrink: 0; min-height: 36px; max-width: 34%; padding: 0 10px; border: 0; border-radius: 999px; background: var(--blush); color: var(--ink); font: inherit; font-size: 13px; font-weight: 600; line-height: 1.15; cursor: pointer; }
+.hm-x { flex-shrink: 0; width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--cream); color: var(--ink); font-size: 24px; line-height: 1; cursor: pointer; }
+.hm-chips { display: flex; gap: 6px; padding: 0 12px 8px; overflow-x: auto; }
+.hm-chips[hidden] { display: none; }
+.hm-chip {
+    flex-shrink: 0; min-height: 38px; padding: 0 14px; border: 1.5px solid var(--line); border-radius: 999px;
+    background: var(--white); color: var(--ink); font: inherit; font-size: 14px; cursor: pointer;
+}
+.hm-chip[aria-pressed="true"] { background: var(--mint); border-color: var(--sage); font-weight: 600; }
+.hm-stage { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; background: #eef3ea; }
+.hm-map { position: absolute; inset: 0; }
+.hm-attr {
+    position: absolute; top: 0; right: 0; z-index: 8; max-width: 100%; padding: 2px 7px; border-bottom-left-radius: 8px;
+    background: rgba(255, 252, 247, .9); color: #333; font-size: 10.5px; line-height: 1.5; direction: ltr; text-align: left;
+}
+.hm-attr a { color: #2b5a8a; text-decoration: none; }
+.hm-attr[hidden] { display: none; }
+.hm-msg {
+    position: absolute; top: 30px; left: 50%; z-index: 6; transform: translateX(-50%); max-width: 86%; padding: 6px 14px; border-radius: 999px;
+    background: rgba(255, 252, 247, .95); box-shadow: var(--shadow); font-size: 13px; text-align: center; pointer-events: none;
+}
+.hm-msg[hidden] { display: none; }
+.hm-list { position: absolute; inset: 0; z-index: 5; overflow-y: auto; padding: 8px 12px 16px; background: var(--white); display: grid; gap: 8px; align-content: start; }
+.hm-list[hidden] { display: none; }
+.hm-item {
+    display: flex; align-items: center; gap: 10px; width: 100%; min-height: 56px; padding: 8px 12px; border: 1.5px solid var(--line); border-radius: 16px;
+    background: var(--white); color: var(--ink); font: inherit; text-align: start; cursor: pointer;
+}
+.hm-item.got { border-color: var(--sage); background: #f3faf5; }
+.hm-item-txt { display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0; }
+.hm-item-txt b { font-size: 15px; font-weight: 600; }
+.hm-item-txt small { font-size: 12.5px; color: var(--muted); }
+.hm-item-st { flex-shrink: 0; font-size: 18px; }
+.hm-fallback { padding: 12px 14px; border-radius: 16px; background: var(--cream); }
+.hm-fallback p { margin: 0 0 8px; font-size: 14px; line-height: 1.55; }
+.hm-card, .hm-real, .hm-walk {
+    position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 7; max-height: 64%; overflow-y: auto;
+    padding: 14px 16px 16px; border-radius: 22px; background: var(--white); box-shadow: 0 -4px 24px rgba(79, 63, 56, .18);
+    animation: up .22s ease;
+}
+.hm-card[hidden], .hm-real[hidden], .hm-walk[hidden] { display: none; }
+.hm-card-x { position: absolute; top: 8px; inset-inline-end: 8px; width: 38px; height: 38px; border: 0; border-radius: 50%; background: var(--cream); color: var(--ink); font-size: 22px; line-height: 1; cursor: pointer; }
+.hm-name { margin: 0 44px 4px 0; font-family: "Itim", "Prompt", sans-serif; font-weight: 400; font-size: 22px; line-height: 1.25; }
+[dir="rtl"] .hm-name { margin: 0 0 4px 44px; }
+.hm-status { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
+.hm-status.got { color: #2f7a4f; font-weight: 600; }
+.hm-fact { margin: 0 0 8px; font-size: 15px; line-height: 1.6; }
+.hm-info { margin: 0 0 4px; font-size: 14px; font-weight: 600; }
+.hm-note { margin: 0 0 10px; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.hm-pace { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 10px; }
+.hm-pace[hidden] { display: none; }
+.hm-pace-l { font-size: 13px; color: var(--muted); }
+.hm-pace .hm-chip { min-height: 36px; padding: 0 10px; font-size: 13px; }
+.hm-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.hm-acts .btn { flex: 1 1 auto; }
+.hm-acts .btn[hidden] { display: none; }
+.hm-rules { margin: 4px 0 10px; padding-inline-start: 20px; font-size: 14px; line-height: 1.55; }
+.hm-rules li { margin-bottom: 3px; }
+.hm-keep { display: flex; align-items: center; gap: 8px; min-height: 44px; font-size: 14px; cursor: pointer; }
+.hm-keep input { width: 22px; height: 22px; accent-color: var(--primary); }
+.hm-wtext { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
+.hm-bar { height: 10px; border-radius: 999px; background: var(--cream); overflow: hidden; }
+.hm-bar i { display: block; width: 0; height: 100%; border-radius: inherit; background: var(--sage); transition: width .3s linear; }
+[dir="rtl"] .hm-bar i { margin-inline-start: auto; }
+.hm-wnote { margin: 6px 0 8px; min-height: 1.2em; font-size: 13px; color: var(--muted); line-height: 1.5; }
+.hm-spot { margin: 0 0 12px; padding: 12px 14px; border-radius: 18px; background: #f3faf5; border: 1.5px solid var(--sage); }
+.hm-spot[hidden] { display: none; }
+.hm-spot p { margin: 6px 0 10px; font-size: 15px; line-height: 1.6; }
+.hm-stop { width: 100%; min-height: 48px; margin-top: 8px; border-color: var(--cocoa); font-weight: 600; }
+.btn.hm-stop { background: var(--white); }
+.hm-walk > .btn[hidden] { display: none; }
+.hm-walk > .btn-small { width: 100%; margin-top: 4px; }
+/* หมุด (MapLibre ใช้ transform ของตัวหมุดเอง จึงขยับเฉพาะลูกข้างใน) */
+.hm-pin { position: relative; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.hm-pin-dot { width: 20px; height: 20px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--primary); border: 3px solid #fff; box-shadow: 0 2px 6px rgba(79, 63, 56, .35); }
+.hm-pin.got .hm-pin-dot { background: #4f9a6c; }
+.hm-pin-stamp { position: absolute; top: 0; right: 2px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .25); display: grid; place-items: center; }
+.hm-pin-stamp img { width: 13px; height: 13px; }
+.hm-pin:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border-radius: 12px; }
+.hm-pet { width: 50px; height: 50px; pointer-events: none; }
+.hm-pet img { width: 100%; height: 100%; object-fit: contain; border-radius: 50%; background: rgba(255, 252, 247, .92); border: 3px solid var(--honey); box-shadow: 0 3px 10px rgba(79, 63, 56, .3); animation: hmBob 1.1s ease-in-out infinite; }
+@keyframes hmBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+/* ภาพเส้นทาง (ใช้เมื่อเปิดแผนที่ไม่ได้) */
+.hm-sketch { position: absolute; inset: 0; background: radial-gradient(circle at 50% 35%, #fbfff8, #e5f0e2); }
+.hm-sketch svg { position: absolute; left: 0; right: 0; top: 4%; width: 100%; height: 56%; }
+.hm-sketch-cap { position: absolute; top: 8px; left: 12px; margin: 0; font-size: 12px; color: var(--muted); }
+.hm-sketch:not(.on) .hm-sketch-cap { display: none; }
+.hm-sk-route { fill: none; stroke: var(--primary); stroke-width: 1.2; stroke-dasharray: 1.6 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .8; vector-effect: non-scaling-stroke; }
+.hm-sk-done { fill: none; stroke: #2f7a4f; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.hm-sketch .hm-sk-route { stroke-width: 4; }
+.hm-sketch .hm-sk-done { stroke-width: 6; vector-effect: non-scaling-stroke; }
+.hm-sk-pet { position: absolute; transform: translate(-50%, -100%); margin-top: 2.4%; }
+.hm-sketch svg ~ .hm-sk-pet { top: 0; }
+.hm-sk-pet[hidden] { display: none; }
+/* ทางเข้า: แผนที่ทริป + ตัวเลือกที่ไป */
+.hm-entry {
+    display: flex; align-items: center; gap: 10px; width: 100%; min-height: 56px; margin: 0 0 12px; padding: 8px 12px;
+    border: 1.5px solid var(--sage); border-radius: 18px; background: #f3faf5; color: var(--ink); font: inherit; text-align: start; cursor: pointer;
+}
+.hm-entry > span:last-child, .hm-pick-item > span:last-child { display: flex; flex-direction: column; gap: 2px; }
+.hm-entry b { font-size: 16px; font-weight: 600; }
+.hm-entry small { font-size: 13px; color: var(--muted); }
+.hm-entry-ico { display: grid; place-items: center; width: 40px; height: 40px; flex-shrink: 0; font-size: 28px; line-height: 1; }
+.hm-pick-item .hm-entry-ico { width: 76px; height: 50px; border-radius: 12px; background: var(--sky); }
+@media (prefers-reduced-motion: reduce) {
+    .hm-card, .hm-real, .hm-walk { animation: none; }
+    .hm-pet img { animation: none; }
+    .hm-bar i { transition: none; }
+}
