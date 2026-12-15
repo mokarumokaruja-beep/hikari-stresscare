@@ -253,8 +253,11 @@ var HikariMap = (function () {
                 return {
                     kind: "sketch",
                     setPins: function () { }, overview: function () { },
-                    fitRoute: function (route, then) { proj = project(route); if (then) then(); },
-                    drawRoute: function (route) { proj = project(route); base.setAttribute("points", pts(route)); done.setAttribute("points", ""); wrap.classList.add("on"); },
+                    fitRoute: function (route, then) { if (route && route.length) proj = project(route); if (then) then(); },
+                    drawRoute: function (route) {
+                        if (!route || !route.length) { proj = null; base.setAttribute("points", ""); done.setAttribute("points", ""); wrap.classList.remove("on"); pet.hidden = true; return; }
+                        proj = project(route); base.setAttribute("points", pts(route)); done.setAttribute("points", ""); wrap.classList.add("on");
+                    },
                     setDone: function (coords) { if (proj) done.setAttribute("points", pts(coords)); },
                     setPet: function (lat, lng) {
                         if (!proj) return;
@@ -344,7 +347,7 @@ var HikariMap = (function () {
         if (sel && sel.region !== r) hideCard();
     }
     function setList(on) {
-        listMode = !!on || failedMap;
+        listMode = !!on || (failedMap && !sel);              // แผนสำรอง: ไม่มีแผนที่ ให้รายการเป็นหน้าหลัก (ยกเว้นตอนดูการ์ด/เดิน)
         ui.list.hidden = !listMode;
         renderTopbar();
         if (!listMode && view) view.resize();
@@ -366,7 +369,7 @@ var HikariMap = (function () {
             const st = el("span", "hm-item-st", visited(p) ? "🏅" : "");
             st.setAttribute("aria-label", mt(visited(p) ? "visited" : "notYet"));
             b.append(s, st);
-            b.addEventListener("click", function () { if (!failedMap) setList(false); select(p); });
+            b.addEventListener("click", function () { select(p); });
             ui.list.appendChild(b);
         });
     }
@@ -409,6 +412,7 @@ var HikariMap = (function () {
     function select(p) {
         if (walkState) return;
         sel = p; arrived = false;
+        setList(false);
         if (p.region !== region) { region = p.region; renderTopbar(); renderList(); if (view) view.setPins(regionPlaces(), select); }
         ui.real.hidden = true;
         ui.msg.hidden = true;
@@ -432,7 +436,11 @@ var HikariMap = (function () {
         ui.bEnter.hidden = !(ti >= 0 && (S.world === "trip" || typeof HikariWorld !== "undefined") && typeof goPlace === "function");
         renderPace();
     }
-    function hideCard() { ui.card.hidden = true; ui.real.hidden = true; sel = null; arrived = false; if (view) { view.drawRoute([]); view.clearPet(); } }
+    function hideCard() {
+        ui.card.hidden = true; ui.real.hidden = true; sel = null; arrived = false;
+        if (view) { view.drawRoute([]); view.clearPet(); }
+        if (failedMap) setList(true);
+    }
     function goThere() {
         const p = sel;
         if (!p) return;
