@@ -77,7 +77,7 @@ en? i want to quit everything and run away
 en? i just want to escape from it all
 en? i want to drop everything and leave
 th= อยากหนีแบบนี้ แปลว่าคุณเหนื่อยมาจริง ๆ นะ ความรู้สึกนี้บอกว่าต้องการพัก ไม่ใช่ว่าคุณทำอะไรผิด ลองหาช่วงหนีสั้น ๆ ที่ทำได้วันนี้ เช่น เดินคนเดียว 10 นาที หรือปิดมือถือหนึ่งชั่วโมง ตอนนี้อยากพักจากเรื่องไหนที่สุด?
-en= Wanting to run away tells me you're really worn out. It's a signal that you need rest, not that you did anything wrong. Could you take a small escape today, like ten minutes walking alone or your phone off for an hour? Which part do you most need a break from?
+en= Wanting to run away tells me you're really worn out. It's a signal that you need rest, not that you did anything wrong. Maybe take a small escape today, like ten minutes walking alone or your phone off for an hour. Which part do you most need a break from?
 
 @09 act=qb,sigh
 th? คนเยอะเสียงดังจนรู้สึกท่วมท้น

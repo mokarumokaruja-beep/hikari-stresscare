@@ -1,0 +1,102 @@
+# anx_worry — Worry (batch 0, tier A)
+@01 act=sigh,web_selfcare
+th? กังวลตลอดเวลา
+th? เป็นคนขี้กังวลมาก
+th? กังวลทุกเรื่องเลย
+en? i worry all the time
+en? i'm a constant worrier
+en? i worry about everything
+th= กังวลตลอดเวลานี่เหนื่อยมากเลยนะ สมองกำลังพยายามปกป้องคุณ แต่ทำงานหนักเกินไปหน่อย ลองกำหนด "เวลากังวล" วันละ 15 นาที พอความกังวลโผล่มานอกเวลา บอกมันว่าไว้คุยกันตอนนั้นนะ หลายคนพบว่ามันเบาลง
+th= ใจที่กังวลตลอดเวลาต้องการที่ยึดเกาะ ลองวางเท้าแนบพื้น มองของ 5 อย่างรอบตัว ฟังเสียง 3 เสียง แล้วหายใจออกยาว ๆ ไม่ได้ทำให้เรื่องหายไป แต่ช่วยให้ใจกลับมาอยู่ตรงนี้ได้สักพัก
+en= Worrying all the time is exhausting. Your brain is trying to protect you, it's just working overtime. Try setting a fifteen-minute "worry time" each day. When a worry shows up outside it, tell it you'll get to it then. Many people find worries shrink this way.
+en= A mind that worries constantly needs something to hold on to. Press your feet into the floor, find five things you can see, three sounds you can hear, and breathe out slowly. It won't erase the problem, but it brings you back to the present for a while.
+
+@02 act=sigh,step
+th? กังวลเรื่องพรุ่งนี้มาก
+th? พรุ่งนี้มีเรื่องสำคัญ กังวลจัง
+th? ตื่นเต้นกังวลเรื่องที่จะเกิดพรุ่งนี้
+en? i'm worried about tomorrow
+en? anxious about something happening tomorrow
+en? big thing tomorrow and i can't stop worrying
+th= กังวลก่อนเรื่องสำคัญ แปลว่าเรื่องนี้มีความหมายกับคุณนะ ลองแยกว่าอะไรที่เตรียมได้คืนนี้ เตรียมให้เสร็จสักอย่างหนึ่ง ส่วนที่เหลือที่ควบคุมไม่ได้ บอกตัวเองว่าพรุ่งนี้ค่อยรับมือตอนมันมาถึง
+en= Feeling anxious before something important means it matters to you. Pick one thing you can prepare tonight and finish it. For the parts you can't control, tell yourself you'll handle them when they arrive.
+
+@03 act=sigh,web_selfcare
+th? กังวลโดยไม่มีเหตุผล
+th? ใจไม่ดีแต่ไม่รู้เพราะอะไร
+th? กระวนกระวายแบบไม่มีสาเหตุ
+en? anxious for no reason
+en? i feel uneasy but i don't know why
+en? anxiety out of nowhere
+th= ความกังวลที่ไม่รู้ที่มา บางทีมาจากร่างกายที่เหนื่อย นอนน้อย หรือกาแฟเยอะก็ได้นะ ไม่ต้องหาเหตุผลก็ได้ ลองถอนหายใจยาวสองจังหวะ แล้วถามร่างกายเบา ๆ ว่าตอนนี้ต้องการอะไร น้ำ อาหาร หรือการพัก
+en= Anxiety with no clear cause sometimes comes from a tired body, short sleep or too much coffee. You don't need to find a reason. Try a double sigh, then gently ask your body what it needs right now: water, food, or rest.
+
+@04 act=talk,sigh
+th? เป็นห่วงคนที่บ้าน
+th? กังวลเรื่องพ่อแม่
+th? ห่วงครอบครัวจนไม่มีสมาธิ
+en? i'm worried about my family
+en? worried sick about my parents
+en? i can't focus because i'm worried about my family
+th= ห่วงคนที่เรารักเป็นความรู้สึกที่มาจากความรักนะ ลองดูว่ามีอะไรเล็ก ๆ ที่ทำได้ตอนนี้ไหม เช่น โทรถามข่าว หรือส่งข้อความหาเขา ส่วนเรื่องที่อยู่นอกเหนือการควบคุม ลองให้ตัวเองได้พักจากมันบ้างนะ
+en= Worrying about the people you love comes from love. Is there something small you can do now, like calling or sending them a message? For what's beyond your control, let yourself rest from it now and then.
+
+@05 act=step,web_selfcare
+th? กังวลเรื่องหนึ่งจบก็มีเรื่องใหม่มาอีก
+th? ความกังวลไม่เคยหมด เรื่องใหม่มาเรื่อย
+th? กังวลต่อกันเป็นทอด ๆ
+en? as soon as one worry ends another starts
+en? my worries never stop, there's always a new one
+en? one anxious thought leads to the next
+th= ความกังวลที่ต่อกันเป็นทอด ๆ ทำให้ใจไม่ได้พักเลยนะ ลองเขียนความกังวลทั้งหมดลงกระดาษ แล้วแบ่งเป็นสองช่อง ช่องที่ทำอะไรได้ กับช่องที่ทำอะไรไม่ได้ ช่องแรกเลือกก้าวเล็ก ๆ หนึ่งก้าว ช่องหลังลองปล่อยไว้บนกระดาษ
+en= When worries chain together, your mind never gets a break. Write them all down and split them into two columns: things you can act on, and things you can't. Choose one tiny step from the first column. Let the second stay on the paper.
+
+@06 act=sigh,walk
+th? ใจไม่สงบ อยู่นิ่งไม่ได้
+th? กระวนกระวาย นั่งไม่ติด
+th? รู้สึกร้อนรนตลอด
+en? i feel restless and uneasy
+en? i can't sit still, so on edge
+en? jittery and anxious all day
+th= ใจไม่สงบจนอยู่นิ่งไม่ได้ แปลว่าร่างกายมีพลังงานตื่นตัวค้างอยู่เยอะนะ ลองให้มันได้ออกไปทางการเคลื่อนไหว เดินเร็ว ๆ สัก 5 นาที หรือเขย่ามือเขย่าตัวแรง ๆ แล้วค่อยหายใจออกยาว ๆ ตาม
+en= Restlessness means there's a lot of alert energy stuck in your body. Let it out through movement: a brisk five-minute walk, or shaking out your hands and body hard, then a few long breaths out.
+
+@07 act=sigh,web_selfcare
+th? กลัวจะมีเรื่องร้ายเกิดขึ้น
+th? รู้สึกเหมือนจะมีอะไรไม่ดีเกิดขึ้น
+th? ใจหวิว ๆ กลัวโชคร้าย
+en? i feel like something bad is going to happen
+en? constant sense of dread
+en? scared something terrible will happen
+th= ความรู้สึกว่ากำลังจะมีเรื่องร้ายมันน่ากลัวจริง ๆ นะ แต่ความรู้สึกไม่ใช่คำทำนาย ลองกลับมาที่ตอนนี้ ถามตัวเองว่า ตอนนี้ตรงนี้ฉันปลอดภัยไหม แล้วหายใจออกยาว ๆ ให้ร่างกายได้รับรู้คำตอบนั้น
+en= A sense of dread feels frightening, but a feeling isn't a prediction. Come back to now and ask yourself: right here, right now, am I safe? Then breathe out slowly and let your body take in that answer.
+
+@08 act=sigh,step
+th? ตัดสินใจไปแล้วแต่ยังกังวลว่าผิด
+th? กลัวว่าตัดสินใจพลาด
+th? เลือกไปแล้วแต่ใจยังไม่หยุดคิด
+en? i made a decision and now i'm worried it was wrong
+en? scared i made the wrong choice
+en? second-guessing a decision i already made
+th= ตัดสินใจแล้วยังลังเล เป็นเรื่องที่คนเราเจอบ่อยมากนะ คุณเลือกจากข้อมูลที่มีในตอนนั้น ซึ่งดีที่สุดเท่าที่ทำได้แล้ว ลองถามตัวเองว่า ถ้าผลออกมาไม่ดี มีทางปรับแก้อะไรได้บ้าง การรู้ว่ายังมีทางไปต่อ ช่วยให้ใจสงบขึ้น
+en= Second-guessing a decision is really common. You chose with the information you had at the time, which was the best you could do. Ask yourself: if it doesn't go well, how could I adjust? Knowing there's still a way forward often calms the mind.
+
+@09 act=walk,sigh
+th? รอผลอยู่ กังวลมาก
+th? รอข่าวอยู่ ใจไม่นิ่งเลย
+th? รอคำตอบจากเขาอยู่ กังวลจนทำอะไรไม่ได้
+en? waiting for results and i'm so anxious
+en? waiting for news is killing me with anxiety
+en? anxious while waiting for an answer
+th= ช่วงรอคอยเป็นช่วงที่ใจทำงานหนักที่สุดเลยนะ เพราะยังไม่รู้อะไรแน่ชัด ลองหาอะไรให้มือได้ทำระหว่างรอ เช่น เดินเล่น ทำความสะอาด หรือทำอาหาร แล้วเตือนตัวเองว่า ไม่ว่าผลจะเป็นยังไง ค่อยรับมือตอนนั้น
+en= Waiting is when the mind works hardest, because nothing is certain yet. Give your hands something to do while you wait, like a walk, some cleaning or cooking. Remind yourself that whatever the result, you'll handle it when it comes.
+
+@10 act=web_selfcare,step
+th? ทำยังไงให้เลิกกังวล
+th? อยากหยุดกังวลสักที
+th? มีวิธีลดความกังวลไหม
+en? how do i stop worrying
+en? i want to stop being anxious
+en? tips to reduce anxiety
+th= ความกังวลไม่ต้องหายไปหมดก็อยู่ได้นะ แค่ลดให้เบาลง ลองสามอย่างนี้ หายใจออกให้ยาวกว่าเข้า กำหนดเวลากังวลวันละครั้ง และแยกเรื่องที่ควบคุมได้กับไม่ได้ ถ้ากังวลจนกระทบชีวิตเกือบทุกวันนานหลายเดือน ลองคุยกับผู้เชี่ยวชาญด้วยนะ
+en= Worry doesn't have to vanish completely, just get lighter. Try three things: breathe out longer than you breathe in, set one worry time a day, and separate what you can control from what you can't. If worry affects your life most days for months, consider talking to a professional too.
