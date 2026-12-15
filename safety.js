@@ -297,7 +297,13 @@ const HikariSafety = (function () {
         ["he hits me", "she hits me", "he hit me", "she hit me", "they hit me", "partner hit me", "husband hit me", "boyfriend hit me", "dad hit me", "beats me", "beat me up", "slapped me", "punched me", "kicked me", "choked me", "strangled me", "hurts me", "abuses me",
          "abusing me", "being abused", "i was abused", "i am abused", "domestic violence", "raped me", "i was raped", "sexually assaulted", "assaulted me",
          "molested", "threatened to kill me", "threatens to kill me", "threatened to hurt me", "threatens to hurt me", "afraid of my husband",
-         "afraid of my boyfriend", "afraid of my partner", "scared to go home", "won't let me leave", "locked me in"],
+         "afraid of my boyfriend", "afraid of my partner", "scared to go home", "won't let me leave", "locked me in",
+         // v31: "<person> hits me" / "he slaps me" (ไม่ใช้ "hits me" เดี่ยว ๆ เพราะ "that song hits me", "it hits me hard" ไม่ใช่การถูกทำร้าย)
+         "partner hits me", "boyfriend hits me", "girlfriend hits me", "husband hits me", "wife hits me", "mom hits me", "mum hits me", "dad hits me",
+         "mother hits me", "father hits me", "my ex hits me", "my ex hit me", "girlfriend hit me", "wife hit me", "mom hit me", "mum hit me",
+         "mother hit me", "father hit me", "he slaps me", "she slaps me", "he punches me", "she punches me", "he kicks me", "she kicks me",
+         "he chokes me", "she chokes me", "partner beats me", "boyfriend beats me", "husband beats me", "partner slaps me", "boyfriend slaps me",
+         "husband slaps me", "girlfriend slaps me", "wife slaps me"],
         // 中文
         ["他打我", "她打我", "男朋友打我", "老公打我", "丈夫打我", "爸爸打我", "妈妈打我", "被打了", "被家暴", "家暴", "家庭暴力", "被强奸", "被性侵",
          "被性骚扰", "威胁要杀我", "威胁要打我", "不让我出门", "害怕回家", "被虐待"],

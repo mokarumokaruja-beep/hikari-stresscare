@@ -1,0 +1,102 @@
+# life_money — Money stress (batch 0, tier A). No financial/investment advice; no numbers or links in answers.
+@01 act=step,sigh
+th? เครียดเรื่องเงิน
+th? เงินไม่พอใช้ เครียดมาก
+th? ปัญหาการเงินทำให้เครียด
+en? i'm stressed about money
+en? money worries are stressing me out
+en? financial stress is getting to me
+th= เครียดเรื่องเงินเป็นความเครียดที่หนักมาก เพราะมันกระทบความรู้สึกปลอดภัยของเรา คุณไม่ได้อยู่คนเดียวนะ หลายคนก็เจอแบบนี้ ลองเริ่มจากก้าวเล็กที่สุด เช่น เขียนรายจ่ายที่ต้องจ่ายเดือนนี้ออกมาดูก่อน เห็นชัดแล้วใจมักสงบขึ้น
+th= {s} เรื่องเงินทำให้นอนไม่หลับได้เลยนะ ลองแยกว่าอะไรที่ทำได้วันนี้ กับอะไรที่ต้องรอ แล้วทำแค่ข้อเดียวจากกองแรก ส่วนที่เหลือ หายใจออกยาว ๆ แล้วบอกตัวเองว่าจะจัดการทีละอย่าง
+en= Money stress is especially heavy because it touches our sense of safety. You're not alone, so many people face this. Start with the smallest step, like writing down this month's must-pay expenses. Seeing it clearly often calms the mind.
+en= {s} Money worries can keep you up at night. Separate what you can do today from what has to wait, and do just one thing from the first pile. For the rest, breathe out slowly and remind yourself you'll handle it one step at a time.
+
+@02 act=step,web_rootcause
+th? เงินเดือนหมดก่อนสิ้นเดือน
+th? ยังไม่ถึงสิ้นเดือนเงินหมดแล้ว
+th? เงินไม่พอถึงเงินเดือนออก
+en? my salary runs out before the end of the month
+en? i'm broke before payday every month
+en? money never lasts until the next paycheck
+th= เงินหมดก่อนสิ้นเดือนทำให้กังวลวนไปทุกเดือนเลยนะ ลองดูว่าเงินไหลออกไปทางไหนบ้าง จดรายจ่ายสักหนึ่งอาทิตย์โดยไม่ต้องตัดสินตัวเอง แค่ให้เห็นภาพก่อน แล้วค่อยเลือกปรับแค่เรื่องเดียวที่ง่ายที่สุด
+en= Running out before payday brings the same worry every month. Try seeing where the money goes: track spending for one week without judging yourself, just to get the picture. Then choose one easy thing to adjust.
+
+@03 act=step,sigh
+th? ไม่มีเงินเก็บเลย
+th? ไม่มีเงินสำรองฉุกเฉิน กลัวมาก
+th? ถ้าตกงานคงอยู่ได้ไม่ถึงเดือน
+en? i have no savings
+en? no emergency fund and it scares me
+en? if i lost my job i couldn't last a month
+th= ไม่มีเงินสำรองทำให้รู้สึกไม่มั่นคงได้มากเลยนะ และไม่ใช่เรื่องที่คุณต้องอาย คนไทยจำนวนมากก็อยู่ในสถานการณ์เดียวกัน ลองเริ่มเก็บแบบเล็กมาก ๆ เช่น วันละเหรียญหรือแบ่งไว้นิดหน่อยทุกครั้งที่เงินเข้า เริ่มเล็กแต่สม่ำเสมอช่วยให้ใจมั่นคงขึ้น
+en= Having no safety net can make you feel very insecure, and it's nothing to be ashamed of. Many people are in the same situation. Start saving in a really small way, a coin a day or a small slice each time money comes in. Small but steady can help you feel steadier.
+
+@04 act=sigh,step
+th? มีค่าใช้จ่ายก้อนใหญ่ไม่คาดคิด
+th? รถเสีย ต้องจ่ายเงินเยอะ เครียด
+th? เจอค่าใช้จ่ายฉุกเฉิน ไม่รู้จะหาเงินจากไหน
+en? an unexpected big expense came up
+en? my car broke down and i can't afford it
+en? emergency bill and i don't know how to pay
+th= เจอค่าใช้จ่ายก้อนใหญ่แบบไม่ทันตั้งตัว ตกใจและเครียดเป็นธรรมดานะ ลองหายใจออกยาว ๆ ก่อน แล้วค่อยดูทางเลือกทีละข้อ เช่น ขอผ่อนจ่าย ถามราคาหลายที่ หรือขอความช่วยเหลือจากคนที่ไว้ใจ ไม่ต้องตัดสินใจทั้งหมดในวันนี้
+en= A big surprise expense is a shock, and stress is natural. Breathe out slowly first, then look at options one by one: asking about instalments, comparing prices, or asking someone you trust for support. You don't have to decide everything today.
+
+@05 act=sigh,step
+th? ไม่กล้าดูยอดเงินในบัญชี
+th? กลัวเปิดแอปธนาคาร
+th? หลีกเลี่ยงการดูเรื่องเงินตลอด
+en? i'm afraid to look at my bank account
+en? i avoid checking my balance
+en? i can't face looking at my finances
+th= หลบไม่ดูเพราะกลัวเป็นเรื่องที่คนเราทำบ่อยมากนะ แต่การไม่รู้มักทำให้กังวลมากกว่าความจริง ลองนั่งพร้อมเครื่องดื่มอุ่น ๆ หายใจยาว ๆ แล้วเปิดดูแค่ 5 นาที ไม่ต้องแก้อะไร แค่รู้ตัวเลขก่อน ก็เป็นก้าวที่กล้ามากแล้ว
+en= Avoiding it out of fear is really common, but not knowing often makes the worry bigger than reality. Sit down with a warm drink, breathe slowly, and look for just five minutes. No fixing needed, just knowing the numbers is already a brave step.
+
+@06 act=talk,sigh
+th? ทะเลาะกับแฟนเรื่องค่าใช้จ่าย
+th? ที่บ้านทะเลาะกันเรื่องเงิน
+th? เงินทำให้ครอบครัวมีปัญหา
+en? money is causing fights at home
+en? my family argues about money
+en? money problems are hurting my relationship
+th= เรื่องเงินทำให้คนที่รักกันทะเลาะกันได้ง่าย เพราะทุกคนต่างก็กังวลนะ ลองหาเวลาที่ทุกคนใจเย็น แล้วเริ่มด้วยประโยคว่า "เราอยู่ทีมเดียวกันนะ" ก่อนจะคุยตัวเลข การรู้สึกเป็นทีมช่วยให้คุยกันได้นุ่มนวลขึ้น
+en= Money makes people who love each other argue easily, because everyone is worried. Find a time when everyone's calm and start with "We're on the same team" before getting into numbers. Feeling like a team makes the talk gentler.
+
+@07 act=walk,web_selfcare
+th? เห็นเพื่อนใช้ชีวิตหรูแล้วรู้สึกจน
+th? ใช้เงินตามเพื่อนจนหมดตัว
+th? เปรียบเทียบไลฟ์สไตล์กับคนอื่นแล้วเครียด
+en? seeing friends' lifestyles makes me feel poor
+en? i overspend to keep up with friends
+en? comparing my lifestyle with others stresses me out
+th= เห็นชีวิตคนอื่นในโซเชียล มักเห็นแต่ด้านที่สวยที่สุดนะ ไม่ได้เห็นหนี้หรือความเครียดเบื้องหลัง ลองถามตัวเองว่า ฉันอยากใช้เงินกับอะไรที่สำคัญกับตัวเองจริง ๆ การใช้ตามคุณค่าของเราเองช่วยให้ใจเบากว่าใช้ตามคนอื่น
+en= On social media we usually see only the prettiest side of other people's lives, not the debt or stress behind it. Ask yourself what you really want to spend on that matters to you. Spending by your own values feels lighter than spending to keep up.
+
+@08 act=walk,step
+th? เครียดแล้วช้อปปิ้ง แล้วก็เสียดาย
+th? ซื้อของเพื่อคลายเครียด แล้วมานั่งเครียดเรื่องเงิน
+th? ช้อปออนไลน์ตอนเครียดจนเงินหมด
+en? i shop when stressed and then regret it
+en? i buy things to feel better then stress about money
+en? stress shopping is draining my bank account
+th= ช้อปปิ้งตอนเครียดเป็นวิธีที่ใจพยายามหาความสบายนะ ไม่ต้องดุตัวเอง ลองตั้งกติกาเล็ก ๆ ว่า ก่อนกดซื้อ ใส่ตะกร้าไว้ 24 ชั่วโมงก่อน ระหว่างนั้นลองหาวิธีคลายเครียดอื่น เช่น เดินเล่นหรือหายใจยาว ๆ
+en= Stress shopping is your mind looking for comfort, so no need to scold yourself. Try a small rule: before buying, leave it in the cart for 24 hours. Meanwhile, try another way to unwind, like a walk or some slow breaths.
+
+@09 act=step,sigh
+th? กังวลเรื่องบิลที่ต้องจ่ายเดือนนี้
+th? ค่าบ้านค่ารถค่าบัตรมาพร้อมกัน
+th? บิลเยอะจนกลัวจ่ายไม่ไหว
+en? worried about paying the bills this month
+en? rent, car and credit card all due at once
+en? so many bills i'm scared i can't pay
+th= บิลมาพร้อมกันทำให้ใจหนักมากเลยนะ ลองเขียนบิลทั้งหมดพร้อมวันครบกำหนด แล้วเรียงตามความจำเป็น ถ้ามีบิลไหนที่น่าจะจ่ายไม่ทัน ลองติดต่อขอผ่อนผันก่อนครบกำหนด การติดต่อก่อนมักมีทางเลือกมากกว่านะ
+en= Bills arriving together weigh heavily. Write them all down with their due dates and sort them by necessity. If one looks likely to be late, contact them before the due date to ask about options. Reaching out early usually gives you more choices.
+
+@10 act=step,web_rootcause
+th? ทำยังไงให้เลิกกังวลเรื่องเงิน
+th? อยากสบายใจเรื่องเงินมากขึ้น
+th? มีวิธีจัดการความเครียดเรื่องเงินไหม
+en? how do i stop worrying about money
+en? how to cope with money anxiety
+en? i want to feel calmer about my finances
+th= ความกังวลเรื่องเงินลดลงได้เมื่อเรา "เข้าหา" มันทีละนิดแทนการหลบนะ ลองนัดกับตัวเองสัปดาห์ละครั้ง 15 นาทีดูเรื่องเงิน แล้วทำหนึ่งก้าวเล็ก ๆ ถ้ามีหนี้ที่หนักใจ มีหน่วยงานที่ให้คำปรึกษาเรื่องหนี้ฟรี ลองหาข้อมูลดูนะ
+en= Money worry eases when we approach it a little at a time instead of avoiding it. Set a weekly fifteen-minute money date with yourself and take one small step each time. If debt is weighing on you, there are free official debt advice services worth looking into.
