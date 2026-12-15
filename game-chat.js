@@ -13,6 +13,8 @@
 //   6) พร้อมต่อ AI: ChatProvider = { name, reply(history, context) → Promise<{text, actions[]}> }
 //      LocalProvider (ค่าเริ่มต้น) · RemoteProvider ใช้ได้เมื่อ config.js มี CHAT_ENDPOINT และผู้ใช้เปิดเอง
 //      (ตรวจความเสี่ยงก่อนส่งและตรวจคำตอบที่ได้กลับมา · ส่งแค่ภาษา ชื่อน้อง ข้อความล่าสุด ≤ 10 ไม่มีชื่อผู้ใช้ · 8 วินาทีไม่ตอบ = ใช้ Local)
+//   7) v31 kb2: คำถามที่ KB ยังตอบไม่ได้ → เก็บในเครื่อง (hikariChatMisses, ≤ 100, ไม่มีเวลา ไม่มีข้อความเสี่ยง/ข้อมูลส่วนตัว)
+//      ปิดได้ในแชต · ไม่ส่งออกเอง ผู้ใช้กดแชร์เอง · ดู MissLog และ docs/CHAT-KB.md หัวข้อ 8
 // =====================================================================
 
 const HikariChat = (function () {
@@ -480,8 +482,16 @@ const HikariChat = (function () {
         ar: ["معالجه نفسيه", "اخصائي نفسي", "طبيب نفسي", "معالج"], pt: ["terapeuta", "psicologo", "psicologa", "psiquiatra"],
         ru: ["психотерапевт", "психолог", "психиатр"], ja: ["カウンセラー", "セラピスト", "心理士", "精神科医"]
     };
+    // ถามน้องตรง ๆ ("เป็นจิตแพทย์หรือเปล่า", "are you a therapist", "eres terapeuta") → ยังเป็นคำถามว่าน้องคือใคร
+    const ASK_YOU = {
+        th: /(เป็น|คุณ|น้อง|ตัวเอง)\s*(จิตแพทย์|นักจิตวิทยา|นักบำบัด|หมอ)|(จิตแพทย์|นักจิตวิทยา|นักบำบัด)\s*(หรือเปล่า|รึเปล่า|หรือไม่|ใช่ไหม|ใช่มั้ย|เหรอ|หรอ)/,
+        en: /\b(are|r) (you|u)\b|\byou a\b|\bis this an? (bot|ai|therapist|human|person)\b/, zh: /你是/, ja: /(あなた|君|きみ)は|ですか|なの/,
+        es: /\beres\b/, fr: /\b(tu es|es tu|t es|vous etes)\b/, pt: /\b(voce|vc) e\b|\be voce\b/, ru: /(^|\s)(ты|вы)(\s|$)/,
+        ar: /(انت|انتي)/, hi: /(तुम|आप)/
+    };
     function askingAboutPet(text, lang) {
         let b = base(text);
+        if ((ASK_YOU[lang] && ASK_YOU[lang].test(b)) || ASK_YOU.en.test(b)) return true;
         [lang, "en"].forEach(function (l) {
             (ASK_PRO[l] || []).forEach(function (w) { b = b.split(base(w)).join(" "); });
         });
@@ -753,6 +763,116 @@ const HikariChat = (function () {
             get risk() { return brain.state.risk; }, get count() { return userCount; }, providerName: function () { return provider().name; } };
     }
 
+    // =================================================================
+    // v31 kb2: คำถามที่น้องยังตอบไม่ได้ (เก็บในเครื่องเท่านั้น เพื่อให้เจ้าของส่งให้ทีมเขียนคำตอบเพิ่มเอง)
+    //   เก็บเมื่อ KB ไม่มีคำตอบที่มั่นใจ (ระบบคำสำคัญเดิมตอบแทน) · localStorage "hikariChatMisses" ใหม่สุดก่อน สูงสุด 100 ข้อ
+    //   แต่ละข้อ = { text ≤ 120 ตัวอักษร, lang, day "YYYY-MM-DD" (ไม่มีเวลา) }
+    //   ไม่เก็บเด็ดขาด: ข้อความเสี่ยง/ถูกทำร้าย (HikariSafety.hasRiskText / hasAbuseText), เบอร์โทร, อีเมล, ลิงก์,
+    //   เลขบัตรประชาชน หรือเลขติดกัน ≥ 6 หลัก · ไม่ส่งอะไรออกจากเครื่องเอง ผู้ใช้กด "แชร์" เองเท่านั้น
+    //   เปิด/ปิด: "hikariChatMissOn" (ไม่มีค่า = CHAT_MISS_DEFAULT ใน config.js, ช่วงทดลอง = เปิด)
+    // =================================================================
+    const MissLog = (function () {
+        const KEY = "hikariChatMisses", ON_KEY = "hikariChatMissOn", MAX = 100, LEN = 120;
+        // ตัวเลขทุกระบบ → 0-9 (ไทย อารบิก เปอร์เซีย เทวนาครี · เลขเต็มความกว้างได้จาก NFKC)
+        const DIGITS = [[0x0E50, "๐-๙"], [0x0660, "٠-٩"], [0x06F0, "۰-۹"], [0x0966, "०-९"]];
+        function asciiDigits(s) {
+            try { s = s.normalize("NFKC"); } catch (e) { /* */ }
+            DIGITS.forEach(function (d) {
+                s = s.replace(new RegExp("[" + d[1] + "]", "g"), function (c) { return String(c.charCodeAt(0) - d[0]); });
+            });
+            return s;
+        }
+        const EMAIL = /[^\s@]+\s*@\s*[^\s@]+\.[^\s@]{2,}/;
+        const AT_HANDLE = /(^|\s)@[\w.]{3,}/;                          // @line_id / @handle
+        const URL = /(https?:\/\/|www\.|\b[\w-]+\.(com|net|org|info|biz|io|me|ly|app|link|co|th|jp|cn|ru|br|es|fr|ae|sa|xyz|gov|edu|ac)\b|line\.me|bit\.ly)/i;
+        const LONG_DIGITS = /\d(?:[\s\-.()\/+]{0,2}\d){5,}/;           // เบอร์โทร (08x-xxx-xxxx) · เลขบัตร 13 หลัก · เลขบัญชี · เลขยาว ≥ 6 หลัก
+        function hasPersonal(text) {
+            const s = asciiDigits(String(text || ""));
+            return EMAIL.test(s) || AT_HANDLE.test(s) || URL.test(s) || LONG_DIGITS.test(s);
+        }
+        function unsafe(text) {
+            try { if (HikariSafety.hasRiskText(text)) return true; } catch (e) { return true; }   // ตรวจไม่ได้ = ไม่เก็บ
+            try { if (HikariSafety.hasAbuseText && HikariSafety.hasAbuseText(text)) return true; } catch (e) { return true; }
+            return false;
+        }
+        function store() { try { return typeof localStorage !== "undefined" ? localStorage : null; } catch (e) { return null; } }
+        function read(k, f) { const ls = store(); if (!ls) return f; try { const v = ls.getItem(k); return v === null ? f : JSON.parse(v); } catch (e) { return f; } }
+        function write(k, v) { const ls = store(); if (!ls) return false; try { ls.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+        function defaultOn() { try { return typeof CHAT_MISS_DEFAULT === "undefined" ? false : !!CHAT_MISS_DEFAULT; } catch (e) { return false; } }
+        function enabled() { const v = read(ON_KEY, null); return v === null ? defaultOn() : v === true; }
+        function setEnabled(on) { write(ON_KEY, !!on); }
+        function today(d) {
+            d = d || new Date();
+            return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+        }
+        function list() {
+            const v = read(KEY, []);
+            return Array.isArray(v) ? v.filter(function (m) { return m && typeof m.text === "string" && m.text; }).slice(0, MAX) : [];
+        }
+        // คืน true เมื่อเก็บ · false = ปิดอยู่ / ข้อความเสี่ยง / มีข้อมูลส่วนตัว / ว่าง
+        function add(text, lang, now) {
+            if (!enabled()) return false;
+            const clean = String(text == null ? "" : text).replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim();
+            if (!clean || unsafe(clean) || hasPersonal(clean)) return false;
+            const item = { text: Array.from(clean).slice(0, LEN).join(""), lang: String(lang || "").slice(0, 5), day: today(now) };
+            const rest = list().filter(function (m) { return !(m.text === item.text && m.lang === item.lang); });   // ซ้ำ → ย้ายขึ้นบนสุด
+            return write(KEY, [item].concat(rest).slice(0, MAX));
+        }
+        function clear() { const ls = store(); if (ls) { try { ls.removeItem(KEY); } catch (e) { /* */ } } }
+        // ข้อความธรรมดาสำหรับแชร์/คัดลอก: บรรทัดละข้อ "YYYY-MM-DD [lang] ข้อความ" (tools/kb-misses.html อ่านรูปแบบนี้)
+        function exportText(head) {
+            const items = list();
+            return [(head || "Hikari chat misses") + " (" + items.length + ")"].concat(items.map(function (m) {
+                return m.day + " [" + m.lang + "] " + m.text;
+            })).join("\n");
+        }
+        return { add: add, list: list, clear: clear, enabled: enabled, setEnabled: setEnabled, exportText: exportText,
+            hasPersonal: hasPersonal, KEY: KEY, ON_KEY: ON_KEY, MAX: MAX, LEN: LEN };
+    })();
+    // v31 kb2: ข้อความหน้าจอของ "คำถามที่ยังตอบไม่ได้" (10 ภาษา, เก็บในไฟล์นี้)
+    const MISS_UI = {
+        th: { toggle: "เก็บคำถามที่น้องยังตอบไม่ได้ไว้ในเครื่อง เพื่อช่วยพัฒนา", view: "ดูคำถามที่เก็บไว้", title: "คำถามที่น้องยังตอบไม่ได้",
+            note: "เก็บไว้ในเครื่องนี้เท่านั้น ไม่ส่งไปไหนเอง ไม่เก็บข้อความที่มีเบอร์โทร อีเมล ลิงก์ หรือเรื่องที่น่าเป็นห่วง ถ้าอยากช่วยให้น้องตอบเก่งขึ้น กดแชร์แล้วส่งให้ทีมงานได้",
+            off: "ตอนนี้ปิดการเก็บอยู่", empty: "ยังไม่มีคำถามที่เก็บไว้", share: "แชร์รายการ", clear: "ล้างรายการ", cleared: "ล้างรายการแล้ว",
+            close: "ปิด", copied: "คัดลอกรายการแล้ว วางส่งให้ทีมงานได้เลย", head: "Hikari: คำถามที่น้องยังตอบไม่ได้" },
+        en: { toggle: "Keep questions the pet can't answer yet on this device, to help improve it", view: "See saved questions", title: "Questions the pet can't answer yet",
+            note: "Saved on this device only and never sent anywhere by itself. Messages with phone numbers, emails, links or worrying words are never saved. To help the pet get better, tap Share and send the list to the team.",
+            off: "Saving is off right now", empty: "No saved questions yet", share: "Share list", clear: "Clear list", cleared: "List cleared",
+            close: "Close", copied: "List copied. Paste it to the team.", head: "Hikari: questions the pet can't answer yet" },
+        zh: { toggle: "在本设备上保存小伙伴还答不上的问题，帮助改进", view: "查看已保存的问题", title: "小伙伴还答不上的问题",
+            note: "只保存在这台设备上，不会自动发送到任何地方。含有电话号码、邮箱、链接或令人担心内容的消息不会被保存。想帮小伙伴变得更好，可以点“分享”把列表发给团队。",
+            off: "目前已关闭保存", empty: "还没有保存的问题", share: "分享列表", clear: "清除列表", cleared: "列表已清除",
+            close: "关闭", copied: "列表已复制，粘贴发给团队即可。", head: "Hikari：小伙伴还答不上的问题" },
+        hi: { toggle: "जिन सवालों का जवाब पालतू अभी नहीं दे पाता, उन्हें सुधार के लिए इसी डिवाइस पर रखें", view: "सहेजे गए सवाल देखें", title: "जिन सवालों का जवाब अभी नहीं है",
+            note: "सिर्फ़ इसी डिवाइस पर सहेजा जाता है, अपने-आप कहीं नहीं भेजा जाता। फ़ोन नंबर, ईमेल, लिंक या चिंता वाले शब्दों वाले संदेश कभी नहीं सहेजे जाते। मदद करना चाहें तो शेयर दबाकर सूची टीम को भेजें।",
+            off: "अभी सहेजना बंद है", empty: "अभी कोई सवाल सहेजा नहीं गया", share: "सूची शेयर करें", clear: "सूची मिटाएँ", cleared: "सूची मिटा दी गई",
+            close: "बंद करें", copied: "सूची कॉपी हो गई। इसे टीम को पेस्ट करें।", head: "Hikari: जिन सवालों का जवाब अभी नहीं है" },
+        es: { toggle: "Guardar en este dispositivo las preguntas que la mascota aún no sabe responder, para mejorarla", view: "Ver preguntas guardadas", title: "Preguntas que la mascota aún no sabe responder",
+            note: "Se guardan solo en este dispositivo y nunca se envían solas. Nunca se guardan mensajes con teléfonos, correos, enlaces o palabras preocupantes. Si quieres ayudar, toca Compartir y envía la lista al equipo.",
+            off: "Ahora no se está guardando", empty: "Aún no hay preguntas guardadas", share: "Compartir lista", clear: "Borrar lista", cleared: "Lista borrada",
+            close: "Cerrar", copied: "Lista copiada. Pégala para el equipo.", head: "Hikari: preguntas que la mascota aún no sabe responder" },
+        fr: { toggle: "Garder sur cet appareil les questions auxquelles le compagnon ne sait pas encore répondre, pour l'améliorer", view: "Voir les questions gardées", title: "Questions sans réponse pour l'instant",
+            note: "Gardées sur cet appareil uniquement, jamais envoyées toutes seules. Les messages avec un numéro, un e-mail, un lien ou des mots inquiétants ne sont jamais gardés. Pour aider, touche Partager et envoie la liste à l'équipe.",
+            off: "L'enregistrement est désactivé", empty: "Aucune question gardée pour l'instant", share: "Partager la liste", clear: "Effacer la liste", cleared: "Liste effacée",
+            close: "Fermer", copied: "Liste copiée. Colle-la pour l'équipe.", head: "Hikari : questions sans réponse pour l'instant" },
+        ar: { toggle: "احتفظ على هذا الجهاز بالأسئلة التي لا يعرف الرفيق إجابتها بعد، للمساعدة في تحسينه", view: "عرض الأسئلة المحفوظة", title: "أسئلة لا يعرف الرفيق إجابتها بعد",
+            note: "تُحفظ على هذا الجهاز فقط ولا تُرسل إلى أي مكان تلقائيًا. لا تُحفظ أبدًا الرسائل التي فيها أرقام هواتف أو بريد إلكتروني أو روابط أو كلمات مقلقة. إن أردت المساعدة، اضغط مشاركة وأرسل القائمة إلى الفريق.",
+            off: "الحفظ متوقف الآن", empty: "لا توجد أسئلة محفوظة بعد", share: "مشاركة القائمة", clear: "مسح القائمة", cleared: "تم مسح القائمة",
+            close: "إغلاق", copied: "تم نسخ القائمة. الصقها للفريق.", head: "Hikari: أسئلة لا يعرف الرفيق إجابتها بعد" },
+        pt: { toggle: "Guardar neste aparelho as perguntas que o pet ainda não sabe responder, para ajudar a melhorar", view: "Ver perguntas guardadas", title: "Perguntas que o pet ainda não sabe responder",
+            note: "Ficam só neste aparelho e nunca são enviadas sozinhas. Mensagens com telefone, e-mail, links ou palavras preocupantes nunca são guardadas. Se quiser ajudar, toque em Compartilhar e envie a lista para a equipe.",
+            off: "O salvamento está desligado agora", empty: "Ainda não há perguntas guardadas", share: "Compartilhar lista", clear: "Limpar lista", cleared: "Lista limpa",
+            close: "Fechar", copied: "Lista copiada. Cole para a equipe.", head: "Hikari: perguntas que o pet ainda não sabe responder" },
+        ru: { toggle: "Сохранять на этом устройстве вопросы, на которые питомец пока не умеет отвечать, чтобы его улучшить", view: "Посмотреть сохранённые вопросы", title: "Вопросы, на которые пока нет ответа",
+            note: "Хранятся только на этом устройстве и никуда не отправляются сами. Сообщения с номерами телефонов, почтой, ссылками или тревожными словами никогда не сохраняются. Чтобы помочь, нажмите «Поделиться» и отправьте список команде.",
+            off: "Сохранение сейчас выключено", empty: "Сохранённых вопросов пока нет", share: "Поделиться списком", clear: "Очистить список", cleared: "Список очищен",
+            close: "Закрыть", copied: "Список скопирован. Вставьте его для команды.", head: "Hikari: вопросы, на которые пока нет ответа" },
+        ja: { toggle: "まだ答えられない質問をこの端末に保存して、改善に役立てる", view: "保存した質問を見る", title: "まだ答えられない質問",
+            note: "この端末だけに保存され、勝手にどこかへ送られることはありません。電話番号・メール・リンク・心配な言葉を含むメッセージは保存しません。協力してくれるなら「共有」でチームに送ってね。",
+            off: "いまは保存をオフにしています", empty: "保存した質問はまだありません", share: "リストを共有", clear: "リストを消す", cleared: "リストを消しました",
+            close: "閉じる", copied: "リストをコピーしました。チームに貼り付けて送ってね。", head: "Hikari：まだ答えられない質問" }
+    };
+
     // v31 kb: โหลด chat-kb/<lang>.js ตอนเปิดแชตครั้งแรก (ไม่มีไฟล์/ว่าง → en) · ไม่โหลดซ้ำ
     const kbLoading = {};
     function loadKb(lang, done) {
@@ -779,7 +899,7 @@ const HikariChat = (function () {
 
     const core = { forms: forms, detect: detect, isRisk: isRisk, createBrain: createBrain, createSession: createSession, kb: KB, loadKb: loadKb,
         createLocalProvider: createLocalProvider, createRemoteProvider: createRemoteProvider, cleanInput: cleanInput,
-        MAX_IN: MAX_IN, NUDGE_EVERY: NUDGE_EVERY, KEEP_MAX: KEEP_MAX };
+        MAX_IN: MAX_IN, NUDGE_EVERY: NUDGE_EVERY, KEEP_MAX: KEEP_MAX, misses: MissLog, MISS_UI: MISS_UI };   // v31 kb2: misses
 
     // =================================================================
     // หน้าจอแชต (เฉพาะในเบราว์เซอร์ที่มีเกม)
@@ -806,8 +926,10 @@ const HikariChat = (function () {
         };
         const session = createSession({
             getCtx: getCtx,
-            onRisk: function () { try { HikariSafety.markRisk(typeof USER_KEY !== "undefined" ? USER_KEY : "guest", "game"); } catch (e) { /* */ } }
+            onRisk: function () { try { HikariSafety.markRisk(typeof USER_KEY !== "undefined" ? USER_KEY : "guest", "game"); } catch (e) { /* */ } },
+            onMiss: function (text, lang) { MissLog.add(text, lang); }     // v31 kb2: ตรวจเปิด/ปิด เสี่ยง ข้อมูลส่วนตัว ในนั้นอีกชั้น
         });
+        const MU = MISS_UI[LG] || MISS_UI.en;   // v31 kb2
 
         // ----- ปุ่มเปิดแชตข้างน้อง -----
         const fab = document.createElement("button");
@@ -838,7 +960,17 @@ const HikariChat = (function () {
             '<button class="btn btn-primary chat-send" type="submit" id="chatSend"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z" fill="currentColor"/></svg></button></form>' +
             '<div class="chat-foot"><label class="chat-keep"><input type="checkbox" id="chatKeep"> <span id="chatKeepTxt"></span></label>' +
             '<label class="chat-keep" id="chatAiRow" hidden><input type="checkbox" id="chatAi"> <span id="chatAiTxt"></span></label>' +
-            '<button class="link-btn" type="button" id="chatClear"></button></div></div>';
+            '<button class="link-btn" type="button" id="chatClear"></button>' +
+            // v31 kb2: เก็บคำถามที่น้องยังตอบไม่ได้ (ในเครื่อง) + ดู/ล้าง/แชร์
+            '<label class="chat-keep chat-miss-row"><input type="checkbox" id="chatMissOn"> <span id="chatMissOnTxt"></span></label>' +
+            '<button class="link-btn" type="button" id="chatMissView" aria-controls="chatMiss"></button></div>' +
+            '<section class="chat-miss" id="chatMiss" hidden aria-labelledby="chatMissTitle">' +
+            '<div class="chat-miss-head"><h3 id="chatMissTitle" tabindex="-1"></h3><button class="chat-hbtn" type="button" id="chatMissClose">×</button></div>' +
+            '<p class="chat-miss-note" id="chatMissNote"></p><p class="chat-miss-off" id="chatMissOff" hidden></p>' +
+            '<ol class="chat-miss-list" id="chatMissList"></ol><p class="chat-miss-empty" id="chatMissEmpty" hidden></p>' +
+            '<p class="chat-miss-msg" id="chatMissMsg" role="status" aria-live="polite"></p>' +
+            '<div class="chat-miss-btns"><button class="btn btn-small btn-primary" type="button" id="chatMissShare"></button>' +
+            '<button class="btn btn-small" type="button" id="chatMissClear"></button></div></section></div>';
         ($id("app") || document.body).appendChild(sheet);
         const log = $id("chatLog"), input = $id("chatInput"), chips = $id("chatChips");
         $id("chatHelp").setAttribute("aria-label", U.help);
@@ -856,6 +988,62 @@ const HikariChat = (function () {
         let opener = null, busy = false, started = false;
         let keep = !!readLS(STORE, null);
         $id("chatKeep").checked = keep;
+
+        // ----- v31 kb2: คำถามที่น้องยังตอบไม่ได้ -----
+        const missPanel = $id("chatMiss");
+        $id("chatMissOnTxt").textContent = MU.toggle;
+        $id("chatMissTitle").textContent = MU.title;
+        $id("chatMissNote").textContent = MU.note;
+        $id("chatMissOff").textContent = MU.off;
+        $id("chatMissEmpty").textContent = MU.empty;
+        $id("chatMissShare").textContent = MU.share;
+        $id("chatMissClear").textContent = MU.clear;
+        $id("chatMissClose").setAttribute("aria-label", MU.close);
+        $id("chatMissClose").title = MU.close;
+        $id("chatMissOn").checked = MissLog.enabled();
+        function missCount() {
+            const n = MissLog.list().length;
+            $id("chatMissView").textContent = MU.view + " (" + n + ")";
+            return n;
+        }
+        function renderMisses(msg) {
+            const items = MissLog.list();
+            const ol = $id("chatMissList");
+            ol.innerHTML = "";
+            items.forEach(function (m) {
+                const li = document.createElement("li");
+                const d = document.createElement("small");
+                d.textContent = m.day + " · " + m.lang;
+                const t = document.createElement("span");
+                t.textContent = m.text;          // textContent เท่านั้น (ข้อความผู้ใช้)
+                li.append(t, d);
+                ol.appendChild(li);
+            });
+            $id("chatMissEmpty").hidden = items.length > 0;
+            $id("chatMissOff").hidden = MissLog.enabled();
+            $id("chatMissShare").disabled = !items.length;
+            $id("chatMissClear").disabled = !items.length;
+            $id("chatMissMsg").textContent = msg || "";
+            missCount();
+        }
+        // แผงแทนที่ช่องแชตชั่วคราว (หัวแชตกับปุ่มช่วยเหลือยังอยู่ที่เดิม)
+        function openMisses() { renderMisses(); missPanel.hidden = false; missPanel.parentNode.classList.add("is-miss"); $id("chatMissTitle").focus(); }
+        function closeMisses() { missPanel.hidden = true; missPanel.parentNode.classList.remove("is-miss"); $id("chatMissView").focus(); }
+        function shareMisses() {
+            const text = MissLog.exportText(MU.head);
+            // ผู้ใช้กดเองเท่านั้น: แผงแชร์เดิม (share.js) → แชร์ของเครื่อง → คัดลอก
+            if (typeof HikariShare !== "undefined" && HikariShare.open) { HikariShare.open({ text: text, kind: "private", lang: LG }); return; }
+            if (typeof navigator !== "undefined" && navigator.share) { navigator.share({ text: text }).catch(function () { /* ยกเลิก */ }); return; }
+            if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(function () { renderMisses(MU.copied); }, function () { /* */ });
+            }
+        }
+        $id("chatMissOn").addEventListener("change", function () { MissLog.setEnabled(this.checked); if (!missPanel.hidden) renderMisses(); });
+        $id("chatMissView").addEventListener("click", openMisses);
+        $id("chatMissClose").addEventListener("click", closeMisses);
+        $id("chatMissShare").addEventListener("click", shareMisses);
+        $id("chatMissClear").addEventListener("click", function () { MissLog.clear(); renderMisses(MU.cleared); });
+        missCount();
 
         // ----- เก็บในเครื่อง (เฉพาะเมื่อเปิด "จำ 30 ข้อความ") -----
         function persist() {
@@ -1041,6 +1229,7 @@ const HikariChat = (function () {
                     replies.forEach(bubble);
                     busy = false;
                     persist();
+                    missCount();   // v31 kb2
                     renderChips();
                 }, Math.max(0, wait - (Date.now() - t0)));
             }, function () { tEl.remove(); busy = false; });
@@ -1099,9 +1288,10 @@ const HikariChat = (function () {
         $id("chatHelp").addEventListener("click", function () { run("help"); });
         sheet.addEventListener("click", function (e) { if (e.target === sheet) close(); });
         sheet.addEventListener("keydown", function (e) {
-            if (e.key === "Escape") { e.preventDefault(); close(); return; }
+            if (e.key === "Escape") { e.preventDefault(); if (!missPanel.hidden) closeMisses(); else close(); return; }   // v31 kb2
             if (e.key !== "Tab") return;
-            const items = Array.prototype.filter.call(sheet.querySelectorAll("button, a[href], input"), function (el) {
+            const scope = missPanel.hidden ? sheet : missPanel;   // v31 kb2: แผงคำถามเปิดอยู่ → วน Tab ในแผง
+            const items = Array.prototype.filter.call(scope.querySelectorAll("button, a[href], input"), function (el) {
                 return !el.disabled && el.offsetParent !== null;
             });
             if (!items.length) return;
@@ -1109,7 +1299,7 @@ const HikariChat = (function () {
             if (e.shiftKey && (document.activeElement === first || document.activeElement === $id("chatTitle"))) { e.preventDefault(); last.focus(); }
             else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
         });
-        ui = { open: open, close: close, send: send, session: session };
+        ui = { open: open, close: close, send: send, session: session, openMisses: openMisses };   // v31 kb2: openMisses
     }
     if (typeof document !== "undefined" && document.addEventListener) {
         if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initUI);

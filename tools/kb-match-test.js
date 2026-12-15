@@ -90,6 +90,92 @@ const EN = [
     ["i feel so stupid", "self_critic"], ["im never good enough", "self_critic"], ["i always blame myself", "self_critic"],
     ["stressed about money", "life_money"], ["broke before payday again", "life_money"], ["i have no savings", "life_money"]
 ];
+// v31 kb2: batch 1 topics (realistic phrasings that are not copies of the source phrasings)
+const TH1 = [
+    ["ไลน์กลุ่มงานดังทั้งคืนเลย", "work_after_hours"],
+    ["หยุดเสาร์อาทิตย์แต่ยังต้องตอบไลน์งาน", "work_after_hours"],
+    ["อยากปิดแจ้งเตือนงานตอนกลางคืนแต่ไม่กล้า", "work_after_hours"],
+    ["ปวดไหล่มากเพราะเครียด", "stress_body|stress_general"],
+    ["ปวดท้องทุกทีที่เครียด", "stress_body"],
+    ["ตื่นมาเจ็บกรามทุกเช้า", "stress_body"],
+    ["กลับบ้านแล้วก็ยังคิดเรื่องงานตลอด", "stress_cant_switch_off|work_after_hours"],
+    ["อยู่บ้านก็ยังคิดแต่เรื่องงาน ปิดสวิตช์ไม่ได้", "stress_cant_switch_off|work_after_hours"],
+    ["เพื่อนร่วมงานอู้งานตลอด", "work_colleagues"],
+    ["คนในทีมชอบนินทาลับหลัง", "work_colleagues"],
+    ["ส่งงานผิดให้ลูกค้า แย่มาก", "work_mistake"],
+    ["ทำพลาดในงาน กลัวโดนไล่ออก", "work_mistake"],
+    ["พรุ่งนี้มีสอบ อ่านไม่ทันแน่ๆ", "study_exam"],
+    ["กลัวสอบไม่ผ่าน", "study_exam"],
+    ["สอบเสร็จแล้วรู้สึกทำได้แย่มาก", "study_exam"],
+    ["ชอบดองงานจนใกล้ส่ง", "study_procrast"],
+    ["ไม่อยากเริ่มทำการบ้านเลย ผัดไปเรื่อย", "study_procrast"],
+    ["ตื่นตีสามทุกคืนเลย", "sleep_wake_night"],
+    ["นอนหลับๆตื่นๆทั้งคืน", "sleep_wake_night"],
+    ["ง่วงทั้งวันเลย ทำงานไม่ไหว", "sleep_tired_day"],
+    ["ขาดกาแฟไม่ได้เลย", "sleep_tired_day"],
+    ["ไม่กล้าคุยกับคนแปลกหน้า", "anx_social"],
+    ["กลัวการโทรศัพท์หาคนอื่น", "anx_social"],
+    ["กังวลเรื่องอนาคตมาก", "anx_future|anx_worry"],
+    ["ไม่รู้ว่าอนาคตจะเป็นยังไง", "anx_future"],
+    ["ตัดสินใจไม่ได้เลยว่าจะเอายังไง", "anx_decision"],
+    ["วันนี้เจอแต่เรื่องแย่ๆ", "mood_bad_day"],
+    ["ร้องไห้ไม่หยุดเลย", "mood_crying"],
+    ["ร้องไห้ที่ออฟฟิศ", "mood_crying"],
+    ["รู้สึกว่างเปล่าไปหมด", "mood_numb"],
+    ["ไม่ชอบตัวเองเลยสักนิด", "self_worth"],
+    ["ไม่มั่นใจในตัวเองเลย", "self_worth"],
+    ["เห็นเพื่อนได้ดีแล้วอิจฉา", "self_comparison"],
+    ["เพื่อนสนิทเริ่มห่างกันไป", "soc_friends_drift"],
+    ["ไม่กล้าปฏิเสธเพื่อน", "soc_say_no"],
+    ["เพื่อนชอบมายืมเงิน", "soc_say_no"],
+    ["ต้องส่งเงินให้แม่ทุกเดือน เหนื่อย", "fam_money_home"],
+    ["ที่บ้านขอเงินตลอด", "fam_money_home"],
+    ["พ่อแม่อยากให้เป็นข้าราชการ", "fam_expectations"],
+    ["เป็นพี่คนโตเหนื่อยมาก", "fam_expectations"],
+    ["หนี้เยอะมาก ไม่รู้จะทำยังไง", "life_debt"],
+    ["เจ้าหนี้โทรตามทุกวัน", "life_debt"],
+    ["คุณพ่อเพิ่งเสียไป", "fam_grief"],
+    ["หมาที่เลี้ยงมาสิบปีตายแล้ว", "life_pet_loss"],
+    ["อยากไปปรึกษาจิตแพทย์", "care_seek_help"],
+    ["จะเริ่มไปหานักจิตวิทยาครั้งแรก กลัว", "care_therapy_first"],
+    ["เพื่อนซึมเศร้า อยากช่วย", "care_support_friend"],
+    ["เพื่อนลงสตอรี่ดาร์กๆ เป็นห่วงมาก", "care_friend_risk"]
+];
+const EN1 = [
+    ["work whatsapp group never shuts up", "work_after_hours"],
+    ["my phone buzzes with work stuff all weekend", "work_after_hours"],
+    ["my shoulders are so tense from stress", "stress_body|stress_general"],
+    ["i grind my teeth at night", "stress_body"],
+    ["i can never switch off from work", "stress_cant_switch_off"],
+    ["my coworker never does her part", "work_colleagues"],
+    ["a colleague gossips about me", "work_colleagues"],
+    ["i made a huge mistake at my job", "work_mistake"],
+    ["i have an exam tomorrow and im freaking out", "study_exam"],
+    ["im scared i will fail my finals", "study_exam"],
+    ["i keep putting off my homework", "study_procrast"],
+    ["i always wake up at 3am", "sleep_wake_night"],
+    ["i keep waking up during the night", "sleep_wake_night"],
+    ["im always sleepy during the day", "sleep_tired_day"],
+    ["i get nervous talking to new people", "anx_social"],
+    ["im scared about my future", "anx_future"],
+    ["i cant decide what to do", "anx_decision"],
+    ["i had the worst day", "mood_bad_day"],
+    ["i cant stop crying", "mood_crying"],
+    ["i feel numb all the time", "mood_numb"],
+    ["i dont like who i am", "self_worth"],
+    ["everyone seems more successful than me", "self_comparison"],
+    ["i miss my old friends", "soc_friends_drift"],
+    ["i dont know how to say no to people", "soc_say_no"],
+    ["i send most of my salary to my parents", "fam_money_home"],
+    ["my parents expect me to be a doctor", "fam_expectations"],
+    ["im drowning in debt", "life_debt"],
+    ["my grandpa passed away last week", "fam_grief"],
+    ["my cat passed away yesterday", "life_pet_loss"],
+    ["where can i find a therapist", "care_seek_help"],
+    ["my first therapy session is next week and im nervous", "care_therapy_first"],
+    ["how can i support my friend who is depressed", "care_support_friend"],
+    ["my friend keeps posting dark things online", "care_friend_risk"]
+];
 // must NOT get a KB answer (chit-chat, fillers, harm guard)
 const FALL = {
     th: ["สวัสดี", "ขอบคุณนะ", "บายๆ", "จ้า", "ค่ะ", "โอเค", "อืม", "555", "ช่างมัน", "เฉยๆ", "ไม่รู้สิ", "แล้วไง", "ก็ได้", "เป็นคนจริงไหม", "ใช่",
@@ -104,7 +190,7 @@ const FALL = {
     const buildMs = Date.now() - t0;
 
     // 1) topic routing
-    for (const [lang, list] of [["th", TH], ["en", EN]]) {
+    for (const [lang, list] of [["th", TH], ["en", EN], ["th", TH1], ["en", EN1]]) {
         for (const [q, want] of list) {
             const s = session(lang);
             const r = await ask(s, q);
@@ -112,6 +198,22 @@ const FALL = {
             ok(okTopic, lang + " " + q + " → " + want, r.intent === "kb" ? r.topic + " (" + (r.score || 0).toFixed(2) + ")" : "no KB (" + r.intent + ")");
             if (r.intent === "kb") ok(r.actions.length >= 1 && r.actions.length <= 3, lang + " " + q + " has 1-3 cards", JSON.stringify(r.actions));
         }
+    }
+    // 1b) v31 kb2 regressions: "ราชการ" contains "ชก" (harm guard false hit); profession words alone reach care_seek_help,
+    //     but asking whether the pet is a therapist still gets the old "I'm a pet" reply; "passed away" is not good news
+    {
+        const r1 = await ask(session("th"), "พ่อแม่อยากให้เป็นข้าราชการ");
+        ok(r1.intent === "kb" && r1.topic === "fam_expectations", "th ข้าราชการ is not a harm word", r1.intent + " " + (r1.topic || ""));
+        const r2 = await ask(session("th"), "เป็นจิตแพทย์หรือเปล่า");
+        ok(r2.intent === "ask_human", "th 'are you a psychiatrist' keeps the ask_human reply", r2.intent + " " + (r2.topic || ""));
+        const r3 = await ask(session("en"), "are you a therapist");
+        ok(r3.intent === "ask_human", "en 'are you a therapist' keeps the ask_human reply", r3.intent + " " + (r3.topic || ""));
+        const r4 = await ask(session("en"), "my grandpa passed away last week");
+        ok(r4.intent === "kb" && r4.topic === "fam_grief", "en 'passed away' → grief, not good news", r4.intent + " " + (r4.topic || ""));
+        const r5 = await ask(session("th"), "อยากตบหน้าเพื่อนร่วมงาน");
+        ok(r5.intent !== "kb", "th harm guard still blocks KB for slapping a coworker", r5.intent);
+        const r6 = await ask(session("en"), "i want to punch my coworker");
+        ok(r6.intent !== "kb", "en harm guard still blocks KB for punching a coworker", r6.intent);
     }
     // 2) fall-through
     for (const lang of ["th", "en"]) {
@@ -209,6 +311,6 @@ const FALL = {
         console.log("timing: index build th+en " + buildMs + " ms (" + h.run("HIKARI_KB.th.length + HIKARI_KB.en.length") + " entries), per query " + per.toFixed(3) + " ms");
         ok(per < 2, "per query < 2 ms", per.toFixed(3));
     }
-    console.log("\nkb-match-test: " + pass + " passed, " + fail + " failed (th routing " + TH.length + ", en routing " + EN.length + ")");
+    console.log("\nkb-match-test: " + pass + " passed, " + fail + " failed (th routing " + TH.length + " + " + TH1.length + " batch 1, en routing " + EN.length + " + " + EN1.length + " batch 1)");
     process.exit(fail ? 1 : 0);
 })().catch(function (e) { console.error(e); process.exit(1); });

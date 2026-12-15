@@ -48,6 +48,10 @@ const HOTLINES = { mental: "1323", emergency: "1669", samaritans: "02-113-6789",
 // ถ้าจะต่อ AI ในอนาคต ให้ดู docs/AI-CHAT.md ก่อน (ต้องผ่านเช็กลิสต์ความปลอดภัย + PDPA) แล้วเปิดบรรทัดนี้ด้วยที่อยู่ Worker ของคุณ (https เท่านั้น)
 // const CHAT_ENDPOINT = "https://hikari-chat.<your-subdomain>.workers.dev/chat";
 
+// v31 kb2: ช่วงทดลอง (trial) เปิดการเก็บ "คำถามที่น้องยังตอบไม่ได้" ไว้ในเครื่องเป็นค่าเริ่มต้น (localStorage hikariChatMisses, ไม่ส่งไปไหนเอง)
+// ผู้ใช้ปิดเองได้ในแชต · หลังจบช่วงทดลอง เปลี่ยนเป็น false (ค่าเริ่มต้น = ปิด ผู้ใช้ต้องเปิดเอง) · ดู docs/CHAT-KB.md หัวข้อ 8
+const CHAT_MISS_DEFAULT = true;
+
 // v31 map: แผนที่โลก "osm" = OpenStreetMap ผ่าน OpenFreeMap (ฟรี ไม่ต้องใช้คีย์) · "google" ยังเป็นแค่โครง (ดู docs/MAPS.md ก่อนเปลี่ยน)
 const MAP_PROVIDER = "osm";
 const GOOGLE_MAPS_KEY = "";   // v31 map: เว้นว่างไว้ ใช้เฉพาะเมื่อเปลี่ยนเป็น Google ตาม docs/MAPS.md (จำกัดคีย์ตามโดเมน GitHub Pages)
