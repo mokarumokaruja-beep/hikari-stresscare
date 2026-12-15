@@ -1,0 +1,102 @@
+# love_breakup — Breakup (batch 0, tier A)
+@01 act=talk,walk
+th? เพิ่งเลิกกับแฟน
+th? เลิกกันแล้ว
+th? อกหัก
+en? i just broke up
+en? we broke up
+en? i'm heartbroken after a breakup
+th= เสียใจด้วยนะ อกหักเจ็บจริง ๆ ทั้งใจและบางทีก็ทั้งร่างกาย ช่วงนี้ไม่ต้องเข้มแข็งก็ได้ ร้องไห้ได้ คิดถึงได้ ขอแค่ดูแลพื้นฐาน กินข้าว นอน และมีคนที่ไว้ใจอยู่ใกล้ ๆ อยากเล่าให้ฉันฟังไหม?
+th= {s} การเลิกกันคือการสูญเสียอย่างหนึ่งนะ ใจต้องใช้เวลาเหมือนตอนเสียอะไรสำคัญไป ไม่มีกำหนดว่าต้องหายภายในกี่วัน วันนี้ขอแค่ผ่านไปทีละชั่วโมงก็พอ
+en= I'm so sorry. Heartbreak really hurts, in the heart and sometimes in the body too. You don't have to be strong right now. You can cry, you can miss them. Just look after the basics: eat, sleep, and keep someone you trust close. Would you like to tell me about it?
+en= {s} A breakup is a real loss, and the heart needs time just like after losing anything important. There's no deadline for feeling better. Today, getting through one hour at a time is enough.
+
+@02 act=breathe,talk
+th? โดนบอกเลิก
+th? แฟนขอเลิก
+th? เขาทิ้งเราไป
+en? i got dumped
+en? my partner broke up with me
+en? he left me
+th= ถูกบอกเลิกทำให้ใจทั้งเจ็บและสับสนได้มากนะ คุณไม่ได้ไร้ค่าเพราะความสัมพันธ์นี้จบลง ลองวางมือที่อก แล้วบอกตัวเองเบา ๆ ว่า ตอนนี้มันเจ็บจริง ๆ และฉันจะค่อย ๆ ดูแลตัวเอง
+en= Being broken up with can leave you hurt and confused. You aren't worthless because this relationship ended. Rest a hand on your chest and gently tell yourself: this really hurts right now, and I'll take care of myself bit by bit.
+
+@03 act=breathe,letters
+th? เราเป็นคนบอกเลิกเอง แต่รู้สึกผิด
+th? ขอเลิกเขาเองแต่ก็เศร้า
+th? บอกเลิกแฟนแล้วรู้สึกแย่
+en? i ended it but i feel guilty
+en? i broke up with him and i'm still sad
+en? i was the one who left and i feel awful
+th= แม้คุณจะเป็นคนตัดสินใจ ก็ยังเศร้าและรู้สึกผิดได้นะ การจบความสัมพันธ์ที่ไม่ใช่ไม่ได้แปลว่าคุณใจร้าย ลองบอกตัวเองว่า ฉันตัดสินใจจากสิ่งที่รู้สึกจริง และฉันก็มีสิทธิ์เสียใจด้วย
+en= Even when you made the decision, you can still feel sad and guilty. Ending something that wasn't right doesn't make you cruel. Tell yourself: I decided based on what I truly felt, and I'm allowed to grieve too.
+
+@04 act=breathe,talk
+th? อกหักจนร้องไห้ไม่หยุด
+th? เลิกกันแล้วร้องไห้ทุกวัน
+th? น้ำตาไหลตลอดตั้งแต่เลิกกัน
+en? i can't stop crying since the breakup
+en? i cry every day after we broke up
+en? heartbroken and crying all the time
+th= ร้องไห้หลังเลิกกันเป็นวิธีที่ใจค่อย ๆ ปล่อยความเจ็บออกมานะ ไม่ต้องห้ามตัวเอง หลังร้องไห้ลองล้างหน้าด้วยน้ำเย็น ดื่มน้ำอุ่น แล้วห่มผ้านุ่ม ๆ ให้ร่างกายรู้สึกได้รับการปลอบ ถ้ามีเพื่อนที่ไว้ใจ ชวนเขามาอยู่ด้วยนะ
+en= Crying after a breakup is how the heart slowly lets the pain out. You don't have to stop yourself. Afterwards, splash cool water on your face, have a warm drink and wrap up in something soft so your body feels comforted. If there's a friend you trust, ask them to be with you.
+
+@05 act=walk,letters
+th? คิดถึงแฟนเก่ามาก
+th? ยังคิดถึงเขาอยู่ทุกวัน
+th? อยากกลับไปหาเขา
+en? i miss my ex so much
+en? i still miss them every day
+en? i want to go back to my ex
+th= คิดถึงคนที่เคยสำคัญเป็นเรื่องธรรมดามากนะ ไม่ได้แปลว่าคุณต้องกลับไป ลองให้ความคิดถึงอยู่ได้สักพัก แล้วถามตัวเองว่า สิ่งที่คิดถึงคือตัวเขา หรือความรู้สึกที่มีคนอยู่ข้าง ๆ บางทีสิ่งที่ใจต้องการ หาได้จากคนรอบตัวด้วยนะ
+en= Missing someone who mattered is so normal. It doesn't mean you have to go back. Let the missing be there for a while, then ask yourself: do I miss them, or the feeling of having someone beside me? Sometimes what the heart needs can come from others around you too.
+
+@06 act=breathe,walk
+th? แฟนเก่ามีคนใหม่แล้ว
+th? เขามีแฟนใหม่เร็วมาก
+th? เห็นแฟนเก่าโพสต์กับคนใหม่
+en? my ex already has someone new
+en? he moved on so fast
+en? saw my ex posting with their new partner
+th= เห็นเขามีคนใหม่ เหมือนโดนกดแผลซ้ำเลยนะ ความเจ็บนี้เข้าใจได้ ลองพักจากการดูโซเชียลของเขาสักพัก กดซ่อนหรือเลิกติดตามก็ได้ ไม่ใช่เพราะแพ้ แต่เพราะใจคุณควรได้มีที่พักฟื้นนะ
+en= Seeing them with someone new feels like the wound being pressed again. That pain makes sense. Consider taking a break from their social media, mute or unfollow. Not because you lost, but because your heart deserves space to heal.
+
+@07 act=talk,letters
+th? เลิกกันหลังคบกันมาหลายปี
+th? คบกันมาห้าปีแล้วเลิก
+th? เลิกกับคนที่คบมานาน ชีวิตเปลี่ยนหมด
+en? we broke up after years together
+en? a long relationship just ended
+en? five years together and now it's over
+th= เลิกหลังจากอยู่ด้วยกันมานาน เหมือนชีวิตทั้งชีวิตต้องจัดใหม่เลยนะ ทั้งกิจวัตร เพื่อน และภาพอนาคต ใจจะสับสนเป็นธรรมดา ลองค่อย ๆ สร้างกิจวัตรเล็ก ๆ ของตัวเองขึ้นมาใหม่ทีละอย่าง และให้คนที่ห่วงใยได้อยู่ใกล้ ๆ
+en= Ending something after many years can feel like rebuilding your whole life, routines, friends, the future you pictured. Confusion is natural. Slowly create small routines of your own, one at a time, and let the people who care about you stay close.
+
+@08 act=b48,walk
+th? เลิกกันแล้วกินไม่ได้นอนไม่หลับ
+th? อกหักจนไม่อยากกินข้าว
+th? ตั้งแต่เลิกกันนอนไม่ได้เลย
+en? i can't eat or sleep since the breakup
+en? heartbreak has killed my appetite
+en? since we split i can barely sleep
+th= อกหักกระทบร่างกายได้จริง ๆ นะ ทั้งการกินและการนอน ลองกินทีละน้อยแต่บ่อยขึ้น เช่น โจ๊กหรือผลไม้ และก่อนนอนลองหายใจเข้า 4 ออก 8 ถ้าผ่านไปหลายสัปดาห์แล้วยังกินนอนไม่ได้ ลองคุยกับหมอหรือผู้เชี่ยวชาญนะ
+en= Heartbreak really can affect the body, eating and sleeping included. Try small, frequent bites, like soup or fruit, and before bed breathe in for four and out for eight. If weeks pass and you still can't eat or sleep, please talk to a doctor or a professional.
+
+@09 act=letters,talk
+th? กลัวจะไม่เจอใครอีกแล้ว
+th? คงไม่มีใครรักเราอีก
+th? กลัวต้องอยู่คนเดียวไปตลอด
+en? i'm scared i'll never find love again
+en? no one will ever love me again
+en? afraid i'll be alone forever
+th= หลังเลิกกัน ใจมักบอกว่าจะไม่มีใครอีกแล้ว เพราะมันยังเจ็บอยู่ แต่ความรู้สึกตอนนี้ไม่ใช่คำทำนายอนาคตนะ ลองนึกถึงคนที่รักคุณอยู่ตอนนี้ เพื่อน ครอบครัว ความรักมีหลายแบบ และคุณยังมีที่ให้ได้รับมันเสมอ
+en= After a breakup, the heart often says there will never be anyone again, because it still hurts. But a feeling now isn't a prediction about the future. Think of the people who love you right now, friends, family. Love comes in many forms, and there's still room for it in your life.
+
+@10 act=walk,step
+th? อยากมูฟออนจากแฟนเก่า
+th? ทำยังไงให้ลืมเขา
+th? อยากเริ่มชีวิตใหม่หลังเลิกกัน
+en? how do i move on from my ex
+en? how do i get over a breakup
+en? i want to start fresh after the breakup
+th= มูฟออนไม่ได้แปลว่าต้องลืม แต่คือค่อย ๆ ให้ชีวิตมีที่ว่างสำหรับเรื่องใหม่นะ ลองทำทีละนิด เว้นระยะการติดต่อ เติมวันด้วยคนและกิจกรรมที่ชอบ และถามตัวเองว่า ชีวิตบทต่อไปอยากให้เป็นแบบไหน
+en= Moving on doesn't mean forgetting. It means slowly making room for new things in your life. Take it step by step: keep some distance from contact, fill your days with people and things you enjoy, and ask yourself what you want your next chapter to look like.
