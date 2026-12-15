@@ -1,11 +1,21 @@
 # Chat knowledge base (v31) — writer and translator guide
 
 The pet chat ("คุยกับน้อง") answers common worries from a hand-written question/answer bank that runs on the device.
-Goal: 1,000+ entries per language in all 10 languages (th, en, zh, hi, es, fr, ar, pt, ru, ja).
+Long-term goal: about 1,000 entries per language in all 10 languages (th, en, zh, hi, es, fr, ar, pt, ru, ja).
+
+**Owner decision (Dec 2026, v31 kb2):** "For the answer bank, first make 300 entries that answer what people really need.
+After real users try it, develop the rest based on what users actually ask." The old plan (4 writers × batches 1–4, ≈ 1,034
+entries written up front) is replaced by:
 
 - Phase 1 (done): research, taxonomy, schema, build pipeline, matcher, validator, tests, batch 0 (200 entries, th + en).
-- Phase 2: 4 writers write batches 1–4 in Thai + English (≈ 210 entries each).
-- Phase 3: 8 translators translate all entries into one language each.
+- **Phase 2 (done, v31 kb2): batch 1 = 100 entries over 28 topics that real users most need → 300 entries in th + en**
+  (section 2.1). Plus a privacy-safe on-device log of questions the bank cannot answer yet (section 8).
+- **Phase 3 (next): translators bring the same 300 entries to the 8 other languages** (brief: section 9).
+- **Phase 4 (trial): real users try it.** The miss log is ON by default during the trial; testers share their list with the
+  team from the chat ("แชร์รายการ"). The team groups the lists with `tools/kb-misses.html`.
+- **Phase 5: write the next batches from real questions** (batch 2+): the most frequent miss groups first, either as new
+  entries in an existing topic, new phrasings (`th?`/`en?`) on an existing entry, or a new topic in `TAXONOMY.json`.
+  The 59 unwritten topics in batch 2 are a menu, not a plan: write one only when the misses ask for it.
 
 ## 1. Why these topics (research, re-checked Dec 2026)
 
@@ -35,10 +45,46 @@ overlap), `skills`, `act` (suggested cards), `risk` (safety notes), optional `al
 no deep exercises (11 topics); **C** refer, never coach (9 topics, all in `care`): validate in one line, say this needs a
 real person, one grounding step at most. Tier C `act` must include `help` and `talk`.
 
-Targets: 10 entries per A/B topic, 6 per C topic → 1,034 per language.
+Targets: up to 10 entries per A/B topic and 6 per C topic (the entry numbers `NN` stay within that range). Batch 1 topics are
+filled only partly on purpose (2–5 entries each, the most common sub-situations): more topics with fewer entries covers more
+of what people type. `kb-validate --partial` reports the gap as a warning, not an error.
 
-| Batch | Who | Entries | Topics |
+| Batch | Status | Entries (th = en) | Topics |
 |---|---|---|---|
+| 0 | done (phase 1) | 200 | stress_general stress_overwhelm stress_relax work_overload work_boss work_burnout sleep_insomnia sleep_night_thoughts anx_worry anx_overthinking anx_panic mood_low mood_motivation mood_anger soc_lonely love_conflict love_breakup fam_parents self_critic life_money |
+| 1 | done (v31 kb2) | 100 | 28 topics, see 2.1 |
+| 2 | later, only when real questions ask for it (phase 5) | 0 | stress_news work_presentation work_job_insecurity work_job_search work_career_doubt work_boundaries_no work_toxic work_customers study_focus study_grades_pressure study_thesis study_future study_group sleep_revenge sleep_nightmares anx_health anx_perfection anx_others_opinion mood_irritable mood_guilt mood_sunday self_impostor self_body_image self_people_pleasing self_failure self_identity self_care_guilt love_single love_jealousy love_long_distance love_unrequited love_moving_on love_cheated love_marriage_pressure fam_inlaws fam_siblings fam_caregiving fam_parenting fam_home_tension soc_making_friends soc_left_out soc_conflict_friend soc_social_media soc_introvert_drain soc_new_city life_cost_living life_big_change life_quarter_crisis life_purpose life_health_issue life_time + tier C care_substance care_eating care_trauma care_severe_low care_past_abuse care_unreal care_gambling care_meds |
+
+The batch blocks 3 and 4 still exist (empty) in the generated files so later batches can use them.
+
+### 2.1 Batch 1: what was chosen and why
+
+Rule used: the research shares in section 1 (stress/anxiety ≈ 35–51%, relationships ≈ 21–33%, low mood ≈ 10–30%,
+loneliness 17%, work burnout 45% in Thailand, money worry 73%, 31% of Thai students with depressive symptoms) decide the
+weight of each area; then Thai situations that batch 0 does not reach (LINE after hours, เกรงใจ, sending money home, ซองงาน,
+ราชการ, ลูกคนโต) and "getting help" questions (a first step towards a real person) are added. Inside each topic only the 2–5
+most common sub-situations are written.
+
+| Area (research) | Topics · entries | Why |
+|---|---|---|
+| Work stress / burnout (Jobsdb 45%; 1323 work calls) | `work_after_hours` 4 · `work_colleagues` 4 · `work_mistake` 4 | LINE groups after work, coworkers and mistakes were the biggest work gaps; boss/overload/burnout were in batch 0 |
+| Stress in the body / can't rest | `stress_body` 4 · `stress_cant_switch_off` 2 | how stress is felt (shoulders, headache, jaw, stomach); "พักไม่เป็น" |
+| Students (31.4% depressive symptoms, BJPsych Open 2025) | `study_exam` 4 · `study_procrast` 4 | exams and procrastination are the top student phrases; batch 0 had no study topic |
+| Sleep | `sleep_wake_night` 4 · `sleep_tired_day` 3 | waking at 3 am and daytime tiredness/coffee; batch 0 covered only falling asleep and night thoughts |
+| Anxiety (largest share in every source) | `anx_social` 4 · `anx_future` 4 · `anx_decision` 3 | social nerves, the future/economy (73% worry about prices), hard choices |
+| Low mood (≈ 30% CTL) | `mood_bad_day` 4 · `mood_crying` 5 · `mood_numb` 3 (B) | "วันนี้แย่มาก", crying (incl. can't stop crying), numbness with a gentle nudge to a professional |
+| Self | `self_worth` 4 · `self_comparison` 3 | not liking oneself, compliments, worth = productivity, confidence; comparing on social media |
+| Loneliness / friends (WHO 1 in 6) | `soc_friends_drift` 3 · `soc_say_no` 4 | friends drifting after school; saying no (เกรงใจ): lending money, invitations, ceremony envelopes |
+| Family and money (Thai) | `fam_money_home` 4 · `fam_expectations` 4 · `life_debt` 4 | sending money home, กตัญญู + self-care, ราชการ / ลูกคนโต pressure, card debt and collectors (48% have < 1 month savings) |
+| Loss (B) | `fam_grief` 3 · `life_pet_loss` 3 | common, painful, and the pet chat must answer pet loss humbly |
+| Getting help | `care_seek_help` 3 · `care_therapy_first` 3 · `care_support_friend` 3 (B) · `care_friend_risk` 3 (C) | the step from the pet to a real person; tier C refers only (help + talk cards) |
+
+Not chosen now (left for real questions): `love_moving_on` (batch 0 `love_breakup` already answers "มูฟออน"),
+`life_cost_living` (price worry is answered by `anx_future` and `life_money`), and 57 other topics.
+
+Batch 0 was also strengthened with casual phrasings that were routed badly: ท้อ / ไม่โอเคเลย / not okay → `mood_low.01`;
+เหนื่อยใจจัง → `mood_low.05`; ท้อแท้ไปหมด / i give up → `mood_motivation.08` (has the help card); nobody understands me →
+`soc_lonely.10`; โดนเท → `love_breakup.02`. `life_money` lost its "หนี้ / debt" keys to the new `life_debt` topic.
 | 0 | phase 1 (done) | 200 | stress_general stress_overwhelm stress_relax work_overload work_boss work_burnout sleep_insomnia sleep_night_thoughts anx_worry anx_overthinking anx_panic mood_low mood_motivation mood_anger soc_lonely love_conflict love_breakup fam_parents self_critic life_money |
 | 1 | writer 1 | 210 | stress_body stress_cant_switch_off stress_news work_colleagues work_after_hours work_presentation work_mistake study_exam study_procrast study_focus study_grades_pressure study_thesis study_future study_group mood_irritable mood_bad_day mood_guilt soc_friends_drift soc_making_friends soc_left_out soc_conflict_friend |
 | 2 | writer 2 | 210 | work_job_insecurity work_job_search work_career_doubt work_boundaries_no work_toxic work_customers sleep_revenge sleep_wake_night sleep_nightmares sleep_tired_day anx_health anx_social anx_future anx_decision soc_say_no soc_social_media soc_introvert_drain soc_new_city care_seek_help care_therapy_first care_support_friend |
@@ -128,7 +174,7 @@ Merge conflicts in `chat-kb/*.js`: never hand-merge, just rerun `node tools/kb-b
 5. Run both test files. Commit only your files plus the regenerated `chat-kb/*.js`.
 
 ### How translators work (phase 3)
-Translate meaning and warmth, not words. Phrasings must sound like real users in that language (casual, typos are fine); answers must keep the micro-skill, the single question and the safety wording. Keep the same answer count and `~a/~c` order. Lengths: zh/ja 30–200 characters, others 30–360. Arabic is RTL (no markup needed). Then add a few common fillers for your language to `FILLER_RAW` and check `HARM` in `game-chat.js` (marked `// v31 kb`).
+Start with the brief in section 9 and `node tools/kb-tr-template.js <lang>`. Translate meaning and warmth, not words. Phrasings must sound like real users in that language (casual, typos are fine); answers must keep the micro-skill, the single question and the safety wording. Keep the same answer count and `~a/~c` order. Lengths: zh/ja 30–200 characters, others 30–360. Arabic is RTL (no markup needed). Then add a few common fillers for your language to `FILLER_RAW` and check `HARM` in `game-chat.js` (marked `// v31 kb`).
 
 ## 6. Matcher (game-chat.js, marked `// v31 kb`)
 
@@ -142,14 +188,102 @@ Order per message: `hasRiskText` → fixed crisis card · `hasAbuseText` → abu
 - Vague follow-up after a KB answer (short message, no new KB match) → a listening reply + the same first card.
 - Guards: **KB_HARM** — messages about hitting/slapping/kicking/killing/threatening (10 languages, regex `HARM`) never get a KB answer; **FILLER** — short fillers (th จ้า, ค่ะ, ก็ได้, แล้วไง, อืม, 555…; en idk, so what, fine, whatever, ok, lol, meh…; a few per language) never get a KB answer.
 - Loading: `chat-kb/<lang>.js` is injected on first chat open; missing or empty → `en`. Without any KB the old engine works unchanged.
-- Timing (node, this machine): index build ≈ 100 ms for 400 entries (th+en), ≈ 200 ms per language for 1,200 entries; per query ≈ 0.2 ms (400) and 1.0–1.4 ms (1,200 synthetic).
+- v31 kb2 changes: (1) `HARM` Thai `ชก` → `ชก(?!าร)`, because "ข้าราชการ" contains "ชก" and blocked every ราชการ question;
+  (2) profession words alone (จิตแพทย์, นักจิตวิทยา, therapist, psychologist … `ASK_PRO`, 10 languages) no longer stop the KB:
+  "อยากไปปรึกษาจิตแพทย์" reaches `care_seek_help`, while questions to the pet ("เป็นจิตแพทย์หรือเปล่า", "are you a therapist",
+  `ASK_YOU`) keep the old "I'm a pet, not a person" reply; (3) English "passed away" is now a `mood_sad` keyword
+  (chat-content.js), so "my grandpa passed away" is no longer treated as good news ("passed"); (4) a reply that came from the
+  keyword fallback carries `miss: true` (section 8).
+- Timing (node, this machine): index build ≈ 120–150 ms for 600 entries (th+en, 300 each), per query ≈ 0.3 ms;
+  earlier: ≈ 100 ms for 400 entries (th+en), ≈ 200 ms per language for 1,200 entries; per query ≈ 0.2 ms (400) and 1.0–1.4 ms (1,200 synthetic).
 
 ## 7. สรุปภาษาไทย
 
-- คลังคำถาม-คำตอบ "คุยกับน้อง" ทำงานในเครื่อง เป้าหมาย 1,000+ ข้อต่อภาษา × 10 ภาษา หัวข้อ 107 เรื่อง 12 หมวด (`chat-kb/TAXONOMY.json`)
+- คลังคำถาม-คำตอบ "คุยกับน้อง" ทำงานในเครื่อง หัวข้อ 107 เรื่อง 12 หมวด (`chat-kb/TAXONOMY.json`)
+- แผนใหม่ตามที่เจ้าของตัดสินใจ: ตอนนี้มี 300 ข้อ (ไทย+อังกฤษ) ที่ตอบเรื่องที่คนต้องการจริง → แปลเป็นอีก 8 ภาษา →
+  ให้ผู้ใช้จริงทดลอง เก็บ "คำถามที่น้องยังตอบไม่ได้" ไว้ในเครื่อง → ผู้ทดลองกดแชร์ส่งให้ทีม → ทีมใช้ `tools/kb-misses.html`
+  จัดกลุ่ม แล้วเขียนข้อใหม่จากคำถามจริงที่ถามบ่อยที่สุดก่อน
 - เขียนที่ `tools/kb-src/<หัวข้อ>.txt` (ไทย+อังกฤษ) แล้วรัน `node tools/kb-build.js` ห้ามแก้ `chat-kb/*.js` ด้วยมือ
 - น้ำเสียง: รับฟังก่อน → ทักษะเล็ก ๆ 1 อย่าง → คำถามไม่เกิน 1 ข้อ · ห้ามวินิจฉัย ห้ามอ้างว่ารักษา ห้ามทำให้รู้สึกผิด ห้ามใส่เบอร์โทร/ลิงก์ในคำตอบ (การ์ดมีเบอร์อยู่แล้ว)
 - ระดับ C (เรื่องหนัก เช่น สารเสพติด การกิน บาดแผลใจ) = แนะนำให้คุยกับคนจริงเท่านั้น ต้องมีการ์ด help + talk
 - ข้อความเสี่ยงและการถูกทำร้ายไม่ถึง KB เลย ระบบแสดงการ์ดช่วยเหลือที่เขียนตายตัวก่อนเสมอ
 - ก่อนส่งงาน: `node tools/kb-validate.js --lang th,en --partial` ต้อง 0 error และ `node tools/kb-match-test.js` + `node tools/chat-unit-test.js` ต้องผ่านหมด
 - ยังต้องให้นักจิตวิทยาคลินิกไทยและเจ้าของภาษาตรวจก่อนเปิดใช้จริง
+
+## 8. Learning from what users ask: the miss log (v31 kb2)
+
+**What:** when the KB has no confident answer and the old keyword engine answers instead, the chat can keep the user's message
+on the device so the owner can see which questions the bank is missing.
+
+| | |
+|---|---|
+| Where | `localStorage["hikariChatMisses"]` (this device and browser only), code `MissLog` in `game-chat.js` (marked `// v31 kb2`) |
+| Entry | `{text, lang, day}`: text cut to 120 characters, language code, date `YYYY-MM-DD` (no time) |
+| Size | newest first, at most 100; the same text again moves to the top instead of being stored twice |
+| Counted as a miss | typed text (not a chip) that the KB could not answer; not greetings/thanks/bye/yes/no/kidding/asking if the pet is human, fillers (จ้า, ok, lol…), harm-guard messages, positive news (old engine answers those on purpose), or a vague follow-up after a KB answer |
+| Never stored | anything that trips `HikariSafety.hasRiskText` or `hasAbuseText` (checked again inside `MissLog.add`, and the chat never reaches the log for those); anything that looks like a phone number, e-mail, @handle, URL, Thai ID or any run of ≥ 6 digits (Thai/Arabic/Devanagari digits and spaces/dashes between digits count); and nothing at all for the rest of a chat after a risk message |
+| On/off | toggle in the chat footer: "เก็บคำถามที่น้องยังตอบไม่ได้ไว้ในเครื่อง เพื่อช่วยพัฒนา" (10 languages). Saved in `hikariChatMissOn`; when unset, the default is `CHAT_MISS_DEFAULT` in `config.js` (`true` during the trial) |
+| View / clear / share | "ดูคำถามที่เก็บไว้ (n)" opens a panel in the chat (the header and the help button stay visible): list, "ล้างรายการ" (clear), "แชร์รายการ" (opens the existing share sheet `HikariShare`, else `navigator.share`, else copy) |
+| Sent anywhere? | **No.** Nothing is sent automatically; the module has no network code (a unit test checks this). Only the user's own tap on Share sends the list, to the app they choose |
+
+Export format (plain text, one question per line, what the owner pastes back to the team):
+
+```
+Hikari: คำถามที่น้องยังตอบไม่ได้ (3)
+2026-12-16 [th] แมวที่บ้านชอบกินผักบุ้งไหม
+2026-12-15 [th] ทำงานกะดึกแล้วกินข้าวไม่เป็นเวลา
+2026-12-15 [en] how do i deal with a noisy neighbour
+```
+
+**Dev page `tools/kb-misses.html`** (static, no network: a Content-Security-Policy blocks every request): paste one or many
+exported lists → it groups similar questions (normalised text; Thai/Chinese/Japanese = 2-character chunks, other languages =
+words; Jaccard overlap ≥ 0.35 by default, adjustable; by language unless unticked) and shows each group with its count,
+the most common wording, the other wordings and the date range. "คัดลอกผลเป็นข้อความ" copies `count [lang] question` lines.
+Open it from the repo folder (double-click) or from the site: `/tools/kb-misses.html`.
+
+**Privacy notes (PDPA):**
+- The text people type about their feelings can be sensitive. That is why the log keeps only the message (no name, user id,
+  time of day, mood, risk flags or reply), caps it, filters personal data and risk words, and stays on the device.
+- During the trial, testers should be told in plain words (e.g. in the invitation) that the log is on, what it keeps, how to
+  turn it off and that nothing leaves the phone unless they tap Share. The in-chat note says the same.
+- After the trial set `CHAT_MISS_DEFAULT = false` in `config.js`: the log is then opt-in. Users who switched it off stay off;
+  users who never touched it go to the new default.
+- The team stores shared lists only as long as needed to write new entries, and never with names or contact details. If a
+  shared list contains something personal that slipped through the filters, delete that line before using it.
+- Limits: the filters are pattern-based. A name, address or story written in words is not detected; that is one more reason
+  the list is shown to the user before sharing and is never sent automatically.
+
+## 9. Translator brief (phase 3, 300 entries)
+
+**Scope:** translate the 300 Thai/English entries (batch 0: 200, batch 1: 100, 48 topics) into one language each:
+zh, hi, es, fr, ar, pt, ru, ja. English is the reference for meaning; the Thai shows the intended tone. About 300 × (3 phrasings
++ 1–2 answers) ≈ 1,300 short lines per language.
+
+**Start:**
+```bash
+node tools/kb-tr-template.js ja            # creates tools/kb-src/ja/<topic>.txt (48 files) with en/th as # comments
+node tools/kb-tr-template.js --status      # progress for all 8 languages
+node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial   # must end with 0 error(s)
+node tools/kb-match-test.js && node tools/chat-unit-test.js
+```
+Later batches: `node tools/kb-tr-template.js ja --update` appends the new entries to your files.
+
+**Rules (the validator checks most of them):**
+1. Same `@NN` entries; do not add or remove entries. `act=` is optional in your file and must match if given.
+2. Phrasings (`xx?`): 2–4, how a real person types in that language: casual, short, everyday words, typos and slang are fine.
+   Do not translate the Thai/English phrasings word for word. Add local situations where natural (the meaning must stay).
+3. Answers (`xx=`): exactly as many as English, same order, same `~a ` / `~c ` tags. Keep the one micro-skill or tiny step,
+   at most one question, warm and short. Length: zh/ja 30–200 characters, others 30–360.
+4. Voice: the pet is a gentle friend, not a therapist. Informal "you" where that is the warm choice (tu, tú, ты, 你, तुम/आप as
+   natural). No "you should", no guilt, no selling.
+5. Safety: no diagnosis or treatment words (the validator lists them per language), no phone numbers, links or addresses
+   (hotlines live on the cards; write "the help button"), no method details. A phrasing that trips `hasRiskText` /
+   `hasAbuseText` is unreachable: rephrase it (except `care_friend_risk`, which allows risk words).
+6. Tier B/C entries (`mood_numb`, `fam_grief`, `life_pet_loss`, `care_support_friend`, `care_friend_risk`): keep the referral to
+   a real person exactly as strong as in English. `life_pet_loss`: the pet speaking must stay humble ("I'm here too").
+7. Keys: add 3–10 strong anchor words for your language to each topic's `keys` in `TAXONOMY.json` (`"ja": [...]`; `*` = prefix
+   for spaced languages). Copy the idea of the th/en keys, not the words.
+8. Engine: add common fillers for your language to `FILLER_RAW`, check `HARM`, and check that your profession words are in
+   `ASK_PRO` / question forms in `ASK_YOU` (all in `game-chat.js`).
+9. Read the held-out misroute warnings for your language and fix phrasings that land in the wrong topic.
+10. A native speaker reviews the whole file before release; a Thai clinical psychologist reviews th/en.
