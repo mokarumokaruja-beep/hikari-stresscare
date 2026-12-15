@@ -136,7 +136,7 @@ var HikariMap = (function () {
                 const ml = window.maplibregl;
                 let ready = false, failed = false, styled = false;
                 const map = new ml.Map({
-                    container: box, style: OSM_STYLE, center: [100.6, 13.2], zoom: 4.3,
+                    container: box, style: OSM_STYLE, center: [100.6, 13.2], zoom: 4.3, minZoom: -1,
                     attributionControl: false, dragRotate: false, pitchWithRotate: false, touchPitch: false, maxPitch: 0,
                     fadeDuration: reduced ? 0 : 300, cooperativeGestures: false
                 });
@@ -411,6 +411,7 @@ var HikariMap = (function () {
         sel = p; arrived = false;
         if (p.region !== region) { region = p.region; renderTopbar(); renderList(); if (view) view.setPins(regionPlaces(), select); }
         ui.real.hidden = true;
+        ui.msg.hidden = true;
         renderCard();
         ui.card.hidden = false;
         ui.bGo.focus();
@@ -759,7 +760,7 @@ var HikariMap = (function () {
         }).catch(function () { if (token === loadToken) { done = true; clearTimeout(guard); fallback(); } });
     }
     let hinted = false;
-    function toastHint() { if (!hinted) { hinted = true; ui.msg.hidden = false; setTimeout(function () { if (ui.msg.textContent === mt("pinHint")) ui.msg.hidden = true; }, 3500); } }
+    function toastHint() { if (!hinted && !sel) { hinted = true; ui.msg.hidden = false; setTimeout(function () { if (ui.msg.textContent === mt("pinHint")) ui.msg.hidden = true; }, 3500); } }
     // แผนสำรอง: บอกอย่างใจดี + รายการสถานที่ + ปุ่มไปแผนที่ภาพวาด · เดินเล่นยังได้ (ภาพเส้นทาง SVG)
     function fallback() {
         if (failedMap) return;
