@@ -105,7 +105,11 @@ baseFiles.forEach(function (f) {
 
 // ----- write chat-kb/<lang>.js -----
 // topic → engine intents (game-chat.js gives +0.12 when the keyword engine points to the same area)
-const META = JSON.stringify({ intents: TAX.topics.reduce(function (o, t) { o[t.id] = t.intents; return o; }, {}) });
+// topic → anchor keywords per language ("keys" in TAXONOMY.json): +0.10 when the user's message contains one
+const META = JSON.stringify({
+    intents: TAX.topics.reduce(function (o, t) { o[t.id] = t.intents; return o; }, {}),
+    keys: TAX.topics.reduce(function (o, t) { if (t.keys) o[t.id] = t.keys; return o; }, {})
+});
 function js(v) { return JSON.stringify(v); }
 let total = {};
 LANGS.forEach(function (l) {

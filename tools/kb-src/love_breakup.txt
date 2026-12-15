@@ -18,7 +18,7 @@ th? เขาทิ้งเราไป
 en? i got dumped
 en? my partner broke up with me
 en? he left me
-th= ถูกบอกเลิกทำให้ใจทั้งเจ็บและสับสนได้มากนะ คุณไม่ได้ไร้ค่าเพราะความสัมพันธ์นี้จบลง ลองวางมือที่อก แล้วบอกตัวเองเบา ๆ ว่า ตอนนี้มันเจ็บจริง ๆ และฉันจะค่อย ๆ ดูแลตัวเอง
+th= ถูกบอกเลิกทำให้ใจทั้งเจ็บและสับสนได้มากนะ การที่ความสัมพันธ์นี้จบลงไม่ได้ลดคุณค่าของคุณเลย ลองวางมือที่อก แล้วบอกตัวเองเบา ๆ ว่า ตอนนี้มันเจ็บจริง ๆ และฉันจะค่อย ๆ ดูแลตัวเอง
 en= Being broken up with can leave you hurt and confused. You aren't worthless because this relationship ended. Rest a hand on your chest and gently tell yourself: this really hurts right now, and I'll take care of myself bit by bit.
 
 @03 act=breathe,letters
@@ -59,7 +59,7 @@ en? my ex already has someone new
 en? he moved on so fast
 en? saw my ex posting with their new partner
 th= เห็นเขามีคนใหม่ เหมือนโดนกดแผลซ้ำเลยนะ ความเจ็บนี้เข้าใจได้ ลองพักจากการดูโซเชียลของเขาสักพัก กดซ่อนหรือเลิกติดตามก็ได้ ไม่ใช่เพราะแพ้ แต่เพราะใจคุณควรได้มีที่พักฟื้นนะ
-en= Seeing them with someone new feels like the wound being pressed again. That pain makes sense. Consider taking a break from their social media, mute or unfollow. Not because you lost, but because your heart deserves space to heal.
+en= Seeing them with someone new feels like the wound being pressed again. That pain makes sense. Consider taking a break from their social media, mute or unfollow. Not because you lost, but because your heart deserves space to recover.
 
 @07 act=talk,letters
 th? เลิกกันหลังคบกันมาหลายปี

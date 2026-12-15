@@ -42,7 +42,7 @@ th= ทุกเช้าที่ต้องฝืนตัวเองออ�
 en= Forcing yourself out the door every morning means you're tired before work even starts. Try finding one small thing to look forward to in the workday, like a favourite coffee or a song on the way. And notice which part of work the dread comes from most.
 
 @05 act=letters,web_burnout
-th? รู้สึกตัวเองไร้ค่าในที่ทำงาน
+th? ช่วงนี้รู้สึกตัวเองไม่มีประโยชน์ในที่ทำงาน
 th? ช่วงนี้รู้สึกทำงานไม่ได้เรื่อง
 th? ทำงานไม่เก่งเหมือนเมื่อก่อน
 en? i feel useless at work lately

@@ -187,12 +187,13 @@ const HikariChat = (function () {
     //   +0.04 ถ้าเป็นหัวข้อเดียวกับคำตอบ KB ก่อนหน้า · ผ่านเกณฑ์ 0.40 (0.32 ถ้า intent ตรง · 0.70 ถ้า intent เป็นเรื่องบวก)
     // =================================================================
     const KB = (function () {
-        const MIN = 0.40, MIN_AGREE = 0.32, MIN_POSITIVE = 0.70, AGREE_BONUS = 0.12, PREV_BONUS = 0.04;
+        const MIN = 0.40, MIN_AGREE = 0.32, MIN_POSITIVE = 0.70, AGREE_BONUS = 0.12, PREV_BONUS = 0.04, KEY_BONUS = 0.10, KEY_MISS = 0.10;
         const POSITIVE = { mood_good: 1, good_news: 1, gratitude: 1 };
         const CJK = { zh: true, ja: true };
         const G_WEIGHT = 0.35;          // น้ำหนัก char-trigram เทียบกับคำเต็ม (ภาษาที่เว้นวรรค)
         // คำเติม/ลงท้ายภาษาไทยที่ตัดก่อนแบ่งชิ้น (เลือกเฉพาะคำที่ไม่ใช่ส่วนของคำอื่นบ่อย ๆ)
-        const TH_DROP = ["ครับ", "ค่ะ", "ค้าบ", "จ้า", "จังเลย", "เลย", "มากๆ", "มาก", "รู้สึก", "หน่อย", "ตอนนี้"];
+        const TH_DROP = ["ครับ", "ค่ะ", "ค้าบ", "จ้า", "จังเลย", "เลย", "มากๆ", "มาก", "รู้สึก", "หน่อย", "ตอนนี้", "ช่วงนี้", "จัง", "ไปหมด", "แล้ว"];
+        const cfg = { topicW: 0.2, th2: 0.5, th4: 0, keyMiss: KEY_MISS };    // น้ำหนักความครอบคลุมระดับหัวข้อ (รวมทุกประโยคของหัวข้อ)
         const STOP = {
             en: "i me my im ive id a an the to and or but is am are was were be been being so really just of in on at for it its this that with about do does did dont have has had very too all what how why can could would should you your we our they them he she his her him there here then than if when out up get got some any one thing things feel feeling felt lot lots much also again still even now today right keep keeps".split(" "),
             es: "yo me mi mis el la los las un una y o pero es soy estoy esta de del en con por para que lo muy mas ya".split(" "),
@@ -279,8 +280,9 @@ const HikariChat = (function () {
                 TH_DROP_N.forEach(function (n) { s = s.split(n).join(" "); });
                 s.split(" ").forEach(function (part) {
                     for (let i = 0; i < part.length - 1; i++) {
-                        out["2" + part.substr(i, 2)] = 0.5;
+                        if (cfg.th2) out["2" + part.substr(i, 2)] = cfg.th2;
                         if (i < part.length - 2) out["3" + part.substr(i, 3)] = 1;
+                        if (cfg.th4 && i < part.length - 3) out["4" + part.substr(i, 4)] = cfg.th4;
                     }
                     if (part.length === 1) out["1" + part] = 0.3;
                 });
@@ -312,6 +314,33 @@ const HikariChat = (function () {
             });
             return out;
         }
+        // คำหลักของหัวข้อ (TAXONOMY.json "keys") เขียนแบบ CHAT_KEYS: "*" ท้ายคำ = ขึ้นต้นด้วย · ไทย/จีน/ญี่ปุ่นเทียบสตริงย่อย (คงวรรณยุกต์)
+        const keyCache = {};
+        function topicKeys(lang) {
+            if (keyCache[lang]) return keyCache[lang];
+            let meta = {};
+            try { meta = (typeof HIKARI_KB_META !== "undefined" && HIKARI_KB_META.keys) || {}; } catch (e) { meta = {}; }
+            const tight = !!SPACELESS[lang], out = [], has = {};
+            Object.keys(meta).forEach(function (t) {
+                ((meta[t] || {})[lang] || []).forEach(function (raw) {
+                    const prefix = /\*$/.test(raw);
+                    const f = forms(String(raw).replace(/\*$/, ""));
+                    const k = tight ? f.tight : f.spaced;
+                    if (k) { out.push({ t: t, k: k, prefix: prefix }); has[t] = 1; }
+                });
+            });
+            return (keyCache[lang] = { tight: tight, list: out, has: has });
+        }
+        function keyTopics(text, lang) {
+            const K = topicKeys(lang), f = forms(text), hit = { any: false, has: K.has };
+            K.list.forEach(function (x) {
+                if (hit[x.t]) return;
+                if (K.tight) { if (f.tight.indexOf(x.k) >= 0) hit[x.t] = hit.any = true; return; }
+                const at = f.padded.indexOf(" " + x.k);
+                if (at >= 0 && (x.prefix || f.padded.charAt(at + 1 + x.k.length) === " ")) hit[x.t] = hit.any = true;
+            });
+            return hit;
+        }
         function intentsMeta() {
             try { return (typeof HIKARI_KB_META !== "undefined" && HIKARI_KB_META.intents) || {}; } catch (e) { return {}; }
         }
@@ -339,17 +368,30 @@ const HikariChat = (function () {
             const inv = {};
             rows.forEach(function (r, ri) {
                 let W = 0;
-                Object.keys(r.f).forEach(function (k) {
+                r.keys = Object.keys(r.f);
+                r.kw = {};
+                r.keys.forEach(function (k) {
                     const w = r.f[k] * idf[k];
                     W += w;
+                    r.kw[k] = w;
                     (inv[k] || (inv[k] = [])).push(ri, w);
                 });
                 r.W = W;
                 delete r.f;
             });
+            // หัวข้อ: รวม feature ของทุกประโยคในหัวข้อ (น้ำหนักสูงสุด) → ใช้วัดว่าข้อความผู้ใช้ "อยู่ในเรื่องนี้" แค่ไหน
+            const tinv = {};
+            const tfeat = {};
+            rows.forEach(function (r, ri) {
+                const t = list[r.ei].t;
+                const tf = tfeat[t] || (tfeat[t] = {});
+                (r.keys || []).forEach(function (k) { if (!tf[k] || tf[k] < r.kw[k]) tf[k] = r.kw[k]; });
+                delete r.keys; delete r.kw;
+            });
+            Object.keys(tfeat).forEach(function (t) { Object.keys(tfeat[t]).forEach(function (k) { (tinv[k] || (tinv[k] = [])).push(t, tfeat[t][k]); }); });
             const vocab = { has: {}, fix: {}, raw: {}, words: Object.keys(words).map(function (w) { return [w, words[w]]; }) };
             Object.keys(idf).forEach(function (k) { if (k[0] === "w") vocab.has[k] = 1; });
-            return { lang: lang, list: list, rows: rows, inv: inv, idf: idf, unseen: unseen, size: list.length, vocab: vocab, ms: Date.now() - t0 };
+            return { lang: lang, list: list, rows: rows, inv: inv, idf: idf, unseen: unseen, size: list.length, vocab: vocab, tinv: tinv, ms: Date.now() - t0 };
         }
         function index(lang) {
             const list = (typeof HIKARI_KB !== "undefined" && HIKARI_KB[lang]) || null;
@@ -366,17 +408,20 @@ const HikariChat = (function () {
             if (!ix) return [];
             const f = features(text, ix.lang, ix.vocab);
             let WU = 0;
-            const acc = {};
+            const acc = {}, tacc = {};
             Object.keys(f).forEach(function (k) {
                 const idf = ix.idf[k];
                 const w = f[k] * (idf === undefined ? ix.unseen * 0.5 : idf);
                 WU += w;
                 const post = ix.inv[k];
-                if (!post) return;
-                for (let i = 0; i < post.length; i += 2) {
-                    const ri = post[i];
-                    acc[ri] = (acc[ri] || 0) + Math.min(w, post[i + 1]);
+                if (post) {
+                    for (let i = 0; i < post.length; i += 2) {
+                        const ri = post[i];
+                        acc[ri] = (acc[ri] || 0) + Math.min(w, post[i + 1]);
+                    }
                 }
+                const tp = cfg.topicW && ix.tinv[k];
+                if (tp) for (let i = 0; i < tp.length; i += 2) tacc[tp[i]] = (tacc[tp[i]] || 0) + Math.min(w, tp[i + 1]);
             });
             if (!WU) return [];
             const best = {};
@@ -388,12 +433,15 @@ const HikariChat = (function () {
                 if (!best[r.ei] || s > best[r.ei]) best[r.ei] = s;
             });
             const meta = intentsMeta();
+            const keyHit = keyTopics(text, ix.lang);
             const out = Object.keys(best).map(function (ei) {
                 const e = ix.list[ei];
-                let score = best[ei];
+                let score = (1 - cfg.topicW) * best[ei] + cfg.topicW * ((tacc[e.t] || 0) / WU);
                 const agree = !!(opts.intent && meta[e.t] && meta[e.t].indexOf(opts.intent) >= 0);
                 if (agree) score += AGREE_BONUS;
                 if (opts.prevTopic && opts.prevTopic === e.t) score += PREV_BONUS;
+                if (keyHit[e.t]) score += KEY_BONUS;
+                else if (keyHit.any && keyHit.has[e.t]) score -= cfg.keyMiss;   // มีคำหลักของหัวข้ออื่น แต่ไม่มีของหัวข้อนี้
                 return { e: e, score: score, raw: best[ei], agree: agree };
             });
             out.sort(function (a, b) { return b.score - a.score; });
@@ -416,7 +464,7 @@ const HikariChat = (function () {
             const sp = forms(text).spaced;
             return Object.keys(HARM).some(function (l) { return HARM[l].test(l === "th" ? raw : sp); });
         }
-        return { rank: rank, threshold: threshold, isFiller: isFiller, isHarm: isHarm, index: index, pickIndex: pickIndex, features: features,
+        return { cfg: cfg, reset: function () { [cache, keyCache].forEach(function (c) { Object.keys(c).forEach(function (k) { delete c[k]; }); }); TH_DROP_N = null; }, rank: rank, threshold: threshold, isFiller: isFiller, isHarm: isHarm, index: index, pickIndex: pickIndex, features: features,
             MIN: MIN, MIN_AGREE: MIN_AGREE, MIN_POSITIVE: MIN_POSITIVE };
     })();
     // v31 kb: ข้อความที่ให้ระบบเดิมตอบก่อน KB
