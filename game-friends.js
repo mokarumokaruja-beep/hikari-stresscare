@@ -22,6 +22,7 @@ var HikariFriends = (function () {
     function gStops() { return typeof TRIP_STOPS !== "undefined" ? TRIP_STOPS : null; }
     function gItems() { return typeof GAME_ITEMS !== "undefined" ? GAME_ITEMS : null; }
     function gSafety() { return typeof HikariSafety !== "undefined" ? HikariSafety : null; }
+    function gSouv() { return typeof HikariSouvenirs !== "undefined" ? HikariSouvenirs : (GL.HikariSouvenirs || null); }   // v31 souvenirs
 
     // ---------- ข้อความ 10 ภาษา ----------
     const FX = {
@@ -529,7 +530,7 @@ var HikariFriends = (function () {
     // t = ชวนเที่ยว: i, c, n, w, p, pl, to, ts
     const SCHEMA = {
         f: { req: ["v", "k", "c", "w"], opt: ["n", "p", "d", "s", "e", "to"] },
-        g: { req: ["v", "k", "i", "c", "s", "m"], opt: ["n", "w", "to", "x", "ts", "pl"] },
+        g: { req: ["v", "k", "i", "c", "s", "m"], opt: ["n", "w", "to", "x", "ts", "pl", "sv"] },   // v31 souvenirs: sv = รหัสของที่ระลึก
         t: { req: ["v", "k", "i", "c", "w", "pl"], opt: ["n", "p", "to", "ts"] }
     };
     function shortStr(v, max) { return typeof v === "string" && v.length <= (max || LIMITS.raw); }
@@ -568,6 +569,11 @@ var HikariFriends = (function () {
             if (typeof o.m !== "number" || !Number.isInteger(o.m) || o.m < 0 || o.m >= MSG_COUNT) return null;
             out.s = o.s;
             out.m = o.m;
+            if (own(o, "sv")) {                                          // v31 souvenirs: ต้องเป็นของในแคตตาล็อก ไม่งั้นปฏิเสธทั้งลิงก์
+                const SVm = gSouv();
+                if (typeof o.sv !== "string" || o.sv.length > 60 || !/^[a-z0-9-]+$/.test(o.sv) || !SVm || !SVm.has(o.sv)) return null;
+                out.sv = o.sv;
+            }
             if (own(o, "x")) {
                 if (!shortStr(o.x, LIMITS.rawText)) return null;
                 const r = checkText(o.x, LIMITS.text);
@@ -596,7 +602,7 @@ var HikariFriends = (function () {
     }
     function makeGift(p) {
         return strip({ v: 1, k: "g", i: p.id || randCode(10), c: p.code, n: p.nick || undefined, w: p.world || undefined, to: p.to || undefined,
-            s: p.sticker, m: p.msg, x: p.text || undefined, ts: Math.floor((p.now || Date.now()) / 1000), pl: p.place || undefined });
+            s: p.sticker, m: p.msg, x: p.text || undefined, ts: Math.floor((p.now || Date.now()) / 1000), pl: p.place || undefined, sv: p.sv || undefined });   // v31 souvenirs
     }
     function makeTrip(p) {
         return strip({ v: 1, k: "t", i: p.id || randCode(10), c: p.code, n: p.nick || undefined, w: p.world, p: p.pet || undefined,
@@ -646,7 +652,7 @@ var HikariFriends = (function () {
         if (fr.seen.indexOf(d.i) >= 0 || fr.mail.some(function (x) { return x.i === d.i; })) return "dup";
         fr.seen.unshift(d.i);
         fr.seen = fr.seen.slice(0, LIMITS.seen);
-        fr.mail.unshift(strip({ i: d.i, c: d.c, n: d.n, w: d.w, s: d.s, m: d.m, x: d.x, pl: d.pl, to: d.to, ts: d.ts || Math.floor((now || Date.now()) / 1000), got: now || Date.now(), read: false }));
+        fr.mail.unshift(strip({ i: d.i, c: d.c, n: d.n, w: d.w, s: d.s, m: d.m, x: d.x, pl: d.pl, sv: d.sv, to: d.to, ts: d.ts || Math.floor((now || Date.now()) / 1000), got: now || Date.now(), read: false }));
         fr.mail = fr.mail.slice(0, LIMITS.mail);
         return "added";
     }
@@ -712,7 +718,7 @@ var HikariFriends = (function () {
         name: "link",
         shareVisit: function (snapshot, onShared) { return share(T("inviteText", { pet: myPet() || petNameOf("cat") }), linkFor("f", snapshot), onShared); },
         shareGift: function (gift, toCode, onShared) {
-            const text = gift.pl ? T("postText", { place: placeName(gift.pl) }) : T("giftText");
+            const text = gift.sv && gSouv() && gSouv().shareText ? gSouv().shareText(gift.sv) : (gift.pl ? T("postText", { place: placeName(gift.pl) }) : T("giftText"));   // v31 souvenirs
             return share(text, linkFor("g", gift), onShared);
         },
         shareTrip: function (invite, onShared) { return share(T("tripText", { place: placeName(invite.pl), pet: myPet() }), linkFor("t", invite), onShared); },
@@ -783,6 +789,7 @@ var HikariFriends = (function () {
         const mutual = !!(o.to && isMutual(S.fr, o.to));
         if (o.to) box.appendChild(el("p", "fr-to", T("to", { name: o.toName })));
         if (o.place) box.appendChild(el("p", "fr-post-h", T("postFrom", { place: placeName(o.place) })));
+        if (o.sv) box.appendChild(el("p", "fr-post-h fr-sv-h", o.svLabel || ""));   // v31 souvenirs
         box.appendChild(el("h3", "fr-h3", T("pickSticker")));
         const sg = el("div", "fr-stickers");
         sg.setAttribute("role", "radiogroup");
@@ -834,6 +841,7 @@ var HikariFriends = (function () {
         }
         function showMsg(text, cls) { msg.textContent = text; msg.className = "note fr-cmsg " + (cls || "warn"); }
         function send() {
+            if (o.canSend) { const why = o.canSend(); if (why) { showMsg(why); return; } }   // v31 souvenirs: ของหมดแล้ว
             let text = "";
             if (ta && ta.value.trim() && !state.dropText) {
                 const r = checkText(ta.value, LIMITS.text);
@@ -854,12 +862,12 @@ var HikariFriends = (function () {
                 if (!r.ok) { showMsg(T(r.reason === "len" ? "errLen" : (r.reason === "mean" ? "errMean" : "errContact"))); ta.focus(); return; }
                 text = r.text;
             }
-            const gift = makeGift({ code: S.friendCode, nick: myNick(), world: S.world || undefined, to: o.to, sticker: state.sticker, msg: state.msg, text: text, place: o.place });
+            const gift = makeGift({ code: S.friendCode, nick: myNick(), world: S.world || undefined, to: o.to, sticker: state.sticker, msg: state.msg, text: text, place: o.place, sv: o.sv });
             transport.shareGift(gift, o.to, function () {
                 if (o.to) noteSent(S.fr, o.to);
                 save();
                 showMsg(HikariShare.text("readyFriend", L), "ok");
-                if (o.onSent) o.onSent();
+                if (o.onSent) o.onSent(gift);
             });
         }
         paint();
@@ -1052,6 +1060,7 @@ var HikariFriends = (function () {
             const body = el("div", "fr-gift-body");
             body.appendChild(el("b", "", T("from", { name: nameOf(m.n, m.w) })));
             if (m.pl) body.appendChild(el("small", "fr-post", T("postFrom", { place: placeName(m.pl) })));
+            if (m.sv && gSouv() && gSouv().giftLine) body.appendChild(el("small", "fr-post fr-sv", "🎁 " + gSouv().giftLine(m.sv)));   // v31 souvenirs
             body.appendChild(el("p", "fr-gift-msg", msgText(m.m, L)));
             if (m.x) body.appendChild(el("p", "fr-own", "“" + m.x + "”"));
             body.appendChild(el("small", "muted", dateText((m.ts || 0) * 1000)));
@@ -1157,6 +1166,17 @@ var HikariFriends = (function () {
             const box = el("div", "fr-compose");
             sub.appendChild(box);
             buildComposer(box, { to: code, toName: name, place: place, onSent: function () {} }).focus();
+        });
+    }
+    // v31 souvenirs: ส่งของที่ระลึก (ตัวเขียนเดิม + sv) · opts: { label, canSend(), onSent(gift) }
+    function giftSouvenir(sv, opts) {
+        opts = opts || {};
+        if (!gSouv() || !gSouv().has(sv)) return;
+        if (!sheet || sheet.hidden) openSheet();
+        showSub(function (sub) {
+            const box = el("div", "fr-compose");
+            sub.appendChild(box);
+            buildComposer(box, { sv: sv, svLabel: opts.label, lockNote: true, canSend: opts.canSend, onSent: opts.onSent }).focus();
         });
     }
     function openTripPick(code, name) {
@@ -1353,6 +1373,7 @@ var HikariFriends = (function () {
         else if (d.k === "g") {
             const res = addGift(S.fr, d);
             if (res === "dup") { save(); toast(T("dup")); return; }
+            if (res === "added" && d.sv && gSouv() && gSouv().onGiftReceived) gSouv().onGiftReceived(d.sv);   // v31 souvenirs: เข้าชั้นของ + โปสการ์ด "ได้รับจากเพื่อน"
             if (d.pl && !S.fr.together[d.pl]) { S.fr.together[d.pl] = { c: d.c, at: Date.now() }; setTimeout(function () { toast(T("stampGot", { place: placeName(d.pl) })); }, 5200); }
             const today = dayStr();
             if (S.fr.giftDay !== today) { S.fr.giftDay = today; addLight(1); setTimeout(function () { toast(T("giftLight")); }, 2600); }
@@ -1369,7 +1390,8 @@ var HikariFriends = (function () {
 
     return {
         core: Core, transport: function () { return transport; }, setTransport: setTransport,
-        open: openSheet, shareMyGarden: shareMyGarden, inviteTrip: shareTripInvite, companion: function () { return comp; }
+        open: openSheet, shareMyGarden: shareMyGarden, inviteTrip: shareTripInvite, companion: function () { return comp; },
+        giftSouvenir: giftSouvenir   // v31 souvenirs
     };
 })();
 if (typeof module !== "undefined" && module.exports) module.exports = HikariFriends;
