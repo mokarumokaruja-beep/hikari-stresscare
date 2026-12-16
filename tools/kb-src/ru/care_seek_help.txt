@@ -1,0 +1,46 @@
+# care_seek_help — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? อยากปรึกษานักจิตวิทยา
+# th? อยากคุยกับจิตแพทย์ ต้องทำยังไง
+# th? อยากไปหาหมอเรื่องสุขภาพใจ
+# en? i want to talk to a professional
+# en? how do i see a psychologist
+# en? i think i want to see someone about my mental health
+# en? where do i find a psychologist
+# th= ดีใจที่คุณอยากหาคนช่วยนะ นั่นคือการดูแลตัวเองที่กล้ามาก ลองเริ่มจากโรงพยาบาลใกล้บ้าน ศูนย์ให้คำปรึกษาที่ทำงานหรือมหาวิทยาลัย หรือสายด่วนสุขภาพจิตในปุ่มช่วยเหลือ จะทำแบบคัดกรองไว้ก่อนเพื่อเล่าได้ง่ายขึ้นก็ได้นะ
+# en= I'm glad you want to reach out. That's a brave way of caring for yourself. You could start with a nearby hospital, a counselling service at work or university, or the mental health line on the help button. Doing the short screening first can make it easier to explain.
+ru? хочу поговорить со специалистом
+ru? как попасть к психологу
+ru? думаю мне нужно обратиться к кому-то насчёт психического здоровья
+ru? где найти психолога
+ru= Я рада, что ты хочешь обратиться за помощью. Это смелый способ позаботиться о себе. Можно начать с ближайшей больницы, службы поддержки на работе или в вузе или с линии психологической помощи на кнопке помощи. Если сначала пройти короткий опросник, объяснить будет проще.
+
+@04
+# th? อยากไปหาจิตแพทย์แต่ไม่มีเงิน
+# th? ปรึกษานักจิตวิทยาแพงไป จ่ายไม่ไหว
+# th? มีที่ปรึกษาฟรีไหม
+# en? i can't afford therapy
+# en? seeing a psychologist is too expensive
+# en? is there free counselling
+# th= ค่าใช้จ่ายไม่ควรเป็นเหตุให้ต้องแบกเรื่องหนักคนเดียวนะ ในไทยมีสายด่วนสุขภาพจิตที่โทรได้ฟรี อยู่ในปุ่มช่วยเหลือ โรงพยาบาลรัฐหลายแห่งใช้สิทธิบัตรทองได้ และบางมหาวิทยาลัยหรือที่ทำงานมีบริการปรึกษาฟรี ลองถามดูนะ
+# en= Cost shouldn't mean carrying something heavy alone. Many places have free mental health lines, and the one for your area is on the help button. Public hospitals and many universities or workplaces also offer low-cost or free counselling, so it's worth asking.
+ru? у меня нет денег на психолога
+ru? психолог это слишком дорого
+ru? есть ли бесплатная психологическая помощь
+ru= Цена не должна означать, что тяжесть придётся нести одному. Во многих местах есть бесплатные линии поддержки, и линия для твоего региона есть на кнопке помощи. Государственные больницы и многие вузы или компании тоже предлагают недорогие или бесплатные консультации, стоит спросить.
+
+@05
+# th? เรื่องเราไม่ได้หนักพอจะไปหาหมอมั้ง
+# th? แค่เครียดนิดหน่อย ไปปรึกษาได้ไหม
+# th? กลัวว่าปัญหาเราเล็กเกินไป
+# en? my problems aren't serious enough for therapy
+# en? is it okay to see someone just for stress
+# en? i feel like my issues are too small to get help
+# th= ไม่ต้องรอให้หนักก่อนนะ การไปคุยกับผู้เชี่ยวชาญตอนเรื่องยังเล็ก ก็เหมือนไปหาหมอฟันก่อนฟันปวด ถ้ามันรบกวนใจหรือชีวิตคุณ แค่นั้นก็เป็นเหตุผลที่ดีพอแล้ว ลองทำแบบคัดกรองสั้น ๆ ดูเป็นจุดเริ่มก็ได้นะ
+# en= You don't have to wait until things are bad. Talking to a professional while it's still small is like seeing a dentist before the toothache. If it's bothering your heart or your life, that's reason enough. The short screening can be a first step.
+ru? мои проблемы недостаточно серьёзные для психолога
+ru? нормально ли идти к специалисту просто из-за стресса
+ru? кажется мои проблемы слишком мелкие чтобы просить помощи
+ru= Не нужно ждать, пока станет совсем плохо. Поговорить со специалистом, пока всё ещё небольшое, — как сходить к стоматологу до того, как разболелся зуб. Если это давит на сердце или мешает жить, этого достаточно. Короткий опросник может стать первым шагом.

@@ -1,0 +1,145 @@
+# stress_relax — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? ผ่อนคลายยังไงดี
+# th? มีวิธีคลายเครียดไหม
+# th? ทำยังไงให้หายเครียด
+# en? how can i relax
+# en? what are some ways to relax
+# en? how do i relieve stress
+# th= มีหลายแบบเลย เลือกที่ทำได้ตอนนี้นะ ถอนหายใจยาว 1 นาที ยืดตัว 2 นาที เดินช้า ๆ 5 นาที หรือฟังเสียงธรรมชาติ ร่างกายชอบได้ขยับหรือหายใจออกยาว ๆ อยากลองแบบไหนก่อน?
+# th= ความเครียดคลายได้ดีเมื่อร่างกายได้ปิดวงจรของมัน เช่น ขยับตัว หายใจช้า ๆ หัวเราะ กอดใครสักคน หรือร้องไห้ก็ได้ ลองเลือกสักอย่างที่ง่ายที่สุดสำหรับวันนี้ดูนะ
+# en= There are lots of ways, so pick one that fits right now: a one-minute long sigh, a two-minute stretch, a five-minute slow walk, or some nature sounds. Bodies love to move and to breathe out slowly. Which would you like to try?
+# en= Stress eases best when your body gets to finish the stress cycle: moving, slow breathing, a good laugh, a hug, even a cry. Pick whichever one feels easiest today.
+ru? как расслабиться
+ru? какие есть способы отдохнуть
+ru? как снять стресс
+ru= Способов много, выбери тот, что подходит сейчас: долгий вздох на минуту, две минуты растяжки, пять минут спокойной прогулки или звуки природы. Тело любит двигаться и медленно выдыхать. Что хочешь попробовать?
+ru= Стресс лучше уходит, когда тело может завершить цикл стресса: подвигаться, медленно подышать, от души посмеяться, обняться, даже поплакать. Выбери то, что сегодня кажется самым лёгким.
+
+@02
+# th? ขอวิธีใจเย็นลงเร็ว ๆ
+# th? ตอนนี้ต้องการสงบใจด่วน
+# th? มีวิธีทำให้ใจเย็นภายในนาทีเดียวไหม
+# en? quick way to calm down right now
+# en? i need to calm down fast
+# en? how do i calm myself in a minute
+# th= ลองถอนหายใจสองจังหวะกับฉันนะ สูดเข้าทางจมูก สูดต่ออีกนิดจนเต็ม แล้วผ่อนออกทางปากยาว ๆ ช้า ๆ ทำ 2–3 รอบ เป็นวิธีที่เร็วที่สุดอย่างหนึ่งที่ช่วยให้ร่างกายผ่อนลง
+# en= Try a double-inhale sigh with me: breathe in through your nose, sip in a little more until you're full, then let it out slowly through your mouth. Two or three rounds is one of the quickest ways to help your body settle.
+ru? как быстро успокоиться
+ru? мне надо срочно успокоиться
+ru? как прийти в себя за минуту
+ru= Попробуй со мной двойной вдох: вдохни носом, добери ещё немного воздуха до полного, потом медленно выдохни ртом. Два-три раза, и это один из самых быстрых способов помочь телу успокоиться.
+
+@03
+# th? วันหยุดก็ยังผ่อนคลายไม่ได้
+# th? หยุดงานแล้วแต่ใจยังไม่พัก
+# th? ได้หยุดแต่ไม่รู้สึกพักเลย
+# en? i can't relax even on my days off
+# en? even on weekends i can't unwind
+# en? i have time off but i don't feel rested
+# th= บางทีร่างกายหยุดแล้วแต่ใจยังทำงานอยู่ ลองมีพิธีเล็ก ๆ บอกตัวเองว่าเริ่มวันพักแล้ว เช่น ปิดแจ้งเตือนงาน อาบน้ำ เปลี่ยนเสื้อ แล้วออกไปเดินรับแดด ใจจะค่อย ๆ ตามร่างกายมาเองนะ
+# en= Sometimes the body stops but the mind keeps working. Try a small ritual that marks the start of rest: turn off work notifications, shower, change clothes, then step outside into daylight. Your mind tends to follow your body after a while.
+ru? не могу расслабиться даже в выходной
+ru? даже на выходных не отпускает
+ru? есть свободное время, а отдыха не чувствую
+ru= Иногда тело останавливается, а голова продолжает работать. Попробуй маленький ритуал начала отдыха: выключи рабочие уведомления, прими душ, переоденься и выйди на дневной свет. Со временем ум обычно следует за телом.
+
+@04
+# th? ขอวิธีฝึกหายใจหน่อย
+# th? หายใจยังไงให้ผ่อนคลาย
+# th? สอนหายใจคลายเครียดหน่อย
+# en? can you teach me a breathing exercise
+# en? how should i breathe to relax
+# en? breathing technique for stress
+# th= ลองแบบนี้นะ หายใจเข้าทางจมูกนับ 4 แล้วหายใจออกทางปากช้า ๆ นับ 6 ถึง 8 หัวใจสำคัญคือหายใจออกให้ยาวกว่าเข้า ทำสัก 5 รอบ ถ้าเวียนหัวก็กลับมาหายใจปกติได้เลย
+# en= Try this: breathe in through your nose for a count of four, then out slowly through your mouth for six to eight. The key is a longer out-breath than in-breath. Do about five rounds, and if you feel dizzy, just go back to normal breathing.
+ru? научи дыхательному упражнению
+ru? как дышать чтобы расслабиться
+ru? дыхательная техника от стресса
+ru= Попробуй так: вдох носом на счёт четыре, потом медленный выдох ртом на шесть-восемь. Главное, чтобы выдох был длиннее вдоха. Сделай около пяти кругов, а если закружится голова, просто вернись к обычному дыханию.
+
+@05
+# th? พักสั้น ๆ ที่ทำงานทำอะไรดี
+# th? มีเวลาพัก 5 นาที ทำอะไรให้หายล้าดี
+# th? พักเบรกระหว่างงานควรทำอะไร
+# en? what should i do on a short break at work
+# en? i have 5 minutes break, how to recharge
+# en? ideas for a quick break between tasks
+# th= พัก 5 นาทีแบบนี้ดีมากนะ ลองลุกออกจากหน้าจอ ยืดคอยืดไหล่ มองไกล ๆ นอกหน้าต่าง แล้วดื่มน้ำสักแก้ว การได้ขยับและพักสายตาช่วยให้กลับมาทำงานได้สดขึ้นกว่าการไถมือถือนะ
+# en= Five minutes is great. Step away from the screen, roll your neck and shoulders, look at something far away out the window, and drink some water. Moving and resting your eyes usually refreshes you more than scrolling does.
+ru? что делать в короткий перерыв на работе
+ru? у меня 5 минут перерыва, как перезарядиться
+ru? идеи для быстрой паузы между задачами
+ru= Пять минут — это здорово. Отойди от экрана, покрути шеей и плечами, посмотри вдаль в окно и выпей воды. Движение и отдых для глаз обычно освежают сильнее, чем лента в телефоне.
+
+@06
+# th? เลิกงานแล้วทำอะไรให้ผ่อนคลายดี
+# th? กลับถึงบ้านแล้วอยากคลายเครียด
+# th? หลังเลิกงานควรทำอะไรให้หายเหนื่อย
+# en? what can i do after work to relax
+# en? how to unwind after a long workday
+# en? i'm home from work, how do i decompress
+# th= ลองมีช่วงเปลี่ยนโหมดสั้น ๆ ระหว่างงานกับบ้านนะ เช่น เดินเล่นรอบบ้าน 10 นาที อาบน้ำอุ่น หรือฟังเพลงที่ชอบสักเพลง ให้ร่างกายรู้ว่าวันทำงานจบแล้ว แล้วค่อยทำเรื่องอื่นต่อ
+# en= Give yourself a short switch-over between work and home: a ten-minute walk around the block, a warm shower, or one favourite song. It tells your body the workday is over before you move on to the rest of your evening.
+ru? как расслабиться после работы
+ru? как отойти после длинного рабочего дня
+ru? пришла с работы, как переключиться
+ru= Устрой себе короткий переход между работой и домом: десять минут прогулки вокруг квартала, тёплый душ или одна любимая песня. Это говорит телу, что рабочий день закончен, прежде чем начнётся вечер.
+
+@07
+# th? พักแล้วรู้สึกผิด
+# th? นั่งเฉย ๆ แล้วรู้สึกเหมือนเสียเวลา
+# th? ผ่อนคลายไม่ได้เพราะรู้สึกผิด
+# en? i feel guilty when i relax
+# en? resting makes me feel lazy
+# en? i can't enjoy downtime without guilt
+# th= หลายคนโตมากับความคิดว่าต้องขยันตลอดถึงจะดี พักแล้วเลยรู้สึกผิด แต่การพักคือส่วนหนึ่งของการทำงานได้ดีนะ เหมือนชาร์จแบต ลองบอกตัวเองเบา ๆ ว่า ฉันพักได้ เพราะฉันก็เป็นคนคนหนึ่ง
+# en= Many of us grew up believing we're only good when we're busy, so rest brings guilt. But rest is part of doing well, like charging a battery. Try telling yourself softly: I'm allowed to rest, because I'm a person too.
+ru? чувствую вину когда отдыхаю
+ru? когда отдыхаю, кажусь себе лентяйкой
+ru? не могу отдыхать без чувства вины
+ru= Многие выросли с мыслью, что мы хороши, только когда заняты, поэтому отдых приносит вину. Но отдых — часть хорошей работы, как зарядка для батареи. Скажи себе мягко: мне можно отдыхать, потому что я тоже человек.
+
+@08
+# th? ก่อนนอนอยากผ่อนคลาย ทำไงดี
+# th? อยากให้ใจสงบก่อนเข้านอน
+# th? ทำอะไรก่อนนอนให้ใจเย็นลง
+# en? how to relax before bed
+# en? i want to calm down before sleeping
+# en? what helps me wind down at night
+# th= ก่อนนอนลองหรี่ไฟลง วางมือถือให้ไกลตัว แล้วหายใจเข้า 4 ออก 8 สักสองสามนาที หรือเกร็งแล้วคลายกล้ามเนื้อทีละส่วนตั้งแต่เท้าขึ้นมา ร่างกายจะค่อย ๆ รู้ว่าถึงเวลาพักแล้ว
+# en= Before bed, dim the lights, put your phone out of reach, then breathe in for four and out for eight for a few minutes. Or tense and release your muscles one part at a time, from your feet upward. Your body slowly learns it's time to rest.
+ru? как расслабиться перед сном
+ru? хочу успокоиться перед сном
+ru? что помогает выдохнуть вечером
+ru= Перед сном приглуши свет, убери телефон подальше и несколько минут дыши: вдох на четыре, выдох на восемь. Или напрягай и расслабляй мышцы по очереди, от стоп вверх. Тело постепенно учится, что пора отдыхать.
+
+@09
+# th? ตัวตึงไปหมด คลายยังไง
+# th? อยากคลายกล้ามเนื้อที่ตึง
+# th? ร่างกายเกร็งตลอด อยากให้หายตึง
+# en? how do i release tension in my body
+# en? my body is so tense, how to loosen up
+# en? how to relax tight muscles from stress
+# th= ลองเกร็งแล้วคลายนะ กำมือแน่น ๆ 5 วินาที แล้วปล่อยพร้อมหายใจออก สังเกตความต่างระหว่างตึงกับคลาย แล้วทำต่อที่ไหล่ หน้า และขา ร่างกายจะจำความรู้สึกคลายได้ดีขึ้นเรื่อย ๆ
+# en= Try tense and release: make tight fists for five seconds, then let go as you breathe out. Notice the difference between tight and loose. Then do the same with your shoulders, face and legs. Your body gets better at finding that loose feeling.
+ru? как снять напряжение в теле
+ru? всё тело зажато, как расслабиться
+ru? мышцы сводит от стресса что делать
+ru= Попробуй напрячь и отпустить: сожми кулаки на пять секунд, потом разожми на выдохе. Заметь разницу между напряжением и расслаблением. Потом так же с плечами, лицом и ногами. Тело всё легче находит это ощущение лёгкости.
+
+@10
+# th? อยากทำอะไรสนุก ๆ ให้อารมณ์ดีขึ้น
+# th? มีอะไรทำให้ใจฟูบ้าง
+# th? อยากหาอะไรทำให้หายเซ็ง
+# en? something fun to lift my mood
+# en? how can i cheer myself up a bit
+# en? i want to do something that makes me feel better
+# th= ดีจังที่อยากดูแลใจตัวเองนะ ลองนึกถึงสิ่งเล็ก ๆ ที่เคยทำแล้วยิ้มได้ เช่น ฟังเพลงโปรด ดูคลิปตลก ๆ ทำขนม หรือออกไปเดินเล่นกับฉัน เลือกสักอย่างที่ใช้เวลาไม่เกิน 10 นาทีดูไหม?
+# en= I love that you want to care for your mood. Think of small things that used to make you smile: a favourite song, a funny clip, baking something, or a walk with me. Want to pick one that takes ten minutes or less?
+ru? что-нибудь весёлое для настроения
+ru? как себя немного подбодрить
+ru? хочу сделать что-то приятное для себя
+ru= Как здорово, что ты хочешь позаботиться о своём настроении. Вспомни мелочи, от которых раньше хотелось улыбаться: любимая песня, смешное видео, испечь что-нибудь или прогулка со мной. Выберешь одно, что займёт не больше десяти минут?

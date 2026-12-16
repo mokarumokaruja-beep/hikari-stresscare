@@ -1,0 +1,64 @@
+# study_exam — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? พรุ่งนี้สอบแล้ว ยังอ่านไม่จบเลย
+# th? พรุ่งนี้สอบ ตื่นเต้นมาก
+# th? สอบพรุ่งนี้ แพนิคสุดๆ
+# en? exam tomorrow and i'm panicking
+# en? i have a test tomorrow and i haven't finished studying
+# en? final exam tomorrow freaking out
+# en? big exam coming up and i'm terrified
+# th= คืนก่อนสอบใจเต้นแรงเป็นเรื่องปกติมากนะ ตอนนี้ไม่ต้องอ่านให้หมดทุกอย่าง ลองเลือกสามหัวข้อที่น่าจะออกมากที่สุด ทบทวนแค่นั้น แล้วเข้านอนให้ทันเวลา สมองที่ได้นอนจะดึงสิ่งที่อ่านมาใช้ได้ดีกว่านะ
+# en= A racing heart the night before an exam is very normal. You don't need to cover everything now. Pick the three topics most likely to come up, review only those, then go to bed on time. A rested brain recalls what you studied much better.
+fr? exam demain et je panique
+fr? j'ai un contrôle demain et j'ai pas fini de réviser
+fr? partiel demain je flippe grave
+fr? gros exam qui arrive et je suis terrifiée
+fr= Un cœur qui s'emballe la veille d'un exam, c'est très normal. Pas besoin de tout revoir maintenant. Choisis les trois sujets les plus probables, révise seulement ceux-là, puis couche-toi à l'heure. Un cerveau reposé retrouve bien mieux ce que tu as appris.
+
+@02
+# th? เข้าห้องสอบแล้วสมองตื้อ ลืมหมด
+# th? อ่านมาแต่พอสอบจำอะไรไม่ได้เลย
+# th? ตอนสอบชอบลืมหมด หัวโล่ง
+# en? my mind goes blank in exams
+# en? i studied but forgot everything in the exam
+# en? i freeze up during tests
+# th= สมองว่างตอนสอบเกิดจากร่างกายตื่นตัวมากไป ไม่ได้แปลว่าคุณไม่รู้นะ ถ้าเกิดขึ้นอีก ลองวางปากกา หายใจเข้าสองจังหวะสั้น ๆ แล้วหายใจออกยาว ทำสองรอบ แล้วข้ามไปทำข้อที่ง่ายที่สุดก่อน ความจำมักกลับมาเอง
+# en= Blanking in an exam happens when your body is too revved up. It doesn't mean you don't know the material. Next time, put the pen down, take a double inhale and a long exhale twice, then jump to the easiest question first. Memory often comes back on its own.
+fr? j'ai un trou noir pendant les exams
+fr? j'ai révisé mais j'ai tout oublié à l'exam
+fr? je bloque complètement pendant les contrôles
+fr= Le trou noir à l'exam arrive quand ton corps est trop en alerte. Ça ne veut pas dire que tu ne sais pas. La prochaine fois, pose le stylo, fais deux fois une double inspiration et une longue expiration, puis passe d'abord à la question la plus facile. La mémoire revient souvent toute seule.
+
+@04
+# th? กลัวสอบตก
+# th? กลัวสอบไม่ผ่านมาก
+# th? กลัวเกรดออกมาแย่
+# en? i'm scared of failing my exam
+# en? afraid i won't pass the test
+# en? worried i'm going to fail
+# th= ~c กลัวสอบตกแปลว่าเรื่องนี้สำคัญกับคุณนะ ลองถามตัวเองว่า ถ้าไม่ผ่านจริง จะมีทางไปต่อแบบไหนได้บ้าง เช่น สอบซ่อม ลงใหม่ หรือขอคำแนะนำอาจารย์ พอเห็นว่ามีทางเลือก ความกลัวมักเล็กลง
+# th= ~a ความกลัวว่าจะตกมักดังที่สุดตอนใกล้สอบนะ ลองบอกตัวเองว่า "ใจกำลังเล่าเรื่องสอบตกให้ฟังอีกแล้ว" แล้วพาความสนใจกลับมาที่หน้าหนังสือ อ่านแค่ยี่สิบห้านาที แล้วพักห้านาที
+# en= ~c Being scared of failing shows this matters to you. Ask yourself: if I really didn't pass, what paths would still be open? A resit, retaking the course, asking the teacher for advice. Seeing the options often shrinks the fear.
+# en= ~a The fear of failing is loudest right before an exam. Try telling yourself, "My mind is telling me the failing story again," then bring your attention back to the page. Study for just twenty-five minutes, then rest for five.
+fr? j'ai peur de rater mon exam
+fr? peur de pas avoir mon partiel
+fr? je stresse de me planter
+fr= ~c Avoir peur d'échouer montre que ça compte pour toi. Demande-toi : si je ne l'avais vraiment pas, quelles portes resteraient ouvertes ? Un rattrapage, refaire le cours, demander conseil au prof. Voir les options fait souvent rétrécir la peur.
+fr= ~a La peur d'échouer crie le plus fort juste avant un exam. Dis-toi : « Mon esprit me raconte encore l'histoire de l'échec », puis ramène ton attention sur la page. Révise juste vingt-cinq minutes, puis repose-toi cinq.
+
+@06
+# th? สอบวันนี้ทำไม่ได้เลย
+# th? เพิ่งสอบเสร็จ รู้สึกทำพังหมด
+# th? ข้อสอบยากมาก ทำได้ไม่ถึงครึ่ง
+# th? สอบเสร็จแล้ว รู้สึกทำได้ไม่ดีเลย
+# en? the exam went really badly
+# en? i just bombed my test
+# en? i couldn't answer half the exam questions
+# th= ออกจากห้องสอบแล้วรู้สึกว่าทำได้ไม่ดี ใจห่อเหี่ยวเลยนะ ตอนนี้ยังไม่รู้ผลจริง และเรามักประเมินตัวเองต่ำกว่าความจริงหลังสอบ ลองให้รางวัลเล็ก ๆ กับตัวเองที่สู้มาจนจบ เช่น ของกินที่ชอบ หรือเดินเล่นสักพักนะ
+# en= Walking out of an exam feeling it went badly is so deflating. You don't have the real result yet, and people often underrate themselves right after a test. Give yourself a small reward for sticking it out, like a favourite snack or a short walk.
+fr? l'exam s'est super mal passé
+fr? je viens de me planter à mon contrôle
+fr? j'ai pas su répondre à la moitié des questions
+fr= Sortir d'un exam en sentant que ça s'est mal passé, c'est tellement démoralisant. Tu n'as pas encore le vrai résultat, et on se sous-estime souvent juste après une épreuve. Offre-toi une petite récompense pour avoir tenu jusqu'au bout, comme ton snack préféré ou une courte balade.

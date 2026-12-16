@@ -1,0 +1,142 @@
+# anx_panic — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? ใจเต้นแรงมากตอนนี้
+# th? ใจสั่นมาก หยุดไม่ได้
+# th? หัวใจเต้นเร็วมากตอนนี้ กลัว
+# en? my heart is racing right now
+# en? heart pounding and i'm scared
+# en? my heart is beating so fast
+# th= ฉันอยู่ตรงนี้นะ ค่อย ๆ หายใจกับฉัน สูดเข้าทางจมูก สูดต่ออีกนิด แล้วผ่อนออกทางปากยาว ๆ ทำซ้ำช้า ๆ ความรู้สึกนี้จะค่อย ๆ ลดลง ถ้ามีเจ็บหน้าอกหรือจะเป็นลม กดปุ่มขอความช่วยเหลือได้ทันทีนะ
+# en= I'm right here. Breathe with me: in through your nose, a little more, then a long slow breath out through your mouth. Again, slowly. This feeling will ease. If you have chest pain or feel faint, tap the help button right away.
+ru? сердце сейчас колотится
+ru? сердце стучит и мне страшно
+ru? сердце бьётся очень быстро
+ru= Я здесь. Дыши со мной: вдох носом, ещё немного, потом долгий медленный выдох ртом. Ещё раз, медленно. Это ощущение утихнет. Если болит в груди или кажется, что теряешь сознание, сразу нажми кнопку помощи.
+
+@02
+# th? หายใจไม่ทั่วท้อง กลัวมาก
+# th? หายใจไม่อิ่ม รู้สึกจะขาดอากาศ
+# th? หายใจติดขัด ตื่นตระหนก
+# en? i can't breathe properly and i'm scared
+# en? i feel like i can't get enough air
+# en? short of breath and panicking
+# th= รู้สึกหายใจไม่อิ่มน่ากลัวมากนะ ลองเน้นที่หายใจออกแทน ผ่อนลมออกทางปากช้า ๆ เหมือนเป่าเทียนเบา ๆ แล้วปล่อยให้ลมหายใจเข้ามาเอง ทำสัก 5 รอบ ถ้าหายใจลำบากจริง ๆ หรือไม่ดีขึ้น ขอความช่วยเหลือทางการแพทย์ได้เลยนะ
+# en= Feeling like you can't get enough air is frightening. Focus on the out-breath instead: breathe out slowly through your mouth, like gently blowing on a candle, and let the in-breath come by itself. Do about five. If breathing is truly hard or not improving, please get medical help.
+ru? не могу нормально дышать и мне страшно
+ru? кажется что не хватает воздуха
+ru? задыхаюсь и паникую
+ru= Ощущение, что не хватает воздуха, пугает. Сосредоточься на выдохе: медленно выдыхай ртом, как будто мягко дуешь на свечу, а вдох пусть приходит сам. Сделай около пяти. Если дышать правда трудно или не становится лучше, обратись за медицинской помощью.
+
+@03
+# th? รู้สึกว่าอาการแพนิคกำลังจะมา
+# th? เริ่มตื่นตระหนกแล้ว
+# th? รู้สึกจะแพนิค
+# en? i feel a panic attack coming
+# en? i'm starting to panic
+# en? panic is building up
+# th= ขอบคุณที่บอกฉันก่อนนะ ลองวางเท้าแนบพื้นให้แน่น รู้สึกถึงน้ำหนักตัว แล้วบอกตัวเองว่า นี่คือคลื่น มันขึ้นแล้วก็ลงเสมอ หายใจออกยาว ๆ แล้วมองหาของ 5 อย่างรอบตัว
+# en= Thank you for telling me early. Press your feet firmly into the floor and feel your weight. Tell yourself: this is a wave, and waves rise and fall. Breathe out slowly, and find five things you can see around you.
+ru? чувствую что начинается паническая атака
+ru? начинаю паниковать
+ru? паника нарастает
+ru= Спасибо, что сказал мне сразу. Крепко упрись стопами в пол и почувствуй свой вес. Скажи себе: это волна, а волны поднимаются и опускаются. Медленно выдохни и найди вокруг пять вещей, которые видишь.
+
+@04
+# th? อยู่ในที่คนเยอะแล้วตื่นตระหนก
+# th? ในห้างคนแน่น ใจสั่นมาก
+# th? อยู่ในที่แออัดแล้วหายใจไม่ออก
+# en? i panic in crowded places
+# en? in a crowded mall and my heart is racing
+# en? crowds make me panic
+# th= ที่คนเยอะทำให้ร่างกายตื่นตัวได้ง่ายนะ ถ้าทำได้ ค่อย ๆ เดินไปมุมที่โล่งกว่า แตะผนังหรือของเย็น ๆ แล้วหายใจออกยาว ๆ บอกตัวเองว่า ฉันปลอดภัย ร่างกายแค่ตื่นตัวเกินไป มันจะค่อย ๆ สงบลง
+# en= Crowded places can easily put the body on alert. If you can, move slowly to a more open spot, touch a wall or something cool, and breathe out long and slow. Tell yourself: I'm safe, my body is just on high alert, and it will settle.
+ru? паникую в людных местах
+ru? в торговом центре толпа и сердце колотится
+ru? от толпы начинается паника
+ru= Людные места легко включают в теле тревогу. Если можешь, медленно перейди туда, где просторнее, дотронься до стены или чего-то прохладного и сделай долгий медленный выдох. Скажи себе: я в безопасности, тело просто встревожено, и это пройдёт.
+
+@05
+# th? ใจสั่นตอนอยู่บนรถไฟฟ้า
+# th? กำลังประชุมแล้วตื่นตระหนก
+# th? แพนิคที่ทำงาน ไม่อยากให้ใครเห็น
+# en? panicking on the train right now
+# en? panic attack in the middle of a meeting
+# en? panicking at work and don't want anyone to notice
+# th= ทำได้เงียบ ๆ ไม่มีใครเห็นนะ กดปลายนิ้วเข้าหากันแน่น ๆ รู้สึกถึงแรงกด หายใจออกทางจมูกช้า ๆ ให้ยาวกว่าเข้า นับถอยหลังจาก 10 ในใจ คลื่นนี้จะผ่านไป คุณทำได้ดีแล้ว
+# en= You can do this quietly, no one will notice. Press your fingertips together firmly and feel the pressure. Breathe out through your nose, longer than the in-breath. Count down from ten in your head. This wave will pass, and you're doing well.
+ru? паникую прямо сейчас в метро
+ru? паническая атака посреди совещания
+ru? паника на работе и не хочу чтобы кто-то заметил
+ru= Это можно сделать незаметно, никто не увидит. Крепко прижми подушечки пальцев друг к другу и почувствуй давление. Выдыхай через нос дольше, чем вдыхаешь. Считай про себя от десяти до нуля. Эта волна пройдёт, и ты отлично справляешься.
+
+@06
+# th? กลัวว่าจะแพนิคอีก
+# th? กลัวอาการแพนิคจะกลับมา
+# th? ไม่กล้าออกไปไหนเพราะกลัวแพนิค
+# en? i'm scared of having another panic attack
+# en? afraid the panic will come back
+# en? i avoid going out because i fear panicking
+# th= กลัวว่ามันจะกลับมา เป็นเรื่องเข้าใจได้มากหลังเคยเจอประสบการณ์ที่น่ากลัว ลองจำไว้ว่าทุกครั้งที่ผ่านมา มันก็ผ่านไปได้ ถ้าเกิดบ่อยหรือเริ่มทำให้ไม่กล้าใช้ชีวิต ลองปรึกษาผู้เชี่ยวชาญ จะได้มีเครื่องมือรับมือที่มากขึ้นนะ
+# en= Fearing it'll come back makes sense after such a frightening experience. Remember that every time so far, it has passed. If it happens often or starts stopping you from living your life, talking to a professional can give you more tools.
+ru? боюсь что снова будет паническая атака
+ru? страшно что паника вернётся
+ru? избегаю выходить из дома, боюсь запаниковать
+ru= Бояться, что это вернётся, понятно после такого пугающего опыта. Помни: до сих пор каждый раз это проходило. Если это случается часто или начинает мешать жить, разговор со специалистом может дать больше инструментов.
+
+@07
+# th? มือสั่น เวียนหัว ใจเต้นแรง
+# th? ตัวสั่น มึนหัว ตกใจกลัว
+# th? มือเท้าเย็น ใจสั่น ทำไงดี
+# en? my hands are shaking and i feel dizzy
+# en? shaking, dizzy, heart racing
+# en? my body is trembling and i feel faint
+# th= ร่างกายกำลังตื่นตัวมากเลยนะ ลองนั่งลงก่อน ให้หลังพิงอะไรสักอย่าง แล้วหายใจออกช้า ๆ ทางปาก ถ้าเวียนหัวมาก จะเป็นลม หรือเจ็บหน้าอก กดปุ่มขอความช่วยเหลือเพื่อโทรหาหน่วยฉุกเฉินได้เลย
+# en= Your body is on very high alert. Sit down first, with your back against something, and breathe out slowly through your mouth. If you feel very dizzy, faint, or have chest pain, tap the help button to call emergency services.
+ru? руки трясутся и кружится голова
+ru? трясёт, голова кружится, сердце колотится
+ru? всё тело дрожит, чувствую что сейчас упаду в обморок
+ru= Тело в очень сильной тревоге. Сначала сядь, опираясь спиной на что-нибудь, и медленно выдыхай ртом. Если сильно кружится голова, ты чувствуешь, что теряешь сознание, или болит в груди, нажми кнопку помощи, чтобы вызвать экстренные службы.
+
+@08
+# th? เห็นข้อความแล้วใจสั่นเลย
+# th? ได้รับอีเมลจากหัวหน้าแล้วตื่นตระหนก
+# th? เปิดแชตแล้วใจหล่นวูบ
+# en? a message made me panic
+# en? an email from my boss sent me into panic
+# en? i saw a text and my heart dropped
+# th= ข้อความบางอย่างทำให้ร่างกายตกใจได้ทันทีเลยนะ ยังไม่ต้องตอบตอนนี้ วางมือถือลงก่อน ถอนหายใจยาวสองครั้ง แล้วรอให้ใจสงบลงอีกนิด ค่อยกลับมาอ่านใหม่ อะไรที่ดูน่ากลัวตอนนี้ มักเบาลงเมื่อเราใจเย็นแล้ว
+# en= Some messages can startle the body instantly. You don't need to reply right now. Put the phone down, take two long sighs, and wait for your heart to settle a little before reading it again. Things often look less frightening once you're calmer.
+ru? сообщение вызвало у меня панику
+ru? письмо от начальника и у меня паника
+ru? увидела смс и сердце ушло в пятки
+ru= Некоторые сообщения мгновенно пугают тело. Не нужно отвечать прямо сейчас. Отложи телефон, сделай два долгих вздоха и подожди, пока сердце немного успокоится, прежде чем перечитать. Когда ты спокойнее, всё часто выглядит не так страшно.
+
+@09
+# th? รู้สึกเหมือนไม่ใช่ตัวเอง ทุกอย่างดูไม่จริง
+# th? ตอนตื่นตระหนกรู้สึกเหมือนลอย ๆ
+# th? รู้สึกหลุดออกจากตัวเองตอนแพนิค
+# en? during panic everything feels unreal
+# en? i feel detached from my body when i panic
+# en? it's like i'm not really here
+# th= ตอนตื่นตระหนก บางคนรู้สึกเหมือนลอย ๆ หรือทุกอย่างไม่จริง เป็นวิธีที่ร่างกายรับมือกับความตื่นตัวสูงนะ ลองแตะของรอบตัว รู้สึกถึงพื้นผิว ถือของเย็น ๆ แล้วพูดชื่อของที่เห็นออกมาเบา ๆ จะช่วยให้กลับมาอยู่กับตัวเองได้
+# en= During panic, some people feel floaty or like nothing is real. It's one way the body copes with very high alert. Touch things around you and feel their texture, hold something cool, and quietly name what you see. It helps bring you back to yourself.
+ru? во время паники всё кажется нереальным
+ru? когда паникую, будто отделяюсь от тела
+ru? как будто меня здесь на самом деле нет
+ru= Во время паники некоторым кажется, что они парят или что всё нереально. Так тело справляется с очень сильной тревогой. Потрогай вещи вокруг и почувствуй их фактуру, подержи что-нибудь прохладное и тихо назови то, что видишь. Это помогает вернуться к себе.
+
+@10
+# th? ตอนแพนิคควรทำยังไง
+# th? มีวิธีรับมือแพนิคไหม
+# th? ถ้าเกิดอาการตื่นตระหนกต้องทำอะไร
+# en? what should i do during a panic attack
+# en? how do i handle panic attacks
+# en? tips for panic
+# th= เวลาตื่นตระหนก ลองจำสามอย่างนะ หนึ่ง หายใจออกให้ยาวกว่าเข้า สอง วางเท้าแนบพื้นแล้วมองของรอบตัว สาม บอกตัวเองว่านี่คือคลื่นที่จะผ่านไป ถ้าเกิดบ่อยหรือมีอาการทางกายที่น่ากังวล ไปพบหมอเพื่อความสบายใจนะ
+# en= During panic, remember three things. One: breathe out longer than you breathe in. Two: feet on the floor, eyes on the things around you. Three: tell yourself it's a wave that will pass. If it happens often or you have worrying physical symptoms, see a doctor for peace of mind.
+ru? что делать во время панической атаки
+ru? как справляться с паническими атаками
+ru? советы при панике
+ru= Во время паники помни три вещи. Первое: выдыхай дольше, чем вдыхаешь. Второе: стопы на полу, взгляд на предметы вокруг. Третье: скажи себе, что это волна и она пройдёт. Если это бывает часто или есть тревожные физические симптомы, сходи к врачу, чтобы быть спокойнее.

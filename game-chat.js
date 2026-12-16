@@ -210,13 +210,15 @@ const HikariChat = (function () {
         };
         // v31 kb: ข้อความที่พูดถึงการตี/ตบ/ข่มขู่/ทำร้ายคนอื่น → ไม่ใช้คำตอบ KB (ไปที่ระบบเดิม)
         // v31 kb2: ชก(?!าร) — "ราชการ" มี "ชก" อยู่ข้างใน (ข้าราชการ ≠ ชกต่อย)
+        // v31 kb fr/ru: ru เดิม /бь|бить/ ไปโดน "расслабиться" (ผ่อนคลาย), "любить" (รัก), "бьётся" (หัวใจเต้น) → ตรวจทั้งคำแทน
+        //   en stab\w* ไปโดน "stable" (fr/en) → stab(s|bed|bing|ber|bers)?
         const HARM = {
             th: /(ตบ|ต่อย|เตะ|ทำร้าย|ฆ่า|ขู่|ชก(?!าร)|ทุบ|บีบคอ|แทง|อยากตี|ตีหัว|ตีเขา|ตีมัน|ตีแฟน|ตีลูก|ตีแม่|ตีพ่อ|ตีฉัน|ตีเรา|โดนตี|ถูกตี|ไปตี|จะตี)/,
-            en: /\b(hit|hits|hitting|slap\w*|punch\w*|kick\w*|beat|beats|beating|beaten|chok\w*|strangl\w*|stab\w*|kill\w*|murder\w*|threat\w*|hurt (him|her|them|someone|somebody|people|my|his|their)|weapon|knife|gun)\b/,
+            en: /\b(hit|hits|hitting|slap\w*|punch\w*|kick\w*|beat|beats|beating|beaten|chok\w*|strangl\w*|stab(s|bed|bing|ber|bers)?|kill\w*|murder\w*|threat\w*|hurt (him|her|them|someone|somebody|people|my|his|their)|weapon|knife|gun)\b/,
             zh: /(打我|打他|打她|打人|打死|杀|揍|威胁|伤害|掐)/, ja: /(殴|叩か|叩い|殺|蹴|脅|傷つけ)/,
         // v31 kb es: "no pego ojo" (= no puedo dormir) no es violencia → pego(?! ojo)
             es: /\b(pegar|pego(?! (un )?ojo)|pega|pegue|golpe\w*|matar|mato|mata|amenaz\w*|bofet\w*)\b/, fr: /\b(frapp\w*|tu(er|e|es)|menac\w*|gifl\w*|cogn\w*)\b/,
-            pt: /\b(bat(er|e|i|eu)|matar|mato|matei|ameac\w*|socar|soco|agred\w*)\b/, ru: /(бь|бить|ударь|удар|убь|убить|угрож)/,
+            pt: /\b(bat(er|e|i|eu)|matar|mato|matei|ameac\w*|socar|soco|agred\w*)\b/, ru: /(^|\s)((из|по|за|при|у)?бь(ю|ет|ешь|ют|ете|ем)|(из|по|за)?би(ть|л|ла|ли)|(из|по)бива[а-я]*|удар(ил|ила|или|ит|ить|ишь|ю|ять|ял|яла|ь)|уби(л|ла|ли|ть|ваю|вает|вают)|убь(ю|ет|ешь|ют)|угрож[а-я]*)(\s|$)/,
             hi: /(मारता|मारती|मारना|मारूं|मारूँ|पीट|धमकी|maar|peet)/, ar: /(يضرب|اضرب|ضرب|اقتل|يقتل|يهدد|تهديد)/
         };
         // v31 kb: คำสั้น ๆ ที่ไม่มีเนื้อหา → ไม่ใช้คำตอบ KB
@@ -224,8 +226,8 @@ const HikariChat = (function () {
             th: ["จ้า", "จ้ะ", "ค่ะ", "ครับ", "คับ", "ก็ได้", "แล้วไง", "อืม", "อือ", "อ๋อ", "โอเค", "โอเคค่ะ", "โอเคครับ", "ไม่รู้สิ", "ไม่รู้", "เฉยๆ", "ช่างมัน", "555", "55", "ฮ่าๆ", "งั้นเหรอ", "เหรอ", "จริงดิ", "ok"],
             en: ["idk", "i dont know", "dunno", "so what", "fine", "whatever", "ok", "okay", "k", "sure", "maybe", "hmm", "hm", "yeah", "yea", "nah", "lol", "lmao", "meh", "cool", "right", "true", "i see", "oh", "ah", "huh", "what", "really"],
             zh: ["嗯", "哦", "好", "好吧", "随便", "不知道", "哈哈", "是吗", "然后呢"], ja: ["うん", "へえ", "そう", "そっか", "別に", "わからない", "まあ", "はい", "笑"],
-            es: ["vale", "bueno", "no se", "pues", "jaja", "ok", "da igual"], fr: ["bof", "ouais", "ok", "je sais pas", "mouais", "mdr", "bah"],
-            pt: ["ta", "sei la", "kkk", "ok", "tanto faz", "beleza"], ru: ["ну", "ок", "ладно", "не знаю", "хм", "ага", "пофиг"],
+            es: ["vale", "bueno", "no se", "pues", "jaja", "ok", "da igual"], fr: ["bof", "ouais", "ok", "je sais pas", "mouais", "mdr", "bah", "jsp", "chais pas", "osef", "ptdr", "pff", "bref", "ah bon"],
+            pt: ["ta", "sei la", "kkk", "ok", "tanto faz", "beleza"], ru: ["ну", "ок", "ладно", "не знаю", "хм", "ага", "пофиг", "хз", "ясно", "понятно", "ну да", "мда", "лол", "без разницы"],
             hi: ["ठीक", "हम्म", "पता नहीं", "ok", "acha", "theek"], ar: ["طيب", "اوكي", "مش عارف", "يمكن", "هههه", "تمام"]
         };
         let FILLER = null;
@@ -482,9 +484,9 @@ const HikariChat = (function () {
     const ASK_PRO = {
         th: ["นักจิตวิทยา", "นักบำบัด", "จิตแพทย์"], en: ["therapist", "psychologist", "counselor", "counsellor", "psychiatrist"],
         zh: ["心理医生", "咨询师", "治疗师", "心理师"], hi: ["थेरेपिस्ट", "मनोवैज्ञानिक", "काउंसलर"],
-        es: ["terapeuta", "psicologo", "psicologa", "psiquiatra", "consejero", "consejera"], fr: ["therapeute", "psychologue", "psychiatre"],
+        es: ["terapeuta", "psicologo", "psicologa", "psiquiatra", "consejero", "consejera"], fr: ["therapeute", "psychologue", "psychiatre", "psy"],
         ar: ["معالجه نفسيه", "اخصائي نفسي", "طبيب نفسي", "معالج"], pt: ["terapeuta", "psicologo", "psicologa", "psiquiatra"],
-        ru: ["психотерапевт", "психолог", "психиатр"], ja: ["カウンセラー", "セラピスト", "心理士", "精神科医"]
+        ru: ["психотерапевт", "психолог", "психиатр", "мозгоправ"], ja: ["カウンセラー", "セラピスト", "心理士", "精神科医"]
     };
     // ถามน้องตรง ๆ ("เป็นจิตแพทย์หรือเปล่า", "are you a therapist", "eres terapeuta") → ยังเป็นคำถามว่าน้องคือใคร
     const ASK_YOU = {

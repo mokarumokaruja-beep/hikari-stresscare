@@ -1,0 +1,44 @@
+# fam_grief — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? พ่อเพิ่งเสีย
+# th? แม่เสียไปแล้ว ยังทำใจไม่ได้
+# th? คุณยายเพิ่งจากไป คิดถึงมาก
+# en? my dad just passed away
+# en? i lost my mom and i can't accept it
+# en? my grandma died recently and i miss her so much
+# th= ฉันเสียใจด้วยจริง ๆ นะ การสูญเสียคนที่รักเป็นความเจ็บที่ไม่มีคำไหนอธิบายได้ ไม่ต้องรีบทำใจ ไม่มีวิธีเสียใจที่ถูกหรือผิด ลองอยู่ใกล้คนที่รักเขาเหมือนกัน แล้วเล่าเรื่องของเขาให้กันฟังนะ
+# en= I'm truly sorry. Losing someone you love is a pain no words can hold. There's no rush to be okay, and no right or wrong way to grieve. Try to be near others who loved them too, and share stories about them together.
+fr? mon père vient de décéder
+fr? j'ai perdu ma mère et j'arrive pas à l'accepter
+fr? ma grand-mère est partie récemment et elle me manque tellement
+fr= Je suis vraiment désolée. Perdre quelqu'un qu'on aime, c'est une douleur qu'aucun mot ne peut contenir. Rien ne presse pour aller bien, et il n'y a pas de bonne ou de mauvaise façon de vivre un deuil. Essaie d'être près d'autres personnes qui l'aimaient aussi, et partagez des souvenirs ensemble.
+
+@03
+# th? คิดว่าทำใจได้แล้ว แต่ความเศร้ากลับมาอีก
+# th? บางวันก็โอเค บางวันคิดถึงคนที่จากไปจนร้องไห้
+# th? ผ่านมาหลายเดือนแล้วยังคิดถึงแม่ที่จากไป
+# en? i thought i was okay but the grief came back
+# en? some days i'm fine and some days i miss them so much
+# en? it's been months and i still grieve
+# th= ความเศร้าจากการสูญเสียมักมาเป็นคลื่น ขึ้น ๆ ลง ๆ นะ ไม่ได้แปลว่าคุณถอยหลัง ตอนคลื่นมา ลองหายใจช้า ๆ ปล่อยให้มันผ่านไป ถ้าความเศร้าหนักจนใช้ชีวิตลำบากนาน ๆ การคุยกับผู้เชี่ยวชาญช่วยได้มากนะ
+# en= Grief often comes in waves, rising and falling. It doesn't mean you're going backwards. When a wave comes, breathe slowly and let it pass through. If it stays so heavy that daily life is hard for a long time, talking with a professional can help a lot.
+fr? je pensais que ça allait mais le chagrin est revenu
+fr? certains jours ça va et d'autres il me manque trop
+fr? ça fait des mois et je suis toujours en deuil
+fr= Le deuil vient souvent par vagues, qui montent et redescendent. Ça ne veut pas dire que tu recules. Quand une vague arrive, respire lentement et laisse-la te traverser. Si ça reste si lourd que le quotidien est difficile pendant longtemps, parler à un·e professionnel·le peut beaucoup aider.
+
+@05
+# th? เสียใจที่ไม่ได้บอกลาเขา
+# th? มีหลายเรื่องที่อยากพูดกับเขาแต่ไม่ทันแล้ว
+# th? รู้สึกผิดที่ไม่ได้ไปหาเขาบ่อยกว่านี้
+# en? i never got to say goodbye
+# en? there are things i wish i had told them
+# en? i regret not visiting them more
+# th= คำที่ไม่ได้พูดมักค้างอยู่ในใจนะ ความรู้สึกนี้มาจากความรัก ลองเขียนจดหมายถึงเขา บอกสิ่งที่อยากบอกทั้งหมด จะเก็บไว้หรือนำไปไว้ในที่ที่มีความหมายก็ได้ หลายคนพบว่าการเขียนช่วยให้ใจได้บอกลา
+# en= Unsaid words often stay with us, and that feeling comes from love. Try writing them a letter with everything you wish you'd said. You can keep it or place it somewhere meaningful. Many people find writing helps the heart say goodbye.
+fr? j'ai jamais pu lui dire au revoir
+fr? il y a des choses que j'aurais voulu lui dire
+fr? je regrette de pas être allée la voir plus souvent
+fr= Les mots non dits restent souvent avec nous, et ce sentiment vient de l'amour. Essaie de lui écrire une lettre avec tout ce que tu aurais voulu dire. Tu peux la garder ou la déposer dans un endroit qui compte. Beaucoup de gens trouvent qu'écrire aide le cœur à dire au revoir.

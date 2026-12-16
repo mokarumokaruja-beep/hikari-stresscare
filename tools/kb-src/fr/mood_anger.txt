@@ -1,0 +1,145 @@
+# mood_anger — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? โกรธมากตอนนี้
+# th? โมโหสุด ๆ
+# th? ของขึ้นมาก
+# en? i'm so angry right now
+# en? i'm furious
+# en? i'm really mad
+# th= โกรธแบบนี้แปลว่ามีอะไรสำคัญกับคุณถูกกระทบนะ ความโกรธมีพลังงานเยอะ ลองให้มันได้ออกทางร่างกายก่อน เดินเร็ว ๆ บีบลูกบอล หรือถอนหายใจยาว ๆ สองครั้ง ก่อนตอบใครหรือตัดสินใจอะไรต่อ
+# th= {s} ฉันฟังอยู่นะ โกรธได้ ไม่ต้องกดไว้ ลองรอสัก 10 นาทีก่อนพิมพ์หรือพูดอะไรกับใคร ให้ร่างกายได้เย็นลงนิดนึง แล้วค่อยดูว่าอยากจัดการเรื่องนี้แบบไหน อะไรที่ทำให้โกรธที่สุด?
+# en= Anger like this means something important to you was stepped on. Anger carries a lot of energy, so let it out through your body first: a brisk walk, squeezing a cushion, or two long sighs, before you reply to anyone or decide anything.
+# en= {s} I'm listening. It's okay to be angry, you don't have to bottle it up. Try waiting ten minutes before you type or say anything to anyone, so your body can cool down a little. Then see how you want to handle it. What made you angriest?
+fr? je suis trop en colère là
+fr? je suis furax
+fr? je suis vraiment énervée
+fr= Une colère comme ça veut dire que quelque chose d'important pour toi a été piétiné. La colère porte beaucoup d'énergie, alors laisse-la d'abord sortir par le corps : une marche rapide, serrer un coussin, ou deux longs soupirs, avant de répondre à qui que ce soit ou de décider quoi que ce soit.
+fr= {s} Je t'écoute. C'est d'accord d'être en colère, pas besoin de tout garder. Essaie d'attendre dix minutes avant d'écrire ou de dire quoi que ce soit, pour que ton corps refroidisse un peu. Puis vois comment tu veux gérer ça. Qu'est-ce qui t'a le plus mis·e en colère ?
+
+@02
+# th? โกรธคนในบ้าน
+# th? โกรธแฟน
+# th? โมโหเพื่อนสนิท
+# en? i'm angry at someone close to me
+# en? so mad at my partner
+# en? furious with my family
+# th= โกรธคนที่เรารัก บางทีเจ็บกว่าโกรธคนอื่นอีกนะ เพราะเราคาดหวังจากเขามาก ลองให้ตัวเองเย็นลงก่อน แล้วค่อยบอกเขาแบบ "ฉันรู้สึก… เมื่อ… และอยากให้…" จะช่วยให้เขาฟังได้ง่ายกว่าการโทษกัน
+# en= Being angry with someone you love can hurt more than anger at anyone else, because you expect more from them. Cool down first, then try telling them: "I feel… when… and I'd like…" It's easier to hear than blame.
+fr? je suis en colère contre un proche
+fr? trop énervée contre mon copain
+fr? furieux contre ma famille
+fr= Être en colère contre quelqu'un qu'on aime peut faire plus mal qu'avec n'importe qui d'autre, parce qu'on attend plus de cette personne. Calme-toi d'abord, puis essaie de lui dire : « Je me sens… quand… et j'aimerais… » C'est plus facile à entendre qu'un reproche.
+
+@03
+# th? โกรธเพราะโดนเอาเปรียบ
+# th? ไม่ยุติธรรมเลย โมโหมาก
+# th? แค้นใจที่โดนแบบนี้
+# en? i'm angry because it's so unfair
+# en? furious about being treated unfairly
+# en? i got taken advantage of and i'm angry
+# th= โกรธเรื่องความไม่ยุติธรรม แปลว่าคุณให้ค่ากับความถูกต้องนะ ความรู้สึกนี้สมเหตุสมผล ลองปล่อยพลังงานโกรธออกทางร่างกายก่อน แล้วค่อยคิดว่ามีอะไรที่ทำได้จริง เช่น พูดคุย ขอความช่วยเหลือ หรือปกป้องตัวเองในครั้งหน้า
+# en= Anger at unfairness shows that you care about what's right, and the feeling makes sense. Let the anger energy out through your body first, then think about what you can actually do: talk it through, ask for support, or protect yourself next time.
+fr? je suis en colère parce que c'est trop injuste
+fr? furieuse d'avoir été traitée injustement
+fr? on a profité de moi et j'ai la rage
+fr= La colère face à l'injustice montre que ce qui est juste compte pour toi, et ce sentiment a du sens. Laisse d'abord l'énergie de la colère sortir par le corps, puis réfléchis à ce que tu peux vraiment faire : en parler, demander du soutien, ou te protéger la prochaine fois.
+
+@04
+# th? อยากตะโกนออกมาดัง ๆ
+# th? อยากกรี๊ดมาก
+# th? อยากระเบิดอารมณ์
+# en? i want to scream
+# en? i just want to yell
+# en? i feel like exploding
+# th= อยากตะโกนแปลว่าข้างในอัดแน่นมากเลยนะ ลองหาที่ปลอดภัยปล่อยออกมา เช่น ตะโกนใส่หมอน ร้องเพลงดัง ๆ ในรถ หรือเกร็งทั้งตัวแน่น ๆ 5 วินาทีแล้วปล่อย ร่างกายจะได้คลายแรงอัดนั้น
+# en= Wanting to scream means a lot is packed up inside. Find a safe way to let it out: shout into a pillow, sing loudly in the car, or tense your whole body for five seconds and release. Your body can let go of that pressure.
+fr? j'ai envie de crier
+fr? j'ai juste envie de hurler
+fr? j'ai l'impression que je vais exploser
+fr= Avoir envie de crier, c'est qu'il y a beaucoup de choses compressées à l'intérieur. Trouve une façon sûre de les sortir : crier dans un oreiller, chanter fort dans la voiture, ou contracter tout ton corps cinq secondes puis relâcher. Ton corps peut lâcher cette pression.
+
+@05
+# th? โกรธจนใจเย็นไม่ได้
+# th? พยายามใจเย็นแล้วแต่ไม่ได้
+# th? หายโกรธไม่ได้สักที
+# en? i'm so angry i can't calm down
+# en? i've tried to calm down but i can't
+# en? the anger won't go away
+# th= ความโกรธจะค่อย ๆ ลดลงเองเมื่อร่างกายได้ปล่อยพลังงานนะ ไม่ต้องบังคับให้หายทันที ลองล้างหน้าด้วยน้ำเย็น แล้วหายใจออกยาว ๆ ช้า ๆ 5 ครั้ง หรือเดินเร็ว ๆ สักรอบ ความร้อนในตัวจะลดลงทีละนิด
+# en= Anger fades on its own once your body has released the energy. Don't force it to disappear instantly. Splash cold water on your face, take five long slow breaths out, or go for a brisk walk. The heat will come down bit by bit.
+fr? je suis tellement en colère que j'arrive pas à me calmer
+fr? j'ai essayé de me calmer mais j'y arrive pas
+fr? la colère veut pas partir
+fr= La colère retombe d'elle-même une fois que le corps a relâché l'énergie. Ne la force pas à disparaître d'un coup. Passe-toi de l'eau froide sur le visage, fais cinq longues expirations lentes, ou va marcher d'un bon pas. La chaleur va redescendre petit à petit.
+
+@06
+# th? พูดแรงตอนโกรธแล้วเสียใจ
+# th? เผลอพูดไม่ดีกับเขาไปตอนโมโห
+# th? โกรธแล้วพูดอะไรไปไม่คิด
+# en? i said something hurtful when i was angry
+# en? i regret what i said in anger
+# en? i lost my temper and said things i didn't mean
+# th= ทุกคนเคยพูดอะไรที่เสียใจทีหลังตอนโกรธนะ การที่คุณรู้สึกเสียใจ แปลว่าคุณใส่ใจเขา ลองให้ใจเย็นลงก่อน แล้วขอโทษสั้น ๆ อย่างจริงใจ ไม่ต้องแก้ตัวยาว บอกว่าคุณรู้สึกยังไง และอยากทำให้ดีขึ้น
+# en= Everyone has said things in anger they later regret. Feeling bad about it shows you care. Once you've cooled down, offer a short, sincere apology without a long defence: say how you feel and that you want to make it right.
+fr? j'ai dit un truc blessant quand j'étais en colère
+fr? je regrette ce que j'ai dit sous le coup de la colère
+fr? je me suis emporté et j'ai dit des choses que je pensais pas
+fr= Tout le monde a déjà dit sous la colère des choses qu'il regrette. Te sentir mal montre que tu tiens à l'autre. Une fois calmé·e, présente des excuses courtes et sincères sans longue défense : dis ce que tu ressens et que tu veux réparer.
+
+@07
+# th? โกรธแต่จริง ๆ แล้วเสียใจ
+# th? ข้างนอกโกรธแต่ข้างในเจ็บ
+# th? โมโหเพราะน้อยใจ
+# en? i'm angry but really i'm hurt
+# en? underneath the anger i feel hurt
+# en? i'm mad because i feel let down
+# th= บ่อยครั้งความโกรธเป็นเหมือนเปลือกที่ปกป้องความเจ็บข้างในนะ การที่คุณมองเห็นตรงนี้ได้ เก่งมากเลย ลองวางมือที่อก แล้วยอมรับเบา ๆ ว่า ฉันเสียใจนะ ความรู้สึกที่ได้รับการยอมรับมักจะเบาลง
+# en= Anger is often a shell protecting hurt underneath, and seeing that is really insightful. Rest a hand on your chest and gently admit: I'm hurt. Feelings that get acknowledged often soften.
+fr? je suis en colère mais en vrai je suis blessée
+fr? sous la colère je me sens blessé
+fr? je suis énervée parce que je suis déçue
+fr= La colère est souvent une carapace qui protège une blessure en dessous, et le voir, c'est vraiment lucide. Pose une main sur ta poitrine et reconnais doucement : je suis blessé·e. Les émotions qu'on reconnaît s'adoucissent souvent.
+
+@08
+# th? โกรธตัวเองมาก
+# th? โมโหตัวเองที่ทำแบบนั้น
+# th? หงุดหงิดตัวเองสุด ๆ
+# en? i'm so angry at myself
+# en? furious with myself
+# en? i'm mad at myself for what i did
+# th= โกรธตัวเองแปลว่าคุณมีมาตรฐานและอยากทำให้ดีนะ แต่ความโกรธที่หันเข้าหาตัวเองแรง ๆ มักทำให้เหนื่อยมากกว่าช่วยให้ดีขึ้น ลองถามตัวเองว่า ถ้าเพื่อนทำแบบเดียวกัน เราจะพูดกับเขาว่าอะไร แล้วพูดแบบนั้นกับตัวเองดูนะ
+# en= Being angry with yourself shows you have standards and want to do well. But harsh anger turned inward usually drains more than it helps. Ask yourself what you'd say to a friend who did the same thing, then say that to yourself.
+fr? je suis tellement en colère contre moi-même
+fr? furieuse contre moi
+fr? je m'en veux pour ce que j'ai fait
+fr= Être en colère contre toi-même montre que tu as des exigences et que tu veux bien faire. Mais une colère dure tournée vers soi épuise plus qu'elle n'aide. Demande-toi ce que tu dirais à un·e ami·e qui aurait fait la même chose, puis dis-le-toi.
+
+@09
+# th? เรื่องเล็กนิดเดียวก็โมโห
+# th? ช่วงนี้ฉุนง่ายมาก
+# th? อะไรนิดหน่อยก็หัวร้อน
+# en? little things make me furious
+# en? i get angry so easily lately
+# en? the smallest things set me off
+# th= ถ้าเรื่องเล็กก็จุดชนวนได้ แปลว่าถังความอดทนอาจเต็มจากเรื่องอื่นมาแล้วนะ ลองเช็กพื้นฐาน หิวไหม เหนื่อยไหม นอนพอไหม หรือมีเรื่องค้างใจอยู่ไหม การดูแลพื้นฐานบางทีช่วยลดความฉุนได้มากเลย
+# en= If small things set you off, your patience tank may already be full from other things. Check the basics: are you hungry, tired, short on sleep, or carrying something unresolved? Looking after the basics can reduce irritability a lot.
+fr? des petits trucs me rendent furieuse
+fr? je m'énerve hyper facilement en ce moment
+fr? la moindre chose me fait péter les plombs
+fr= Si de petites choses te font exploser, ton réservoir de patience est peut-être déjà plein à cause d'autre chose. Vérifie la base : est-ce que tu as faim, es fatigué·e, manques de sommeil, ou portes quelque chose de pas réglé ? Prendre soin de la base peut beaucoup réduire l'irritabilité.
+
+@10
+# th? จะควบคุมอารมณ์โกรธยังไง
+# th? มีวิธีจัดการความโกรธไหม
+# th? อยากเป็นคนใจเย็นกว่านี้
+# en? how do i control my anger
+# en? tips to manage anger
+# en? i want to be calmer when i get angry
+# th= ความโกรธไม่ใช่ศัตรูนะ มันคือสัญญาณ ลองฝึกสามขั้น หยุด หายใจออกยาว ๆ ก่อนพูด แล้วถามตัวเองว่า ตอนนี้ฉันต้องการอะไรจริง ๆ ทำบ่อย ๆ จะเห็นว่ามีช่องว่างระหว่างโกรธกับการกระทำมากขึ้น
+# en= Anger isn't the enemy, it's a signal. Practise three steps: pause, breathe out long before speaking, then ask yourself what you really need right now. With practice, you'll notice more space between feeling angry and acting on it.
+fr? comment contrôler ma colère
+fr? des conseils pour gérer la colère
+fr? je veux être plus calme quand je m'énerve
+fr= La colère n'est pas l'ennemie, c'est un signal. Entraîne-toi en trois étapes : pause, longue expiration avant de parler, puis demande-toi de quoi tu as vraiment besoin là. Avec la pratique, tu remarqueras plus d'espace entre ressentir la colère et agir.

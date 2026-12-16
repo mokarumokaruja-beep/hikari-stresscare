@@ -1,0 +1,44 @@
+# care_support_friend — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? เพื่อนเป็นซึมเศร้า จะช่วยยังไงดี
+# th? เพื่อนเศร้ามาก อยากช่วยแต่ไม่รู้ทำไง
+# th? แฟนดูหม่นๆมาหลายอาทิตย์ เป็นห่วง
+# en? my friend is depressed, how can i help
+# en? i want to help a friend who's really down
+# en? my partner has seemed low for weeks and i'm worried
+# th= ดีจังที่คุณเป็นห่วงเขานะ สิ่งที่ช่วยได้มากคือการฟังโดยไม่ต้องรีบแก้ ลองถามว่า "ช่วงนี้เป็นยังไงบ้าง ฉันอยู่ตรงนี้นะ" แล้วฟังเฉย ๆ ถ้าเขาดิ่งนาน ชวนเขาไปคุยกับผู้เชี่ยวชาญ หรือเสนอไปเป็นเพื่อนก็ได้
+# en= It's kind of you to care so much. Listening without rushing to fix things helps a lot. Try asking, "How have you really been? I'm here," and just listen. If they've been low for a long time, gently suggest talking to a professional, or offer to go with them.
+ru? у подруги депрессия, как ей помочь
+ru? хочу помочь другу которому очень плохо
+ru? муж уже несколько недель подавлен и я волнуюсь
+ru= Как здорово, что ты так заботишься. Слушать, не торопясь всё исправить, очень помогает. Попробуй спросить: «Как ты на самом деле? Я рядом» — и просто послушай. Если это длится долго, мягко предложи поговорить со специалистом или вызовись сходить вместе.
+
+@03
+# th? เพื่อนร้องไห้ ไม่รู้จะปลอบยังไง
+# th? ปลอบใจคนไม่เป็น
+# th? อยากปลอบเพื่อนแต่กลัวพูดผิด
+# en? how do i comfort someone who's crying
+# en? i'm bad at comforting people
+# en? my friend is crying and i don't know what to say
+# th= ไม่ต้องมีคำพูดที่สมบูรณ์แบบนะ การอยู่ข้าง ๆ ก็ช่วยได้มากแล้ว ลองพูดสั้น ๆ ว่า "ร้องได้เลยนะ ฉันอยู่ตรงนี้" ยื่นทิชชูหรือน้ำให้ แล้วเลี่ยงคำว่า "อย่าร้อง" หรือ "ไม่เป็นไรหรอก" ให้เขาได้รู้สึกโดยไม่ถูกรีบ
+# en= You don't need perfect words. Just being there helps a lot. Try saying, "It's okay to cry. I'm here," offer a tissue or some water, and avoid "don't cry" or "it's nothing." Let them feel without being rushed.
+ru? как утешить того кто плачет
+ru? я не умею утешать людей
+ru? подруга плачет, а я не знаю что сказать
+ru= Идеальные слова не нужны. Просто быть рядом уже очень помогает. Попробуй сказать: «Плакать можно. Я рядом», предложи салфетку или воды и избегай «не плачь» или «да это ерунда». Дай человеку чувствовать, не торопя его.
+
+@06
+# th? ดูแลใจคนอื่นจนตัวเองหมดแรง
+# th? ฟังปัญหาเพื่อนทุกวันจนเราเหนื่อยเอง
+# th? เป็นที่พึ่งให้ทุกคน แต่ไม่มีใครถามเราเลย
+# en? supporting someone is draining me
+# en? i'm exhausted from always listening to my friend's problems
+# en? everyone leans on me but no one checks on me
+# th= คนที่คอยดูแลคนอื่นก็ต้องการคนดูแลเหมือนกันนะ เหนื่อยแบบนี้ไม่ได้แปลว่าคุณใจร้าย ลองบอกเขาอย่างอ่อนโยนว่า "วันนี้ฉันเหนื่อย ขอพักก่อนนะ" แล้วหาคนที่คุณจะเล่าเรื่องของตัวเองให้ฟังบ้าง
+# en= People who care for others need care too. Feeling drained doesn't make you unkind. Gently tell them, "I'm tired today and need a break," and find someone you can share your own feelings with.
+ru? поддерживать человека меня выматывает
+ru? устала постоянно выслушивать проблемы подруги
+ru? все на меня опираются, а обо мне никто не спрашивает
+ru= Тем, кто заботится о других, тоже нужна забота. Опустошённость не делает тебя недобрым. Мягко скажи: «Я сегодня устал, мне нужна пауза», и найди того, с кем можно поделиться своими чувствами.

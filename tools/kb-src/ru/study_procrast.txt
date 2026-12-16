@@ -1,0 +1,63 @@
+# study_procrast — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? ผัดวันประกันพรุ่งตลอด
+# th? เลื่อนงานไปเรื่อยๆ ไม่ยอมทำสักที
+# th? ดองงานไว้ตลอดเลย
+# en? i keep procrastinating
+# en? i always put things off
+# en? i keep delaying my assignments
+# th= การผัดไม่ได้แปลว่าขี้เกียจนะ ส่วนใหญ่ใจกำลังหลบความรู้สึกไม่สบายบางอย่าง เช่น กลัวทำไม่ดี หรืองานดูใหญ่เกินไป ลองตั้งเวลาห้านาที แล้วบอกตัวเองว่าทำแค่ห้านาทีก็พอ เริ่มได้แล้วมักไปต่อได้เอง
+# en= Procrastinating doesn't mean you're lazy. Usually the mind is dodging an uncomfortable feeling, like fear of doing badly or a task that looks too big. Set a five-minute timer and tell yourself five minutes is enough. Once you start, it often keeps going.
+ru? постоянно прокрастинирую
+ru? всё время всё откладываю
+ru? вечно откладываю задания на потом
+ru= Прокрастинация не значит лень. Обычно ум уклоняется от неприятного чувства: страха сделать плохо или задачи, которая кажется огромной. Поставь таймер на пять минут и скажи себе, что пяти минут достаточно. Когда начнёшь, часто дело идёт дальше.
+
+@02
+# th? งานใหญ่มาก ไม่รู้จะเริ่มยังไง
+# th? รายงานเยอะ เริ่มไม่ถูกเลย
+# th? เปิดไฟล์แล้วก็นั่งจ้องเฉยๆ
+# en? i can't start this big project
+# en? the task is so big i don't know where to begin
+# en? i open the document and just stare at it
+# th= งานก้อนใหญ่ทำให้สมองหาทางเข้าไม่เจอนะ ลองหั่นให้เล็กจนดูง่ายเกินไป เช่น แค่ตั้งชื่อไฟล์ หรือเขียนหัวข้อสามบรรทัด ก้าวแรกที่เล็กมาก ๆ ช่วยให้สมองเลิกกลัวงานได้
+# en= A huge task leaves the brain unsure where to enter. Cut it so small it feels almost silly, like naming the file or writing three heading lines. A tiny first step helps your brain stop fearing the whole thing.
+ru? не могу начать этот большой проект
+ru? задача такая огромная что не знаю с чего начать
+ru? открываю документ и просто смотрю в него
+ru= Огромная задача оставляет мозг без входа. Разрежь её так мелко, что это кажется почти смешным: назвать файл или написать три заголовка. Крошечный первый шаг помогает мозгу перестать бояться всего целиком.
+
+@03
+# th? นั่งเล่นมือถือแทนที่จะอ่านหนังสือ
+# th? ตั้งใจจะทำงาน สุดท้ายไถติ๊กต็อกสองชั่วโมง
+# th? หยิบโทรศัพท์ทีไรหมดเวลาทุกที
+# en? i scroll my phone instead of studying
+# en? meant to work but spent two hours on tiktok
+# en? my phone eats all my study time
+# en? i waste hours on my phone instead of studying
+# th= มือถือถูกออกแบบมาให้วางยากนะ ไม่ใช่ว่าคุณใจไม่สู้ ลองวางมือถือไว้อีกห้องหรือในลิ้นชักระหว่างทำงานยี่สิบห้านาที แล้วให้รางวัลตัวเองด้วยการดูมือถือห้านาทีตอนพัก ทำให้มันไกลมือแค่นิดเดียวก็ช่วยได้มาก
+# en= Phones are designed to be hard to put down. It's not a lack of willpower. Try leaving it in another room or a drawer for a twenty-five-minute work block, then let yourself check it for five minutes on the break. Just a little distance helps a lot.
+ru? листаю телефон вместо учёбы
+ru? собиралась заниматься, а два часа сидела в тиктоке
+ru? телефон съедает всё время на учёбу
+ru? трачу часы на телефон вместо того чтобы учиться
+ru= Телефоны специально сделаны так, чтобы их было трудно отложить. Дело не в слабой воле. Попробуй оставить его в другой комнате или в ящике на двадцать пять минут работы, а в перерыв разреши себе пять минут. Даже небольшое расстояние очень помогает.
+
+@04
+# th? ชอบทำงานคืนสุดท้ายก่อนส่ง
+# th? ต้องรอใกล้เดดไลน์ถึงจะทำได้
+# th? ทุกครั้งต้องปั่นงานโต้รุ่ง
+# th? ทำงานนาทีสุดท้ายตลอด
+# en? i always start the night before the deadline
+# en? i only work when the deadline is close
+# en? pulling all nighters again because i left it late
+# en? i always leave everything to the last minute
+# th= การปั่นคืนสุดท้ายเหนื่อยทั้งกายและใจนะ ครั้งหน้าลองสร้างเดดไลน์ปลอมของตัวเอง เช่น ส่งร่างแรกให้เพื่อนดูก่อนสองวัน มีคนรออยู่ช่วยให้เริ่มได้เร็วขึ้น ส่วนคืนนี้ทำทีละส่วน แล้วพักดื่มน้ำบ้างนะ
+# en= Last-night sprints wear out both body and mind. Next time, try making your own early deadline, like sending a first draft to a friend two days before. Someone waiting helps you start sooner. For tonight, work one section at a time and pause for water.
+ru? всегда начинаю в ночь перед дедлайном
+ru? работаю только когда горит срок
+ru? опять не сплю всю ночь, потому что затянула
+ru? всегда оставляю всё на последний момент
+ru= Рывки в последнюю ночь выматывают и тело, и голову. В следующий раз поставь себе свой ранний срок, например отправить черновик другу за два дня. Когда кто-то ждёт, начать легче. А сегодня делай по одному разделу и прерывайся, чтобы попить воды.

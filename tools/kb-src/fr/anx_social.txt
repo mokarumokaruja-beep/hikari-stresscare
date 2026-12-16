@@ -1,0 +1,58 @@
+# anx_social — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? เจอคนใหม่แล้วประหม่ามาก
+# th? ไม่กล้าคุยกับคนไม่รู้จัก
+# th? เข้าสังคมไม่เก่ง เขิน ตื่นเต้นตลอด
+# en? i get so nervous meeting new people
+# en? talking to strangers makes me anxious
+# en? i'm awkward and nervous around new people
+# th= ประหม่าตอนเจอคนใหม่เป็นเรื่องที่คนเจอเยอะกว่าที่เห็นนะ ลองย้ายความสนใจออกจากตัวเองไปที่อีกคน เช่น ถามคำถามง่าย ๆ หนึ่งข้อแล้วฟังให้เต็มที่ พอสนใจเขา ความกังวลเรื่องตัวเองมักเบาลง
+# en= Feeling nervous with new people is far more common than it looks. Try moving your attention from yourself to the other person: ask one easy question and really listen. When you're curious about them, the self-focus often eases.
+fr? je suis super stressée quand je rencontre des gens
+fr? parler à des inconnus me rend anxieux
+fr? je suis gênée et mal à l'aise avec les nouvelles têtes
+fr= Être nerveux·se avec des gens nouveaux, c'est bien plus courant qu'il n'y paraît. Essaie de déplacer ton attention de toi vers l'autre : pose une question facile et écoute vraiment. Quand tu es curieux·se de l'autre, le regard sur toi-même se relâche souvent.
+
+@02
+# th? กลัวพูดอะไรโง่ๆออกไป
+# th? กลัวพูดผิดแล้วคนหัวเราะ
+# th? ไม่กล้าพูดเพราะกลัวดูไม่ฉลาด
+# en? i'm scared of saying something stupid
+# en? afraid people will laugh at what i say
+# en? i stay quiet because i might sound dumb
+# th= กลัวพูดแล้วดูไม่ดี ทำให้เก็บคำพูดไว้เยอะเลยนะ ลองนึกว่าคนอื่นส่วนใหญ่ก็กำลังกังวลเรื่องตัวเองอยู่ ไม่ได้จับผิดคุณขนาดนั้น วันนี้ลองพูดแค่หนึ่งประโยคในวงคุย แล้วชมตัวเองที่กล้านะ
+# en= Fear of sounding silly makes you hold back a lot. Remember that most people are busy worrying about themselves, not judging you that closely. Today, try saying just one sentence in a conversation, then give yourself credit for it.
+fr? j'ai peur de dire un truc débile
+fr? peur qu'on se moque de ce que je dis
+fr? je me tais parce que je risque d'avoir l'air bête
+fr= La peur d'avoir l'air bête te fait beaucoup te retenir. Rappelle-toi que la plupart des gens sont occupés à s'inquiéter pour eux-mêmes, pas à te juger de si près. Aujourd'hui, essaie de dire juste une phrase dans une conversation, puis félicite-toi pour ça.
+
+@05
+# th? กลัวการคุยโทรศัพท์
+# th? ไม่กล้าโทรหาใคร ต้องพิมพ์อย่างเดียว
+# th? โทรศัพท์ดังแล้วใจสั่น ไม่อยากรับ
+# en? i hate phone calls
+# en? i'm scared to make phone calls
+# en? my phone rings and i panic and don't answer
+# th= หลายคนกลัวการโทรมากกว่าพิมพ์นะ เพราะไม่มีเวลาคิดก่อนตอบ ลองจดสองสามประโยคที่จะพูดไว้ก่อนโทร หายใจออกยาว ๆ หนึ่งครั้ง แล้วกดโทร สายแรกที่ผ่านไปได้มักทำให้สายต่อไปง่ายขึ้น
+# en= Lots of people find calls scarier than texting because there's no time to think. Jot down two or three lines before you call, take one long breath out, then press call. Getting through the first one usually makes the next one easier.
+fr? je déteste les appels
+fr? j'ai peur de passer des coups de fil
+fr? mon tel sonne, je panique et je réponds pas
+fr= Beaucoup de gens trouvent les appels plus stressants que les messages, parce qu'on n'a pas le temps de réfléchir. Note deux ou trois lignes avant d'appeler, fais une longue expiration, puis lance l'appel. Passer le premier rend souvent le suivant plus facile.
+
+@08
+# th? ประชุมกลุ่มแล้วไม่กล้าออกความเห็น
+# th? อยู่ในกลุ่มเพื่อนแล้วพูดไม่ออก
+# th? มีความคิดแต่ไม่กล้าพูดในวง
+# en? i can't speak up in groups
+# en? i never share my ideas in group discussions
+# en? in a group i just go quiet
+# th= มีความคิดแต่พูดไม่ออกในวง อึดอัดใจนะ ลองเตรียมประเด็นเดียวไว้ก่อน แล้วพูดในช่วงแรกของการคุย ยิ่งรอนาน ใจยิ่งเต้นแรง จะเริ่มด้วย "เห็นด้วยกับที่...พูด แล้วเพิ่มว่า..." ก็ง่ายขึ้นเยอะ
+# en= Having thoughts but not getting them out in a group feels stifling. Prepare one point and say it early in the conversation. The longer you wait, the harder your heart pounds. Starting with "I agree with what … said, and I'd add …" makes it much easier.
+fr? j'arrive pas à prendre la parole en groupe
+fr? je partage jamais mes idées en réunion de groupe
+fr? en groupe je deviens muette
+fr= Avoir des idées sans arriver à les dire en groupe, c'est étouffant. Prépare un point et dis-le tôt dans la discussion. Plus tu attends, plus ton cœur cogne. Commencer par « Je suis d'accord avec ce que … a dit, et j'ajouterais … » rend les choses bien plus faciles.

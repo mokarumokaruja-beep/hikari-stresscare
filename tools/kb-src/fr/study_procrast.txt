@@ -1,0 +1,63 @@
+# study_procrast — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? ผัดวันประกันพรุ่งตลอด
+# th? เลื่อนงานไปเรื่อยๆ ไม่ยอมทำสักที
+# th? ดองงานไว้ตลอดเลย
+# en? i keep procrastinating
+# en? i always put things off
+# en? i keep delaying my assignments
+# th= การผัดไม่ได้แปลว่าขี้เกียจนะ ส่วนใหญ่ใจกำลังหลบความรู้สึกไม่สบายบางอย่าง เช่น กลัวทำไม่ดี หรืองานดูใหญ่เกินไป ลองตั้งเวลาห้านาที แล้วบอกตัวเองว่าทำแค่ห้านาทีก็พอ เริ่มได้แล้วมักไปต่อได้เอง
+# en= Procrastinating doesn't mean you're lazy. Usually the mind is dodging an uncomfortable feeling, like fear of doing badly or a task that looks too big. Set a five-minute timer and tell yourself five minutes is enough. Once you start, it often keeps going.
+fr? je procrastine tout le temps
+fr? je repousse toujours tout
+fr? je remets sans arrêt mes devoirs à plus tard
+fr= Procrastiner ne veut pas dire être paresseux·se. Souvent, l'esprit évite une sensation désagréable, comme la peur de mal faire ou une tâche qui paraît énorme. Mets un minuteur de cinq minutes et dis-toi que cinq minutes, ça suffit. Une fois lancé·e, ça continue souvent.
+
+@02
+# th? งานใหญ่มาก ไม่รู้จะเริ่มยังไง
+# th? รายงานเยอะ เริ่มไม่ถูกเลย
+# th? เปิดไฟล์แล้วก็นั่งจ้องเฉยๆ
+# en? i can't start this big project
+# en? the task is so big i don't know where to begin
+# en? i open the document and just stare at it
+# th= งานก้อนใหญ่ทำให้สมองหาทางเข้าไม่เจอนะ ลองหั่นให้เล็กจนดูง่ายเกินไป เช่น แค่ตั้งชื่อไฟล์ หรือเขียนหัวข้อสามบรรทัด ก้าวแรกที่เล็กมาก ๆ ช่วยให้สมองเลิกกลัวงานได้
+# en= A huge task leaves the brain unsure where to enter. Cut it so small it feels almost silly, like naming the file or writing three heading lines. A tiny first step helps your brain stop fearing the whole thing.
+fr? j'arrive pas à commencer ce gros projet
+fr? la tâche est tellement grosse que je sais pas par où commencer
+fr? j'ouvre le doc et je le fixe sans rien faire
+fr= Une tâche énorme laisse le cerveau sans porte d'entrée. Coupe-la si petit que ça paraît presque ridicule, comme nommer le fichier ou écrire trois titres. Un tout petit premier pas aide ton cerveau à ne plus avoir peur du tout.
+
+@03
+# th? นั่งเล่นมือถือแทนที่จะอ่านหนังสือ
+# th? ตั้งใจจะทำงาน สุดท้ายไถติ๊กต็อกสองชั่วโมง
+# th? หยิบโทรศัพท์ทีไรหมดเวลาทุกที
+# en? i scroll my phone instead of studying
+# en? meant to work but spent two hours on tiktok
+# en? my phone eats all my study time
+# en? i waste hours on my phone instead of studying
+# th= มือถือถูกออกแบบมาให้วางยากนะ ไม่ใช่ว่าคุณใจไม่สู้ ลองวางมือถือไว้อีกห้องหรือในลิ้นชักระหว่างทำงานยี่สิบห้านาที แล้วให้รางวัลตัวเองด้วยการดูมือถือห้านาทีตอนพัก ทำให้มันไกลมือแค่นิดเดียวก็ช่วยได้มาก
+# en= Phones are designed to be hard to put down. It's not a lack of willpower. Try leaving it in another room or a drawer for a twenty-five-minute work block, then let yourself check it for five minutes on the break. Just a little distance helps a lot.
+fr? je scrolle sur mon tel au lieu de réviser
+fr? je devais bosser mais j'ai passé deux heures sur tiktok
+fr? mon téléphone me bouffe tout mon temps de révision
+fr? je perds des heures sur mon portable au lieu d'étudier
+fr= Les téléphones sont conçus pour qu'on ait du mal à les lâcher. Ce n'est pas un manque de volonté. Laisse-le dans une autre pièce ou un tiroir pendant vingt-cinq minutes de travail, puis autorise-toi cinq minutes dessus à la pause. Juste un peu de distance aide beaucoup.
+
+@04
+# th? ชอบทำงานคืนสุดท้ายก่อนส่ง
+# th? ต้องรอใกล้เดดไลน์ถึงจะทำได้
+# th? ทุกครั้งต้องปั่นงานโต้รุ่ง
+# th? ทำงานนาทีสุดท้ายตลอด
+# en? i always start the night before the deadline
+# en? i only work when the deadline is close
+# en? pulling all nighters again because i left it late
+# en? i always leave everything to the last minute
+# th= การปั่นคืนสุดท้ายเหนื่อยทั้งกายและใจนะ ครั้งหน้าลองสร้างเดดไลน์ปลอมของตัวเอง เช่น ส่งร่างแรกให้เพื่อนดูก่อนสองวัน มีคนรออยู่ช่วยให้เริ่มได้เร็วขึ้น ส่วนคืนนี้ทำทีละส่วน แล้วพักดื่มน้ำบ้างนะ
+# en= Last-night sprints wear out both body and mind. Next time, try making your own early deadline, like sending a first draft to a friend two days before. Someone waiting helps you start sooner. For tonight, work one section at a time and pause for water.
+fr? je commence toujours la veille de la deadline
+fr? je bosse que quand la date limite approche
+fr? encore une nuit blanche parce que je m'y suis pris trop tard
+fr? je laisse toujours tout à la dernière minute
+fr= Les sprints de dernière nuit épuisent le corps et l'esprit. La prochaine fois, fixe-toi ta propre deadline plus tôt, comme envoyer un premier jet à un·e ami·e deux jours avant. Savoir que quelqu'un attend aide à commencer plus tôt. Pour ce soir, avance une partie à la fois et fais des pauses pour boire de l'eau.

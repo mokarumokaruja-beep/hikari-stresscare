@@ -1,0 +1,65 @@
+# mood_bad_day — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? วันนี้แย่มาก
+# th? วันนี้เป็นวันที่แย่ที่สุด
+# th? วันนี้ห่วยสุดๆ
+# en? today was terrible
+# en? worst day ever
+# en? today sucked so much
+# en? i had a terrible day
+# th= วันที่แย่แบบนี้ ขอบคุณที่มาเล่าให้ฉันฟังนะ ร่างกายยังเก็บความเครียดของวันนี้ไว้อยู่ ลองปล่อยมันออกด้วยการขยับตัว เช่น เดินเร็ว ๆ สะบัดมือแขน หรือเปิดเพลงแล้วโยกตัวสักเพลง แล้วค่อยพักนะ
+# th= {s} วันนี้หนักจริง ๆ ไม่ต้องทำให้มันดูดีก็ได้นะ คืนนี้ขอแค่ดูแลพื้นฐาน กินอะไรอุ่น ๆ อาบน้ำ แล้วพักให้เร็วขึ้นหน่อย พรุ่งนี้เป็นวันใหม่ที่เริ่มต้นใหม่ได้
+# en= Thank you for telling me about this awful day. Your body is still holding today's stress. Try shaking it out by moving: a brisk walk, shaking your hands and arms, or swaying to one song. Then rest.
+# en= {s} Today was really hard, and you don't have to make it look okay. Tonight, just cover the basics: something warm to eat, a shower, and an earlier night. Tomorrow is a fresh day to start again.
+ru? сегодня был ужасный день
+ru? худший день в жизни
+ru? сегодня отстой полный
+ru? у меня был кошмарный день
+ru= Спасибо, что рассказываешь об этом ужасном дне. Тело ещё держит сегодняшний стресс. Попробуй стряхнуть его движением: быстрая прогулка, потрясти кистями и руками или покачаться под одну песню. А потом отдохни.
+ru= {s} Сегодня было правда тяжело, и не нужно делать вид, что всё нормально. Сегодня вечером просто позаботься о базовом: что-то тёплое поесть, душ и лечь пораньше. Завтра новый день, чтобы начать заново.
+
+@02
+# th? วันนี้อะไรก็ไม่เป็นใจ พังทุกอย่าง
+# th? ซวยทั้งวัน ไม่มีอะไรดีเลย
+# th? ทุกอย่างผิดพลาดไปหมดวันนี้
+# en? everything went wrong today
+# en? nothing went right all day
+# en? one thing after another went wrong today
+# th= เรื่องแย่ ๆ มาติด ๆ กันทั้งวัน ใครก็หมดแรงนะ ลองหายใจออกยาว ๆ สองครั้ง แล้วนึกหาเรื่องเล็กที่สุดที่ยังโอเคอยู่สักเรื่อง เช่น ข้าวอร่อย หรือได้นั่งลงตอนนี้ ไม่ได้ลบเรื่องแย่ แค่ช่วยให้ใจมีที่พักนิดนึง
+# en= Bad things piling up all day would wear anyone out. Take two long breaths out, then find the smallest thing that was still okay, like a good meal or getting to sit down now. It doesn't erase the bad parts. It just gives your mind a small place to rest.
+ru? сегодня всё пошло не так
+ru? весь день ничего не получалось
+ru? сегодня неприятность за неприятностью
+ru= Когда весь день всё валится, это вымотает любого. Сделай два долгих выдоха и найди самую маленькую вещь, которая всё-таки была нормальной: вкусная еда или то, что сейчас можно сесть. Это не стирает плохое. Просто даёт голове маленькое место для отдыха.
+
+@08
+# th? วันนี้แย่แต่ไม่มีใครให้เล่า
+# th? อยากระบายเรื่องวันนี้แต่ไม่รู้จะเล่าให้ใครฟัง
+# th? เจอเรื่องแย่มาทั้งวัน ไม่มีคนฟังเลย
+# en? bad day and no one to tell
+# en? i had an awful day and nobody to talk to about it
+# en? i need to vent about today but there's no one
+# th= เจอวันแย่แล้วไม่มีใครให้เล่า ยิ่งรู้สึกโดดเดี่ยวนะ ฉันฟังอยู่ตรงนี้ เล่าได้เลย ถ้าอยากระบายต่อ ลองเขียนจดหมายถึงตัวเองหรือคนที่ไว้ใจก็ได้ เขียนออกมาช่วยให้ใจไม่ต้องแบกไว้คนเดียว
+# en= A bad day with no one to tell feels even lonelier. I'm listening, so tell me. If you want to let out more, try writing a letter to yourself or someone you trust. Putting it on paper means your heart doesn't carry it alone.
+ru? плохой день и некому рассказать
+ru? был ужасный день и не с кем поговорить
+ru? хочу выговориться, а некому
+ru= Плохой день, когда некому рассказать, ещё более одинокий. Я слушаю, так что расскажи мне. Если хочется выплеснуть больше, попробуй написать письмо себе или тому, кому доверяешь. Когда это на бумаге, сердцу не приходится нести всё одному.
+
+@10
+# th? วันนี้เหนื่อยมาก อยากได้กำลังใจ
+# th? ขอกำลังใจหน่อย วันนี้หนักมาก
+# th? อยากให้ใครสักคนปลอบ
+# en? rough day, i just want some comfort
+# en? i need some encouragement today
+# en? can you cheer me up a little
+# en? cheer me up please, today was rough
+# th= {s} มาตรงนี้นะ วันนี้คุณผ่านมาได้จนถึงตอนนี้ นั่นก็เก่งแล้ว ลองวางมือที่อก หายใจช้า ๆ แล้วบอกตัวเองเบา ๆ ว่า "วันนี้หนัก และฉันกำลังดูแลตัวเองอยู่" ฉันอยู่เป็นเพื่อนนะ
+# en= {s} Come here. You made it through today to this moment, and that already counts. Rest a hand on your chest, breathe slowly, and tell yourself softly, "Today was hard, and I'm taking care of myself." I'm right here with you.
+ru? тяжёлый день, хочу просто утешения
+ru? мне сегодня нужна поддержка
+ru? можешь немного меня подбодрить
+ru? подбодри пожалуйста, день был жуткий
+ru= {s} Иди сюда. Ты прошёл этот день до этой минуты, и это уже много значит. Положи руку на грудь, дыши медленно и тихо скажи себе: «Сегодня было трудно, и я забочусь о себе». Я рядом с тобой.

@@ -1,0 +1,58 @@
+# self_worth — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@02
+# th? ไม่ชอบตัวเองเลย
+# th? เกลียดตัวเอง
+# th? รู้สึกไม่ชอบตัวเองสักอย่าง
+# en? i don't like myself
+# en? i hate myself
+# en? i can't stand who i am
+# th= รู้สึกไม่ชอบตัวเองเป็นความเจ็บที่อยู่ใกล้ตัวที่สุดเลยนะ ขอบคุณที่กล้าบอก ลองเขียนถึงตัวเองเหมือนเขียนถึงเพื่อนที่กำลังรู้สึกแบบนี้ จะพูดอะไรกับเขา คำพูดใจดีแบบนั้น คุณก็สมควรได้รับเหมือนกันนะ
+# en= Not liking yourself is a hurt that's always close by. Thank you for being brave enough to say it. Try writing to yourself as if to a friend who felt this way. Whatever kind words you'd give them, you deserve them too.
+ru? я себе не нравлюсь
+ru? я ненавижу себя
+ru? терпеть не могу себя такую
+ru= Не любить себя — это боль, которая всегда где-то рядом. Спасибо, что хватило смелости это сказать. Попробуй написать себе, как другу, который так себя чувствует. Все добрые слова, которые ты сказал бы ему, ты тоже заслуживаешь.
+
+@05
+# th? มีคนชมแล้วรับไม่ได้ รู้สึกไม่จริง
+# th? โดนชมแล้วอึดอัด ไม่เชื่อ
+# th? ใครชมก็คิดว่าเขาพูดไปงั้น
+# en? i can't accept compliments
+# en? when people praise me i don't believe them
+# en? compliments make me uncomfortable
+# th= ถ้าใจเชื่อมานานว่าตัวเองไม่ดีพอ คำชมก็จะรู้สึกแปลก ๆ ได้นะ ครั้งหน้าลองตอบแค่ "ขอบคุณนะ" โดยไม่ต้องแก้ตัว แล้วจดคำชมนั้นไว้ในโน้ต วันไหนใจไม่มั่นใจ ค่อยเปิดอ่าน
+# en= If you've long believed you're not good enough, compliments can feel strange. Next time, try just saying "thank you" without explaining it away, then note the compliment down. On days you doubt yourself, read the list.
+ru? не умею принимать комплименты
+ru? когда меня хвалят, я не верю
+ru? от комплиментов мне неловко
+ru= Если ты давно веришь, что недостаточно хорош, комплименты могут казаться странными. В следующий раз попробуй просто сказать «спасибо», ничего не объясняя, а потом запиши комплимент. В дни сомнений перечитывай этот список.
+
+@08
+# th? รู้สึกมีค่าเฉพาะตอนทำงานได้เยอะ
+# th? ถ้าไม่ได้ทำอะไรเลยรู้สึกตัวเองไม่มีค่า
+# th? คุณค่าของเราอยู่ที่ผลงานอย่างเดียว
+# en? i only feel worth something when i'm productive
+# en? if i'm not achieving i feel like nothing
+# en? my value is only my output
+# th= ถ้าคุณค่าผูกกับผลงานอย่างเดียว วันพักก็จะกลายเป็นวันที่รู้สึกแย่นะ คุณมีค่าเพราะคุณเป็นคุณ ไม่ใช่เพราะงานเสร็จกี่ชิ้น ลองนึกถึงคนที่รัก คุณรักเขาเพราะผลงานหรือเพราะตัวเขา ลองให้ความเมตตาแบบนั้นกับตัวเองบ้าง
+# en= If your worth is tied only to output, rest days start to feel bad. You matter because you're you, not because of how many tasks you finished. Think of someone you love: do you love them for their productivity, or for who they are? Offer yourself that same kindness.
+ru? чувствую свою ценность только когда продуктивна
+ru? если ничего не достигаю, чувствую себя никем
+ru? моя ценность только в результатах
+ru= Если ценность привязана только к результатам, дни отдыха начинают ощущаться плохо. Ты важен, потому что ты — это ты, а не из-за количества сделанных дел. Подумай о том, кого любишь: ты любишь его за продуктивность или за то, какой он? Подари себе ту же доброту.
+
+@10
+# th? อยากมั่นใจในตัวเองมากกว่านี้
+# th? ขาดความมั่นใจ ทำยังไงดี
+# th? อยากเลิกเป็นคนไม่มั่นใจ
+# en? i want to be more confident
+# en? how do i build self confidence
+# en? i have no self confidence
+# th= ความมั่นใจมักมาหลังการลงมือ ไม่ใช่ก่อนนะ ลองเลือกเรื่องเล็ก ๆ ที่ทำได้วันนี้แล้วทำให้เสร็จ จากนั้นจดไว้หนึ่งบรรทัด ทำแบบนี้ทุกวัน หลักฐานเล็ก ๆ ที่สะสมจะค่อย ๆ บอกใจว่า "ฉันทำได้"
+# en= Confidence usually comes after action, not before. Pick one small thing you can do today, finish it, and write it down in one line. Do it daily. The little pile of evidence slowly tells your mind, "I can do this."
+ru? хочу быть увереннее в себе
+ru? как развить уверенность в себе
+ru? у меня ноль уверенности в себе
+ru= Уверенность обычно приходит после действия, а не до. Выбери одно маленькое дело на сегодня, доведи его до конца и запиши одной строкой. Делай так каждый день. Эта маленькая стопка доказательств понемногу говорит уму: «Я могу».

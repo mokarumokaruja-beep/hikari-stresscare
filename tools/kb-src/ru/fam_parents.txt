@@ -1,0 +1,145 @@
+# fam_parents — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? ทะเลาะกับแม่
+# th? มีปากเสียงกับพ่อ
+# th? เพิ่งเถียงกับพ่อแม่มา
+# en? i argued with my mom
+# en? had a fight with my dad
+# en? just had an argument with my parents
+# th= ทะเลาะกับพ่อแม่ทำให้ใจหนักเป็นพิเศษนะ เพราะเรารักเขาและอยากให้เขาเข้าใจ ตอนนี้ลองให้ใจเย็นลงก่อน หายใจออกยาว ๆ หรือออกไปเดินสักพัก อยากเล่าไหมว่าเรื่องอะไรทำให้ขัดใจกัน?
+# th= {s} ทะเลาะกับคนในบ้านแล้วยังต้องเจอหน้ากันทุกวัน อึดอัดมากเลยนะ ไม่ต้องรีบคืนดีทันทีก็ได้ ให้ทั้งสองฝ่ายได้พักใจก่อน แล้วค่อยเริ่มคุยด้วยเรื่องเล็ก ๆ ที่ไม่ใช่ประเด็นที่ทะเลาะ
+# en= Fighting with your parents can feel especially heavy, because you love them and want them to understand. Let yourself cool down first, a long breath out or a short walk. Would you like to tell me what the disagreement was about?
+# en= {s} Fighting with family and still seeing them every day is so uncomfortable. You don't have to make up immediately. Give both sides time to settle, then restart with something small that isn't the issue you fought about.
+ru? поругалась с мамой
+ru? поссорился с отцом
+ru? только что поругалась с родителями
+ru= Ссора с родителями бывает особенно тяжёлой, ведь ты их любишь и хочешь, чтобы они поняли. Сначала дай себе остыть: долгий выдох или короткая прогулка. Хочешь рассказать, из-за чего вы разошлись во мнениях?
+ru= {s} Поссориться с семьёй и продолжать видеться каждый день очень неуютно. Не нужно мириться сразу. Дай обеим сторонам время успокоиться, а потом начни заново с чего-то маленького, не связанного с темой ссоры.
+
+@02
+# th? พ่อแม่ไม่เข้าใจเราเลย
+# th? คุยกับแม่ไม่รู้เรื่อง
+# th? พ่อแม่ไม่ฟังเหตุผลเรา
+# en? my parents don't understand me
+# en? i can't get through to my mom
+# en? my parents never listen to my side
+# th= รู้สึกว่าพ่อแม่ไม่เข้าใจ เหงาและเหนื่อยใจได้มากนะ บางทีเขามองจากประสบการณ์ในยุคของเขา ลองเริ่มจากฟังเหตุผลของเขาก่อนสักนิด แล้วค่อยเล่ามุมของเราด้วยความรู้สึก เช่น "หนูรู้สึก…" หรือ "ผมรู้สึก…" มักฟังง่ายกว่าเถียงด้วยเหตุผล
+# en= Feeling that your parents don't understand you is lonely and tiring. Often they see things through their own generation's experience. Try listening to their reasons first, then share your side as feelings, "I feel…", which is usually easier to hear than a debate.
+ru? родители меня не понимают
+ru? не могу достучаться до мамы
+ru? родители никогда не слушают мою сторону
+ru= Чувствовать, что родители тебя не понимают, одиноко и утомительно. Часто они видят всё через опыт своего поколения. Попробуй сначала выслушать их доводы, а потом рассказать о своём через чувства: «я чувствую…» — такое обычно легче услышать, чем спор.
+
+@03
+# th? พ่อแม่ติทุกอย่างที่เราเลือก
+# th? แม่ไม่เคยเห็นด้วยกับการตัดสินใจของเรา
+# th? พ่อแม่ว่าเราตลอดเรื่องงานเรื่องชีวิต
+# en? my parents criticise all my choices
+# en? my mom disapproves of everything i decide
+# en? my parents always judge my life
+# th= โดนติทุกครั้งที่เลือกอะไร ทำให้ไม่มั่นใจในตัวเองได้นะ คำวิจารณ์ของพ่อแม่หลายครั้งมาจากความห่วง แม้จะพูดออกมาแรงไปหน่อย ลองบอกเขาเบา ๆ ว่า "ขอบคุณที่ห่วงนะ แต่เรื่องนี้ขอลองตัดสินใจเอง" แล้วให้เวลาเขาปรับตัว
+# en= Being criticised for every choice can shake your confidence. A lot of parental criticism comes from worry, even when it's said too harshly. Try gently saying, "Thank you for caring, but I'd like to decide this one myself," and give them time to adjust.
+ru? родители критикуют все мои решения
+ru? мама не одобряет ничего из того что я решаю
+ru? родители вечно осуждают мою жизнь
+ru= Когда критикуют каждый выбор, это может пошатнуть уверенность. Многое в родительской критике идёт от тревоги, даже если сказано слишком резко. Попробуй мягко сказать: «Спасибо, что переживаете, но это решение я хочу принять сам», и дай им время привыкнуть.
+
+@04
+# th? แม่ชอบเอาเราไปเปรียบเทียบกับลูกคนอื่น
+# th? พ่อแม่เทียบเรากับพี่น้อง
+# th? โดนเปรียบเทียบกับลูกบ้านอื่นตลอด
+# en? my parents compare me to others
+# en? my mom always compares me with my cousins
+# en? my parents say my sibling is better
+# th= โดนเปรียบเทียบเจ็บลึกนะ เพราะมันทำให้รู้สึกว่าตัวเราไม่พอ แต่คุณค่าของคุณไม่ได้วัดจากการแข่งกับใคร ลองเขียนสิ่งที่คุณภูมิใจในตัวเองไว้สามอย่าง แล้วถ้าพร้อม บอกพ่อแม่ว่าการเปรียบเทียบทำให้รู้สึกยังไง
+# en= Being compared cuts deep, because it makes you feel you're not enough. But your worth isn't measured by competing with anyone. Write down three things you're proud of in yourself. When you're ready, tell your parents how the comparisons make you feel.
+ru? родители сравнивают меня с другими
+ru? мама вечно сравнивает меня с двоюродными
+ru? родители говорят что сестра лучше меня
+ru= Сравнения ранят глубоко, потому что от них кажется, что тебя недостаточно. Но твоя ценность не измеряется соревнованием с кем-то. Запиши три вещи, которыми ты в себе гордишься. А когда будешь готов, скажи родителям, что ты чувствуешь от этих сравнений.
+
+@05
+# th? โตแล้วพ่อแม่ยังคุมทุกอย่าง
+# th? อายุสามสิบแล้วแม่ยังบังคับ
+# th? พ่อแม่ไม่ยอมให้ตัดสินใจเอง
+# en? i'm an adult but my parents still control my life
+# en? my parents won't let me make my own decisions
+# en? my mom treats me like a child
+# th= เป็นผู้ใหญ่แล้วยังรู้สึกถูกควบคุม อึดอัดและเหนื่อยใจได้นะ คุณรักพ่อแม่และก็อยากมีชีวิตของตัวเองได้ในเวลาเดียวกัน ลองเริ่มจากเรื่องเล็กที่ตัดสินใจเองได้ก่อน แล้วเล่าให้เขาฟังว่าผลออกมาดี ความเชื่อใจจะค่อย ๆ เพิ่มขึ้น
+# en= Being an adult and still feeling controlled is suffocating. You can love your parents and want your own life at the same time. Start with small decisions you can make yourself, then share with them when they go well. Trust tends to grow step by step.
+ru? я взрослая, а родители всё ещё контролируют мою жизнь
+ru? родители не дают мне самому принимать решения
+ru? мама обращается со мной как с ребёнком
+ru= Быть взрослым и всё ещё чувствовать контроль — это душит. Можно любить родителей и хотеть своей жизни одновременно. Начни с маленьких решений, которые можешь принимать сам, и делись ими, когда всё получается. Доверие обычно растёт шаг за шагом.
+
+@06
+# th? แม่บ่นทุกวัน
+# th? พ่อบ่นไม่หยุด เหนื่อยใจ
+# th? กลับบ้านทีไรโดนบ่นทุกที
+# en? my mom nags me every day
+# en? my dad never stops complaining at me
+# en? every time i go home my parents nag
+# th= ฟังบ่นทุกวันเหนื่อยใจจริง ๆ นะ ลองหาช่วงพักสั้น ๆ ให้ตัวเองหลังโดนบ่น เช่น ออกไปเดิน หรือหายใจออกยาว ๆ สองสามครั้ง และถ้ามีเรื่องที่บ่นซ้ำบ่อย ๆ ลองคุยกันตอนอารมณ์ดีว่าเขากังวลเรื่องอะไรจริง ๆ
+# en= Hearing complaints every day is really draining. Give yourself a short reset afterwards, a walk or a few long breaths out. If the same thing comes up again and again, try asking at a calm moment what they're really worried about.
+ru? мама пилит меня каждый день
+ru? папа без конца ворчит на меня
+ru? каждый раз дома родители читают нотации
+ru= Слышать упрёки каждый день очень утомляет. После этого устрой себе короткую перезагрузку: прогулку или несколько долгих выдохов. Если одно и то же всплывает снова и снова, попробуй в спокойный момент спросить, о чём они на самом деле переживают.
+
+@07
+# th? คุยกับพ่อแม่ไม่ได้ เปิดใจไม่ได้
+# th? ไม่กล้าเล่าเรื่องจริงให้ที่บ้านฟัง
+# th? กับพ่อแม่มีแต่เรื่องผิวเผิน
+# en? i can't talk openly with my parents
+# en? i hide everything from my family
+# en? my parents and i only talk about surface stuff
+# th= อยากใกล้ชิดแต่เปิดใจไม่ได้ เป็นความรู้สึกที่เหงานะ หลายบ้านในไทยไม่คุ้นกับการพูดเรื่องความรู้สึก ลองเริ่มจากเรื่องเล็กที่ปลอดภัย เช่น เล่าเรื่องดี ๆ ในวัน หรือถามเรื่องสมัยเขายังหนุ่มสาว ความใกล้ชิดมักเริ่มจากตรงนั้น
+# en= Wanting closeness but not being able to open up is lonely. Many families aren't used to talking about feelings. Start with something small and safe, like sharing a good moment from your day, or asking about their lives when they were young. Closeness often begins there.
+ru? не могу открыто говорить с родителями
+ru? всё скрываю от семьи
+ru? с родителями говорим только о поверхностном
+ru= Хотеть близости, но не мочь открыться, — одиноко. Во многих семьях не привыкли говорить о чувствах. Начни с чего-то маленького и безопасного: поделись хорошим моментом дня или спроси, какой была их жизнь в молодости. Близость часто начинается именно там.
+
+@08
+# th? พ่อกับแม่ทะเลาะกันบ่อย
+# th? ที่บ้านพ่อแม่เถียงกันทุกวัน
+# th? เครียดเพราะพ่อแม่ไม่ถูกกัน
+# en? my parents fight with each other a lot
+# en? my mom and dad argue all the time
+# en? stressed because my parents don't get along
+# th= เห็นคนที่รักทะเลาะกันบ่อย ๆ ทำให้ใจไม่สงบเลยนะ เรื่องของพ่อแม่ไม่ใช่ความรับผิดชอบของคุณที่ต้องแก้ ลองดูแลใจตัวเองด้วยการมีมุมพักหรือออกไปข้างนอกบ้าง ถ้ามีการทำร้ายร่างกายหรือรู้สึกไม่ปลอดภัย ขอความช่วยเหลือได้ทันทีนะ
+# en= Watching people you love fight often leaves you unsettled. Your parents' relationship isn't yours to fix. Look after yourself with a quiet corner or time outside. If anyone is getting physically hurt or you feel unsafe, please reach out for help right away.
+ru? родители часто ссорятся между собой
+ru? мама с папой постоянно ругаются
+ru? стресс из-за того что родители не ладят
+ru= Видеть, как ссорятся любимые люди, обычно выбивает из равновесия. Отношения родителей — не твоя задача чинить. Позаботься о себе: тихий уголок или время на улице. Если кто-то получает физический вред или тебе небезопасно, пожалуйста, сразу обратись за помощью.
+
+@09
+# th? ทะเลาะกับแม่แล้วรู้สึกผิด
+# th? เถียงพ่อไปแล้วรู้สึกเป็นลูกที่ไม่ดี
+# th? พูดแรงกับแม่แล้วเสียใจมาก
+# en? i feel guilty after arguing with my mom
+# en? i feel like a bad child for fighting with my dad
+# en? i said harsh things to my parents and regret it
+# th= รู้สึกผิดหลังทะเลาะ แปลว่าคุณรักและเคารพพ่อแม่มากนะ ไม่ได้แปลว่าคุณเป็นลูกที่ไม่ดี ลองขอโทษในส่วนที่พูดแรงไป อาจเป็นข้อความสั้น ๆ หรือทำอาหารให้เขาสักมื้อ คนไทยหลายบ้านคืนดีกันด้วยการกระทำมากกว่าคำพูด
+# en= Feeling guilty after a fight shows how much you love and respect your parents. It doesn't make you a bad child. Apologise for the harsh part, maybe a short message, or cook them a meal. In many families, making up happens through actions more than words.
+ru? чувствую вину после ссоры с мамой
+ru? чувствую себя плохим сыном после ссоры с отцом
+ru? наговорила родителям резкого и жалею
+ru= Вина после ссоры показывает, как сильно ты любишь и уважаешь родителей. Это не делает тебя плохим ребёнком. Извинись за резкую часть, можно коротким сообщением, или приготовь им еду. Во многих семьях мирятся больше делами, чем словами.
+
+@10
+# th? อยากมีความสัมพันธ์ที่ดีกับพ่อแม่
+# th? อยากใกล้ชิดกับแม่มากกว่านี้
+# th? อยากคุยกับพ่อแม่ให้รู้เรื่อง
+# en? i want a better relationship with my parents
+# en? how can i get closer to my mom
+# en? how do i communicate better with my parents
+# th= ดีจังที่อยากดูแลความสัมพันธ์นี้นะ ลองเริ่มจากเวลาเล็ก ๆ ที่ไม่มีเรื่องต้องตัดสิน เช่น กินข้าวด้วยกัน หรือโทรถามข่าวสั้น ๆ สม่ำเสมอ ความใกล้ชิดสร้างจากช่วงเวลาสบาย ๆ เล็ก ๆ มากกว่าการคุยเรื่องใหญ่ครั้งเดียวนะ
+# en= It's lovely that you want to care for this relationship. Start with small moments with nothing to settle, a meal together or a short regular call. Closeness is built more from small relaxed moments than from one big talk.
+ru? хочу лучших отношений с родителями
+ru? как стать ближе к маме
+ru? как лучше общаться с родителями
+ru= Как хорошо, что ты хочешь беречь эти отношения. Начни с маленьких моментов, где ничего не нужно выяснять: поесть вместе или коротко, но регулярно созваниваться. Близость строится скорее из маленьких спокойных моментов, чем из одного большого разговора.

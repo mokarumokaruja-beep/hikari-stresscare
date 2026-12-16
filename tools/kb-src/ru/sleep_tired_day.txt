@@ -1,0 +1,46 @@
+# sleep_tired_day — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? ง่วงทั้งวันตอนทำงาน
+# th? นั่งทำงานแล้วตาจะปิด
+# th? ง่วงมากในที่ประชุม
+# en? i'm so sleepy at work
+# en? i can barely keep my eyes open at my desk
+# en? falling asleep in meetings
+# en? sleepy all day long
+# th= ง่วงตอนทำงานแล้วต้องฝืนนี่เหนื่อยมากนะ ลองลุกเดินสองสามนาที ล้างหน้าด้วยน้ำเย็น หรือยืดตัวที่หน้าต่างที่มีแสง การขยับตัวกับแสงช่วยให้ตื่นตัวขึ้นได้ ส่วนคืนนี้ลองเข้านอนเร็วขึ้นสักครึ่งชั่วโมงดูนะ
+# en= Fighting sleepiness at work is exhausting. Try walking for a couple of minutes, splashing cold water on your face, or stretching by a bright window. Movement and light help you feel more alert. Tonight, try going to bed half an hour earlier.
+ru? так хочется спать на работе
+ru? еле держу глаза открытыми за столом
+ru? засыпаю на совещаниях
+ru? весь день сонная
+ru= Бороться со сном на работе изматывает. Пройдись пару минут, умой лицо холодной водой или потянись у светлого окна. Движение и свет помогают взбодриться. А сегодня попробуй лечь на полчаса раньше.
+
+@02
+# th? นอนเยอะแต่ก็ยังเพลีย
+# th? นอนตั้งสิบชั่วโมงยังไม่หายเหนื่อย
+# th? ตื่นมาก็ไม่สดชื่นเลย
+# en? i sleep a lot but i'm still tired
+# en? i slept 10 hours and still feel exhausted
+# en? i don't feel refreshed when i wake up
+# th= นอนนานแล้วยังเพลีย ทำให้งงและท้อได้นะ บางทีคุณภาพการนอน ความเครียดสะสม หรือใจที่เหนื่อยก็มีผล ลองตื่นเวลาเดิมทุกวันและออกไปรับแดดตอนเช้าสักสิบนาที ถ้าเพลียแบบนี้นานหลายสัปดาห์ ไปให้หมอตรวจได้เลยนะ
+# en= Sleeping long and still feeling drained is confusing and discouraging. Sleep quality, built-up stress, or a tired heart can all play a part. Try waking at the same time daily and getting ten minutes of morning daylight. If this tiredness lasts for weeks, it's a good idea to get checked by a doctor.
+ru? много сплю, но всё равно устаю
+ru? проспал 10 часов и всё равно разбит
+ru? просыпаюсь и не чувствую себя отдохнувшей
+ru= Долго спать и всё равно чувствовать себя выжатым — это сбивает с толку и расстраивает. Тут может играть роль качество сна, накопленный стресс или усталость на душе. Попробуй вставать в одно время каждый день и ловить десять минут утреннего света. Если такая усталость длится неделями, хорошо бы провериться у врача.
+
+@04
+# th? ต้องพึ่งกาแฟวันละสามแก้ว
+# th? ไม่มีกาแฟทำงานไม่ได้
+# th? กินกาแฟเยอะจนใจสั่น
+# en? i need three coffees a day to function
+# en? can't get through the day without coffee
+# en? drinking so much coffee just to stay awake
+# th= กาแฟเป็นเพื่อนที่ช่วยได้ แต่ถ้าต้องพึ่งเยอะ อาจแปลว่าร่างกายขาดการพักนะ ลองให้แก้วสุดท้ายอยู่ก่อนบ่ายสอง แล้วเปลี่ยนแก้วบ่ายเป็นน้ำเปล่ากับเดินยืดตัวห้านาที ดูว่าคืนนั้นนอนต่างไปไหมนะ
+# en= Coffee helps, but needing a lot of it may mean your body is short on rest. Try having your last cup before 2 pm, and swap the afternoon one for water and a five-minute stretch walk. See whether your sleep feels different that night.
+ru? без трёх кофе в день не могу функционировать
+ru? не могу прожить день без кофе
+ru? пью литрами кофе чтобы не уснуть
+ru= Кофе помогает, но если его нужно много, возможно, телу не хватает отдыха. Попробуй последнюю чашку выпивать до 14:00, а дневную заменить водой и пятиминутной прогулкой с растяжкой. Посмотри, изменится ли твой сон в эту ночь.
