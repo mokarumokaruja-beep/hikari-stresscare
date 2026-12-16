@@ -43,7 +43,7 @@ function warn(l, id, msg) { warnings.push("[" + l + "] " + (id || "-") + "  " + 
 const LEN = { th: [30, 260], zh: [30, 200], ja: [30, 200] };
 function lenOf(l) { return LEN[l] || [30, 360]; }
 function chars(s) { return Array.from(s).length; }
-function deaccent(s) { try { return s.normalize("NFD").replace(/[̀-ͯ]/g, ""); } catch (e) { return s; } }
+function deaccent(s) { try { return s.normalize("NFD").replace(/[̀-ͯ]/g, "").normalize("NFC"); } catch (e) { return s; } }
 
 // medical-claim words (wellness wording only) · disclaimers like "ไม่ใช่การวินิจฉัย" / "not a diagnosis" are removed first
 const MED = {
