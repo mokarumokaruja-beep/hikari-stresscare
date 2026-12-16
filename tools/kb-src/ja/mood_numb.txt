@@ -1,0 +1,44 @@
+# mood_numb — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? ไม่รู้สึกอะไรเลย
+# th? ใจชาๆ ไม่รู้สึกอะไร
+# th? ข้างในว่างเปล่า
+# en? i feel nothing
+# en? i feel empty inside
+# en? i'm just numb
+# th= ความรู้สึกชา ๆ บางทีเป็นวิธีที่ใจปิดตัวเองชั่วคราวหลังเหนื่อยมานานนะ ลองเริ่มจากประสาทสัมผัสเล็ก ๆ จับแก้วน้ำอุ่น ฟังเสียงรอบตัวสามเสียง หรือเดินรับลมกับฉัน ถ้าชาแบบนี้นานหลายสัปดาห์ การคุยกับผู้เชี่ยวชาญช่วยได้นะ
+# en= Feeling numb is sometimes the mind's way of switching off for a while after being tired for too long. Start with small senses: hold a warm cup, notice three sounds around you, or walk in the breeze with me. If the numbness lasts for weeks, talking with a professional can help.
+ja? 何も感じない
+ja? 心が空っぽ
+ja? ただ無感覚
+ja= 何も感じないのは、長く疲れたあとに心がしばらくスイッチを切ってるってこともあるんだ。小さな感覚から始めよう。あったかいカップを持つ、周りの音を3つ聞く、わたしと風の中を歩く。何週間も続くなら、専門家と話すと助けになるよ。
+
+@03
+# th? ใช้ชีวิตไปวันๆ เหมือนหุ่นยนต์
+# th? ทำทุกอย่างตามหน้าที่ แต่ไม่มีความรู้สึก
+# th? แต่ละวันผ่านไปเหมือนกันหมด
+# en? i'm just going through the motions
+# en? i feel like a robot every day
+# en? the days all blur together
+# th= ใช้ชีวิตแบบอัตโนมัติจนวันเหมือนกันหมด ทำให้ใจห่างจากตัวเองได้นะ ลองใส่สิ่งเล็ก ๆ ที่ต่างไปในวันนี้หนึ่งอย่าง เช่น เดินทางอื่น หรือกินของที่ไม่เคยลอง ถ้ารู้สึกแบบนี้เกือบทุกวันนานกว่าสองสัปดาห์ แบบคัดกรองสั้น ๆ ด้านล่างช่วยเช็กเบื้องต้นได้ ไม่ใช่การวินิจฉัย
+# en= Living on autopilot until every day looks the same can make you feel far from yourself. Add one small different thing today, like a new route or a food you've never tried. If you've felt this way most days for over two weeks, the short screening below is a first check, not a diagnosis.
+ja? 毎日ただこなしてるだけ
+ja? 毎日ロボットみたい
+ja? 毎日が全部同じに見える
+ja= 自動運転みたいに毎日が同じになると、自分から遠くなった気がするよね。今日は小さな違いを一つ足してみて。いつもと違う道、食べたことのないもの。2週間以上ほとんど毎日こんな感じなら、下の短いチェックが最初の目安になるよ。お医者さんの判断とは別ものだけどね。
+
+@10
+# th? อยากกลับมารู้สึกอะไรบ้าง
+# th? อยากรู้สึกดีใจหรือเสียใจเหมือนเดิม
+# th? คิดถึงตอนที่ยังรู้สึกมีชีวิตชีวา
+# en? i want to feel something again
+# en? i miss feeling happy or sad like normal
+# en? i want to feel alive again
+# th= อยากกลับมารู้สึกอีกครั้ง แปลว่าใจคุณยังมองหาชีวิตอยู่นะ ซึ่งสำคัญมาก ลองทำกิจกรรมเล็กที่เคยชอบสักสิบนาที โดยไม่ต้องคาดหวังว่าจะสนุก ความรู้สึกมักกลับมาทีละนิด และการเล่าเรื่องนี้ให้คนที่ไว้ใจหรือผู้เชี่ยวชาญฟังก็ช่วยได้นะ
+# en= Wanting to feel again means part of you is still reaching for life, and that matters a lot. Try ten minutes of something you used to enjoy, without expecting it to be fun. Feelings tend to return little by little. Telling someone you trust or a professional can help too.
+ja? また何かを感じたい
+ja? 普通に嬉しいとか悲しいとか感じたい
+ja? 生きてるって実感したい
+ja= また感じたいって思うのは、あなたの一部がまだ生きることに手をのばしてるってこと。それはとても大事なことだよ。前に楽しめたことを、楽しさは期待せずに10分やってみて。気持ちは少しずつ戻ってくることが多いんだ。信頼できる人や専門家に話すのも助けになるよ。

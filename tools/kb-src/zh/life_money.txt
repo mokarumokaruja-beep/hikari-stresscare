@@ -1,0 +1,145 @@
+# life_money — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? เครียดเรื่องเงิน
+# th? เงินไม่พอใช้ เครียดมาก
+# th? ปัญหาการเงินทำให้เครียด
+# en? i'm stressed about money
+# en? money worries are stressing me out
+# en? financial stress is getting to me
+# th= เครียดเรื่องเงินเป็นความเครียดที่หนักมาก เพราะมันกระทบความรู้สึกปลอดภัยของเรา คุณไม่ได้อยู่คนเดียวนะ หลายคนก็เจอแบบนี้ ลองเริ่มจากก้าวเล็กที่สุด เช่น เขียนรายจ่ายที่ต้องจ่ายเดือนนี้ออกมาดูก่อน เห็นชัดแล้วใจมักสงบขึ้น
+# th= {s} เรื่องเงินทำให้นอนไม่หลับได้เลยนะ ลองแยกว่าอะไรที่ทำได้วันนี้ กับอะไรที่ต้องรอ แล้วทำแค่ข้อเดียวจากกองแรก ส่วนที่เหลือ หายใจออกยาว ๆ แล้วบอกตัวเองว่าจะจัดการทีละอย่าง
+# en= Money stress is especially heavy because it touches our sense of safety. You're not alone, so many people face this. Start with the smallest step, like writing down this month's must-pay expenses. Seeing it clearly often calms the mind.
+# en= {s} Money worries can keep you up at night. Separate what you can do today from what has to wait, and do just one thing from the first pile. For the rest, breathe out slowly and remind yourself you'll handle it one step at a time.
+zh? 钱的事压力好大
+zh? 为钱发愁
+zh? 经济压力快把我压垮了
+zh= 钱的压力特别沉，因为它碰到了我们的安全感。你不是一个人，很多人都在面对。从最小的一步开始，比如写下这个月必须付的开销。看清楚了，心常常就会静下来。
+zh= {s} 钱的担心会让人睡不着。把今天能做的和得等一等的分开，从第一堆里只做一件。剩下的，慢慢呼气，提醒自己会一步一步处理的。
+
+@02
+# th? เงินเดือนหมดก่อนสิ้นเดือน
+# th? ยังไม่ถึงสิ้นเดือนเงินหมดแล้ว
+# th? เงินไม่พอถึงเงินเดือนออก
+# en? my salary runs out before the end of the month
+# en? i'm broke before payday every month
+# en? money never lasts until the next paycheck
+# th= เงินหมดก่อนสิ้นเดือนทำให้กังวลวนไปทุกเดือนเลยนะ ลองดูว่าเงินไหลออกไปทางไหนบ้าง จดรายจ่ายสักหนึ่งอาทิตย์โดยไม่ต้องตัดสินตัวเอง แค่ให้เห็นภาพก่อน แล้วค่อยเลือกปรับแค่เรื่องเดียวที่ง่ายที่สุด
+# en= Running out before payday brings the same worry every month. Try seeing where the money goes: track spending for one week without judging yourself, just to get the picture. Then choose one easy thing to adjust.
+zh? 工资撑不到月底
+zh? 每个月发工资前就没钱了
+zh? 钱永远撑不到下次发薪
+zh= 发薪前钱就花完，每个月都是同样的担心。试着看看钱去哪了：记一周的开销，不评判自己，只是看清全貌。然后挑一件容易调整的事。
+
+@03
+# th? ไม่มีเงินเก็บเลย
+# th? ไม่มีเงินสำรองฉุกเฉิน กลัวมาก
+# th? ถ้าตกงานคงอยู่ได้ไม่ถึงเดือน
+# en? i have no savings
+# en? no emergency fund and it scares me
+# en? if i lost my job i couldn't last a month
+# th= ไม่มีเงินสำรองทำให้รู้สึกไม่มั่นคงได้มากเลยนะ และไม่ใช่เรื่องที่คุณต้องอาย คนไทยจำนวนมากก็อยู่ในสถานการณ์เดียวกัน ลองเริ่มเก็บแบบเล็กมาก ๆ เช่น วันละเหรียญหรือแบ่งไว้นิดหน่อยทุกครั้งที่เงินเข้า เริ่มเล็กแต่สม่ำเสมอช่วยให้ใจมั่นคงขึ้น
+# en= Having no safety net can make you feel very insecure, and it's nothing to be ashamed of. Many people are in the same situation. Start saving in a really small way, a coin a day or a small slice each time money comes in. Small but steady can help you feel steadier.
+zh? 我一点存款都没有
+zh? 没有应急的钱 好怕
+zh? 要是丢了工作我一个月都撑不下去
+zh= 没有安全网会让人很不安，这没什么丢人的，很多人都是这样。从很小的方式开始存钱，一天一个硬币，或者每次进账存一小份。小而稳定，会让你更踏实。
+
+@04
+# th? มีค่าใช้จ่ายก้อนใหญ่ไม่คาดคิด
+# th? รถเสีย ต้องจ่ายเงินเยอะ เครียด
+# th? เจอค่าใช้จ่ายฉุกเฉิน ไม่รู้จะหาเงินจากไหน
+# en? an unexpected big expense came up
+# en? my car broke down and i can't afford it
+# en? emergency bill and i don't know how to pay
+# th= เจอค่าใช้จ่ายก้อนใหญ่แบบไม่ทันตั้งตัว ตกใจและเครียดเป็นธรรมดานะ ลองหายใจออกยาว ๆ ก่อน แล้วค่อยดูทางเลือกทีละข้อ เช่น ขอผ่อนจ่าย ถามราคาหลายที่ หรือขอความช่วยเหลือจากคนที่ไว้ใจ ไม่ต้องตัดสินใจทั้งหมดในวันนี้
+# en= A big surprise expense is a shock, and stress is natural. Breathe out slowly first, then look at options one by one: asking about instalments, comparing prices, or asking someone you trust for support. You don't have to decide everything today.
+zh? 突然来了一笔大开销
+zh? 车坏了 修不起
+zh? 突然要交一笔钱 不知道怎么付
+zh= 突然的大开销真的很吓人，有压力很正常。先慢慢呼气，然后一个一个看选项：问问能不能分期、比比价格，或者向信任的人求助。不用今天就决定所有事。
+
+@05
+# th? ไม่กล้าดูยอดเงินในบัญชี
+# th? กลัวเปิดแอปธนาคาร
+# th? หลีกเลี่ยงการดูเรื่องเงินตลอด
+# en? i'm afraid to look at my bank account
+# en? i avoid checking my balance
+# en? i can't face looking at my finances
+# th= หลบไม่ดูเพราะกลัวเป็นเรื่องที่คนเราทำบ่อยมากนะ แต่การไม่รู้มักทำให้กังวลมากกว่าความจริง ลองนั่งพร้อมเครื่องดื่มอุ่น ๆ หายใจยาว ๆ แล้วเปิดดูแค่ 5 นาที ไม่ต้องแก้อะไร แค่รู้ตัวเลขก่อน ก็เป็นก้าวที่กล้ามากแล้ว
+# en= Avoiding it out of fear is really common, but not knowing often makes the worry bigger than reality. Sit down with a warm drink, breathe slowly, and look for just five minutes. No fixing needed, just knowing the numbers is already a brave step.
+zh? 不敢看银行账户
+zh? 一直躲着不查余额
+zh? 不敢面对自己的财务状况
+zh= 因为害怕而躲着，非常常见，但不知道往往会让担心比现实更大。泡杯热饮坐下来，慢慢呼吸，只看五分钟。不用解决什么，光是知道数字就已经是勇敢的一步了。
+
+@06
+# th? ทะเลาะกับแฟนเรื่องค่าใช้จ่าย
+# th? ที่บ้านทะเลาะกันเรื่องเงิน
+# th? เงินทำให้ครอบครัวมีปัญหา
+# en? money is causing fights at home
+# en? my family argues about money
+# en? money problems are hurting my relationship
+# th= เรื่องเงินทำให้คนที่รักกันทะเลาะกันได้ง่าย เพราะทุกคนต่างก็กังวลนะ ลองหาเวลาที่ทุกคนใจเย็น แล้วเริ่มด้วยประโยคว่า "เราอยู่ทีมเดียวกันนะ" ก่อนจะคุยตัวเลข การรู้สึกเป็นทีมช่วยให้คุยกันได้นุ่มนวลขึ้น
+# en= Money makes people who love each other argue easily, because everyone is worried. Find a time when everyone's calm and start with "We're on the same team" before getting into numbers. Feeling like a team makes the talk gentler.
+zh? 钱的事让家里吵架
+zh? 家里人为钱吵
+zh? 钱的问题影响了我们的感情
+zh= 钱很容易让相爱的人吵架，因为大家都在担心。找个大家都平静的时候，先说一句“我们是一个团队”，再谈数字。有了团队的感觉，谈话会温和很多。
+
+@07
+# th? เห็นเพื่อนใช้ชีวิตหรูแล้วรู้สึกจน
+# th? ใช้เงินตามเพื่อนจนหมดตัว
+# th? เปรียบเทียบไลฟ์สไตล์กับคนอื่นแล้วเครียด
+# en? seeing friends' lifestyles makes me feel poor
+# en? i overspend to keep up with friends
+# en? comparing my lifestyle with others stresses me out
+# th= เห็นชีวิตคนอื่นในโซเชียล มักเห็นแต่ด้านที่สวยที่สุดนะ ไม่ได้เห็นหนี้หรือความเครียดเบื้องหลัง ลองถามตัวเองว่า ฉันอยากใช้เงินกับอะไรที่สำคัญกับตัวเองจริง ๆ การใช้ตามคุณค่าของเราเองช่วยให้ใจเบากว่าใช้ตามคนอื่น
+# en= On social media we usually see only the prettiest side of other people's lives, not the debt or stress behind it. Ask yourself what you really want to spend on that matters to you. Spending by your own values feels lighter than spending to keep up.
+zh? 看朋友的生活就觉得自己好穷
+zh? 为了跟上朋友乱花钱
+zh? 跟别人比生活方式压力好大
+zh= 在社交媒体上，我们通常只看到别人生活最漂亮的一面，看不到背后的债和压力。问问自己，真正想把钱花在什么对你重要的东西上。按自己的价值观花钱，会比为了跟上别人花得更轻松。
+
+@08
+# th? เครียดแล้วช้อปปิ้ง แล้วก็เสียดาย
+# th? ซื้อของเพื่อคลายเครียด แล้วมานั่งเครียดเรื่องเงิน
+# th? ช้อปออนไลน์ตอนเครียดจนเงินหมด
+# en? i shop when stressed and then regret it
+# en? i buy things to feel better then stress about money
+# en? stress shopping is draining my bank account
+# th= ช้อปปิ้งตอนเครียดเป็นวิธีที่ใจพยายามหาความสบายนะ ไม่ต้องดุตัวเอง ลองตั้งกติกาเล็ก ๆ ว่า ก่อนกดซื้อ ใส่ตะกร้าไว้ 24 ชั่วโมงก่อน ระหว่างนั้นลองหาวิธีคลายเครียดอื่น เช่น เดินเล่นหรือหายใจยาว ๆ
+# en= Stress shopping is your mind looking for comfort, so no need to scold yourself. Try a small rule: before buying, leave it in the cart for 24 hours. Meanwhile, try another way to unwind, like a walk or some slow breaths.
+zh? 压力大就购物 然后后悔
+zh? 买东西让自己好受 然后又为钱发愁
+zh? 报复性消费把钱包掏空了
+zh= 压力购物是心在找安慰，不用骂自己。试一个小规则：买之前先在购物车里放二十四小时。这期间，试试别的放松方式，比如散个步或者慢慢呼吸几次。
+
+@09
+# th? กังวลเรื่องบิลที่ต้องจ่ายเดือนนี้
+# th? ค่าบ้านค่ารถค่าบัตรมาพร้อมกัน
+# th? บิลเยอะจนกลัวจ่ายไม่ไหว
+# en? worried about paying the bills this month
+# en? rent, car and credit card all due at once
+# en? so many bills i'm scared i can't pay
+# th= บิลมาพร้อมกันทำให้ใจหนักมากเลยนะ ลองเขียนบิลทั้งหมดพร้อมวันครบกำหนด แล้วเรียงตามความจำเป็น ถ้ามีบิลไหนที่น่าจะจ่ายไม่ทัน ลองติดต่อขอผ่อนผันก่อนครบกำหนด การติดต่อก่อนมักมีทางเลือกมากกว่านะ
+# en= Bills arriving together weigh heavily. Write them all down with their due dates and sort them by necessity. If one looks likely to be late, contact them before the due date to ask about options. Reaching out early usually gives you more choices.
+zh? 担心这个月的账单付不起
+zh? 房租车贷信用卡全挤在一起
+zh? 账单太多 怕付不上
+zh= 账单一起来，真的很压人。把它们连同到期日全写下来，按必要程度排序。如果有一笔可能会晚，在到期前主动联系问问有什么办法。早点联系，通常会多一些选择。
+
+@10
+# th? ทำยังไงให้เลิกกังวลเรื่องเงิน
+# th? อยากสบายใจเรื่องเงินมากขึ้น
+# th? มีวิธีจัดการความเครียดเรื่องเงินไหม
+# en? how do i stop worrying about money
+# en? how to cope with money anxiety
+# en? i want to feel calmer about my finances
+# th= ความกังวลเรื่องเงินลดลงได้เมื่อเรา "เข้าหา" มันทีละนิดแทนการหลบนะ ลองนัดกับตัวเองสัปดาห์ละครั้ง 15 นาทีดูเรื่องเงิน แล้วทำหนึ่งก้าวเล็ก ๆ ถ้ามีหนี้ที่หนักใจ มีหน่วยงานที่ให้คำปรึกษาเรื่องหนี้ฟรี ลองหาข้อมูลดูนะ
+# en= Money worry eases when we approach it a little at a time instead of avoiding it. Set a weekly fifteen-minute money date with yourself and take one small step each time. If debt is weighing on you, there are free official debt advice services worth looking into.
+zh? 怎么才能不为钱焦虑
+zh? 怎么应对金钱焦虑
+zh? 想对自己的财务状况安心一点
+zh= 一点一点靠近钱的问题，而不是躲开，担心就会减轻。每周跟自己约一个十五分钟的“理财约会”，每次迈一小步。如果债务压着你，有免费的官方债务咨询服务值得了解。

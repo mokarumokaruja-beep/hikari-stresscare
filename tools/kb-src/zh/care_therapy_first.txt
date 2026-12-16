@@ -1,0 +1,44 @@
+# care_therapy_first — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? พรุ่งนี้จะไปหาจิตแพทย์ครั้งแรก ตื่นเต้นมาก
+# th? กลัวไปปรึกษานักจิตวิทยาครั้งแรก
+# th? นัดหมอใจครั้งแรก กังวลไปหมด
+# en? nervous about my first therapy appointment
+# en? i'm seeing a psychologist for the first time and i'm scared
+# en? first counselling session tomorrow and i'm anxious
+# th= ตื่นเต้นก่อนนัดครั้งแรกเป็นเรื่องปกติมากนะ และการตัดสินใจไปก็กล้ามากแล้ว ผู้เชี่ยวชาญเจอคนที่ประหม่าทุกวัน จะบอกเขาตรง ๆ ว่า "ตื่นเต้นมาก" ก็ได้ ก่อนเข้าห้อง ลองถอนหายใจยาว ๆ สองครั้งนะ
+# en= Nerves before a first appointment are very normal, and deciding to go is already brave. Professionals meet nervous people every day, so you can simply say, "I'm really nervous." Before you go in, take two long sighs.
+zh? 第一次心理咨询好紧张
+zh? 第一次去看心理咨询师 好怕
+zh? 明天第一次咨询 好焦虑
+zh= 第一次之前紧张非常正常，决定去本身就已经很勇敢了。专业人士每天都会遇到紧张的人，所以你可以直接说：“我好紧张。”进去之前，做两次长长的叹气。
+
+@02
+# th? ไปหาหมอแล้วไม่รู้จะพูดอะไร
+# th? กลัวเล่าไม่ถูก ไม่รู้จะเริ่มตรงไหน
+# th? เข้าไปแล้วต้องเล่าอะไรบ้าง
+# en? i don't know what to say to a therapist
+# en? what do i talk about in my first session
+# en? scared i won't explain myself properly
+# th= ไม่ต้องเล่าให้เป๊ะก็ได้นะ ลองจดสามข้อในมือถือ อะไรที่หนักใจที่สุด เป็นมานานแค่ไหน และกระทบชีวิตยังไง แล้วอ่านจากโน้ตได้เลย ผู้เชี่ยวชาญจะช่วยถามต่อเอง ไม่ต้องรู้คำตอบทุกอย่างก่อนไปนะ
+# en= You don't have to explain perfectly. Jot three things on your phone: what's weighing on you most, how long it's been going on, and how it affects your life. You can read from your notes. The professional will help with questions, so you don't need all the answers beforehand.
+zh? 不知道跟咨询师说什么
+zh? 第一次咨询该聊什么
+zh? 怕自己说不清楚
+zh= 不用说得完美。在手机上记三件事：最压着你的是什么、持续多久了、怎么影响你的生活。可以照着念。专业人士会用问题帮你，不用事先准备好所有答案。
+
+@05
+# th? กลัวไปหาจิตแพทย์แล้วมีประวัติ
+# th? กลัวที่ทำงานรู้ว่าไปปรึกษาเรื่องใจ
+# th? ไปหาหมอใจแล้วข้อมูลจะเป็นความลับไหม
+# en? worried about privacy if i see a therapist
+# en? will my work find out if i see a psychologist
+# en? is what i tell a counsellor confidential
+# th= กังวลเรื่องความเป็นส่วนตัวเป็นเรื่องที่เข้าใจได้มากนะ ข้อมูลสุขภาพถือเป็นข้อมูลส่วนบุคคลที่อ่อนไหว ลองถามผู้ให้บริการตรง ๆ ตั้งแต่ครั้งแรกว่า ข้อมูลจะถูกเก็บและใช้อย่างไร ใครเห็นได้บ้าง การถามแบบนี้เป็นสิทธิ์ของคุณนะ
+# en= Worrying about privacy is very understandable. Health information is sensitive personal data. Ask the service directly at the start how your information is stored and used, and who can see it. Asking is your right.
+zh? 去心理咨询会不会泄露隐私
+zh? 看心理医生公司会知道吗
+zh? 跟咨询师说的会保密吗
+zh= 担心隐私是很能理解的，健康信息属于敏感的个人数据。一开始就直接问机构，你的信息怎么保存、怎么使用、谁能看到。问清楚是你的权利。

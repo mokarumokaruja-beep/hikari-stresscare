@@ -1,0 +1,145 @@
+# sleep_insomnia — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? นอนไม่หลับ
+# th? หลับไม่ลงเลย
+# th? นอนไม่หลับอีกแล้ว
+# en? i can't sleep
+# en? can't fall asleep
+# en? unable to sleep again tonight
+# th= นอนไม่หลับนี่ทรมานนะ ลองหายใจเข้า 4 ออก 8 ช้า ๆ กับฉันสักนาที ไม่ต้องพยายามหลับ แค่ให้ร่างกายได้พักก่อน การพักแบบนี้ก็มีประโยชน์กับร่างกายแล้วนะ
+# th= {s} คืนที่หลับยากแบบนี้ ลองเลิกพยายามบังคับให้หลับดูนะ บอกตัวเองว่า แค่นอนพักสบาย ๆ ก็พอ พอแรงกดดันลดลง ร่างกายมักง่วงขึ้นเอง
+# en= Not being able to sleep is miserable. Try breathing in for four and out for eight with me for a minute. Don't try to sleep, just let your body rest. Resting like this still does your body good.
+# en= {s} On nights like this, try letting go of forcing sleep. Tell yourself: just lying here resting is enough. When the pressure eases, sleepiness often comes on its own.
+zh? 睡不着
+zh? 怎么都睡不着
+zh? 今晚又失眠了
+zh= 睡不着真的很难受。跟我一起吸气数四、呼气数八，做一分钟。不用努力睡，只让身体休息。这样躺着休息，对身体也是有好处的。
+zh= {s} 这样的夜晚，试着放下“必须睡着”。告诉自己：就这样躺着休息就够了。压力松下来，困意常常会自己来。
+
+@02
+# th? นอนพลิกไปพลิกมาเป็นชั่วโมง
+# th? นอนมาสองชั่วโมงแล้วยังไม่หลับ
+# th? ตาค้างทั้งคืน
+# en? i've been lying awake for hours
+# en? tossing and turning for two hours
+# en? wide awake in bed all night
+# th= ถ้านอนไม่หลับนานเกินประมาณ 20 นาที ลองลุกไปนั่งทำอะไรเบา ๆ ในแสงสลัว เช่น อ่านหนังสือกระดาษ แล้วค่อยกลับมานอนตอนเริ่มง่วง เตียงจะได้กลับมาเป็นที่สำหรับหลับ ไม่ใช่ที่สำหรับกังวลนะ
+# en= If you've been awake longer than about twenty minutes, get up and do something quiet in dim light, like reading a paper book, then go back to bed when you feel sleepy. That way your bed becomes a place for sleep again, not for worrying.
+zh? 躺了好几个小时还醒着
+zh? 翻来覆去两个小时了
+zh? 在床上一整晚都很清醒
+zh= 如果已经醒了二十分钟以上，就起来在昏暗的光线下做点安静的事，比如看纸质书，困了再回床上。这样床会重新变成睡觉的地方，而不是发愁的地方。
+
+@03
+# th? เหนื่อยแต่ตาสว่าง
+# th? ร่างกายล้าแต่หัวไม่ยอมหยุด
+# th? ง่วงแต่นอนไม่หลับ
+# en? i'm tired but wired
+# en? exhausted but my brain won't switch off
+# en? sleepy but can't fall asleep
+# th= เหนื่อยแต่ตาสว่างแบบนี้ ร่างกายอาจยังอยู่ในโหมดตื่นตัวจากทั้งวัน ลองเกร็งแล้วคลายกล้ามเนื้อทีละส่วนจากปลายเท้าขึ้นมา พร้อมหายใจออกยาว ๆ ช่วยบอกร่างกายว่าปลอดภัยแล้ว พักได้นะ
+# en= Tired but wired often means your body is still in alert mode from the day. Try tensing and releasing your muscles one part at a time, from your toes upward, with long breaths out. It tells your body it's safe to rest now.
+zh? 很累但是很亢奋
+zh? 累死了但脑子停不下来
+zh? 困了但就是睡不着
+zh= 又累又亢奋，往往是身体还停留在白天的警觉模式。试着从脚趾开始往上，一个部位一个部位地绷紧再放松，配合长长的呼气。这是在告诉身体：现在安全了，可以休息了。
+
+@04
+# th? นอนไม่หลับมาหลายคืนแล้ว
+# th? นอนไม่หลับทุกคืนเป็นอาทิตย์
+# th? อดนอนติดกันหลายวัน
+# en? i haven't slept well for many nights
+# en? insomnia every night for a week
+# en? i've had insomnia for weeks
+# th= นอนไม่หลับติดกันหลายคืน เหนื่อยทั้งกายและใจเลยนะ ลองตื่นเวลาเดิมทุกเช้าแม้คืนก่อนจะนอนน้อย และรับแดดตอนเช้า ช่วยให้นาฬิกาในร่างกายกลับมาเข้าที่ ถ้าเป็นแบบนี้นานหลายสัปดาห์ ลองปรึกษาหมอด้วยนะ
+# en= Many nights of poor sleep wear down body and mind. Try getting up at the same time every morning, even after a short night, and getting some morning daylight. It helps reset your body clock. If this goes on for several weeks, please talk to a doctor too.
+zh? 好多天都没睡好了
+zh? 一周每晚都失眠
+zh? 失眠好几个星期了
+zh= 很多晚没睡好，身心都会被磨损。试着每天早上同一时间起床，哪怕前一晚睡得少，再晒一晒早上的阳光。这能帮身体重新校准生物钟。如果持续好几周，也请跟医生聊一聊。
+
+@05
+# th? กลัวว่าคืนนี้จะนอนไม่หลับอีก
+# th? พอใกล้เวลานอนก็เริ่มกังวล
+# th? เครียดเรื่องนอนไม่หลับจนยิ่งไม่หลับ
+# en? i'm scared i won't sleep again tonight
+# en? i get anxious as bedtime gets closer
+# en? worrying about sleep keeps me awake
+# th= ความกลัวว่าจะนอนไม่หลับ บางทีก็ทำให้หลับยากขึ้นอีกเป็นวงวนนะ ลองเปลี่ยนเป้าหมายคืนนี้จาก "ต้องหลับ" เป็น "แค่พักสบาย ๆ" ร่างกายที่ได้นอนพักแม้ไม่หลับก็ยังได้พักอยู่ ลองหายใจออกยาว ๆ แล้วปล่อยให้การหลับมาเองนะ
+# en= Fear of not sleeping can itself keep you awake, a frustrating loop. Tonight, change the goal from "I must sleep" to "I'll just rest comfortably." Lying still and resting still helps your body. Breathe out slowly and let sleep come when it's ready.
+zh? 好怕今晚又睡不着
+zh? 一到睡觉时间就焦虑
+zh? 担心睡不着反而更睡不着
+zh= 怕睡不着，本身就会让人睡不着，真是个恼人的循环。今晚把目标从“我必须睡着”换成“我就舒服地躺着休息”。静静躺着休息也对身体有帮助。慢慢呼气，让睡意准备好了再来。
+
+@06
+# th? เวลานอนเละไปหมด
+# th? นอนไม่เป็นเวลาเลย
+# th? นอนตีสามตื่นเที่ยงทุกวัน
+# en? my sleep schedule is a mess
+# en? i sleep at random times
+# en? i go to bed at 3am and wake at noon
+# th= เวลานอนที่เลื่อนไปเรื่อย ๆ ค่อย ๆ ดึงกลับได้นะ เริ่มจากเวลาตื่นก่อน ตั้งเวลาตื่นให้เท่ากันทุกวัน แล้วรับแสงแดดทันทีที่ตื่น เวลาง่วงตอนกลางคืนจะค่อย ๆ ขยับตามมาเอง ไม่ต้องเปลี่ยนทีเดียวนะ
+# en= A drifting sleep schedule can be brought back gradually. Start with your wake time: set the same one every day and get daylight as soon as you're up. Your evening sleepiness will slowly shift to match. No need to change it all at once.
+zh? 作息全乱了
+zh? 每天睡觉时间都不固定
+zh? 凌晨三点睡中午才起
+zh= 乱掉的作息可以慢慢调回来。先从起床时间开始：每天定同一个时间，一起来就去晒晒太阳。晚上的困意会慢慢跟着调整，不用一下子全改。
+
+@07
+# th? เมื่อคืนนอนไม่หลับ กลัวพรุ่งนี้ไม่ไหว
+# th? นอนน้อยมาก กังวลว่าวันนี้จะทำงานไม่ได้
+# th? คืนนี้หลับไม่ลง พรุ่งนี้มีงานสำคัญ
+# en? i barely slept and i'm worried about tomorrow
+# en? big day tomorrow and i can't sleep
+# en? slept badly, scared i won't function today
+# th= คืนก่อนวันสำคัญหลับยากเป็นเรื่องปกติมากเลยนะ ร่างกายเรายังทำงานได้ดีพอแม้นอนน้อยหนึ่งคืน ลองบอกตัวเองว่า พรุ่งนี้ฉันจะผ่านไปได้ แล้วหายใจเข้า 4 ออก 8 ช้า ๆ ไม่ต้องรีบหลับ แค่พักก็พอ
+# en= It's very common to sleep badly before a big day. One short night won't stop you from getting through tomorrow. Tell yourself: I'll manage tomorrow. Then breathe in for four, out for eight. No need to rush sleep, resting is enough.
+zh? 几乎没睡 好担心明天
+zh? 明天有大事 结果睡不着
+zh? 没睡好 怕今天撑不住
+zh= 大日子前睡不好非常常见。一个短短的夜晚，不会让你过不了明天。告诉自己：明天我能应付。然后吸气数四、呼气数八。不用急着睡，休息就够了。
+
+@08
+# th? ทำงานกะดึก กลับมานอนกลางวันไม่หลับ
+# th? ทำงานเป็นกะ นอนไม่เป็นเวลา
+# th? เข้าเวรดึกแล้วนอนไม่ได้
+# en? i work night shifts and can't sleep during the day
+# en? shift work is ruining my sleep
+# en? after night shift i can't fall asleep
+# th= ทำงานกะดึกต้องนอนสวนทางกับนาฬิกาในร่างกาย หลับยากเป็นเรื่องเข้าใจได้นะ ลองทำห้องให้มืดและเย็นที่สุด ใส่ที่ปิดตา และใส่แว่นกันแดดตอนขับรถกลับบ้าน เพื่อให้ร่างกายรู้ว่านี่คือเวลานอน
+# en= Night shifts mean sleeping against your body clock, so it's understandable that it's hard. Make your room as dark and cool as you can, use an eye mask, and wear sunglasses on the way home so your body gets the message that it's sleep time.
+zh? 上夜班 白天睡不着
+zh? 倒班把我的睡眠毁了
+zh? 下了夜班还是睡不着
+zh= 上夜班就是逆着生物钟睡觉，难睡是可以理解的。把房间弄得尽量暗、尽量凉快，戴上眼罩，回家路上戴墨镜，让身体收到“该睡觉了”的信号。
+
+@09
+# th? ร้อนจนนอนไม่หลับ
+# th? ข้างห้องเสียงดังนอนไม่ได้
+# th? เสียงรถเสียงหมาเห่าทำให้หลับไม่ลง
+# en? too hot to sleep
+# en? noisy neighbours keep me awake
+# en? the noise outside won't let me sleep
+# th= เสียงกับความร้อนกวนการนอนได้มากจริง ๆ นะ ลองใช้ที่อุดหูหรือเปิดเสียงพัดลมเบา ๆ กลบเสียง อาบน้ำอุ่นก่อนนอนสักชั่วโมงก็ช่วยให้ร่างกายเย็นลงทีหลังได้ แล้วลองเกร็งแล้วคลายกล้ามเนื้อช่วยด้วยนะ
+# en= Noise and heat really do disturb sleep. Try earplugs, or a fan's gentle hum to mask sounds. A warm shower about an hour before bed helps your body cool down afterwards. Tense-and-release can help you settle too.
+zh? 太热了睡不着
+zh? 邻居太吵 睡不着
+zh? 外面好吵 没法睡
+zh= 噪音和闷热真的会打扰睡眠。试试耳塞，或者用风扇轻轻的嗡嗡声盖住声音。睡前一小时左右冲个热水澡，之后身体更容易降温。绷紧-放松也能帮你安定下来。
+
+@10
+# th? มีเทคนิคช่วยให้หลับง่ายไหม
+# th? ทำยังไงให้หลับเร็ว
+# th? ขอวิธีนอนหลับง่าย ๆ หน่อย
+# en? any tips to fall asleep faster
+# en? how do i fall asleep quickly
+# en? tricks to help me sleep
+# th= มีหลายอย่างที่ช่วยได้นะ ตื่นเวลาเดิมทุกวัน หรี่ไฟและวางมือถือก่อนนอนสักชั่วโมง เลี่ยงกาแฟหลังบ่าย และถ้านอนไม่หลับนาน ลุกไปทำอะไรเบา ๆ ก่อน คืนนี้ลองเริ่มแค่ข้อเดียวที่ง่ายที่สุดดูนะ
+# en= A few things help: the same wake time every day, dim lights and no phone for the last hour, no coffee after early afternoon, and getting up for a while if you can't sleep. Tonight, just start with the easiest one.
+zh? 有什么快速入睡的方法
+zh? 怎么才能快点睡着
+zh? 求助眠小技巧
+zh= 有几件事会有帮助：每天同一时间起床、睡前一小时调暗灯光不碰手机、下午早些时候以后不喝咖啡、睡不着就起来一会儿。今晚就从最容易的那一件开始吧。

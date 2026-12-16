@@ -1,0 +1,66 @@
+# work_mistake — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? ทำงานพลาด
+# th? วันนี้ทำงานผิดพลาดใหญ่เลย
+# th? ทำงานเสีย รู้สึกแย่มาก
+# en? i made a mistake at work
+# en? i messed up big at work today
+# en? i screwed up a task at work
+# th= พลาดแล้วใจหล่นวูบเลยใช่ไหม ความรู้สึกแย่นี้บอกว่าคุณใส่ใจงานนะ ลองหายใจออกยาว ๆ ก่อน แล้วเขียนสามบรรทัด เกิดอะไรขึ้น กระทบอะไร และก้าวแรกที่ทำได้เพื่อแก้ ค่อย ๆ ทีละข้อพอ
+# th= {s} ทุกคนที่ทำงานเคยพลาดนะ ไม่ได้แปลว่าคุณแย่ ตอนนี้ใจดีกับตัวเองหน่อย เหมือนที่จะพูดกับเพื่อนที่พลาดมา แล้วโฟกัสแค่สิ่งเดียวที่ทำได้ต่อจากนี้
+# en= That sinking feeling after a mistake is awful, and it shows you care about your work. Take a long breath out first. Then write three lines: what happened, what it affected, and one first step to fix it. One at a time is enough.
+# en= {s} Everyone who works makes mistakes. It doesn't make you bad at what you do. Be as kind to yourself right now as you'd be to a friend who slipped up, then focus on just one thing you can do next.
+zh? 我工作出错了
+zh? 今天工作上捅了大篓子
+zh? 工作搞砸了
+zh= 犯错后那种心一沉的感觉很难受，也说明你在乎自己的工作。先长长呼一口气。然后写三行：发生了什么、影响了什么、修补的第一步是什么。一件一件来就够了。
+zh= {s} 只要工作就会犯错，这不代表你不行。像对待一个失误的朋友那样温柔地对待现在的自己，然后只专注接下来能做的一件事。
+
+@02
+# th? ทำพลาด กลัวโดนไล่ออก
+# th? กลัวโดนเชิญออกเพราะงานผิด
+# th? กลัวหัวหน้าจะให้ออกเพราะเรื่องนี้
+# en? i made a mistake and i'm scared of getting fired
+# en? worried i'll lose my job over this error
+# en? terrified my boss will let me go after this
+# th= กลัวผลที่จะตามมาแบบนี้ ใจเต้นแรงได้เลยนะ ส่วนใหญ่แล้วคนไม่ได้ถูกให้ออกเพราะพลาดครั้งเดียว โดยเฉพาะถ้ารีบบอกและเสนอทางแก้ ลองหายใจออกยาว ๆ แล้วเตรียมสองประโยค บอกสิ่งที่เกิด และบอกว่าจะแก้อย่างไร
+# en= Fear about what comes next can make your heart race. Most people aren't let go over a single mistake, especially when they speak up early and offer a fix. Breathe out slowly, then prepare two sentences: what happened, and how you'll fix it.
+zh? 出错了 好怕被开除
+zh? 担心因为这个错误丢了工作
+zh? 好怕老板因为这事把我辞了
+zh= 担心接下来会怎样，心会跳得很快。大多数人不会因为一次失误就被辞退，特别是早点说出来、并提出补救办法的时候。慢慢呼气，然后准备好两句话：发生了什么，你打算怎么补救。
+
+@04
+# th? คิดวนเรื่องที่ทำพลาดไม่หยุด
+# th? ผ่านมาหลายวันแล้วยังคิดถึงงานที่ทำพลาด
+# th? เอาแต่นึกถึงความผิดพลาดซ้ำๆ
+# en? i keep replaying my mistake at work
+# en? i can't stop thinking about the error i made
+# en? days later and i'm still stuck on my mistake
+# en? i keep reliving my mistake at work
+# th= ~a ใจชอบฉายภาพเหตุการณ์ซ้ำเพื่อพยายามปกป้องเรานะ ลองพูดกับตัวเองว่า "ฉันกำลังมีความคิดว่าฉันพลาดอีกแล้ว" แล้วปล่อยให้มันลอยผ่านไปเหมือนเมฆ ไม่ต้องไล่ ไม่ต้องตาม
+# th= ~c ลองถามตัวเองว่า ถ้าเพื่อนทำพลาดแบบเดียวกัน เราจะมองเขาแย่ขนาดนี้ไหม ส่วนใหญ่คำตอบคือไม่ ลองเขียนดูว่าเรื่องนี้กระทบจริงแค่ไหน และมีอะไรที่ยังไปได้ดีอยู่บ้าง
+# en= ~a The mind replays things to try to protect us. Try saying to yourself, "I'm having the thought that I messed up again," and let it drift past like a cloud. No need to chase it away or follow it.
+# en= ~c Ask yourself: if a friend made the same mistake, would you judge them this harshly? Usually the answer is no. Write down how big the impact really is, and what is still going fine.
+zh? 脑子里一直回放工作上的失误
+zh? 停不下来想我犯的错
+zh? 好几天了还卡在那个错误上
+zh? 一遍遍重温工作里犯的错
+zh= ~a 大脑反复回放，是想保护我们。试着对自己说：“我又冒出了‘我搞砸了’这个想法”，然后让它像云一样飘过去。不用赶它走，也不用跟着它跑。
+zh= ~c 问问自己：如果朋友犯了同样的错，你会这么严厉地评判他吗？通常不会。写下影响实际有多大，还有哪些事情依然进展顺利。
+
+@06
+# th? ทำงานพลาดแต่ไม่กล้าบอกใคร
+# th? กลัวยอมรับว่าเป็นคนทำผิด
+# th? ปิดเรื่องที่พลาดไว้ ใจไม่สงบเลย
+# en? i made a mistake and i'm afraid to admit it
+# en? scared to tell my boss i messed up
+# en? hiding my mistake and it's eating me up
+# th= กลัวบอกเป็นเรื่องธรรมดามากนะ แต่การเก็บไว้มักหนักใจกว่าการพูดออกไป ลองเริ่มด้วยประโยคสั้น ๆ ว่า "ขอแจ้งเรื่องหนึ่งที่พลาดไป และนี่คือที่จะแก้" บอกเร็วมักทำให้แก้ได้ง่ายกว่า และคนส่วนใหญ่เคารพความกล้าแบบนี้
+# en= Being scared to speak up is very normal, but keeping it inside often weighs more than saying it. Start with a short line: "I need to flag something I got wrong, and here's how I'll fix it." Telling early usually makes it easier to fix, and most people respect that courage.
+zh? 出错了 不敢承认
+zh? 不敢跟领导说我搞砸了
+zh? 把错误藏着 心里好煎熬
+zh= 不敢说出来很正常，但憋在心里往往比说出来更沉。从一句短话开始：“我有件做错的事需要报告一下，这是我的补救方案。”早点说通常更好补救，大多数人也会尊重这份勇气。

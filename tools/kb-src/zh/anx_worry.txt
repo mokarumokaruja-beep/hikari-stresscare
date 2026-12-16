@@ -1,0 +1,145 @@
+# anx_worry — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? กังวลตลอดเวลา
+# th? เป็นคนขี้กังวลมาก
+# th? กังวลทุกเรื่องเลย
+# en? i worry all the time
+# en? i'm a constant worrier
+# en? i worry about everything
+# th= กังวลตลอดเวลานี่เหนื่อยมากเลยนะ สมองกำลังพยายามปกป้องคุณ แต่ทำงานหนักเกินไปหน่อย ลองกำหนด "เวลากังวล" วันละ 15 นาที พอความกังวลโผล่มานอกเวลา บอกมันว่าไว้คุยกันตอนนั้นนะ หลายคนพบว่ามันเบาลง
+# th= ใจที่กังวลตลอดเวลาต้องการที่ยึดเกาะ ลองวางเท้าแนบพื้น มองของ 5 อย่างรอบตัว ฟังเสียง 3 เสียง แล้วหายใจออกยาว ๆ ไม่ได้ทำให้เรื่องหายไป แต่ช่วยให้ใจกลับมาอยู่ตรงนี้ได้สักพัก
+# en= Worrying all the time is exhausting. Your brain is trying to protect you, it's just working overtime. Try setting a fifteen-minute "worry time" each day. When a worry shows up outside it, tell it you'll get to it then. Many people find worries shrink this way.
+# en= A mind that worries constantly needs something to hold on to. Press your feet into the floor, find five things you can see, three sounds you can hear, and breathe out slowly. It won't erase the problem, but it brings you back to the present for a while.
+zh? 我总是在担心
+zh? 我就是个操心命
+zh? 什么都担心
+zh= 一直担心真的很累。你的大脑是想保护你，只是加班过度了。试着每天定十五分钟的“担心时间”，其他时候冒出担心，就告诉它到时候再说。很多人发现这样担心会变小。
+zh= 一直在担心的心，需要一个可以抓住的东西。双脚踩稳地面，找五样看得到的东西、三种听得到的声音，然后慢慢呼气。这不会抹掉问题，但能让你回到当下一会儿。
+
+@02
+# th? กังวลเรื่องพรุ่งนี้มาก
+# th? พรุ่งนี้มีเรื่องสำคัญ กังวลจัง
+# th? ตื่นเต้นกังวลเรื่องที่จะเกิดพรุ่งนี้
+# en? i'm worried about tomorrow
+# en? anxious about something happening tomorrow
+# en? big thing tomorrow and i can't stop worrying
+# th= กังวลก่อนเรื่องสำคัญ แปลว่าเรื่องนี้มีความหมายกับคุณนะ ลองแยกว่าอะไรที่เตรียมได้คืนนี้ เตรียมให้เสร็จสักอย่างหนึ่ง ส่วนที่เหลือที่ควบคุมไม่ได้ บอกตัวเองว่าพรุ่งนี้ค่อยรับมือตอนมันมาถึง
+# en= Feeling anxious before something important means it matters to you. Pick one thing you can prepare tonight and finish it. For the parts you can't control, tell yourself you'll handle them when they arrive.
+zh? 好担心明天
+zh? 明天有事 好焦虑
+zh? 明天有大事 一直放不下心
+zh= 重要的事情之前会焦虑，说明它对你很重要。挑一件今晚能准备的事，把它做完。至于控制不了的部分，告诉自己到时候再应对。
+
+@03
+# th? กังวลโดยไม่มีเหตุผล
+# th? ใจไม่ดีแต่ไม่รู้เพราะอะไร
+# th? กระวนกระวายแบบไม่มีสาเหตุ
+# en? anxious for no reason
+# en? i feel uneasy but i don't know why
+# en? anxiety out of nowhere
+# th= ความกังวลที่ไม่รู้ที่มา บางทีมาจากร่างกายที่เหนื่อย นอนน้อย หรือกาแฟเยอะก็ได้นะ ไม่ต้องหาเหตุผลก็ได้ ลองถอนหายใจยาวสองจังหวะ แล้วถามร่างกายเบา ๆ ว่าตอนนี้ต้องการอะไร น้ำ อาหาร หรือการพัก
+# en= Anxiety with no clear cause sometimes comes from a tired body, short sleep or too much coffee. You don't need to find a reason. Try a double sigh, then gently ask your body what it needs right now: water, food, or rest.
+zh? 莫名其妙地焦虑
+zh? 心里不安但不知道为什么
+zh? 突然就焦虑起来了
+zh= 没有明确原因的焦虑，有时来自身体累了、睡得少或者咖啡喝多了。你不需要找到原因。试试两次叹气，然后温柔地问问身体现在需要什么：水、食物，还是休息？
+
+@04
+# th? เป็นห่วงคนที่บ้าน
+# th? กังวลเรื่องพ่อแม่
+# th? ห่วงครอบครัวจนไม่มีสมาธิ
+# en? i'm worried about my family
+# en? worried sick about my parents
+# en? i can't focus because i'm worried about my family
+# th= ห่วงคนที่เรารักเป็นความรู้สึกที่มาจากความรักนะ ลองดูว่ามีอะไรเล็ก ๆ ที่ทำได้ตอนนี้ไหม เช่น โทรถามข่าว หรือส่งข้อความหาเขา ส่วนเรื่องที่อยู่นอกเหนือการควบคุม ลองให้ตัวเองได้พักจากมันบ้างนะ
+# en= Worrying about the people you love comes from love. Is there something small you can do now, like calling or sending them a message? For what's beyond your control, let yourself rest from it now and then.
+zh? 好担心家里人
+zh? 担心爸妈担心得要命
+zh? 担心家里 没法集中注意力
+zh= 担心所爱的人，是因为爱。现在有没有什么小事能做，比如打个电话或者发条消息？至于控制不了的部分，也时不时让自己从中歇一歇。
+
+@05
+# th? กังวลเรื่องหนึ่งจบก็มีเรื่องใหม่มาอีก
+# th? ความกังวลไม่เคยหมด เรื่องใหม่มาเรื่อย
+# th? กังวลต่อกันเป็นทอด ๆ
+# en? as soon as one worry ends another starts
+# en? my worries never stop, there's always a new one
+# en? one anxious thought leads to the next
+# th= ความกังวลที่ต่อกันเป็นทอด ๆ ทำให้ใจไม่ได้พักเลยนะ ลองเขียนความกังวลทั้งหมดลงกระดาษ แล้วแบ่งเป็นสองช่อง ช่องที่ทำอะไรได้ กับช่องที่ทำอะไรไม่ได้ ช่องแรกเลือกก้าวเล็ก ๆ หนึ่งก้าว ช่องหลังลองปล่อยไว้บนกระดาษ
+# en= When worries chain together, your mind never gets a break. Write them all down and split them into two columns: things you can act on, and things you can't. Choose one tiny step from the first column. Let the second stay on the paper.
+zh? 一个担心刚完另一个又来
+zh? 担心的事永远没完 总有新的
+zh? 一个焦虑的念头接着下一个
+zh= 担心一个接一个，心就永远歇不下来。把它们都写下来，分成两栏：能行动的，和不能行动的。从第一栏里挑一个很小的步骤。第二栏就让它留在纸上。
+
+@06
+# th? ใจไม่สงบ อยู่นิ่งไม่ได้
+# th? กระวนกระวาย นั่งไม่ติด
+# th? รู้สึกร้อนรนตลอด
+# en? i feel restless and uneasy
+# en? i can't sit still, so on edge
+# en? jittery and anxious all day
+# th= ใจไม่สงบจนอยู่นิ่งไม่ได้ แปลว่าร่างกายมีพลังงานตื่นตัวค้างอยู่เยอะนะ ลองให้มันได้ออกไปทางการเคลื่อนไหว เดินเร็ว ๆ สัก 5 นาที หรือเขย่ามือเขย่าตัวแรง ๆ แล้วค่อยหายใจออกยาว ๆ ตาม
+# en= Restlessness means there's a lot of alert energy stuck in your body. Let it out through movement: a brisk five-minute walk, or shaking out your hands and body hard, then a few long breaths out.
+zh? 心神不宁 坐立不安
+zh? 坐不住 整个人很紧绷
+zh? 一整天都心慌慌的
+zh= 坐立不安，说明身体里卡着很多警觉的能量。通过动一动把它放出去：快走五分钟，或者用力甩甩手、抖抖身体，然后长长地呼几口气。
+
+@07
+# th? กลัวจะมีเรื่องร้ายเกิดขึ้น
+# th? รู้สึกเหมือนจะมีอะไรไม่ดีเกิดขึ้น
+# th? ใจหวิว ๆ กลัวโชคร้าย
+# en? i feel like something bad is going to happen
+# en? constant sense of dread
+# en? scared something terrible will happen
+# th= ความรู้สึกว่ากำลังจะมีเรื่องร้ายมันน่ากลัวจริง ๆ นะ แต่ความรู้สึกไม่ใช่คำทำนาย ลองกลับมาที่ตอนนี้ ถามตัวเองว่า ตอนนี้ตรงนี้ฉันปลอดภัยไหม แล้วหายใจออกยาว ๆ ให้ร่างกายได้รับรู้คำตอบนั้น
+# en= A sense of dread feels frightening, but a feeling isn't a prediction. Come back to now and ask yourself: right here, right now, am I safe? Then breathe out slowly and let your body take in that answer.
+zh? 总觉得要发生什么不好的事
+zh? 一直有种不祥的预感
+zh? 好怕会发生很可怕的事
+zh= 不祥的感觉很吓人，但感觉不等于预言。回到现在，问问自己：此时此地，我安全吗？然后慢慢呼气，让身体接收这个答案。
+
+@08
+# th? ตัดสินใจไปแล้วแต่ยังกังวลว่าผิด
+# th? กลัวว่าตัดสินใจพลาด
+# th? เลือกไปแล้วแต่ใจยังไม่หยุดคิด
+# en? i made a decision and now i'm worried it was wrong
+# en? scared i made the wrong choice
+# en? second-guessing a decision i already made
+# th= ตัดสินใจแล้วยังลังเล เป็นเรื่องที่คนเราเจอบ่อยมากนะ คุณเลือกจากข้อมูลที่มีในตอนนั้น ซึ่งดีที่สุดเท่าที่ทำได้แล้ว ลองถามตัวเองว่า ถ้าผลออกมาไม่ดี มีทางปรับแก้อะไรได้บ้าง การรู้ว่ายังมีทางไปต่อ ช่วยให้ใจสงบขึ้น
+# en= Second-guessing a decision is really common. You chose with the information you had at the time, which was the best you could do. Ask yourself: if it doesn't go well, how could I adjust? Knowing there's still a way forward often calms the mind.
+zh? 做了决定又担心选错了
+zh? 好怕自己选错了
+zh? 已经决定了还在反复怀疑
+zh= 对做过的决定反复怀疑，很常见。你是用当时有的信息做的选择，那已经是你能做到的最好了。问问自己：如果不顺利，我可以怎么调整？知道还有路可走，心常常就会静下来。
+
+@09
+# th? รอผลอยู่ กังวลมาก
+# th? รอข่าวอยู่ ใจไม่นิ่งเลย
+# th? รอคำตอบจากเขาอยู่ กังวลจนทำอะไรไม่ได้
+# en? waiting for results and i'm so anxious
+# en? waiting for news is killing me with anxiety
+# en? anxious while waiting for an answer
+# th= ช่วงรอคอยเป็นช่วงที่ใจทำงานหนักที่สุดเลยนะ เพราะยังไม่รู้อะไรแน่ชัด ลองหาอะไรให้มือได้ทำระหว่างรอ เช่น เดินเล่น ทำความสะอาด หรือทำอาหาร แล้วเตือนตัวเองว่า ไม่ว่าผลจะเป็นยังไง ค่อยรับมือตอนนั้น
+# en= Waiting is when the mind works hardest, because nothing is certain yet. Give your hands something to do while you wait, like a walk, some cleaning or cooking. Remind yourself that whatever the result, you'll handle it when it comes.
+zh? 等结果等得好焦虑
+zh? 等消息等得我快疯了
+zh? 在等回复 好焦虑
+zh= 等待的时候，心最忙，因为一切都还不确定。等的时候给双手找点事做，比如散步、打扫或者做饭。提醒自己，不管结果怎样，到时候你都会应对的。
+
+@10
+# th? ทำยังไงให้เลิกกังวล
+# th? อยากหยุดกังวลสักที
+# th? มีวิธีลดความกังวลไหม
+# en? how do i stop worrying
+# en? i want to stop being anxious
+# en? tips to reduce anxiety
+# th= ความกังวลไม่ต้องหายไปหมดก็อยู่ได้นะ แค่ลดให้เบาลง ลองสามอย่างนี้ หายใจออกให้ยาวกว่าเข้า กำหนดเวลากังวลวันละครั้ง และแยกเรื่องที่ควบคุมได้กับไม่ได้ ถ้ากังวลจนกระทบชีวิตเกือบทุกวันนานหลายเดือน ลองคุยกับผู้เชี่ยวชาญด้วยนะ
+# en= Worry doesn't have to vanish completely, just get lighter. Try three things: breathe out longer than you breathe in, set one worry time a day, and separate what you can control from what you can't. If worry affects your life most days for months, consider talking to a professional too.
+zh? 怎么才能不焦虑
+zh? 我不想再这么焦虑了
+zh? 缓解焦虑的方法
+zh= 担心不用完全消失，只要变轻就好。试试三件事：呼气比吸气长、每天定一个担心时间、把能控制的和不能控制的分开。如果几个月来担心几乎每天都影响生活，也可以考虑找专业人士聊聊。

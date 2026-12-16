@@ -1,0 +1,58 @@
+# sleep_wake_night — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? ตื่นตีสามแล้วนอนต่อไม่ได้
+# th? ตื่นกลางดึกทุกคืนแล้วหลับต่อไม่ลง
+# th? สะดุ้งตื่นตอนตีสองแล้วตาสว่างเลย
+# en? i wake up at 3am and can't get back to sleep
+# en? i keep waking up in the middle of the night
+# en? awake at 3am again
+# th= ตื่นกลางดึกแล้วหลับต่อไม่ได้ทำให้หงุดหงิดมากเลยนะ ลองไม่ดูนาฬิกา หายใจเข้านับสี่ ออกนับแปด ทำช้า ๆ สักหกรอบ ถ้าผ่านไปนานแล้วยังไม่หลับ ลุกไปนั่งในที่แสงสลัวทำอะไรเบา ๆ แล้วค่อยกลับมานอนตอนง่วงนะ
+# en= Waking in the night and not falling back asleep is so frustrating. Try not to check the clock. Breathe in for four and out for eight, slowly, about six rounds. If a long time passes and you're still awake, get up, sit somewhere dim and do something calm, then go back to bed when sleepy.
+ja? 夜中の3時に目が覚めて眠れない
+ja? 夜中に何度も目が覚める
+ja? また3時に起きちゃった
+ja= 夜中に起きて眠れないのは本当にもどかしいよね。時計は見ないでおこう。4つで吸って8つで吐くのを、ゆっくり6回くらい。長い時間たっても眠れなかったら、起きて薄暗いところで落ち着くことをして、眠くなったらベッドに戻ろう。
+
+@02
+# th? ตื่นบ่อยมากทั้งคืน
+# th? นอนหลับๆตื่นๆ ไม่สนิทเลย
+# th? คืนนึงตื่นสี่ห้ารอบ
+# en? i wake up many times every night
+# en? my sleep is so broken
+# en? i keep waking up all night long
+# th= นอนหลับ ๆ ตื่น ๆ ทำให้ตื่นมาเหมือนไม่ได้นอนเลยนะ ลองดูสิ่งรอบตัวก่อน ห้องมืดพอไหม เย็นพอไหม ดื่มกาแฟหลังบ่ายหรือเปล่า และตอนตื่นกลางดึกลองเกร็งแล้วคลายกล้ามเนื้อทีละส่วนตั้งแต่เท้าขึ้นมานะ
+# en= Broken sleep can leave you feeling like you didn't sleep at all. Check the basics first: is the room dark and cool enough, any coffee after lunch? When you wake at night, try tensing and releasing your muscles one area at a time, starting from your feet.
+ja? 毎晩何回も目が覚める
+ja? 睡眠がブツブツ切れる
+ja? 一晩中起きたり寝たり
+ja= 細切れの眠りだと、まったく寝てない気がするよね。まずは基本をチェック。部屋は暗くて涼しい？お昼のあとにコーヒーを飲んでないかな。夜中に起きたら、足から順に一か所ずつ力を入れてゆるめてみて。
+
+@03
+# th? ตื่นเช้ามืดเกินไป ทั้งที่ยังง่วง
+# th? ตื่นตีสี่ทุกวันทั้งที่ไม่ได้ตั้งนาฬิกา
+# th? ตื่นเร็วกว่าที่ตั้งใจตลอด
+# en? i wake up way too early
+# en? i keep waking at 4am even though i'm tired
+# en? waking up before my alarm every day
+# th= ตื่นเร็วกว่าที่อยากทั้งที่ยังเหนื่อย ทำให้วันยาวและล้าได้นะ ลองให้แสงแดดตอนเช้าบ้าง และเข้านอนกับตื่นเวลาเดิมทุกวัน ถ้าตื่นเช้ามืดพร้อมใจหม่นติดกันเกินสองสัปดาห์ ลองทำแบบคัดกรองสั้น ๆ หรือคุยกับคนที่ไว้ใจดูนะ
+# en= Waking earlier than you want while still tired makes the day long and draining. Get some morning daylight and keep the same bed and wake times every day. If early waking comes with low mood for more than two weeks, a short self-check or a talk with someone you trust may help.
+ja? 起きるのが早すぎる
+ja? 疲れてるのに4時に目が覚める
+ja? 毎日アラームより先に起きちゃう
+ja= まだ疲れてるのに早く起きちゃうと、一日が長くてしんどいよね。朝の光を浴びて、寝る時間と起きる時間を毎日そろえよう。早く目が覚めるのと気分の落ちこみが2週間以上続くなら、短いセルフチェックや、信頼できる人と話すのが助けになるかも。
+
+@09
+# th? ตื่นกลางดึกแล้วกังวลเรื่องพรุ่งนี้
+# th? สะดุ้งตื่นมาพร้อมความเครียด
+# th? ตื่นมาตอนดึกแล้วใจคิดเรื่องงานเลย
+# en? i wake up at night worrying
+# en? i wake up and immediately start stressing
+# en? i wake in the night with my mind racing about work
+# th= ตื่นมากลางดึกแล้วความกังวลรออยู่เลย ใจไม่ได้พักจริง ๆ นะ ลองวางกระดาษไว้ข้างเตียง เขียนเรื่องที่กังวลออกมาแค่บรรทัดเดียว แล้วบอกตัวเองว่า "พรุ่งนี้ค่อยดู" จากนั้นหายใจเข้านับสี่ ออกนับแปดนะ
+# en= Waking in the night to find worry already waiting means your mind never fully rests. Keep paper by the bed, write the worry down in one line, and tell yourself, "I'll look at it tomorrow." Then breathe in for four and out for eight.
+ja? 夜中に不安で目が覚める
+ja? 起きた瞬間からストレス
+ja? 夜中に起きて仕事のことで頭がいっぱい
+ja= 夜中に起きたら心配ごとがもう待ってる、それじゃ心がちゃんと休めないよね。枕元に紙を置いて、心配を一行だけ書いて「明日見るね」って自分に言おう。それから4つで吸って8つで吐いてね。

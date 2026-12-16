@@ -1,0 +1,145 @@
+# stress_general — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? เครียดมาก
+# th? ตอนนี้เครียดสุด ๆ เลย
+# th? ช่วงนี้เครียดจัง
+# en? i'm so stressed
+# en? feeling really stressed right now
+# en? stressed out today
+# th= เครียดแบบนี้ร่างกายคงตึงอยู่ด้วยแน่ ๆ ขอบคุณที่บอกฉันนะ ลองหายใจเข้าทางจมูก สูดต่ออีกนิด แล้วผ่อนออกทางปากยาว ๆ สัก 2 รอบ ตอนนี้อะไรหนักใจที่สุด?
+# th= ฟังดูหนักอยู่นะ {s} ไม่ต้องแก้ทุกอย่างตอนนี้ก็ได้ ขอแค่ 1 นาทีให้ร่างกายได้พักก่อน ลุกขยับตัวหรือหายใจออกยาว ๆ ก็ช่วยบอกร่างกายว่าปลอดภัยแล้ว
+# en= That sounds like a lot to carry, and thank you for telling me. Try one long sigh with me: breathe in through your nose, sip in a little more, then let it all out slowly through your mouth. What's weighing on you most right now?
+# en= Stress lives in the body too, {s}. You don't have to fix everything right now. Give your body one minute first: a stretch, a short walk, or a slow breath out tells it the danger has passed.
+zh? 压力好大
+zh? 最近压力山大啊
+zh? 今天好有压力 好烦
+zh= 听起来你扛了好多，谢谢你愿意告诉我。跟我一起做一次长长的叹气吧：用鼻子吸气，再补吸一小口，然后用嘴慢慢全部呼出来。现在最压着你的是什么呢？
+zh= {s} 压力也会藏在身体里。不用现在就把所有事解决。先给身体一分钟：伸个懒腰、走几步，或者慢慢呼气，让身体知道危险已经过去了。
+
+@02
+# th? เครียดแต่ไม่รู้ว่าเครียดเรื่องอะไร
+# th? รู้สึกเครียดโดยไม่มีสาเหตุ
+# th? ไม่รู้ทำไมถึงเครียด
+# en? stressed but i don't know why
+# en? i feel stressed for no reason
+# en? can't figure out what's stressing me
+# th= บางทีความเครียดก็มาจากเรื่องเล็ก ๆ หลายเรื่องรวมกันจนมองไม่ออกว่ามาจากไหน ไม่แปลกเลยนะ ลองเขียนทุกอย่างที่วนในหัวออกมาสัก 2 นาที ไม่ต้องเรียง แล้วดูว่ามีเรื่องไหนโผล่มาบ่อยที่สุด
+# en= Sometimes stress comes from lots of small things piling up, so no single cause stands out. That's really common. Try a two-minute brain dump: write everything in your head, no order needed, then see which thing shows up the most.
+zh? 莫名其妙压力很大
+zh? 不知道为啥就是很焦躁有压力
+zh? 说不出哪里有压力 就是难受
+zh= 有时候压力是很多小事堆起来的，所以找不到一个明显的原因，这很常见。试试两分钟“清空大脑”：把脑子里所有东西写下来，不用排顺序，然后看看哪件事出现得最多。
+
+@03
+# th? เครียดสะสมมาหลายอาทิตย์แล้ว
+# th? เครียดมานานมาก ไม่หายสักที
+# th? ความเครียดสะสมเยอะจนเหนื่อย
+# en? i've been stressed for weeks
+# en? the stress just keeps building up
+# en? stressed for a long time and it won't go away
+# th= เครียดสะสมนานแบบนี้ ไม่แปลกเลยที่จะรู้สึกล้า ร่างกายไม่ได้ปลดความตึงออกมานานแล้ว ลองให้มันได้ปล่อยวันละนิด เช่น เกร็งแล้วคลายกล้ามเนื้อ 3 นาที หรือเดินเร็ว ๆ สักพัก ถ้าอยากรู้ระดับความเครียด ลองทำแบบประเมินด้านล่างได้นะ
+# en= Weeks of stress without a real release would wear anyone down. Stress needs a way out of the body, not only a fix for the problem. A few minutes of tensing and releasing your muscles, or a brisk walk, each day can help. If you'd like a sense of your stress level, the check below takes a few minutes.
+zh? 压力大好几个星期了
+zh? 压力越积越多
+zh? 一直有压力 怎么都缓不过来
+zh= 好几周压力都没地方释放，谁都会被磨累的。压力需要从身体里出去，不只是把问题解决掉。每天花几分钟绷紧再放松肌肉，或者快走一会儿，都会有帮助。想了解自己的压力程度的话，下面的小测试几分钟就能做完。
+
+@04
+# th? เรื่องเล็ก ๆ หลายเรื่องรวมกันจนเครียด
+# th? มีเรื่องจุกจิกเต็มไปหมด
+# th? เรื่องเยอะไปหมดทุกทาง ทั้งงานทั้งบ้าน
+# en? lots of little things are stressing me
+# en? so many small things piling up
+# en? stressed about everything at once, work and home
+# th= เรื่องเล็กหลายเรื่องรวมกันก็หนักพอ ๆ กับเรื่องใหญ่เรื่องเดียวนะ ลองแยกเป็นสองกอง กองที่ทำได้ภายในวันนี้ กับกองที่รอได้ แล้วเลือกจากกองแรกแค่เรื่องเดียวที่เล็กที่สุดก่อน
+# en= Lots of small things can weigh as much as one big thing. Try sorting them into two piles: things you can do today, and things that can wait. Then pick just the smallest one from the first pile.
+zh? 一堆小事搞得我好烦
+zh? 好多鸡毛蒜皮的事堆在一起
+zh? 工作家里的事全挤一块了
+zh= 很多小事加起来，可能跟一件大事一样重。试着把它们分成两堆：今天能做的，和可以等的。然后从第一堆里挑最小的那一件先做。
+
+@05
+# th? เครียดจนแน่นหน้าอก ไหล่ตึงไปหมด
+# th? เครียดจนปวดคอปวดบ่า
+# th? ร่างกายตึงเพราะเครียด
+# en? so stressed my shoulders are tight
+# en? my chest feels tight from stress
+# en? stress is making my whole body tense
+# th= ร่างกายเก็บความเครียดไว้จริง ๆ นะ ลองยกไหล่ขึ้นไปใกล้หูค้างไว้ 5 วินาที แล้วปล่อยลงพร้อมหายใจออก ทำ 3 ครั้ง ถ้าแน่นหน้าอกมากหรือเจ็บผิดปกติ ไปหาหมอให้สบายใจด้วยนะ
+# en= Your body really does hold on to stress. Try lifting your shoulders up toward your ears, hold for five seconds, then drop them as you breathe out. Do it three times. If the tightness is strong or feels like pain, please get it checked by a doctor so you can feel at ease.
+zh? 压力大到肩膀好僵
+zh? 压力大得胸口发紧
+zh? 压力大全身都绷着
+zh= 身体真的会把压力存起来。试着把肩膀往耳朵方向耸起来，停五秒，然后呼气时一下放下来，做三次。如果紧绷很厉害或者变成疼痛，去找医生看看会更安心哦。
+
+@06
+# th? เครียดจนหงุดหงิดใส่คนอื่น
+# th? เครียดแล้วเผลอวีนใส่คนที่บ้าน
+# th? เครียดจนพูดแรงกับเพื่อน
+# en? i'm so stressed i keep snapping at people
+# en? stress makes me snap at my family
+# en? i was rude to someone because i'm stressed
+# th= พอเครียดเต็มแก้ว อะไรนิดเดียวก็ล้นออกมาได้ ไม่ได้แปลว่าคุณเป็นคนไม่ดีนะ ลองหาจังหวะพักสั้น ๆ ก่อนตอบคน เช่น หายใจออกยาว ๆ สองครั้ง แล้วถ้าพร้อม ค่อยบอกเขาว่า ขอโทษนะ ช่วงนี้เครียดมาก
+# en= When your stress cup is full, even small things spill over. It doesn't make you a bad person. Try a tiny pause before you respond, like two long breaths out. When you're ready, a simple "sorry, I've been really stressed" goes a long way.
+zh? 压力大到老是冲别人发火
+zh? 一有压力就对家里人凶
+zh? 压力太大 对别人态度很差
+zh= 压力的杯子满了，一点小事也会溢出来。这不代表你是坏人。回应之前给自己一个小停顿，比如两次长长的呼气。准备好了，一句简单的“对不起，我最近压力很大”就很有用了。
+
+@07
+# th? เครียดแต่ไม่มีเวลาพักเลย
+# th? ไม่มีเวลาแม้แต่จะหายใจ
+# th? ยุ่งจนไม่ได้พักสักนาที
+# en? stressed and no time to rest
+# en? i don't even have time to breathe
+# en? too busy to take any break
+# th= ยุ่งจนไม่มีช่องว่างเลยนี่เหนื่อยจริง ๆ นะ พักไม่ต้องยาวก็ได้ แค่ 60 วินาทีระหว่างงาน ลุกยืน ยืดแขน หายใจออกยาว ๆ ก็นับเป็นการพักแล้ว ลองแทรกสักครั้งก่อนเริ่มงานถัดไปนะ
+# en= Having no gap at all is exhausting. A break doesn't need to be long. Sixty seconds between tasks to stand, stretch your arms and breathe out slowly still counts. Try slipping one in before your next task.
+zh? 压力大还没时间休息
+zh? 忙到喘口气的时间都没有
+zh? 太忙了 一点空都没有
+zh= 一点空隙都没有真的很累。休息不用很长，任务之间花六十秒站起来、伸伸胳膊、慢慢呼气，也算数。下一个任务开始前，试着塞进去一个吧。
+
+@08
+# th? ทำไมเราเครียดง่ายจัง
+# th? เป็นคนเครียดง่าย ทำไงดี
+# th? ทำไมแค่นิดเดียวก็เครียดแล้ว
+# en? why do i get stressed so easily
+# en? i stress out over everything, why
+# en? how do i stop getting stressed so easily
+# th= บางช่วงที่เราพักน้อย นอนน้อย หรือแบกหลายเรื่อง ร่างกายจะไวต่อความเครียดกว่าปกติ ไม่ใช่ว่าคุณอ่อนแอนะ ลองดูพื้นฐานก่อน วันนี้ได้กินข้าว ดื่มน้ำ และพักสายตาบ้างหรือยัง?
+# en= When we're short on rest or carrying a lot, the body gets more sensitive to stress. It's not a weakness. Start with the basics: have you eaten, had water and given your eyes a rest today?
+zh? 为什么我这么容易有压力
+zh? 我什么事都紧张 为啥啊
+zh? 怎么才能不那么容易焦虑
+zh= 休息不够或者扛得太多的时候，身体会对压力更敏感，这不是软弱。先从最基本的开始：你今天吃饭了吗、喝水了吗、让眼睛休息过吗？
+
+@09
+# th? วันนี้แย่มาก เครียดสุด ๆ ขอระบายหน่อย
+# th? เจอวันหนัก ๆ มา เครียดมาก
+# th? เพิ่งเจอเรื่องเครียดมาทั้งวัน
+# en? had a really stressful day
+# en? today was so stressful i need to let it out
+# en? stressful day, just need to unload
+# th= เล่ามาได้เลยนะ ฉันฟังอยู่ วันที่หนักแบบนี้ บางทีแค่ได้พูดออกมาก็เบาลงนิดนึง พอเล่าเสร็จแล้ว ลองให้ร่างกายปิดวันด้วยการเดินช้า ๆ หรืออาบน้ำอุ่นนะ
+# en= Tell me about it, I'm listening. On days this heavy, just saying it out loud can lighten things a little. After you've let it out, help your body close the day too, with a slow walk or a warm shower.
+zh? 今天压力超大
+zh? 今天好累心 想吐槽一下
+zh? 压力好大的一天 想说说
+zh= 跟我说说吧，我在听。这么沉的一天，光是说出来就能轻一点。说完之后，也帮身体给今天收个尾，慢慢散个步或者冲个热水澡。
+
+@10
+# th? เครียดแล้วกินไม่หยุด
+# th? เครียดทีไรไถมือถือทั้งคืน
+# th? เครียดจนหาอะไรกินตลอด
+# en? i stress eat
+# en? when i'm stressed i just scroll for hours
+# en? i eat junk food every time i'm stressed
+# th= หลายคนก็หาที่พักใจแบบนี้ ไม่ต้องดุตัวเองนะ มันคือความพยายามดูแลตัวเองแบบหนึ่ง ลองเพิ่มทางเลือกอีกทางไว้ข้าง ๆ เช่น ก่อนหยิบขนมหรือมือถือ ลองเดินหรือหายใจยาว ๆ 2 นาทีก่อน แล้วค่อยตัดสินใจ
+# en= Lots of people reach for food or their phone when stressed. No need to scold yourself, it's your mind trying to find comfort. Try adding one more option: before you reach for a snack or your phone, take a two-minute walk or a few slow breaths, then decide.
+zh? 压力一大就暴饮暴食
+zh? 一有压力就刷手机刷好几个小时
+zh? 压力大就狂吃垃圾食品
+zh= 很多人有压力时都会去找吃的或者手机，不用骂自己，那是你的心在找安慰。试着多加一个选项：伸手拿零食或手机之前，先走两分钟或慢慢呼吸几次，然后再决定。

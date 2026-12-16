@@ -1,0 +1,44 @@
+# self_comparison — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? เพื่อนได้ดีกันหมด มีเราที่ยังย่ำอยู่ที่เดิม
+# th? อิจฉาเพื่อนที่ประสบความสำเร็จ
+# th? เห็นเพื่อนก้าวหน้าแล้วรู้สึกแย่
+# en? all my friends are more successful than me
+# en? i'm jealous of my friends' success
+# en? everyone is moving ahead except me
+# th= เห็นเพื่อนไปไกลแล้วรู้สึกตัวเองช้า เจ็บใจเงียบ ๆ นะ ความอิจฉาไม่ได้ทำให้คุณเป็นคนไม่ดี มันแค่บอกว่าคุณอยากได้อะไร ลองถามตัวเองว่า สิ่งที่อิจฉาคืออะไรจริง ๆ แล้วเลือกก้าวเล็ก ๆ ไปทางนั้นหนึ่งก้าว
+# en= Seeing friends go further can quietly sting. Envy doesn't make you a bad person. It just shows what you want. Ask yourself what exactly you envy, then take one small step in that direction.
+zh? 朋友们都比我成功
+zh? 好嫉妒朋友混得好
+zh? 大家都在往前走 只有我没有
+zh= 看到朋友走得更远，会悄悄刺痛。嫉妒不代表你是坏人，它只是显示了你想要什么。问问自己到底在羡慕什么，然后朝那个方向迈出一小步。
+
+@02
+# th? เล่นไอจีแล้วรู้สึกชีวิตตัวเองแย่
+# th? ดูโซเชียลแล้วรู้สึกว่าตามคนอื่นไม่ทัน
+# th? เห็นชีวิตคนอื่นในเฟซแล้วเศร้า
+# en? instagram makes me feel like i'm behind
+# en? social media makes my life look bad
+# en? scrolling makes me feel like a failure
+# th= โซเชียลคือไฮไลต์ที่คนอื่นเลือกมาแล้ว ส่วนเราเห็นชีวิตตัวเองทั้งเบื้องหลังนะ เลยเทียบกันไม่ได้ ลองสังเกตว่าเปิดแอปไหนแล้วใจตก แล้วลองพักแอปนั้นสักวัน ใช้เวลานั้นออกไปเดินหรือคุยกับคนจริงแทน
+# en= Social media is other people's chosen highlights, while you see all of your own behind-the-scenes, so it's not a fair comparison. Notice which app leaves you feeling low, and take a one-day break from it. Use that time for a walk or a real conversation.
+zh? 刷小红书觉得自己落后了
+zh? 社交媒体让我的生活看起来好糟
+zh? 刷着刷着就觉得自己很失败
+zh= 社交媒体是别人挑过的高光时刻，而你看到的是自己全部的幕后，这不是公平的比较。留意一下哪个App让你心情变差，给它放一天假。用那段时间去散散步，或者跟人真正聊聊天。
+
+@08
+# th? อายุเท่านี้แล้วยังไม่มีอะไรเลย
+# th? รู้สึกช้ากว่าคนอื่นในชีวิต
+# th? เพื่อนรุ่นเดียวกันมีบ้านมีรถแต่งงานกันหมดแล้ว
+# en? i feel so behind in life for my age
+# en? everyone my age has a house and a family already
+# en? i'm late in life compared to others
+# th= ชีวิตไม่มีตารางเวลากลางที่ทุกคนต้องตามนะ แต่ละคนมีจังหวะของตัวเอง ลองเขียนสามอย่างที่คุณผ่านหรือเรียนรู้มาในช่วงไม่กี่ปีนี้ สิ่งที่ไม่ได้อยู่ในรูปโพสต์ก็นับเป็นการเติบโตเหมือนกันนะ
+# en= Life has no master timetable everyone must follow. Each person has their own pace. Write down three things you've been through or learned in the last few years. Growth that never makes it into a post still counts.
+zh? 这个年纪了感觉人生好落后
+zh? 同龄人都有房有家庭了
+zh? 跟别人比我的人生进度太慢了
+zh= 人生没有一张所有人都必须遵守的总时间表，每个人都有自己的节奏。写下最近几年你经历过或学到的三件事。没有被发到网上的成长，也算数。

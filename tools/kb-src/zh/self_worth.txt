@@ -1,0 +1,58 @@
+# self_worth — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@02
+# th? ไม่ชอบตัวเองเลย
+# th? เกลียดตัวเอง
+# th? รู้สึกไม่ชอบตัวเองสักอย่าง
+# en? i don't like myself
+# en? i hate myself
+# en? i can't stand who i am
+# th= รู้สึกไม่ชอบตัวเองเป็นความเจ็บที่อยู่ใกล้ตัวที่สุดเลยนะ ขอบคุณที่กล้าบอก ลองเขียนถึงตัวเองเหมือนเขียนถึงเพื่อนที่กำลังรู้สึกแบบนี้ จะพูดอะไรกับเขา คำพูดใจดีแบบนั้น คุณก็สมควรได้รับเหมือนกันนะ
+# en= Not liking yourself is a hurt that's always close by. Thank you for being brave enough to say it. Try writing to yourself as if to a friend who felt this way. Whatever kind words you'd give them, you deserve them too.
+zh? 我不喜欢自己
+zh? 我讨厌自己
+zh? 受不了现在的自己
+zh= 不喜欢自己，是一种一直离你很近的痛。谢谢你勇敢地说出来。试着像写给一个有同样感受的朋友那样，写给自己。你会对他说的那些温柔的话，你也值得听到。
+
+@05
+# th? มีคนชมแล้วรับไม่ได้ รู้สึกไม่จริง
+# th? โดนชมแล้วอึดอัด ไม่เชื่อ
+# th? ใครชมก็คิดว่าเขาพูดไปงั้น
+# en? i can't accept compliments
+# en? when people praise me i don't believe them
+# en? compliments make me uncomfortable
+# th= ถ้าใจเชื่อมานานว่าตัวเองไม่ดีพอ คำชมก็จะรู้สึกแปลก ๆ ได้นะ ครั้งหน้าลองตอบแค่ "ขอบคุณนะ" โดยไม่ต้องแก้ตัว แล้วจดคำชมนั้นไว้ในโน้ต วันไหนใจไม่มั่นใจ ค่อยเปิดอ่าน
+# en= If you've long believed you're not good enough, compliments can feel strange. Next time, try just saying "thank you" without explaining it away, then note the compliment down. On days you doubt yourself, read the list.
+zh? 没法接受别人的夸奖
+zh? 别人夸我 我都不信
+zh? 被夸会很不自在
+zh= 如果你很久都相信自己不够好，被夸会觉得很奇怪。下次试着只说一句“谢谢”，不用解释，然后把这句夸奖记下来。怀疑自己的日子，就拿出这份清单读一读。
+
+@08
+# th? รู้สึกมีค่าเฉพาะตอนทำงานได้เยอะ
+# th? ถ้าไม่ได้ทำอะไรเลยรู้สึกตัวเองไม่มีค่า
+# th? คุณค่าของเราอยู่ที่ผลงานอย่างเดียว
+# en? i only feel worth something when i'm productive
+# en? if i'm not achieving i feel like nothing
+# en? my value is only my output
+# th= ถ้าคุณค่าผูกกับผลงานอย่างเดียว วันพักก็จะกลายเป็นวันที่รู้สึกแย่นะ คุณมีค่าเพราะคุณเป็นคุณ ไม่ใช่เพราะงานเสร็จกี่ชิ้น ลองนึกถึงคนที่รัก คุณรักเขาเพราะผลงานหรือเพราะตัวเขา ลองให้ความเมตตาแบบนั้นกับตัวเองบ้าง
+# en= If your worth is tied only to output, rest days start to feel bad. You matter because you're you, not because of how many tasks you finished. Think of someone you love: do you love them for their productivity, or for who they are? Offer yourself that same kindness.
+zh? 只有在高效的时候才觉得自己有价值
+zh? 没有成果就觉得自己什么都不是
+zh? 我的价值只有我的产出
+zh= 如果价值只跟产出挂钩，休息的日子就会变得难受。你重要，是因为你是你，不是因为完成了多少任务。想想你爱的人：你爱他是因为他效率高，还是因为他是他？把同样的温柔也给自己。
+
+@10
+# th? อยากมั่นใจในตัวเองมากกว่านี้
+# th? ขาดความมั่นใจ ทำยังไงดี
+# th? อยากเลิกเป็นคนไม่มั่นใจ
+# en? i want to be more confident
+# en? how do i build self confidence
+# en? i have no self confidence
+# th= ความมั่นใจมักมาหลังการลงมือ ไม่ใช่ก่อนนะ ลองเลือกเรื่องเล็ก ๆ ที่ทำได้วันนี้แล้วทำให้เสร็จ จากนั้นจดไว้หนึ่งบรรทัด ทำแบบนี้ทุกวัน หลักฐานเล็ก ๆ ที่สะสมจะค่อย ๆ บอกใจว่า "ฉันทำได้"
+# en= Confidence usually comes after action, not before. Pick one small thing you can do today, finish it, and write it down in one line. Do it daily. The little pile of evidence slowly tells your mind, "I can do this."
+zh? 想变得更自信
+zh? 怎么建立自信
+zh? 我一点自信都没有
+zh= 自信通常是在行动之后来的，不是之前。挑一件今天能做的小事，做完，用一行字记下来。每天都这样。这一小堆证据，会慢慢告诉你的心：“我做得到。”

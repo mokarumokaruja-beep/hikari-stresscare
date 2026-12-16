@@ -1,0 +1,58 @@
+# fam_money_home — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? ต้องส่งเงินให้ที่บ้านทุกเดือน
+# th? เงินเดือนออกก็ต้องส่งให้พ่อแม่ก่อน
+# th? ส่งเงินกลับบ้านทุกเดือนจนเหนื่อย
+# en? i have to send money home every month
+# en? half my salary goes to my parents
+# en? supporting my family every month is exhausting
+# th= ดูแลที่บ้านทุกเดือนเป็นความกตัญญูที่ใช้แรงมากนะ เหนื่อยได้ และไม่ได้แปลว่ารักเขาน้อยลง ลองแบ่งเงินเป็นสามก้อนทันทีที่เงินเดือนออก ส่วนให้บ้าน ส่วนใช้จ่าย และส่วนเล็ก ๆ ของตัวเอง แม้แค่นิดเดียวก็ช่วยให้ใจมั่นคงขึ้น
+# en= Supporting your family every month is a loving duty that takes a lot. It's okay to feel tired, and it doesn't mean you love them less. When your salary comes in, split it into three: family, living costs, and a small part just for you. Even a little helps you feel steadier.
+ja? 毎月実家に仕送りしなきゃいけない
+ja? 給料の半分が親に行く
+ja? 毎月家族を支えるのがしんどい
+ja= 毎月家族を支えるのは、愛のこもった役目だけど、すごく大変なことだよね。疲れていいんだよ、それで愛が少ないってことにはならないから。給料が入ったら3つに分けてみて。家族の分、生活費、それと自分だけの小さな分。少しでも、心が落ち着くよ。
+
+@02
+# th? ส่งเงินให้ที่บ้านแล้วแทบไม่เหลือใช้
+# th? ให้ที่บ้านไปหมด ตัวเองต้องกินมาม่า
+# th? เงินไม่พอใช้เองเพราะต้องส่งบ้าน
+# en? after sending money home i have almost nothing left
+# en? i give my family so much i can barely eat
+# en? not enough money for myself after supporting family
+# th= ให้ที่บ้านจนตัวเองแทบไม่เหลือ หนักมากเลยนะ การดูแลตัวเองก็เป็นส่วนหนึ่งของการดูแลครอบครัว เพราะถ้าคุณล้ม ทุกคนก็ลำบาก ลองจดรายจ่ายจำเป็นของตัวเองก่อน แล้วดูว่าส่งได้เท่าไหร่โดยที่คุณยังอยู่ได้จริง
+# en= Giving until there's almost nothing left for you is really heavy. Taking care of yourself is part of taking care of your family, because if you fall, everyone struggles. Write down your own essential costs first, then see how much you can send while still truly getting by.
+ja? 仕送りしたら手元にほとんど残らない
+ja? 家族にあげすぎて自分の食費もない
+ja? 家族を支えたら自分のお金が足りない
+ja= 自分にほとんど残らないまであげるのは、本当に重いよね。自分を大事にすることも、家族を大事にすることの一部なんだ。あなたが倒れたら、みんなが困るから。まず自分に必要な出費を書き出して、ちゃんと暮らせる範囲でいくら送れるか考えてみて。
+
+@03
+# th? ที่บ้านขอเงินเพิ่มอีกแล้ว
+# th? แม่ขอเงินอีกแล้ว ไม่รู้จะเอาที่ไหน
+# th? ญาติก็มาขอเงินด้วย ปฏิเสธไม่ได้
+# en? my family keeps asking for more money
+# en? my mom asked for money again
+# en? relatives keep asking me for money too
+# th= โดนขอเพิ่มเรื่อย ๆ ทำให้ทั้งเหนื่อยและรู้สึกผิดถ้าจะปฏิเสธนะ ลองบอกตัวเลขที่ชัด เช่น "เดือนนี้ให้ได้เท่านี้ ไม่ใช่ไม่อยากให้ แต่ไม่มีจริง ๆ" การพูดตรงแบบอ่อนโยนช่วยให้ทั้งสองฝ่ายวางแผนได้นะ
+# en= Being asked for more again and again is draining, and saying no can bring guilt. Try giving a clear number: "This month I can give this much. It's not that I don't want to, I really don't have more." Gentle honesty helps both sides plan.
+ja? 家族がもっとお金を求めてくる
+ja? またお母さんにお金を頼まれた
+ja? 親戚までお金を貸してって言ってくる
+ja= 何度ももっとと頼まれるのは消耗するし、断ると罪悪感が出てくるよね。はっきりした金額で伝えてみて。「今月はこれだけ渡せる。あげたくないんじゃなくて、本当にこれ以上ないんだ」。やさしい正直さは、お互いの計画の助けになるよ。
+
+@04
+# th? ซื้อของให้ตัวเองแล้วรู้สึกผิด
+# th? ใช้เงินกับตัวเองแล้วนึกถึงที่บ้าน
+# th? รู้สึกผิดที่อยากมีความสุขบ้าง ทั้งที่ที่บ้านลำบาก
+# en? i feel guilty spending money on myself
+# en? buying anything for me makes me think of my family
+# en? i feel bad enjoying myself when my family is struggling
+# th= รู้สึกผิดเวลาใช้เงินกับตัวเอง แปลว่าคุณรักครอบครัวมากนะ แต่คุณก็เป็นคนหนึ่งในครอบครัวที่สมควรได้รับการดูแลเหมือนกัน ลองให้ของขวัญเล็ก ๆ กับตัวเองตามงบที่ตั้งไว้ แล้วบอกตัวเองว่า "ฉันดูแลตัวเองเพื่อจะได้ดูแลคนอื่นต่อไหว"
+# en= Feeling guilty spending on yourself shows how much you love your family. But you're part of that family too, and you deserve care. Give yourself a small treat within a budget you've set, and tell yourself, "I look after myself so I can keep looking after others."
+ja? 自分にお金を使うと罪悪感
+ja? 自分のものを買うと家族のことが頭に浮かぶ
+ja? 家族が苦労してるのに楽しむのが申し訳ない
+ja= 自分にお金を使うと罪悪感があるのは、家族をすごく大切にしてるからだよね。でもあなたもその家族の一員で、大事にされていいんだよ。決めた予算の中で小さなごほうびをあげて、「自分を大事にするから、これからも人を大事にできる」って言ってあげて。

@@ -1,0 +1,44 @@
+# care_support_friend — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? เพื่อนเป็นซึมเศร้า จะช่วยยังไงดี
+# th? เพื่อนเศร้ามาก อยากช่วยแต่ไม่รู้ทำไง
+# th? แฟนดูหม่นๆมาหลายอาทิตย์ เป็นห่วง
+# en? my friend is depressed, how can i help
+# en? i want to help a friend who's really down
+# en? my partner has seemed low for weeks and i'm worried
+# th= ดีจังที่คุณเป็นห่วงเขานะ สิ่งที่ช่วยได้มากคือการฟังโดยไม่ต้องรีบแก้ ลองถามว่า "ช่วงนี้เป็นยังไงบ้าง ฉันอยู่ตรงนี้นะ" แล้วฟังเฉย ๆ ถ้าเขาดิ่งนาน ชวนเขาไปคุยกับผู้เชี่ยวชาญ หรือเสนอไปเป็นเพื่อนก็ได้
+# en= It's kind of you to care so much. Listening without rushing to fix things helps a lot. Try asking, "How have you really been? I'm here," and just listen. If they've been low for a long time, gently suggest talking to a professional, or offer to go with them.
+zh? 朋友抑郁了 我能怎么帮他
+zh? 想帮一个很低落的朋友
+zh? 对象情绪低落好几周了 好担心
+zh= 你这么在乎，真的很温柔。不急着解决、只是倾听，就很有帮助。试着问：“你最近真的还好吗？我在。”然后就听着。如果他低落了很久，温和地建议他找专业人士聊聊，或者提出陪他一起去。
+
+@03
+# th? เพื่อนร้องไห้ ไม่รู้จะปลอบยังไง
+# th? ปลอบใจคนไม่เป็น
+# th? อยากปลอบเพื่อนแต่กลัวพูดผิด
+# en? how do i comfort someone who's crying
+# en? i'm bad at comforting people
+# en? my friend is crying and i don't know what to say
+# th= ไม่ต้องมีคำพูดที่สมบูรณ์แบบนะ การอยู่ข้าง ๆ ก็ช่วยได้มากแล้ว ลองพูดสั้น ๆ ว่า "ร้องได้เลยนะ ฉันอยู่ตรงนี้" ยื่นทิชชูหรือน้ำให้ แล้วเลี่ยงคำว่า "อย่าร้อง" หรือ "ไม่เป็นไรหรอก" ให้เขาได้รู้สึกโดยไม่ถูกรีบ
+# en= You don't need perfect words. Just being there helps a lot. Try saying, "It's okay to cry. I'm here," offer a tissue or some water, and avoid "don't cry" or "it's nothing." Let them feel without being rushed.
+zh? 怎么安慰正在哭的人
+zh? 我很不会安慰人
+zh? 朋友在哭 不知道该说什么
+zh= 不需要完美的话，在旁边就已经很有帮助了。试着说：“哭出来没关系，我在。”递张纸巾或者一杯水，避免说“别哭了”或者“这没什么”。让他好好感受，不被催促。
+
+@06
+# th? ดูแลใจคนอื่นจนตัวเองหมดแรง
+# th? ฟังปัญหาเพื่อนทุกวันจนเราเหนื่อยเอง
+# th? เป็นที่พึ่งให้ทุกคน แต่ไม่มีใครถามเราเลย
+# en? supporting someone is draining me
+# en? i'm exhausted from always listening to my friend's problems
+# en? everyone leans on me but no one checks on me
+# th= คนที่คอยดูแลคนอื่นก็ต้องการคนดูแลเหมือนกันนะ เหนื่อยแบบนี้ไม่ได้แปลว่าคุณใจร้าย ลองบอกเขาอย่างอ่อนโยนว่า "วันนี้ฉันเหนื่อย ขอพักก่อนนะ" แล้วหาคนที่คุณจะเล่าเรื่องของตัวเองให้ฟังบ้าง
+# en= People who care for others need care too. Feeling drained doesn't make you unkind. Gently tell them, "I'm tired today and need a break," and find someone you can share your own feelings with.
+zh? 支撑别人把我耗干了
+zh? 一直听朋友倒苦水 好累
+zh? 大家都靠着我 却没人关心我
+zh= 照顾别人的人，也需要被照顾。觉得被耗干，不代表你不善良。温和地告诉他们：“我今天有点累，需要歇一下。”再找一个你可以分享自己感受的人。

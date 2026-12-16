@@ -1,0 +1,148 @@
+# mood_motivation — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? ไม่มีแรงจูงใจทำอะไรเลย
+# th? ไม่มีไฟจะทำอะไร
+# th? หมดแรงบันดาลใจ
+# en? i have no motivation to do anything
+# en? zero motivation lately
+# en? i can't find any motivation
+# th= ช่วงที่ไม่มีแรงจูงใจเป็นเรื่องที่ทุกคนเจอได้นะ ไม่ใช่ความผิดของคุณ ความจริงแล้วแรงจูงใจมักมาหลังจากเริ่มลงมือ ไม่ใช่ก่อน ลองเลือกสิ่งที่เล็กมาก ๆ ทำได้ใน 2 นาที แล้วทำแค่นั้นพอ
+# th= {s} บางทีแรงจูงใจหายเพราะเราเหนื่อยเกินไป ไม่ใช่เพราะขี้เกียจนะ ลองถามร่างกายว่าตอนนี้ต้องการพักก่อนไหม ถ้าใช่ พักให้เต็มที่ แล้วค่อยเริ่มเล็ก ๆ ทีหลัง
+# en= Losing motivation happens to everyone, it isn't your fault. In fact, motivation usually comes after we start, not before. Pick something really tiny that takes two minutes, and do only that.
+# en= {s} Sometimes motivation disappears because we're too tired, not because we're lazy. Ask your body if it needs rest first. If so, rest properly, and start small later.
+zh? 做什么都没动力
+zh? 最近一点动力都没有
+zh? 找不到任何动力
+zh= 失去动力每个人都会遇到，不是你的错。其实动力通常是开始之后才来的，不是之前。挑一件真的很小、两分钟能做完的事，只做那一件。
+zh= {s} 有时候没动力，是因为太累了，不是因为懒。先问问身体是不是需要休息。如果是，就好好休息，之后再从小事开始。
+
+@02
+# th? ไม่อยากลุกจากเตียง
+# th? ตื่นมาแล้วไม่อยากลุก
+# th? นอนอยู่บนเตียงทั้งเช้า
+# en? i don't want to get out of bed
+# en? i can't make myself get up
+# en? stuck in bed all morning
+# th= เช้าที่ลุกไม่ไหว ร่างกายกับใจคงหนักมากนะ ลองแบ่งให้เล็กที่สุด แค่นั่งขึ้นบนเตียง แล้ววางเท้าลงพื้น แล้วเดินไปดื่มน้ำ ทีละขั้น ไม่ต้องคิดถึงทั้งวัน ขอแค่ขั้นถัดไปก็พอ
+# en= Mornings when you can't get up mean body and mind feel heavy. Break it into the tiniest steps: sit up in bed, put your feet on the floor, walk to get some water. One step at a time. Don't think about the whole day, only the next step.
+zh? 不想起床
+zh? 怎么都起不来
+zh? 一上午都赖在床上
+zh= 起不来的早上，说明身心都很沉。把它拆成最小的步骤：在床上坐起来、双脚踩到地上、走过去倒杯水。一步一步来。别去想一整天，只想下一步。
+
+@03
+# th? ไม่อยากทำงานอดิเรกที่เคยชอบแล้ว
+# th? เลิกสนใจสิ่งที่เคยชอบ
+# th? ไม่มีอารมณ์ทำสิ่งที่ชอบ
+# en? i've lost interest in my hobbies
+# en? i don't feel like doing things i used to love
+# en? my hobbies don't excite me anymore
+# th= ตอนที่ใจเหนื่อย สิ่งที่เคยชอบก็อาจดูไม่น่าสนใจไปชั่วคราวนะ ลองทำแบบย่อส่วน เช่น ถ้าเคยชอบวาดรูป ลองขีดเส้นแค่ 3 นาที โดยไม่ต้องหวังผล ถ้าหมดความสนใจเกือบทุกอย่างนานเกินสองสัปดาห์ ลองคุยกับผู้เชี่ยวชาญด้วยนะ
+# en= When the heart is tired, things you loved can lose their pull for a while. Try a mini version: if you used to draw, doodle for three minutes with no goal. If you've lost interest in almost everything for more than two weeks, please consider talking to a professional.
+zh? 对爱好都没兴趣了
+zh? 以前喜欢的事都不想做了
+zh? 爱好都提不起劲了
+zh= 心累的时候，喜欢的事也会暂时失去吸引力。试试迷你版：如果以前爱画画，就没有目标地随手涂三分钟。如果两周以上对几乎所有事都没了兴趣，请考虑找专业人士聊聊。
+
+@04
+# th? บอกตัวเองว่าจะออกกำลังกายแต่ไม่เคยทำ
+# th? ไม่มีแรงจูงใจออกกำลังกาย
+# th? ตั้งใจจะวิ่งแต่ไม่เคยได้ไป
+# en? i can't make myself exercise
+# en? no motivation to work out
+# en? i keep planning to exercise but never do
+# th= เป้าหมายออกกำลังกายที่ใหญ่เกินไป บางทีทำให้เริ่มยากนะ ลองลดเหลือเล็กจนไม่มีข้ออ้าง เช่น ใส่รองเท้าผ้าใบแล้วเดิน 5 นาที ถ้าอยากเดินต่อค่อยไปต่อ ถ้าไม่อยากก็ถือว่าสำเร็จแล้ว
+# en= An exercise goal that's too big can make starting hard. Shrink it until there's no excuse left: put on your sneakers and walk for five minutes. If you want to keep going, great. If not, it still counts as a win.
+zh? 怎么都逼不了自己去运动
+zh? 没动力健身
+zh? 一直计划运动但从来没去
+zh= 运动目标太大，会让人很难开始。把它缩小到没有借口：穿上运动鞋，走五分钟。想继续就继续，不想也算赢了。
+
+@05
+# th? รู้ว่าต้องทำอะไรแต่ทำไม่ได้
+# th? รู้ทุกอย่างแต่ไม่ยอมลงมือ
+# th? ใจอยากทำแต่ตัวไม่ขยับ
+# en? i know what to do but i can't make myself do it
+# en? i know i should but i just don't
+# en? my mind wants to but my body won't move
+# th= ช่องว่างระหว่างรู้กับทำ เป็นเรื่องที่ทุกคนเจอนะ ไม่ใช่ว่าคุณอ่อนแอ ลองทำให้ก้าวแรกง่ายขึ้นอีก เช่น เตรียมของไว้ล่วงหน้า หรือบอกตัวเองว่า แค่เริ่มเฉย ๆ ไม่ต้องเสร็จ เมื่อแรงต้านน้อยลง ตัวจะขยับได้ง่ายขึ้น
+# en= The gap between knowing and doing is something everyone struggles with, it's not weakness. Make the first step even easier: set things up in advance, or tell yourself you're only starting, not finishing. With less resistance, your body moves more easily.
+zh? 知道该做什么但就是做不到
+zh? 道理都懂 就是不去做
+zh? 脑子想动 身体不动
+zh= 知道和做到之间的距离，每个人都在挣扎，这不是软弱。让第一步更容易一点：提前把东西准备好，或者告诉自己只是开始，不用做完。阻力小了，身体就更容易动起来。
+
+@06
+# th? แรงจูงใจมาแป๊บเดียวแล้วก็หายไป
+# th? ไฟมาเป็นพัก ๆ
+# th? เริ่มได้ไม่กี่วันก็เลิก
+# en? my motivation comes and goes
+# en? i start strong then give up after a few days
+# en? i lose steam so quickly
+# th= แรงจูงใจขึ้นลงเป็นเรื่องธรรมดามากนะ คนที่ทำอะไรได้ต่อเนื่องไม่ได้มีไฟตลอด แต่มีนิสัยเล็ก ๆ ที่ทำได้แม้วันที่ไม่มีไฟ ลองตั้ง "เวอร์ชันวันแย่" ของเป้าหมายไว้ เช่น วันไหนเหนื่อย ทำแค่ 2 นาทีก็นับ
+# en= Motivation rising and falling is completely normal. People who keep going don't always feel fired up, they have tiny habits they can do even on flat days. Set a "bad day version" of your goal: on tired days, two minutes still counts.
+zh? 动力时有时无
+zh? 每次都是开头猛 没几天就放弃
+zh? 我的热情消失得好快
+zh= 动力起起伏伏完全正常。能坚持的人并不是一直热血，而是有在没劲的日子也能做的小习惯。给目标设个“糟糕日版本”：累的时候，两分钟也算数。
+
+@07
+# th? รู้สึกตัวเองขี้เกียจ แล้วก็ละอายใจ
+# th? โกรธตัวเองที่ขี้เกียจ
+# th? เป็นคนขี้เกียจ ไม่ได้เรื่อง
+# en? i feel lazy and ashamed
+# en? i hate how lazy i am
+# en? i'm so lazy, what's wrong with me
+# th= คำว่าขี้เกียจมักไม่ใช่เรื่องจริงทั้งหมดนะ บ่อยครั้งมันคือความเหนื่อย ความกลัว หรืองานที่ใหญ่เกินไป การดุตัวเองยิ่งทำให้เริ่มยากขึ้น ลองพูดกับตัวเองเหมือนพูดกับเพื่อนว่า วันนี้ทำแค่นิดเดียวก็ได้ แล้วเริ่มจากนิดเดียวนั้น
+# en= "Lazy" is rarely the whole truth. More often it's tiredness, fear, or a task that feels too big. Scolding yourself only makes starting harder. Talk to yourself like a friend: just a little today is fine. Then start with that little bit.
+zh? 觉得自己好懒好丢人
+zh? 讨厌这么懒的自己
+zh? 我怎么这么懒 我是不是有问题
+zh= “懒”很少是全部的真相。更多时候是累了、害怕，或者任务感觉太大。骂自己只会让开始更难。像对朋友那样对自己说：今天做一点点就好。然后就从那一点点开始。
+
+@08
+# th? วันนี้ทุกอย่างดูไร้ความหมาย
+# th? ทำไปก็ไม่มีประโยชน์
+# th? ไม่เห็นว่าจะทำไปทำไม
+# th? ท้อแท้ไปหมด
+# en? everything feels pointless today
+# en? what's the point of doing anything
+# en? i don't see why i should bother
+# en? i give up
+# th= วันที่ทุกอย่างดูไร้ความหมาย ใจคงเหนื่อยมากเลยนะ ขอบคุณที่บอกฉัน ลองนึกถึงสิ่งเล็ก ๆ ที่สำคัญกับคุณ เช่น คนที่รัก สัตว์เลี้ยง หรือต้นไม้ที่ปลูก ทำอะไรเล็ก ๆ เพื่อสิ่งนั้นสักอย่าง ถ้าความรู้สึกนี้หนักขึ้น กดขอความช่วยเหลือได้เสมอนะ
+# en= Days when everything feels pointless are really tiring. Thank you for telling me. Think of something small that matters to you, a person you love, a pet, a plant you're growing, and do one little thing for it. If this feeling gets heavier, the help button is always there.
+zh? 今天感觉什么都没意义
+zh? 做什么都没意义
+zh? 不知道为什么还要费劲
+zh? 我放弃了
+zh= 觉得一切都没意义的日子，真的很累。谢谢你告诉我。想一个对你重要的小东西，一个你爱的人、一只宠物、一盆你在养的植物，为它做一件小事。如果这种感觉变得更沉，帮助按钮一直都在。
+
+@09
+# th? ไม่มีแรงทำงานบ้าน
+# th? ห้องรกมากแต่ไม่มีแรงเก็บ
+# th? จานกองเต็มซิงก์ ไม่มีแรงล้าง
+# en? no energy for chores
+# en? my room is a mess and i can't face cleaning it
+# en? dishes piling up and i have no energy
+# th= ตอนที่พลังน้อย งานบ้านก็ดูเหมือนภูเขาได้นะ ลองตั้งเวลา 5 นาที แล้วเก็บแค่จุดเดียว เช่น โต๊ะข้างเตียง หรือล้างจานแค่ 5 ใบ พอหมดเวลาจะหยุดก็ได้ จุดเล็ก ๆ ที่สะอาดช่วยให้ใจโล่งขึ้นนิดนึง
+# en= When energy is low, chores can look like a mountain. Set a five-minute timer and tackle one spot only, like the bedside table or five dishes. When the timer ends, you're allowed to stop. One small clean spot can make your mind feel a bit lighter.
+zh? 没力气做家务
+zh? 房间乱成一团 根本不想收拾
+zh? 碗堆了一堆 一点力气都没有
+zh= 能量低的时候，家务看起来像座山。定个五分钟的计时器，只收拾一个地方，比如床头柜或者五个碗。时间到了就可以停。一小块干净的地方，能让心轻一点。
+
+@10
+# th? ทำยังไงให้มีแรงจูงใจ
+# th? อยากมีไฟกลับมา
+# th? มีวิธีสร้างแรงจูงใจไหม
+# en? how do i get motivated
+# en? how to get my motivation back
+# en? tips to feel motivated again
+# th= แรงจูงใจสร้างได้จากสามอย่างนะ เริ่มให้เล็กมาก ๆ เชื่อมกับสิ่งที่สำคัญกับใจ และให้รางวัลตัวเองเมื่อทำได้ ลองถามตัวเองว่า ทำเรื่องนี้ไปเพื่อใคร หรือเพื่ออะไรที่คุณใส่ใจ แล้วเริ่มก้าวเล็กที่สุดวันนี้
+# en= Motivation grows from three things: starting really small, connecting to what matters to you, and rewarding yourself when you do it. Ask yourself who or what this is for, something you care about, then take the tiniest step today.
+zh? 怎么才能有动力
+zh? 怎么找回动力
+zh? 重新燃起动力的方法
+zh= 动力来自三件事：从很小开始、连接对你重要的东西、做到了就奖励自己。问问自己这是为了谁、为了什么，一个你在乎的东西，然后今天迈出最小的一步。

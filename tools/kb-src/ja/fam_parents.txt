@@ -1,0 +1,145 @@
+# fam_parents — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? ทะเลาะกับแม่
+# th? มีปากเสียงกับพ่อ
+# th? เพิ่งเถียงกับพ่อแม่มา
+# en? i argued with my mom
+# en? had a fight with my dad
+# en? just had an argument with my parents
+# th= ทะเลาะกับพ่อแม่ทำให้ใจหนักเป็นพิเศษนะ เพราะเรารักเขาและอยากให้เขาเข้าใจ ตอนนี้ลองให้ใจเย็นลงก่อน หายใจออกยาว ๆ หรือออกไปเดินสักพัก อยากเล่าไหมว่าเรื่องอะไรทำให้ขัดใจกัน?
+# th= {s} ทะเลาะกับคนในบ้านแล้วยังต้องเจอหน้ากันทุกวัน อึดอัดมากเลยนะ ไม่ต้องรีบคืนดีทันทีก็ได้ ให้ทั้งสองฝ่ายได้พักใจก่อน แล้วค่อยเริ่มคุยด้วยเรื่องเล็ก ๆ ที่ไม่ใช่ประเด็นที่ทะเลาะ
+# en= Fighting with your parents can feel especially heavy, because you love them and want them to understand. Let yourself cool down first, a long breath out or a short walk. Would you like to tell me what the disagreement was about?
+# en= {s} Fighting with family and still seeing them every day is so uncomfortable. You don't have to make up immediately. Give both sides time to settle, then restart with something small that isn't the issue you fought about.
+ja? お母さんとケンカした
+ja? お父さんと言い合いになった
+ja? 親とケンカしたばかり
+ja= 親とのケンカは特に重く感じるよね。大好きだからこそ、わかってほしいんだもの。まず落ち着こう。長く息を吐いたり、少し歩いたり。何で意見がぶつかったのか、話してみる？
+ja= {s} 家族とケンカして、それでも毎日顔を合わせるのは気まずいよね。すぐに仲直りしなくていいよ。お互い落ち着く時間をとって、ケンカの話題じゃない小さなことから、また始めてみよう。
+
+@02
+# th? พ่อแม่ไม่เข้าใจเราเลย
+# th? คุยกับแม่ไม่รู้เรื่อง
+# th? พ่อแม่ไม่ฟังเหตุผลเรา
+# en? my parents don't understand me
+# en? i can't get through to my mom
+# en? my parents never listen to my side
+# th= รู้สึกว่าพ่อแม่ไม่เข้าใจ เหงาและเหนื่อยใจได้มากนะ บางทีเขามองจากประสบการณ์ในยุคของเขา ลองเริ่มจากฟังเหตุผลของเขาก่อนสักนิด แล้วค่อยเล่ามุมของเราด้วยความรู้สึก เช่น "หนูรู้สึก…" หรือ "ผมรู้สึก…" มักฟังง่ายกว่าเถียงด้วยเหตุผล
+# en= Feeling that your parents don't understand you is lonely and tiring. Often they see things through their own generation's experience. Try listening to their reasons first, then share your side as feelings, "I feel…", which is usually easier to hear than a debate.
+ja? 親が私をわかってくれない
+ja? お母さんに話が通じない
+ja? 親が私の言い分を全然聞かない
+ja= 親にわかってもらえないのは、さみしくて疲れるよね。親は自分の世代の経験を通して物事を見てることが多いんだ。まず親の理由を聞いてから、「わたしは…って感じてる」って気持ちとして伝えてみて。言い合いより、ずっと届きやすいよ。
+
+@03
+# th? พ่อแม่ติทุกอย่างที่เราเลือก
+# th? แม่ไม่เคยเห็นด้วยกับการตัดสินใจของเรา
+# th? พ่อแม่ว่าเราตลอดเรื่องงานเรื่องชีวิต
+# en? my parents criticise all my choices
+# en? my mom disapproves of everything i decide
+# en? my parents always judge my life
+# th= โดนติทุกครั้งที่เลือกอะไร ทำให้ไม่มั่นใจในตัวเองได้นะ คำวิจารณ์ของพ่อแม่หลายครั้งมาจากความห่วง แม้จะพูดออกมาแรงไปหน่อย ลองบอกเขาเบา ๆ ว่า "ขอบคุณที่ห่วงนะ แต่เรื่องนี้ขอลองตัดสินใจเอง" แล้วให้เวลาเขาปรับตัว
+# en= Being criticised for every choice can shake your confidence. A lot of parental criticism comes from worry, even when it's said too harshly. Try gently saying, "Thank you for caring, but I'd like to decide this one myself," and give them time to adjust.
+ja? 親が私の選択に全部ケチをつける
+ja? 何を決めてもお母さんが反対する
+ja? 親がいつも私の生き方を批判する
+ja= 選ぶたびに批判されると、自信がぐらついちゃうよね。親の批判の多くは、言い方がきつすぎても、心配から来てるんだ。「心配してくれてありがとう。でもこれは自分で決めたいんだ」ってやさしく伝えて、慣れる時間をあげてみて。
+
+@04
+# th? แม่ชอบเอาเราไปเปรียบเทียบกับลูกคนอื่น
+# th? พ่อแม่เทียบเรากับพี่น้อง
+# th? โดนเปรียบเทียบกับลูกบ้านอื่นตลอด
+# en? my parents compare me to others
+# en? my mom always compares me with my cousins
+# en? my parents say my sibling is better
+# th= โดนเปรียบเทียบเจ็บลึกนะ เพราะมันทำให้รู้สึกว่าตัวเราไม่พอ แต่คุณค่าของคุณไม่ได้วัดจากการแข่งกับใคร ลองเขียนสิ่งที่คุณภูมิใจในตัวเองไว้สามอย่าง แล้วถ้าพร้อม บอกพ่อแม่ว่าการเปรียบเทียบทำให้รู้สึกยังไง
+# en= Being compared cuts deep, because it makes you feel you're not enough. But your worth isn't measured by competing with anyone. Write down three things you're proud of in yourself. When you're ready, tell your parents how the comparisons make you feel.
+ja? 親に他の人と比べられる
+ja? お母さんがいつも私をいとこと比べる
+ja? 親にきょうだいのほうが出来がいいって言われる
+ja= 比べられるのは深く刺さるよね。自分じゃ足りないって感じさせられるから。でもあなたの価値は、誰かとの競争で決まるものじゃないよ。自分の誇れるところを3つ書いてみて。準備ができたら、比べられるとどんな気持ちになるか親に伝えてみよう。
+
+@05
+# th? โตแล้วพ่อแม่ยังคุมทุกอย่าง
+# th? อายุสามสิบแล้วแม่ยังบังคับ
+# th? พ่อแม่ไม่ยอมให้ตัดสินใจเอง
+# en? i'm an adult but my parents still control my life
+# en? my parents won't let me make my own decisions
+# en? my mom treats me like a child
+# th= เป็นผู้ใหญ่แล้วยังรู้สึกถูกควบคุม อึดอัดและเหนื่อยใจได้นะ คุณรักพ่อแม่และก็อยากมีชีวิตของตัวเองได้ในเวลาเดียวกัน ลองเริ่มจากเรื่องเล็กที่ตัดสินใจเองได้ก่อน แล้วเล่าให้เขาฟังว่าผลออกมาดี ความเชื่อใจจะค่อย ๆ เพิ่มขึ้น
+# en= Being an adult and still feeling controlled is suffocating. You can love your parents and want your own life at the same time. Start with small decisions you can make yourself, then share with them when they go well. Trust tends to grow step by step.
+ja? 大人なのに親に人生をコントロールされてる
+ja? 親が自分で決めさせてくれない
+ja? お母さんに子ども扱いされる
+ja= 大人なのにコントロールされてる感じは、息苦しいよね。親を大切に思いながら、自分の人生を生きたいと思うのは両立するよ。自分で決められる小さなことから始めて、うまくいったら親に話してみて。信頼は少しずつ育っていくものなんだ。
+
+@06
+# th? แม่บ่นทุกวัน
+# th? พ่อบ่นไม่หยุด เหนื่อยใจ
+# th? กลับบ้านทีไรโดนบ่นทุกที
+# en? my mom nags me every day
+# en? my dad never stops complaining at me
+# en? every time i go home my parents nag
+# th= ฟังบ่นทุกวันเหนื่อยใจจริง ๆ นะ ลองหาช่วงพักสั้น ๆ ให้ตัวเองหลังโดนบ่น เช่น ออกไปเดิน หรือหายใจออกยาว ๆ สองสามครั้ง และถ้ามีเรื่องที่บ่นซ้ำบ่อย ๆ ลองคุยกันตอนอารมณ์ดีว่าเขากังวลเรื่องอะไรจริง ๆ
+# en= Hearing complaints every day is really draining. Give yourself a short reset afterwards, a walk or a few long breaths out. If the same thing comes up again and again, try asking at a calm moment what they're really worried about.
+ja? お母さんが毎日小言を言う
+ja? お父さんが私に文句ばかり言う
+ja? 実家に帰るたびに親に口うるさく言われる
+ja= 毎日小言を聞くのは本当に疲れるよね。そのあとは、散歩や長い深呼吸で小さくリセットしよう。同じことが何度も出てくるなら、落ち着いたときに、本当は何が心配なのか聞いてみて。
+
+@07
+# th? คุยกับพ่อแม่ไม่ได้ เปิดใจไม่ได้
+# th? ไม่กล้าเล่าเรื่องจริงให้ที่บ้านฟัง
+# th? กับพ่อแม่มีแต่เรื่องผิวเผิน
+# en? i can't talk openly with my parents
+# en? i hide everything from my family
+# en? my parents and i only talk about surface stuff
+# th= อยากใกล้ชิดแต่เปิดใจไม่ได้ เป็นความรู้สึกที่เหงานะ หลายบ้านในไทยไม่คุ้นกับการพูดเรื่องความรู้สึก ลองเริ่มจากเรื่องเล็กที่ปลอดภัย เช่น เล่าเรื่องดี ๆ ในวัน หรือถามเรื่องสมัยเขายังหนุ่มสาว ความใกล้ชิดมักเริ่มจากตรงนั้น
+# en= Wanting closeness but not being able to open up is lonely. Many families aren't used to talking about feelings. Start with something small and safe, like sharing a good moment from your day, or asking about their lives when they were young. Closeness often begins there.
+ja? 親と本音で話せない
+ja? 家族に何も話してない
+ja? 親とは当たりさわりのない話しかしない
+ja= 近づきたいのに心を開けないのは、さみしいよね。気持ちを話すのに慣れてない家族は多いんだ。今日のちょっといい瞬間を話したり、親の若い頃の話を聞いたり、小さくて安全なことから始めてみて。近さはそこから始まることが多いよ。
+
+@08
+# th? พ่อกับแม่ทะเลาะกันบ่อย
+# th? ที่บ้านพ่อแม่เถียงกันทุกวัน
+# th? เครียดเพราะพ่อแม่ไม่ถูกกัน
+# en? my parents fight with each other a lot
+# en? my mom and dad argue all the time
+# en? stressed because my parents don't get along
+# th= เห็นคนที่รักทะเลาะกันบ่อย ๆ ทำให้ใจไม่สงบเลยนะ เรื่องของพ่อแม่ไม่ใช่ความรับผิดชอบของคุณที่ต้องแก้ ลองดูแลใจตัวเองด้วยการมีมุมพักหรือออกไปข้างนอกบ้าง ถ้ามีการทำร้ายร่างกายหรือรู้สึกไม่ปลอดภัย ขอความช่วยเหลือได้ทันทีนะ
+# en= Watching people you love fight often leaves you unsettled. Your parents' relationship isn't yours to fix. Look after yourself with a quiet corner or time outside. If anyone is getting physically hurt or you feel unsafe, please reach out for help right away.
+ja? 親がよくケンカしてる
+ja? 両親がいつも言い争ってる
+ja? 親の仲が悪くてストレス
+ja= 大好きな人たちのケンカを見るのは、落ち着かないよね。親の関係は、あなたが直さなきゃいけないものじゃないよ。静かな場所や外で過ごす時間で、自分を守ってあげて。誰かの体が危なかったり、あなたが安全じゃないと感じたりしたら、すぐに助けを求めてね。
+
+@09
+# th? ทะเลาะกับแม่แล้วรู้สึกผิด
+# th? เถียงพ่อไปแล้วรู้สึกเป็นลูกที่ไม่ดี
+# th? พูดแรงกับแม่แล้วเสียใจมาก
+# en? i feel guilty after arguing with my mom
+# en? i feel like a bad child for fighting with my dad
+# en? i said harsh things to my parents and regret it
+# th= รู้สึกผิดหลังทะเลาะ แปลว่าคุณรักและเคารพพ่อแม่มากนะ ไม่ได้แปลว่าคุณเป็นลูกที่ไม่ดี ลองขอโทษในส่วนที่พูดแรงไป อาจเป็นข้อความสั้น ๆ หรือทำอาหารให้เขาสักมื้อ คนไทยหลายบ้านคืนดีกันด้วยการกระทำมากกว่าคำพูด
+# en= Feeling guilty after a fight shows how much you love and respect your parents. It doesn't make you a bad child. Apologise for the harsh part, maybe a short message, or cook them a meal. In many families, making up happens through actions more than words.
+ja? お母さんとケンカして罪悪感
+ja? お父さんとケンカして親不孝な気がする
+ja? 親にきついこと言って後悔してる
+ja= ケンカのあとに罪悪感があるのは、親をすごく大切に思ってるからだよ。悪い子ってことじゃないからね。きつく言った部分を謝ってみて。短いメッセージでも、ごはんを作ってあげるのでもいい。言葉より行動で仲直りする家族も多いんだ。
+
+@10
+# th? อยากมีความสัมพันธ์ที่ดีกับพ่อแม่
+# th? อยากใกล้ชิดกับแม่มากกว่านี้
+# th? อยากคุยกับพ่อแม่ให้รู้เรื่อง
+# en? i want a better relationship with my parents
+# en? how can i get closer to my mom
+# en? how do i communicate better with my parents
+# th= ดีจังที่อยากดูแลความสัมพันธ์นี้นะ ลองเริ่มจากเวลาเล็ก ๆ ที่ไม่มีเรื่องต้องตัดสิน เช่น กินข้าวด้วยกัน หรือโทรถามข่าวสั้น ๆ สม่ำเสมอ ความใกล้ชิดสร้างจากช่วงเวลาสบาย ๆ เล็ก ๆ มากกว่าการคุยเรื่องใหญ่ครั้งเดียวนะ
+# en= It's lovely that you want to care for this relationship. Start with small moments with nothing to settle, a meal together or a short regular call. Closeness is built more from small relaxed moments than from one big talk.
+ja? 親ともっといい関係になりたい
+ja? お母さんともっと仲よくなりたい
+ja? 親とうまくコミュニケーションをとるには
+ja= この関係を大事にしたいって思えるの、すてきだね。何かを決着させる必要のない小さな時間から始めてみて。一緒にごはん、短い定期的な電話。近さは一回の大きな話し合いより、気楽な小さな時間の積み重ねでできていくよ。

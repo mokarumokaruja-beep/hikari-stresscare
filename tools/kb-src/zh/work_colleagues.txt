@@ -1,0 +1,60 @@
+# work_colleagues — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? เพื่อนร่วมงานไม่ทำงาน โยนให้เราหมด
+# th? ทำงานกลุ่มแต่มีคนอู้ เราต้องทำแทน
+# th? เพื่อนในทีมเอาเปรียบ ไม่ช่วยงานเลย
+# en? my coworker doesn't do their share
+# en? i'm doing my colleague's work again
+# en? my teammate slacks off and i pick up the pieces
+# th= ทำงานแทนคนอื่นซ้ำ ๆ ทั้งเหนื่อยทั้งเจ็บใจนะ ลองคุยตรง ๆ แต่สุภาพ เล่าแค่ข้อเท็จจริง เช่น "งานส่วน A ยังไม่เสร็จ เราช่วยได้แค่ถึงพรุ่งนี้นะ" ถ้ายังเหมือนเดิม การเล่าให้หัวหน้ารู้ก็ไม่ใช่การฟ้อง แต่คือการบอกสถานะงาน
+# en= Repeatedly covering someone else's work is tiring and frustrating. Try talking directly but kindly, sticking to facts: "Part A isn't done yet. I can only help until tomorrow." If nothing changes, telling your manager isn't tattling. It's reporting where the work stands.
+zh? 同事不干自己那份活
+zh? 又在帮同事干活了
+zh? 队友摸鱼 我来收拾烂摊子
+zh= 一次次帮别人收尾，又累又憋屈。试着直接但友善地、只讲事实地说：“A部分还没做完，我只能帮到明天。”如果还是没变化，告诉领导不是打小报告，是在说明工作进度。
+
+@02
+# th? เพื่อนร่วมงานนินทาเรา
+# th? โดนคนในออฟฟิศเม้าท์ลับหลัง
+# th? รู้มาว่าคนในทีมพูดถึงเราไม่ดี
+# en? my coworkers gossip about me
+# en? people at the office talk behind my back
+# en? found out a colleague is spreading stuff about me
+# en? my coworkers talk about me
+# th= รู้ว่าโดนพูดถึงลับหลังนี่เจ็บและไม่สบายใจเลยนะ ก่อนจะทำอะไร ลองหายใจออกยาว ๆ แล้วถามตัวเองว่า เรื่องนี้กระทบงานจริงไหม ถ้ากระทบ คุยกับคนที่ไว้ใจหรือฝ่ายบุคคลได้ ถ้าไม่ คำพูดเขาบอกเรื่องของเขามากกว่าเรื่องคุณนะ
+# en= Finding out people talk about you behind your back hurts. Before you act, take a long breath out and ask: is this really affecting my work? If it is, talking to someone you trust or HR is reasonable. If not, their words say more about them than about you.
+zh? 同事在背后议论我
+zh? 办公室有人背后说我坏话
+zh? 发现同事在传我的闲话
+zh? 同事们在说我
+zh= 发现别人在背后议论你，真的很受伤。行动之前先长长呼气，问问自己：这真的影响到我的工作了吗？如果是，找信任的人或HR聊聊很合理。如果不是，他们的话说明的更多是他们自己，而不是你。
+
+@08
+# th? เพื่อนร่วมงานชอบโยนงานมาให้
+# th? โดนฝากงานตลอด ปฏิเสธไม่เป็น
+# th? พี่ในทีมเอางานตัวเองมาให้เราทำ
+# en? my coworker keeps dumping work on me
+# en? colleagues always hand their tasks to me
+# en? i get stuck with everyone else's work
+# th= ถ้าเป็นคนใจดีในทีม งานมักไหลมาหาเราง่ายเลยนะ ลองตอบแบบไม่ต้องปฏิเสธตรง ๆ ก่อน เช่น "ตอนนี้มีงาน X อยู่ ถ้ารับเพิ่มต้องเลื่อนอันไหนดี" ให้เขาเห็นภาพว่าเวลาคุณมีจำกัด แบบนี้พูดง่ายกว่าคำว่าไม่
+# en= Kind people often end up with everyone's work. Instead of a flat no, try: "I'm on X right now. If I take this, which one should move?" It shows your time is limited, and it's easier to say than no.
+zh? 同事老把活甩给我
+zh? 同事总把自己的任务丢给我
+zh? 别人的活最后都落到我头上
+zh= 好说话的人，常常最后接下所有人的活。与其直接拒绝，不如试试：“我现在在做X，如果接这个，哪个要往后放？”这能表明你的时间有限，也比说“不”容易开口。
+
+@09
+# th? เพื่อนร่วมงานพิมพ์แซะในกลุ่ม
+# th? โดนพูดจิกกัดแบบอ้อมๆ
+# th? คนในทีมชอบประชดใส่
+# en? my coworker sends passive aggressive messages
+# en? a colleague keeps making snide comments
+# en? passive aggressive emails at work
+# th= ข้อความแซะ ๆ ทำให้ต้องเดาความหมายจนเหนื่อยใจนะ ลองไม่ตอบทันที รอให้ใจเย็นก่อน แล้วตอบเฉพาะเรื่องงานแบบชัดและสุภาพ เช่น "ขอบคุณที่บอก ส่วนนี้จะแก้ภายในวันพุธ" การไม่รับลูกอารมณ์ช่วยให้คุณคุมสถานการณ์ได้มากกว่า
+# en= Passive-aggressive messages make you guess the meaning until you're worn out. Don't reply right away. Wait until you're calm, then answer only the work part, clearly and politely: "Thanks for flagging. I'll fix this by Wednesday." Not taking the emotional bait keeps you in charge.
+zh? 同事发消息阴阳怪气
+zh? 有个同事老是冷嘲热讽
+zh? 工作邮件阴阳怪气的
+zh= 阴阳怪气的消息，让你猜意思猜到精疲力尽。先别急着回。等冷静了，只回工作的部分，清楚又礼貌：“谢谢提醒，我周三前改好。”不接情绪的招，主动权就在你手里。

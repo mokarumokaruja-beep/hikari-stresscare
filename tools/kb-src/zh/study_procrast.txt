@@ -1,0 +1,63 @@
+# study_procrast — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? ผัดวันประกันพรุ่งตลอด
+# th? เลื่อนงานไปเรื่อยๆ ไม่ยอมทำสักที
+# th? ดองงานไว้ตลอดเลย
+# en? i keep procrastinating
+# en? i always put things off
+# en? i keep delaying my assignments
+# th= การผัดไม่ได้แปลว่าขี้เกียจนะ ส่วนใหญ่ใจกำลังหลบความรู้สึกไม่สบายบางอย่าง เช่น กลัวทำไม่ดี หรืองานดูใหญ่เกินไป ลองตั้งเวลาห้านาที แล้วบอกตัวเองว่าทำแค่ห้านาทีก็พอ เริ่มได้แล้วมักไปต่อได้เอง
+# en= Procrastinating doesn't mean you're lazy. Usually the mind is dodging an uncomfortable feeling, like fear of doing badly or a task that looks too big. Set a five-minute timer and tell yourself five minutes is enough. Once you start, it often keeps going.
+zh? 我一直拖延
+zh? 总是把事情往后拖
+zh? 作业一拖再拖
+zh= 拖延不代表你懒。通常是心在躲一种不舒服的感觉，比如怕做不好，或者任务看起来太大。定一个五分钟的计时器，告诉自己五分钟就够了。一旦开始，常常就会继续下去。
+
+@02
+# th? งานใหญ่มาก ไม่รู้จะเริ่มยังไง
+# th? รายงานเยอะ เริ่มไม่ถูกเลย
+# th? เปิดไฟล์แล้วก็นั่งจ้องเฉยๆ
+# en? i can't start this big project
+# en? the task is so big i don't know where to begin
+# en? i open the document and just stare at it
+# th= งานก้อนใหญ่ทำให้สมองหาทางเข้าไม่เจอนะ ลองหั่นให้เล็กจนดูง่ายเกินไป เช่น แค่ตั้งชื่อไฟล์ หรือเขียนหัวข้อสามบรรทัด ก้าวแรกที่เล็กมาก ๆ ช่วยให้สมองเลิกกลัวงานได้
+# en= A huge task leaves the brain unsure where to enter. Cut it so small it feels almost silly, like naming the file or writing three heading lines. A tiny first step helps your brain stop fearing the whole thing.
+zh? 大项目根本开不了头
+zh? 任务太大 不知道从哪下手
+zh? 打开文档就只是干瞪着
+zh= 任务太大，大脑不知道从哪里进去。把它切得小到有点好笑，比如给文件起个名，或者写三行标题。一个很小的第一步，能让大脑不再害怕整件事。
+
+@03
+# th? นั่งเล่นมือถือแทนที่จะอ่านหนังสือ
+# th? ตั้งใจจะทำงาน สุดท้ายไถติ๊กต็อกสองชั่วโมง
+# th? หยิบโทรศัพท์ทีไรหมดเวลาทุกที
+# en? i scroll my phone instead of studying
+# en? meant to work but spent two hours on tiktok
+# en? my phone eats all my study time
+# en? i waste hours on my phone instead of studying
+# th= มือถือถูกออกแบบมาให้วางยากนะ ไม่ใช่ว่าคุณใจไม่สู้ ลองวางมือถือไว้อีกห้องหรือในลิ้นชักระหว่างทำงานยี่สิบห้านาที แล้วให้รางวัลตัวเองด้วยการดูมือถือห้านาทีตอนพัก ทำให้มันไกลมือแค่นิดเดียวก็ช่วยได้มาก
+# en= Phones are designed to be hard to put down. It's not a lack of willpower. Try leaving it in another room or a drawer for a twenty-five-minute work block, then let yourself check it for five minutes on the break. Just a little distance helps a lot.
+zh? 不学习一直刷手机
+zh? 本来要干活结果刷了两小时抖音
+zh? 手机把我的学习时间全吃了
+zh? 本该学习却玩了好几个小时手机
+zh= 手机本来就是设计成让人放不下的，这不是你意志力不够。试着在二十五分钟的专注时间里把它放到另一个房间或抽屉里，休息时再看五分钟。就这一点距离，帮助很大。
+
+@04
+# th? ชอบทำงานคืนสุดท้ายก่อนส่ง
+# th? ต้องรอใกล้เดดไลน์ถึงจะทำได้
+# th? ทุกครั้งต้องปั่นงานโต้รุ่ง
+# th? ทำงานนาทีสุดท้ายตลอด
+# en? i always start the night before the deadline
+# en? i only work when the deadline is close
+# en? pulling all nighters again because i left it late
+# en? i always leave everything to the last minute
+# th= การปั่นคืนสุดท้ายเหนื่อยทั้งกายและใจนะ ครั้งหน้าลองสร้างเดดไลน์ปลอมของตัวเอง เช่น ส่งร่างแรกให้เพื่อนดูก่อนสองวัน มีคนรออยู่ช่วยให้เริ่มได้เร็วขึ้น ส่วนคืนนี้ทำทีละส่วน แล้วพักดื่มน้ำบ้างนะ
+# en= Last-night sprints wear out both body and mind. Next time, try making your own early deadline, like sending a first draft to a friend two days before. Someone waiting helps you start sooner. For tonight, work one section at a time and pause for water.
+zh? 总是deadline前一晚才开始
+zh? 不到截止日期不干活
+zh? 又因为拖到最后在熬通宵
+zh? 什么事都拖到最后一刻
+zh= 最后一晚冲刺，身心都会被耗光。下次试着给自己设个提前的截止日期，比如提前两天把初稿发给朋友。有人在等，会让你早点开始。今晚就一部分一部分来，记得停下来喝水。

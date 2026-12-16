@@ -1,0 +1,145 @@
+# mood_anger — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? โกรธมากตอนนี้
+# th? โมโหสุด ๆ
+# th? ของขึ้นมาก
+# en? i'm so angry right now
+# en? i'm furious
+# en? i'm really mad
+# th= โกรธแบบนี้แปลว่ามีอะไรสำคัญกับคุณถูกกระทบนะ ความโกรธมีพลังงานเยอะ ลองให้มันได้ออกทางร่างกายก่อน เดินเร็ว ๆ บีบลูกบอล หรือถอนหายใจยาว ๆ สองครั้ง ก่อนตอบใครหรือตัดสินใจอะไรต่อ
+# th= {s} ฉันฟังอยู่นะ โกรธได้ ไม่ต้องกดไว้ ลองรอสัก 10 นาทีก่อนพิมพ์หรือพูดอะไรกับใคร ให้ร่างกายได้เย็นลงนิดนึง แล้วค่อยดูว่าอยากจัดการเรื่องนี้แบบไหน อะไรที่ทำให้โกรธที่สุด?
+# en= Anger like this means something important to you was stepped on. Anger carries a lot of energy, so let it out through your body first: a brisk walk, squeezing a cushion, or two long sighs, before you reply to anyone or decide anything.
+# en= {s} I'm listening. It's okay to be angry, you don't have to bottle it up. Try waiting ten minutes before you type or say anything to anyone, so your body can cool down a little. Then see how you want to handle it. What made you angriest?
+ja? 今めっちゃ腹立ってる
+ja? マジでムカつく
+ja? 本当に頭にきてる
+ja= こんなに怒ってるのは、あなたにとって大事な何かが踏みにじられたからだよね。怒りにはたくさんのエネルギーがあるから、まず体から出してあげよう。早歩き、クッションをぎゅっと握る、長いため息を2回。誰かに返事したり何か決めたりするのはそのあとで。
+ja= {s} 聞いてるよ。怒っていいんだよ、ためこまなくていい。誰かに何か打ったり言ったりする前に、10分待ってみて。体が少し冷めるから。それからどうしたいか考えよう。いちばん腹が立ったのは何？
+
+@02
+# th? โกรธคนในบ้าน
+# th? โกรธแฟน
+# th? โมโหเพื่อนสนิท
+# en? i'm angry at someone close to me
+# en? so mad at my partner
+# en? furious with my family
+# th= โกรธคนที่เรารัก บางทีเจ็บกว่าโกรธคนอื่นอีกนะ เพราะเราคาดหวังจากเขามาก ลองให้ตัวเองเย็นลงก่อน แล้วค่อยบอกเขาแบบ "ฉันรู้สึก… เมื่อ… และอยากให้…" จะช่วยให้เขาฟังได้ง่ายกว่าการโทษกัน
+# en= Being angry with someone you love can hurt more than anger at anyone else, because you expect more from them. Cool down first, then try telling them: "I feel… when… and I'd like…" It's easier to hear than blame.
+ja? 身近な人に腹が立ってる
+ja? 恋人にめっちゃムカついてる
+ja? 家族にイライラが止まらない
+ja= 大切な人への怒りは、ほかの誰に対するより痛いことがあるよね。それだけ期待してるから。まず落ち着いてから「…のとき、わたしは…って感じた。…してほしいな」と伝えてみて。責める言い方より、ずっと届きやすいよ。
+
+@03
+# th? โกรธเพราะโดนเอาเปรียบ
+# th? ไม่ยุติธรรมเลย โมโหมาก
+# th? แค้นใจที่โดนแบบนี้
+# en? i'm angry because it's so unfair
+# en? furious about being treated unfairly
+# en? i got taken advantage of and i'm angry
+# th= โกรธเรื่องความไม่ยุติธรรม แปลว่าคุณให้ค่ากับความถูกต้องนะ ความรู้สึกนี้สมเหตุสมผล ลองปล่อยพลังงานโกรธออกทางร่างกายก่อน แล้วค่อยคิดว่ามีอะไรที่ทำได้จริง เช่น พูดคุย ขอความช่วยเหลือ หรือปกป้องตัวเองในครั้งหน้า
+# en= Anger at unfairness shows that you care about what's right, and the feeling makes sense. Let the anger energy out through your body first, then think about what you can actually do: talk it through, ask for support, or protect yourself next time.
+ja? 不公平すぎて腹が立つ
+ja? 不公平な扱いを受けて怒ってる
+ja? いいように利用されてムカつく
+ja= 不公平に怒るのは、正しさを大事にしてるからだよね。その気持ちはもっともだよ。まず体から怒りのエネルギーを出してあげて。それから実際にできることを考えよう。話し合う、サポートを頼む、次は自分を守る。
+
+@04
+# th? อยากตะโกนออกมาดัง ๆ
+# th? อยากกรี๊ดมาก
+# th? อยากระเบิดอารมณ์
+# en? i want to scream
+# en? i just want to yell
+# en? i feel like exploding
+# th= อยากตะโกนแปลว่าข้างในอัดแน่นมากเลยนะ ลองหาที่ปลอดภัยปล่อยออกมา เช่น ตะโกนใส่หมอน ร้องเพลงดัง ๆ ในรถ หรือเกร็งทั้งตัวแน่น ๆ 5 วินาทีแล้วปล่อย ร่างกายจะได้คลายแรงอัดนั้น
+# en= Wanting to scream means a lot is packed up inside. Find a safe way to let it out: shout into a pillow, sing loudly in the car, or tense your whole body for five seconds and release. Your body can let go of that pressure.
+ja? 叫びたい
+ja? 大声出したい
+ja? 爆発しそう
+ja= 叫びたくなるのは、中にたくさん詰まってるからだね。安全なやり方で出してみよう。枕に向かって叫ぶ、車の中で大声で歌う、全身に5秒ぐっと力を入れてゆるめる。体はその圧を手放せるよ。
+
+@05
+# th? โกรธจนใจเย็นไม่ได้
+# th? พยายามใจเย็นแล้วแต่ไม่ได้
+# th? หายโกรธไม่ได้สักที
+# en? i'm so angry i can't calm down
+# en? i've tried to calm down but i can't
+# en? the anger won't go away
+# th= ความโกรธจะค่อย ๆ ลดลงเองเมื่อร่างกายได้ปล่อยพลังงานนะ ไม่ต้องบังคับให้หายทันที ลองล้างหน้าด้วยน้ำเย็น แล้วหายใจออกยาว ๆ ช้า ๆ 5 ครั้ง หรือเดินเร็ว ๆ สักรอบ ความร้อนในตัวจะลดลงทีละนิด
+# en= Anger fades on its own once your body has released the energy. Don't force it to disappear instantly. Splash cold water on your face, take five long slow breaths out, or go for a brisk walk. The heat will come down bit by bit.
+ja? 怒りがおさまらない
+ja? 落ち着こうとしてるけど無理
+ja? イライラが全然消えない
+ja= 体がエネルギーを出しきれば、怒りは自然に引いていくんだ。すぐに消そうとしなくていいよ。冷たい水で顔を洗う、長くゆっくり5回吐く、早歩きに出る。熱は少しずつ下がっていくよ。
+
+@06
+# th? พูดแรงตอนโกรธแล้วเสียใจ
+# th? เผลอพูดไม่ดีกับเขาไปตอนโมโห
+# th? โกรธแล้วพูดอะไรไปไม่คิด
+# en? i said something hurtful when i was angry
+# en? i regret what i said in anger
+# en? i lost my temper and said things i didn't mean
+# th= ทุกคนเคยพูดอะไรที่เสียใจทีหลังตอนโกรธนะ การที่คุณรู้สึกเสียใจ แปลว่าคุณใส่ใจเขา ลองให้ใจเย็นลงก่อน แล้วขอโทษสั้น ๆ อย่างจริงใจ ไม่ต้องแก้ตัวยาว บอกว่าคุณรู้สึกยังไง และอยากทำให้ดีขึ้น
+# en= Everyone has said things in anger they later regret. Feeling bad about it shows you care. Once you've cooled down, offer a short, sincere apology without a long defence: say how you feel and that you want to make it right.
+ja? 怒ってひどいこと言っちゃった
+ja? カッとなって言ったことを後悔してる
+ja? キレて本心じゃないこと言っちゃった
+ja= 怒りにまかせて言ったことを後悔するのは、誰にでもあるよ。モヤモヤするのは、相手を大事に思ってるから。落ち着いたら、長い言い訳なしに、短く心から謝ってみて。今の気持ちと、関係を直したいことを伝えよう。
+
+@07
+# th? โกรธแต่จริง ๆ แล้วเสียใจ
+# th? ข้างนอกโกรธแต่ข้างในเจ็บ
+# th? โมโหเพราะน้อยใจ
+# en? i'm angry but really i'm hurt
+# en? underneath the anger i feel hurt
+# en? i'm mad because i feel let down
+# th= บ่อยครั้งความโกรธเป็นเหมือนเปลือกที่ปกป้องความเจ็บข้างในนะ การที่คุณมองเห็นตรงนี้ได้ เก่งมากเลย ลองวางมือที่อก แล้วยอมรับเบา ๆ ว่า ฉันเสียใจนะ ความรู้สึกที่ได้รับการยอมรับมักจะเบาลง
+# en= Anger is often a shell protecting hurt underneath, and seeing that is really insightful. Rest a hand on your chest and gently admit: I'm hurt. Feelings that get acknowledged often soften.
+ja? 怒ってるけど本当は傷ついてる
+ja? 怒りの下に悲しさがある
+ja? がっかりしたから腹が立ってる
+ja= 怒りは、その下にある傷を守る殻になってることが多いんだ。それに気づけたのは本当にすごいことだよ。胸に手を当てて、そっと認めてみて。「わたし、傷ついてるんだ」。認めてもらえた気持ちは、やわらかくなっていくことが多いよ。
+
+@08
+# th? โกรธตัวเองมาก
+# th? โมโหตัวเองที่ทำแบบนั้น
+# th? หงุดหงิดตัวเองสุด ๆ
+# en? i'm so angry at myself
+# en? furious with myself
+# en? i'm mad at myself for what i did
+# th= โกรธตัวเองแปลว่าคุณมีมาตรฐานและอยากทำให้ดีนะ แต่ความโกรธที่หันเข้าหาตัวเองแรง ๆ มักทำให้เหนื่อยมากกว่าช่วยให้ดีขึ้น ลองถามตัวเองว่า ถ้าเพื่อนทำแบบเดียวกัน เราจะพูดกับเขาว่าอะไร แล้วพูดแบบนั้นกับตัวเองดูนะ
+# en= Being angry with yourself shows you have standards and want to do well. But harsh anger turned inward usually drains more than it helps. Ask yourself what you'd say to a friend who did the same thing, then say that to yourself.
+ja? 自分にめっちゃ腹が立つ
+ja? 自分にキレてる
+ja? 自分のしたことに怒ってる
+ja= 自分に怒るのは、ちゃんとした基準があって、うまくやりたいからだよね。でも自分に向けたきつい怒りは、助けより消耗のほうが大きいことが多いんだ。同じことをした友だちになんて言うか考えて、それを自分に言ってあげて。
+
+@09
+# th? เรื่องเล็กนิดเดียวก็โมโห
+# th? ช่วงนี้ฉุนง่ายมาก
+# th? อะไรนิดหน่อยก็หัวร้อน
+# en? little things make me furious
+# en? i get angry so easily lately
+# en? the smallest things set me off
+# th= ถ้าเรื่องเล็กก็จุดชนวนได้ แปลว่าถังความอดทนอาจเต็มจากเรื่องอื่นมาแล้วนะ ลองเช็กพื้นฐาน หิวไหม เหนื่อยไหม นอนพอไหม หรือมีเรื่องค้างใจอยู่ไหม การดูแลพื้นฐานบางทีช่วยลดความฉุนได้มากเลย
+# en= If small things set you off, your patience tank may already be full from other things. Check the basics: are you hungry, tired, short on sleep, or carrying something unresolved? Looking after the basics can reduce irritability a lot.
+ja? 小さいことでブチギレそうになる
+ja? 最近すぐイライラする
+ja? ちょっとしたことでカッとなる
+ja= 小さなことで火がつくなら、我慢のタンクがほかのことでもう満タンなのかも。基本をチェックしてみて。お腹すいてる、疲れてる、寝不足、それとも何か片づいてないことがあるかな。基本を整えるだけで、イライラはかなり減るよ。
+
+@10
+# th? จะควบคุมอารมณ์โกรธยังไง
+# th? มีวิธีจัดการความโกรธไหม
+# th? อยากเป็นคนใจเย็นกว่านี้
+# en? how do i control my anger
+# en? tips to manage anger
+# en? i want to be calmer when i get angry
+# th= ความโกรธไม่ใช่ศัตรูนะ มันคือสัญญาณ ลองฝึกสามขั้น หยุด หายใจออกยาว ๆ ก่อนพูด แล้วถามตัวเองว่า ตอนนี้ฉันต้องการอะไรจริง ๆ ทำบ่อย ๆ จะเห็นว่ามีช่องว่างระหว่างโกรธกับการกระทำมากขึ้น
+# en= Anger isn't the enemy, it's a signal. Practise three steps: pause, breathe out long before speaking, then ask yourself what you really need right now. With practice, you'll notice more space between feeling angry and acting on it.
+ja? 怒りをコントロールするには
+ja? アンガーマネジメントのコツ
+ja? 怒ったときもう少し冷静でいたい
+ja= 怒りは敵じゃなくて、サインなんだ。3つのステップを練習してみて。止まる、話す前に長く吐く、今本当に必要なのは何か自分に聞く。続けると、怒りを感じてから動くまでのあいだに、すき間ができてくるよ。

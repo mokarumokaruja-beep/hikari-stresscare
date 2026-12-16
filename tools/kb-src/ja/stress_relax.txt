@@ -1,0 +1,145 @@
+# stress_relax — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? ผ่อนคลายยังไงดี
+# th? มีวิธีคลายเครียดไหม
+# th? ทำยังไงให้หายเครียด
+# en? how can i relax
+# en? what are some ways to relax
+# en? how do i relieve stress
+# th= มีหลายแบบเลย เลือกที่ทำได้ตอนนี้นะ ถอนหายใจยาว 1 นาที ยืดตัว 2 นาที เดินช้า ๆ 5 นาที หรือฟังเสียงธรรมชาติ ร่างกายชอบได้ขยับหรือหายใจออกยาว ๆ อยากลองแบบไหนก่อน?
+# th= ความเครียดคลายได้ดีเมื่อร่างกายได้ปิดวงจรของมัน เช่น ขยับตัว หายใจช้า ๆ หัวเราะ กอดใครสักคน หรือร้องไห้ก็ได้ ลองเลือกสักอย่างที่ง่ายที่สุดสำหรับวันนี้ดูนะ
+# en= There are lots of ways, so pick one that fits right now: a one-minute long sigh, a two-minute stretch, a five-minute slow walk, or some nature sounds. Bodies love to move and to breathe out slowly. Which would you like to try?
+# en= Stress eases best when your body gets to finish the stress cycle: moving, slow breathing, a good laugh, a hug, even a cry. Pick whichever one feels easiest today.
+ja? どうやってリラックスすればいい？
+ja? ストレス解消法おしえて
+ja? ストレス発散したい
+ja= いろんな方法があるから、今に合うものを一つ選んでね。1分の長いため息、2分のストレッチ、5分のゆっくり散歩、自然の音を聴くのもいいよ。体は動くことと、ゆっくり吐くことが大好きなんだ。どれを試してみる？
+ja= ストレスは、体が「ストレスのサイクル」を最後まで終えるといちばん抜けやすいんだ。体を動かす、ゆっくり呼吸する、思いきり笑う、ハグ、泣くのもそう。今日いちばんやりやすいものを選んでみてね。
+
+@02
+# th? ขอวิธีใจเย็นลงเร็ว ๆ
+# th? ตอนนี้ต้องการสงบใจด่วน
+# th? มีวิธีทำให้ใจเย็นภายในนาทีเดียวไหม
+# en? quick way to calm down right now
+# en? i need to calm down fast
+# en? how do i calm myself in a minute
+# th= ลองถอนหายใจสองจังหวะกับฉันนะ สูดเข้าทางจมูก สูดต่ออีกนิดจนเต็ม แล้วผ่อนออกทางปากยาว ๆ ช้า ๆ ทำ 2–3 รอบ เป็นวิธีที่เร็วที่สุดอย่างหนึ่งที่ช่วยให้ร่างกายผ่อนลง
+# en= Try a double-inhale sigh with me: breathe in through your nose, sip in a little more until you're full, then let it out slowly through your mouth. Two or three rounds is one of the quickest ways to help your body settle.
+ja? 今すぐ落ち着く方法ある？
+ja? 早く落ち着きたい
+ja? 1分で落ち着く方法
+ja= 一緒に「2回吸うため息」をしよう。鼻から吸って、いっぱいになるまでもうひと口吸い足して、口からゆっくり吐く。2〜3回くり返すのが、体を落ち着かせるいちばん早い方法の一つだよ。
+
+@03
+# th? วันหยุดก็ยังผ่อนคลายไม่ได้
+# th? หยุดงานแล้วแต่ใจยังไม่พัก
+# th? ได้หยุดแต่ไม่รู้สึกพักเลย
+# en? i can't relax even on my days off
+# en? even on weekends i can't unwind
+# en? i have time off but i don't feel rested
+# th= บางทีร่างกายหยุดแล้วแต่ใจยังทำงานอยู่ ลองมีพิธีเล็ก ๆ บอกตัวเองว่าเริ่มวันพักแล้ว เช่น ปิดแจ้งเตือนงาน อาบน้ำ เปลี่ยนเสื้อ แล้วออกไปเดินรับแดด ใจจะค่อย ๆ ตามร่างกายมาเองนะ
+# en= Sometimes the body stops but the mind keeps working. Try a small ritual that marks the start of rest: turn off work notifications, shower, change clothes, then step outside into daylight. Your mind tends to follow your body after a while.
+ja? 休みの日もリラックスできない
+ja? 週末なのに全然休まらない
+ja? 休みがあっても休んだ気がしない
+ja= 体は止まっても、頭がまだ働いてることってあるよね。「ここから休み」の合図になる小さな儀式を作ってみて。仕事の通知を切って、シャワーを浴びて、着替えて、外の光を浴びる。しばらくすると心も体についてくるよ。
+
+@04
+# th? ขอวิธีฝึกหายใจหน่อย
+# th? หายใจยังไงให้ผ่อนคลาย
+# th? สอนหายใจคลายเครียดหน่อย
+# en? can you teach me a breathing exercise
+# en? how should i breathe to relax
+# en? breathing technique for stress
+# th= ลองแบบนี้นะ หายใจเข้าทางจมูกนับ 4 แล้วหายใจออกทางปากช้า ๆ นับ 6 ถึง 8 หัวใจสำคัญคือหายใจออกให้ยาวกว่าเข้า ทำสัก 5 รอบ ถ้าเวียนหัวก็กลับมาหายใจปกติได้เลย
+# en= Try this: breathe in through your nose for a count of four, then out slowly through your mouth for six to eight. The key is a longer out-breath than in-breath. Do about five rounds, and if you feel dizzy, just go back to normal breathing.
+ja? 呼吸法おしえて
+ja? リラックスできる呼吸のしかた
+ja? ストレスに効く呼吸法ある？
+ja= こうしてみて。鼻から4つ数えて吸って、口から6〜8つ数えてゆっくり吐く。ポイントは吐く息を吸う息より長くすること。5回くらいやってみて、くらっとしたらいつもの呼吸に戻ってね。
+
+@05
+# th? พักสั้น ๆ ที่ทำงานทำอะไรดี
+# th? มีเวลาพัก 5 นาที ทำอะไรให้หายล้าดี
+# th? พักเบรกระหว่างงานควรทำอะไร
+# en? what should i do on a short break at work
+# en? i have 5 minutes break, how to recharge
+# en? ideas for a quick break between tasks
+# th= พัก 5 นาทีแบบนี้ดีมากนะ ลองลุกออกจากหน้าจอ ยืดคอยืดไหล่ มองไกล ๆ นอกหน้าต่าง แล้วดื่มน้ำสักแก้ว การได้ขยับและพักสายตาช่วยให้กลับมาทำงานได้สดขึ้นกว่าการไถมือถือนะ
+# en= Five minutes is great. Step away from the screen, roll your neck and shoulders, look at something far away out the window, and drink some water. Moving and resting your eyes usually refreshes you more than scrolling does.
+ja? 仕事の短い休憩って何すればいい？
+ja? 5分休憩でリフレッシュするには
+ja? 作業の合間のちょっとした休み方
+ja= 5分あれば十分だよ。画面から離れて、首と肩をぐるっと回して、窓の外の遠くを眺めて、水を飲もう。体を動かして目を休めるほうが、スマホを見るよりずっとリフレッシュできることが多いよ。
+
+@06
+# th? เลิกงานแล้วทำอะไรให้ผ่อนคลายดี
+# th? กลับถึงบ้านแล้วอยากคลายเครียด
+# th? หลังเลิกงานควรทำอะไรให้หายเหนื่อย
+# en? what can i do after work to relax
+# en? how to unwind after a long workday
+# en? i'm home from work, how do i decompress
+# th= ลองมีช่วงเปลี่ยนโหมดสั้น ๆ ระหว่างงานกับบ้านนะ เช่น เดินเล่นรอบบ้าน 10 นาที อาบน้ำอุ่น หรือฟังเพลงที่ชอบสักเพลง ให้ร่างกายรู้ว่าวันทำงานจบแล้ว แล้วค่อยทำเรื่องอื่นต่อ
+# en= Give yourself a short switch-over between work and home: a ten-minute walk around the block, a warm shower, or one favourite song. It tells your body the workday is over before you move on to the rest of your evening.
+ja? 仕事終わりにリラックスするには
+ja? 長い一日のあとの気分転換
+ja? 家に帰ってきた、どうやってオフにしよう
+ja= 仕事と家のあいだに、短い切り替えタイムを作ってみて。近所を10分歩く、あったかいシャワー、好きな曲を1曲。体に「今日の仕事はおしまい」と伝えてから、夜の時間に入ろう。
+
+@07
+# th? พักแล้วรู้สึกผิด
+# th? นั่งเฉย ๆ แล้วรู้สึกเหมือนเสียเวลา
+# th? ผ่อนคลายไม่ได้เพราะรู้สึกผิด
+# en? i feel guilty when i relax
+# en? resting makes me feel lazy
+# en? i can't enjoy downtime without guilt
+# th= หลายคนโตมากับความคิดว่าต้องขยันตลอดถึงจะดี พักแล้วเลยรู้สึกผิด แต่การพักคือส่วนหนึ่งของการทำงานได้ดีนะ เหมือนชาร์จแบต ลองบอกตัวเองเบา ๆ ว่า ฉันพักได้ เพราะฉันก็เป็นคนคนหนึ่ง
+# en= Many of us grew up believing we're only good when we're busy, so rest brings guilt. But rest is part of doing well, like charging a battery. Try telling yourself softly: I'm allowed to rest, because I'm a person too.
+ja? 休むと罪悪感
+ja? 休んでると自分がサボってる気がする
+ja? のんびりすると罪悪感がすごい
+ja= 忙しくしてるときだけ自分に価値があるって思いながら育った人は多いから、休むと罪悪感が出ちゃうんだよね。でも休むことは、ちゃんとやるための一部。電池の充電と同じだよ。そっと自分に言ってみて。「休んでいいんだ、私も人間だから」。
+
+@08
+# th? ก่อนนอนอยากผ่อนคลาย ทำไงดี
+# th? อยากให้ใจสงบก่อนเข้านอน
+# th? ทำอะไรก่อนนอนให้ใจเย็นลง
+# en? how to relax before bed
+# en? i want to calm down before sleeping
+# en? what helps me wind down at night
+# th= ก่อนนอนลองหรี่ไฟลง วางมือถือให้ไกลตัว แล้วหายใจเข้า 4 ออก 8 สักสองสามนาที หรือเกร็งแล้วคลายกล้ามเนื้อทีละส่วนตั้งแต่เท้าขึ้นมา ร่างกายจะค่อย ๆ รู้ว่าถึงเวลาพักแล้ว
+# en= Before bed, dim the lights, put your phone out of reach, then breathe in for four and out for eight for a few minutes. Or tense and release your muscles one part at a time, from your feet upward. Your body slowly learns it's time to rest.
+ja? 寝る前にリラックスする方法
+ja? 寝る前に気持ちを落ち着けたい
+ja? 夜うまくクールダウンするには
+ja= 寝る前は明かりを落として、スマホを手の届かないところに置いて、4つで吸って8つで吐くのを数分。足から上に向かって、一か所ずつ力を入れてゆるめるのもいいよ。体が少しずつ「もう休む時間だ」って覚えていくよ。
+
+@09
+# th? ตัวตึงไปหมด คลายยังไง
+# th? อยากคลายกล้ามเนื้อที่ตึง
+# th? ร่างกายเกร็งตลอด อยากให้หายตึง
+# en? how do i release tension in my body
+# en? my body is so tense, how to loosen up
+# en? how to relax tight muscles from stress
+# th= ลองเกร็งแล้วคลายนะ กำมือแน่น ๆ 5 วินาที แล้วปล่อยพร้อมหายใจออก สังเกตความต่างระหว่างตึงกับคลาย แล้วทำต่อที่ไหล่ หน้า และขา ร่างกายจะจำความรู้สึกคลายได้ดีขึ้นเรื่อย ๆ
+# en= Try tense and release: make tight fists for five seconds, then let go as you breathe out. Notice the difference between tight and loose. Then do the same with your shoulders, face and legs. Your body gets better at finding that loose feeling.
+ja? 体の緊張をほぐすには
+ja? 体ガチガチ、どうやってゆるめる？
+ja? ストレスで固まった筋肉をほぐしたい
+ja= 「力を入れてゆるめる」をやってみて。こぶしを5秒ぎゅっと握って、息を吐きながらぱっと離す。かたい感じとゆるんだ感じの違いを味わってね。肩、顔、脚でも同じように。体がゆるむ感覚を見つけるのがだんだん上手になるよ。
+
+@10
+# th? อยากทำอะไรสนุก ๆ ให้อารมณ์ดีขึ้น
+# th? มีอะไรทำให้ใจฟูบ้าง
+# th? อยากหาอะไรทำให้หายเซ็ง
+# en? something fun to lift my mood
+# en? how can i cheer myself up a bit
+# en? i want to do something that makes me feel better
+# th= ดีจังที่อยากดูแลใจตัวเองนะ ลองนึกถึงสิ่งเล็ก ๆ ที่เคยทำแล้วยิ้มได้ เช่น ฟังเพลงโปรด ดูคลิปตลก ๆ ทำขนม หรือออกไปเดินเล่นกับฉัน เลือกสักอย่างที่ใช้เวลาไม่เกิน 10 นาทีดูไหม?
+# en= I love that you want to care for your mood. Think of small things that used to make you smile: a favourite song, a funny clip, baking something, or a walk with me. Want to pick one that takes ten minutes or less?
+ja? 気分が上がる楽しいことないかな
+ja? ちょっと元気出したい
+ja? 気分がよくなること何かしたい
+ja= 自分の気分を大事にしようとしてるの、すごくいいね。前に笑顔になれた小さなことを思い出してみて。好きな曲、笑える動画、お菓子づくり、わたしとお散歩。10分以内でできるもの、一つ選んでみる？

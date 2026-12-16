@@ -1,0 +1,148 @@
+# sleep_night_thoughts — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? ก่อนนอนคิดเยอะมาก หัวไม่หยุด
+# th? พอล้มตัวลงนอนก็เริ่มคิดนู่นคิดนี่
+# th? ความคิดวิ่งตอนจะนอน
+# en? my mind races when i go to bed
+# en? as soon as i lie down my brain starts thinking
+# en? racing thoughts at bedtime
+# th= ~a พอทุกอย่างเงียบ ความคิดก็ดังขึ้นเป็นธรรมดานะ ลองไม่ต้องไล่มัน แค่สังเกตว่า "อ้อ มีความคิดเรื่องงานมาอีกแล้ว" แล้วกลับมาที่ลมหายใจออกยาว ๆ ทำซ้ำได้เรื่อย ๆ ไม่ต้องทำให้ถูก
+# th= ~c พอทุกอย่างเงียบ ความคิดก็ดังขึ้นเป็นธรรมดานะ ลองถามตัวเองว่า เรื่องนี้แก้ได้ตอนตีหนึ่งไหม ถ้าไม่ได้ ก็บอกตัวเองว่าพรุ่งนี้เช้าคิดได้ชัดกว่า แล้วกลับมาหายใจเข้า 4 ออก 8
+# en= ~a When everything goes quiet, thoughts get louder. That's normal. Try not to chase them away. Just notice, "oh, a work thought again," and come back to a long breath out. You can repeat this as often as you need, there's no wrong way.
+# en= ~c When everything goes quiet, thoughts get louder. Ask yourself: can this be solved at 1 a.m.? If not, remind yourself your morning brain will think more clearly, then go back to breathing in for four, out for eight.
+ja? 布団に入ると頭がフル回転
+ja? 横になった瞬間いろいろ考えちゃう
+ja? 寝る前に考えごとが止まらない
+ja= ~a 静かになると、考えごとは大きく聞こえるもの。普通のことだよ。追い払おうとしなくていいんだ。「あ、また仕事のことだ」って気づいたら、長く吐く息に戻ってこよう。何度くり返してもいいし、間違ったやり方なんてないよ。
+ja= ~c 静かになると、考えごとは大きく聞こえるもの。自分に聞いてみて。これって夜中の1時に解決できる？無理なら、朝の頭のほうがすっきり考えられるって思い出して、4つで吸って8つで吐くのに戻ろう。
+
+@02
+# th? นอนแล้วคิดย้อนเรื่องทั้งวัน
+# th? ก่อนนอนชอบทวนว่าวันนี้ทำอะไรพลาด
+# th? นอนแล้วนึกถึงเรื่องที่เกิดวันนี้ซ้ำ ๆ
+# en? i replay the whole day in bed
+# en? i lie awake going over everything that happened today
+# en? at night i keep reviewing my mistakes
+# th= สมองชอบทวนเรื่องทั้งวันตอนที่เราหยุดนิ่งนะ ลองจดสั้น ๆ ก่อนนอน 2 นาที ว่าวันนี้มีอะไรค้างใจ แล้วปิดสมุดเหมือนปิดวัน บอกตัวเองว่าเรื่องนี้อยู่บนกระดาษแล้ว ไม่ต้องถือไว้ในหัวทั้งคืน
+# en= The brain loves to replay the day once we're still. Try writing for two minutes before bed about what's still on your mind, then close the notebook like closing the day. Tell yourself it's on paper now, so you don't need to hold it all night.
+ja? 布団の中で一日をずっと振り返っちゃう
+ja? 今日あったことを考えて眠れない
+ja? 夜になると自分のミスばかり思い出す
+ja= 動きが止まると、脳は一日を再生したがるんだよね。寝る前に2分だけ、まだ気になってることを書いてみて。書いたらノートを閉じる、一日を閉じるみたいに。「もう紙に書いたから、一晩中抱えてなくていい」って自分に言おう。
+
+@03
+# th? กังวลเรื่องพรุ่งนี้จนนอนไม่หลับ
+# th? นอนแล้วคิดถึงงานพรุ่งนี้
+# th? คิดเรื่องที่ต้องทำพรุ่งนี้ทั้งคืน
+# en? worrying about tomorrow keeps me awake
+# en? i can't stop thinking about tomorrow's work
+# en? lying in bed stressing about tomorrow
+# th= กังวลเรื่องพรุ่งนี้ตอนกลางคืน ทำให้รู้สึกว่าต้องแก้ทุกอย่างเดี๋ยวนี้ ลองเขียนสิ่งที่ต้องทำพรุ่งนี้ไว้ 3 ข้อ แล้ววางไว้ข้างเตียง พรุ่งนี้เช้ามันจะรออยู่ตรงนั้น คืนนี้ร่างกายแค่ต้องพักนะ
+# en= Worrying about tomorrow at night makes it feel like everything must be solved now. Write down three things for tomorrow and leave the note by your bed. It'll be waiting for you in the morning. Tonight your body only needs to rest.
+ja? 明日のことが心配で眠れない
+ja? 明日の仕事のこと考えちゃう
+ja? ベッドで明日のことばかり気にしてる
+ja= 夜に明日のことを心配すると、全部今解決しなきゃって気がしてくるよね。明日やることを3つ書いて、メモを枕元に置いておこう。朝になったらちゃんと待っててくれるよ。今夜の体は休むだけでいいんだ。
+
+@04
+# th? นอนแล้วคิดถึงเรื่องเก่า ๆ
+# th? กลางคืนชอบนึกถึงอดีต
+# th? ก่อนนอนนึกถึงเรื่องที่ผ่านมาแล้วเศร้า
+# en? at night i keep thinking about the past
+# en? old memories come back when i try to sleep
+# en? i lie awake thinking about things from years ago
+# th= กลางคืนเป็นช่วงที่ความทรงจำเก่า ๆ ชอบแวะมานะ ไม่แปลกเลย ลองต้อนรับมันเบา ๆ แล้วพาใจกลับมาที่ตอนนี้ด้วยการสัมผัสผ้าห่ม ฟังเสียงรอบตัว และหายใจออกช้า ๆ อดีตอยู่ไกลแล้ว ตอนนี้คุณอยู่ในที่ปลอดภัย
+# en= Night is when old memories like to visit. That's very normal. Greet them gently, then bring yourself back to now: feel the blanket, listen to the sounds around you, breathe out slowly. The past is far away, and right now you're somewhere safe.
+ja? 夜になると昔のことばかり考える
+ja? 寝ようとすると昔の記憶がよみがえる
+ja? 何年も前のことを考えて眠れない
+ja= 夜は昔の記憶が訪ねてきやすい時間なんだ。よくあることだよ。そっとあいさつして、今に戻ってこよう。布団の感触を感じて、周りの音を聞いて、ゆっくり吐く。過去はもう遠くて、今のあなたは安全な場所にいるよ。
+
+@05
+# th? กลางคืนเศร้ามาก
+# th? ตอนดึก ๆ ชอบรู้สึกดิ่ง
+# th? พอถึงกลางคืนใจก็หนัก
+# en? i feel really sad at night
+# en? my mood drops late at night
+# en? nights are the worst for my mood
+# th= หลายคนรู้สึกหนักใจตอนกลางคืนมากกว่ากลางวัน เพราะเหนื่อยและเงียบ ความคิดเลยดูมืดกว่าความจริง ลองบอกตัวเองว่า นี่คือความรู้สึกตอนกลางคืน ตอนเช้ามักเบากว่านี้ แล้วห่มผ้าอุ่น ๆ หายใจช้า ๆ ถ้ามีคนที่ไว้ใจ ลองทักไปสักประโยคนะ
+# en= Many people feel heavier at night than in the day. You're tired, it's quiet, and thoughts look darker than they really are. Remind yourself: this is a night feeling, mornings are often lighter. Wrap up warm and breathe slowly. If there's someone you trust, a single message can help.
+ja? 夜になるとすごく悲しくなる
+ja? 夜中になると気分が落ちる
+ja? 夜がいちばん気分が沈む
+ja= 夜は昼より気持ちが重くなる人が多いんだ。疲れていて静かだと、考えごとが実際より暗く見えるの。「これは夜の気持ち、朝は少し軽くなることが多い」って思い出して。あったかくくるまって、ゆっくり呼吸しよう。信頼できる人がいたら、メッセージ一通でも助けになるよ。
+
+@06
+# th? เหงาตอนกลางคืน
+# th? ตอนดึกรู้สึกโดดเดี่ยวมาก
+# th? นอนคนเดียวแล้วเหงาจับใจ
+# en? lonely at night
+# en? nights make me feel so alone
+# en? i feel lonely when i go to bed
+# th= กลางคืนเงียบ ๆ ทำให้ความเหงาชัดขึ้นนะ ขอบคุณที่บอกฉัน ลองเปิดเสียงเบา ๆ เป็นเพื่อน เช่น เสียงฝนหรือพอดแคสต์ที่ชอบ และพรุ่งนี้ลองนัดคุยกับใครสักคน แค่ข้อความเดียวก็ได้นะ
+# en= Quiet nights can make loneliness sharper. Thank you for telling me. Try some soft sound for company, like rain or a favourite podcast. And tomorrow, reach out to someone, even with just one message.
+ja? 夜さみしい
+ja? 夜になると孤独を感じる
+ja? 寝るときすごくさみしくなる
+ja= 静かな夜は、さみしさがくっきりしちゃうよね。話してくれてありがとう。雨の音や好きなポッドキャストみたいな、やさしい音をそばに置いてみて。明日は誰かに連絡してみよう。メッセージ一通だけでもいいよ。
+
+@07
+# th? นอนแล้วนึกถึงเรื่องน่าอายขึ้นมา
+# th? ก่อนนอนนึกถึงตอนที่ทำตัวแย่ แล้วอยากมุดดิน
+# th? กลางคืนนึกถึงเรื่องปล่อยไก่ตลอด
+# en? i remember embarrassing moments in bed
+# en? cringe memories keep me up at night
+# en? at night i think about stupid things i said years ago
+# th= ~a ความทรงจำน่าอายชอบโผล่มาตอนจะหลับ ทุกคนเป็นกันนะ ลองตั้งชื่อเล่นให้มันว่า "อ้อ หนังเรื่องเดิมมาอีกแล้ว" แล้วปล่อยให้มันเล่นไป โดยไม่ต้องดูจนจบ กลับมาที่ลมหายใจ
+# th= ~c ความทรงจำน่าอายชอบโผล่มาตอนจะหลับ ทุกคนเป็นกันนะ ลองถามตัวเองว่า คนอื่นยังจำเรื่องนี้อยู่จริงไหม ส่วนใหญ่เขาลืมไปนานแล้ว เพราะต่างคนต่างยุ่งกับเรื่องของตัวเอง
+# en= ~a Cringe memories love to show up right before sleep. Everyone gets them. Try giving it a nickname, "oh, that old movie again," and let it play without watching to the end. Come back to your breath.
+# en= ~c Cringe memories love to show up right before sleep. Everyone gets them. Ask yourself: does anyone else really still remember this? Most people forgot long ago, busy with their own lives.
+ja? 布団で恥ずかしいこと思い出す
+ja? 黒歴史がよみがえって眠れない
+ja? 夜に何年も前の失言を思い出してジタバタ
+ja= ~a 恥ずかしい記憶は、寝る直前に出てくるのが大好きなんだ。誰にでもあるよ。「あ、また例の古い映画ね」ってあだ名をつけて、最後まで見ずに流しておこう。呼吸に戻ってきてね。
+ja= ~c 恥ずかしい記憶は、寝る直前に出てくるのが大好きなんだ。誰にでもあるよ。自分に聞いてみて。これ、本当にほかの誰かがまだ覚えてるかな。ほとんどの人は自分の生活に忙しくて、とっくに忘れてるよ。
+
+@08
+# th? นึกเรื่องที่ต้องทำได้ตอนจะนอนตลอด
+# th? นอนแล้วนึกขึ้นได้ว่าลืมทำอะไร
+# th? หัวคิดแต่รายการสิ่งที่ต้องทำตอนกลางคืน
+# en? i keep remembering to-dos when i'm in bed
+# en? my brain makes lists at night
+# en? i think of everything i forgot to do at bedtime
+# th= สมองชอบนึกเรื่องที่ต้องทำได้ตอนเราหยุดพักนะ ลองวางกระดาษกับปากกาไว้ข้างเตียง นึกอะไรได้ก็จดแล้ววาง ไม่ต้องลุกไปทำ สมองจะวางใจได้ว่าไม่ลืมแน่ แล้วปล่อยให้คุณพักได้
+# en= The brain loves to remember tasks the moment we stop. Keep a pen and paper by the bed. When something pops up, jot it down and let it go, no need to get up and do it. Your brain can trust it won't be forgotten, and let you rest.
+ja? 布団に入るとやることを思い出す
+ja? 夜に頭が勝手にToDoリスト作る
+ja? 寝る前にやり忘れたことばっかり浮かぶ
+ja= 脳は、止まった瞬間にやることを思い出すのが大好きなんだよね。枕元に紙とペンを置いておこう。浮かんだらさっと書いて手放す、起きてやらなくていいよ。忘れないってわかれば、脳も安心して休ませてくれるよ。
+
+@09
+# th? นอนแล้วคิดถึงแฟนเก่า
+# th? คิดถึงเขาทุกคืนก่อนนอน
+# th? กลางคืนชอบนึกถึงคนที่เลิกกันไป
+# en? i think about my ex every night
+# en? at night i can't stop thinking about them
+# en? my ex is on my mind when i try to sleep
+# th= คิดถึงคนที่เคยสำคัญตอนกลางคืนเป็นเรื่องธรรมดามาก ใจยังเรียนรู้ที่จะปรับตัวอยู่ ลองให้ความคิดถึงอยู่ได้สักพักโดยไม่ต้องตามมันไป แล้ววางมือบนอก หายใจช้า ๆ บอกตัวเองว่า ฉันกำลังค่อย ๆ ดีขึ้น
+# en= Missing someone who mattered, especially at night, is very normal. Your heart is still adjusting. Let the missing stay for a moment without following it, then rest a hand on your chest, breathe slowly, and tell yourself: I'm healing, little by little.
+ja? 毎晩元カレのこと考えちゃう
+ja? 夜になるとあの人のことばかり考える
+ja? 寝ようとすると元恋人が頭に浮かぶ
+ja= 大切だった人が恋しくなるのは、特に夜はすごく自然なことだよ。心がまだ慣れようとしてるところなんだ。恋しさをしばらくそこに置いておいて、ついていかなくていいよ。胸に手を当ててゆっくり呼吸して、「少しずつ前に進んでる」って自分に言ってみて。
+
+@10
+# th? ทำไมกลางคืนชอบคิดมากกว่ากลางวัน
+# th? กลางวันไม่เป็นไร แต่ตกกลางคืนแย่ทุกที
+# th? กลางคืนทีไรใจหนักทุกที
+# en? why do i overthink more at night
+# en? i'm fine in the day but night is hard
+# en? why does everything feel worse at night
+# th= กลางคืนเราเหนื่อย ไม่มีอะไรมาดึงความสนใจ และสมองส่วนที่ช่วยมองเรื่องให้สมดุลก็ล้าแล้ว ความคิดเลยดูหนักกว่าความจริง ลองนัดกับตัวเองว่า เรื่องใหญ่จะคิดตอนกลางวัน ส่วนกลางคืนเป็นเวลาพักนะ
+# en= At night you're tired, there's nothing to distract you, and the part of your brain that keeps things in proportion is worn out. So thoughts feel heavier than they are. Make a deal with yourself: big thinking happens in daylight, nights are for rest.
+ja? なんで夜のほうが考えすぎちゃうの
+ja? 昼は平気なのに夜がつらい
+ja? 夜になると全部悪く感じるのなんで
+ja= 夜は疲れていて気をそらすものもないし、物事をちょうどいい大きさで見る脳の部分もくたびれてるんだ。だから考えが実際より重く感じるの。自分と約束しよう。大きな考えごとは昼間に、夜は休むための時間。

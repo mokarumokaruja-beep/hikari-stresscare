@@ -1,0 +1,63 @@
+# study_procrast — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? ผัดวันประกันพรุ่งตลอด
+# th? เลื่อนงานไปเรื่อยๆ ไม่ยอมทำสักที
+# th? ดองงานไว้ตลอดเลย
+# en? i keep procrastinating
+# en? i always put things off
+# en? i keep delaying my assignments
+# th= การผัดไม่ได้แปลว่าขี้เกียจนะ ส่วนใหญ่ใจกำลังหลบความรู้สึกไม่สบายบางอย่าง เช่น กลัวทำไม่ดี หรืองานดูใหญ่เกินไป ลองตั้งเวลาห้านาที แล้วบอกตัวเองว่าทำแค่ห้านาทีก็พอ เริ่มได้แล้วมักไปต่อได้เอง
+# en= Procrastinating doesn't mean you're lazy. Usually the mind is dodging an uncomfortable feeling, like fear of doing badly or a task that looks too big. Set a five-minute timer and tell yourself five minutes is enough. Once you start, it often keeps going.
+ja? ずっと先延ばししちゃう
+ja? いつもやることを後回しにしちゃう
+ja? 課題をずるずる引き延ばしてる
+ja= 先延ばしは、怠けてるってことじゃないよ。うまくできないこわさや、大きすぎる作業みたいな、いやな気持ちを心が避けてることが多いんだ。5分のタイマーをかけて「5分で十分」って自分に言ってみて。始めると、そのまま続くことが多いよ。
+
+@02
+# th? งานใหญ่มาก ไม่รู้จะเริ่มยังไง
+# th? รายงานเยอะ เริ่มไม่ถูกเลย
+# th? เปิดไฟล์แล้วก็นั่งจ้องเฉยๆ
+# en? i can't start this big project
+# en? the task is so big i don't know where to begin
+# en? i open the document and just stare at it
+# th= งานก้อนใหญ่ทำให้สมองหาทางเข้าไม่เจอนะ ลองหั่นให้เล็กจนดูง่ายเกินไป เช่น แค่ตั้งชื่อไฟล์ หรือเขียนหัวข้อสามบรรทัด ก้าวแรกที่เล็กมาก ๆ ช่วยให้สมองเลิกกลัวงานได้
+# en= A huge task leaves the brain unsure where to enter. Cut it so small it feels almost silly, like naming the file or writing three heading lines. A tiny first step helps your brain stop fearing the whole thing.
+ja? 大きいプロジェクトに手がつけられない
+ja? 作業が大きすぎてどこから始めればいいか
+ja? ファイル開いたまま固まってる
+ja= 作業が大きすぎると、脳はどこから入ればいいかわからなくなるんだ。ちょっとばかばかしいくらい小さく切ってみて。ファイルに名前をつける、見出しを3行書く、とか。小さな一歩で、脳は全体をこわがらなくなるよ。
+
+@03
+# th? นั่งเล่นมือถือแทนที่จะอ่านหนังสือ
+# th? ตั้งใจจะทำงาน สุดท้ายไถติ๊กต็อกสองชั่วโมง
+# th? หยิบโทรศัพท์ทีไรหมดเวลาทุกที
+# en? i scroll my phone instead of studying
+# en? meant to work but spent two hours on tiktok
+# en? my phone eats all my study time
+# en? i waste hours on my phone instead of studying
+# th= มือถือถูกออกแบบมาให้วางยากนะ ไม่ใช่ว่าคุณใจไม่สู้ ลองวางมือถือไว้อีกห้องหรือในลิ้นชักระหว่างทำงานยี่สิบห้านาที แล้วให้รางวัลตัวเองด้วยการดูมือถือห้านาทีตอนพัก ทำให้มันไกลมือแค่นิดเดียวก็ช่วยได้มาก
+# en= Phones are designed to be hard to put down. It's not a lack of willpower. Try leaving it in another room or a drawer for a twenty-five-minute work block, then let yourself check it for five minutes on the break. Just a little distance helps a lot.
+ja? 勉強しないでスマホばっかり見てる
+ja? 作業するはずがTikTokで2時間溶けた
+ja? スマホに勉強時間ぜんぶ取られる
+ja? 勉強せずに何時間もスマホいじってた
+ja= スマホはもともと手放しにくく作られてるんだ。意志が弱いわけじゃないよ。25分の作業タイムの間だけ、別の部屋や引き出しに入れてみて。休憩で5分見ていいことにしよう。ちょっと離すだけで、ずいぶん違うよ。
+
+@04
+# th? ชอบทำงานคืนสุดท้ายก่อนส่ง
+# th? ต้องรอใกล้เดดไลน์ถึงจะทำได้
+# th? ทุกครั้งต้องปั่นงานโต้รุ่ง
+# th? ทำงานนาทีสุดท้ายตลอด
+# en? i always start the night before the deadline
+# en? i only work when the deadline is close
+# en? pulling all nighters again because i left it late
+# en? i always leave everything to the last minute
+# th= การปั่นคืนสุดท้ายเหนื่อยทั้งกายและใจนะ ครั้งหน้าลองสร้างเดดไลน์ปลอมของตัวเอง เช่น ส่งร่างแรกให้เพื่อนดูก่อนสองวัน มีคนรออยู่ช่วยให้เริ่มได้เร็วขึ้น ส่วนคืนนี้ทำทีละส่วน แล้วพักดื่มน้ำบ้างนะ
+# en= Last-night sprints wear out both body and mind. Next time, try making your own early deadline, like sending a first draft to a friend two days before. Someone waiting helps you start sooner. For tonight, work one section at a time and pause for water.
+ja? いつも締め切り前日に始める
+ja? 締め切りギリギリにならないとやらない
+ja? また後回しにして徹夜してる
+ja? いつも全部ギリギリまで放置しちゃう
+ja= 前日の追い込みは、心も体もすり減らしちゃうよね。次は自分で早めの締め切りを作ってみて。たとえば2日前に友だちに下書きを送る。誰かが待ってると始めやすくなるよ。今夜は一つずつ進めて、水を飲む休憩もはさんでね。

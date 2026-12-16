@@ -1,0 +1,142 @@
+# work_boss — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? หัวหน้าด่าต่อหน้าคนอื่น
+# th? โดนเจ้านายดุกลางที่ประชุม
+# th? หัวหน้าตำหนิเราต่อหน้าทุกคน อายมาก
+# en? my boss yelled at me in front of everyone
+# en? got scolded by my manager in a meeting
+# en? my boss humiliated me in front of the team
+# th= โดนตำหนิต่อหน้าคนอื่นนี่ทั้งเจ็บทั้งอายเลยนะ ความรู้สึกแบบนี้เข้าใจได้มาก ตอนนี้ลองหายใจออกยาว ๆ ก่อน แล้วแยกให้ออกว่า เรื่องงานที่ต้องแก้คืออะไร กับคำพูดที่แรงเกินไปของเขา อย่างหลังไม่ได้วัดคุณค่าของคุณนะ
+# en= Being criticised in front of others hurts and feels embarrassing. That reaction makes complete sense. Take a long breath out first. Then try to separate the work issue that needs fixing from the harsh way it was said. The harshness doesn't measure your worth.
+zh? 领导当着所有人的面骂我
+zh? 开会时被老板批了一顿
+zh? 老板当着团队的面让我下不来台
+zh= 当着别人的面被批评，又疼又难堪，你会这样反应完全可以理解。先长长地呼一口气。然后试着把“需要改的工作问题”和“说得太重的那些话”分开。那份刻薄，衡量不了你的价值。
+
+@02
+# th? ทำยังไงหัวหน้าก็ไม่พอใจ
+# th? ทำดีแค่ไหนเจ้านายก็ติ
+# th? หัวหน้าไม่เคยชมเลย มีแต่ติ
+# en? my boss is never satisfied
+# en? nothing i do is good enough for my boss
+# en? my manager only ever criticises me
+# th= ทำเต็มที่แล้วยังโดนติตลอด ใครก็ท้อนะ ลองขอให้เขาบอกชัด ๆ ว่า "งานแบบไหนที่ถือว่าดีแล้ว" จะได้มีเป้าที่จับต้องได้ และอย่าลืมจดงานที่คุณทำได้ดีไว้เองด้วย เพราะไม่มีใครชมไม่ได้แปลว่าไม่ดีนะ
+# en= Giving your best and still only hearing criticism is disheartening. Try asking clearly, "What would good look like for this?" so you have a concrete target. And keep your own list of things you did well. No praise doesn't mean no value.
+zh? 老板永远不满意
+zh? 我怎么做领导都觉得不够好
+zh? 领导只会挑我毛病
+zh= 尽了全力还只听到批评，真的很泄气。试着清楚地问一句：“这个怎样才算做好了？”这样就有了具体的目标。也给自己记一份做得好的事情清单。没人夸，不代表没价值。
+
+@03
+# th? หัวหน้าจู้จี้ คุมทุกอย่าง
+# th? เจ้านายจับผิดทุกรายละเอียด
+# th? หัวหน้าไม่ไว้ใจให้ทำเองเลย
+# en? my boss micromanages everything
+# en? my manager checks every little thing i do
+# en? my boss doesn't trust me to work on my own
+# th= โดนจับตาทุกจังหวะนี่อึดอัดและเหนื่อยใจนะ บางทีหัวหน้าที่คุมเยอะ ๆ ก็มาจากความกังวลของเขาเอง ลองอัปเดตงานให้เขาก่อนที่เขาจะถาม เช่น สรุปสั้น ๆ วันละครั้ง หลายคนพบว่าแบบนี้ช่วยให้เขาปล่อยมือได้มากขึ้น
+# en= Being watched at every step is suffocating and tiring. Often micromanaging comes from a boss's own anxiety. Try updating them before they ask, like a short summary once a day. Many people find that helps the boss loosen their grip.
+zh? 老板什么都要管
+zh? 领导盯着我每个细节
+zh? 领导不放心让我自己干
+zh= 每一步都被盯着，又憋闷又累。很多时候，管得多是领导自己的焦虑。试着在他问之前先汇报，比如每天一个简短小结。很多人发现这样领导会慢慢放手。
+
+@04
+# th? หัวหน้าสั่งงานไม่ชัด แล้วมาว่าทีหลัง
+# th? เจ้านายสั่งงานกำกวม
+# th? ไม่รู้ว่าหัวหน้าต้องการอะไรกันแน่
+# en? my boss gives unclear instructions then blames me
+# en? i never know what my manager actually wants
+# en? vague instructions from my boss
+# th= สั่งไม่ชัดแล้วมาโทษทีหลังนี่น่าหงุดหงิดจริง ๆ ลองทวนกลับทุกครั้งที่รับงาน เช่น พิมพ์สั้น ๆ ว่า "สรุปว่าต้องการ A ส่งวันศุกร์ใช่ไหม" จะช่วยให้ชัดขึ้นทั้งสองฝ่าย และมีหลักฐานไว้ด้วย
+# en= Unclear instructions followed by blame are really frustrating. Each time you get a task, try confirming it back in writing: "Just to check, you need A by Friday?" It makes things clearer for both of you, and it leaves a record too.
+zh? 领导交代不清楚 回头又怪我
+zh? 我永远不知道领导到底要啥
+zh? 老板安排工作说得很模糊
+zh= 交代不清又回头怪你，真的很让人恼火。每次接到任务，试着用文字确认一遍：“确认一下，是周五前要A对吗？”这样双方都更清楚，也留了记录。
+
+@05
+# th? หัวหน้าเอาผลงานเราไปเป็นของตัวเอง
+# th? เจ้านายเคลมงานเรา
+# th? ทำงานแทบตายแต่หัวหน้าได้หน้า
+# en? my boss took credit for my work
+# en? my manager presents my ideas as theirs
+# en? i did all the work and my boss got the praise
+# th= ทำงานหนักแล้วคนอื่นได้หน้า เจ็บใจจริง ๆ นะ ความโกรธนี้บอกว่าความยุติธรรมสำคัญกับคุณ ลองทำให้งานของคุณมองเห็นได้มากขึ้น เช่น ส่งสรุปผลงานทางอีเมลโดยใส่ชื่อทีม หรือเล่าในที่ประชุมว่าคุณทำส่วนไหน
+# en= Working hard while someone else gets the credit really stings. That anger shows fairness matters to you. Try making your work more visible, like emailing a short summary of results or mentioning in meetings which part you did.
+zh? 领导抢了我的功劳
+zh? 老板把我的想法说成他的
+zh? 活全是我干的 结果领导被表扬
+zh= 自己辛辛苦苦，功劳却给了别人，真的很憋屈。这份生气说明公平对你很重要。试着让自己的工作更被看见，比如发邮件简单总结成果，或者开会时说一下你负责了哪部分。
+
+@06
+# th? หัวหน้าลำเอียง รักคนอื่นมากกว่า
+# th? เจ้านายเลือกปฏิบัติ
+# th? หัวหน้ามีลูกรัก เราไม่ใช่
+# en? my boss has favourites and it's not me
+# en? my manager treats others better
+# en? my boss is unfair and plays favourites
+# th= รู้สึกว่าโดนปฏิบัติไม่เท่ากัน ทำให้ใจห่อเหี่ยวได้ง่ายเลยนะ ความรู้สึกนี้ไม่ได้แปลว่าคุณขี้อิจฉา ลองโฟกัสสิ่งที่ควบคุมได้ เช่น ขอฟีดแบ็กตรง ๆ ว่าจะพัฒนาส่วนไหนได้ และเล่าให้คนที่ไว้ใจฟังด้วยนะ
+# en= Feeling treated unequally can really drain your spirit, and it doesn't make you petty. Focus on what you can influence, like asking directly for feedback on what to improve. And share it with someone you trust, too.
+zh? 领导偏心 喜欢的不是我
+zh? 领导对别人比对我好
+zh? 老板不公平 搞小圈子
+zh= 感觉被区别对待，真的很消耗心气，这也不代表你小心眼。把注意力放在你能影响的事情上，比如直接问问哪方面可以提升。也跟你信任的人说说吧。
+
+@07
+# th? กลัวหัวหน้า ไม่กล้าคุยด้วย
+# th? เวลาต้องคุยกับเจ้านายใจสั่นทุกที
+# th? ไม่กล้าเข้าไปหาหัวหน้า
+# en? i'm scared to talk to my boss
+# en? my heart races whenever i have to talk to my manager
+# en? i'm too afraid to approach my boss
+# th= เกรงใจหรือกลัวหัวหน้าเป็นเรื่องที่คนไทยเจอบ่อยมากนะ ก่อนเข้าไปคุย ลองจดสามประเด็นที่อยากพูดไว้ในมือถือ แล้วถอนหายใจยาว ๆ สองครั้ง มีโน้ตไว้จะช่วยให้ไม่ลืมแม้ใจจะสั่น
+# en= Feeling afraid of your boss is very common. Before you go in, jot down the three points you want to make on your phone, then take two long sighs. Having notes helps you stay on track even if your heart is pounding.
+zh? 不敢跟领导说话
+zh? 一要找领导我就心跳加速
+zh? 太怕老板了 不敢去找他
+zh= 怕领导真的很常见。进去之前，在手机上写下你要说的三点，再做两次长长的叹气。有了小抄，就算心怦怦跳也能不跑题。
+
+@08
+# th? หัวหน้าทักไลน์ตอนดึก
+# th? เจ้านายสั่งงานตอนสี่ทุ่ม
+# th? หัวหน้าส่งข้อความเรื่องงานตอนกลางคืน
+# en? my boss messages me late at night
+# en? my manager sends work texts at 10pm
+# en? boss keeps texting me after hours
+# th= งานตามมาถึงที่นอนแบบนี้ ใจไม่ได้พักเลยนะ ถ้าไม่ใช่เรื่องด่วนจริง การตอบตอนเช้าก็เป็นเรื่องปกติ ลองคุยกับหัวหน้าดีไหมว่า หลังกี่โมงคุณจะตอบเฉพาะเรื่องด่วน แล้วคืนนี้ก็วางมือถือไว้ไกลตัวหน่อยนะ
+# en= Work following you into bed means your mind never gets to rest. If it isn't truly urgent, replying in the morning is normal. Could you agree with your boss on a time after which you only answer urgent things? Tonight, try leaving your phone a little further away.
+zh? 领导大半夜给我发消息
+zh? 老板晚上十点还发工作微信
+zh? 下班了领导还一直找我
+zh= 工作一路跟到床上，心就永远没法休息。不是真的急的话，第二天早上回复很正常。能不能跟领导约定一个时间，之后只回急事？今晚试着把手机放远一点吧。
+
+@09
+# th? หัวหน้าอารมณ์แปรปรวน เดาไม่ถูก
+# th? เจ้านายอารมณ์ขึ้นลง ทำงานลำบาก
+# th? ต้องคอยดูอารมณ์หัวหน้าทุกวัน
+# en? my boss has mood swings
+# en? i never know which version of my boss i'll get
+# en? walking on eggshells around my manager
+# th= ต้องคอยระวังอารมณ์คนอื่นทั้งวัน ทำให้ร่างกายตื่นตัวตลอดเวลาเลยนะ อารมณ์ของเขาไม่ใช่ความรับผิดชอบของคุณ ลองมีวิธีพักเล็ก ๆ หลังเจอเขา เช่น เดินไปเติมน้ำ แล้วหายใจออกยาว ๆ ให้ตัวเองกลับมาเป็นตัวเอง
+# en= Watching someone else's moods all day keeps your body on alert. Their mood isn't your responsibility. After dealing with them, try a small reset, like walking to refill your water and breathing out slowly, to come back to yourself.
+zh? 领导情绪阴晴不定
+zh? 永远不知道今天的老板是哪个版本
+zh? 在领导身边每天都提心吊胆
+zh= 整天看别人脸色，身体一直处在警觉状态。他的情绪不是你的责任。跟他打完交道后，做个小小的重置，比如走去接杯水，慢慢呼气，回到你自己。
+
+@10
+# th? อยากคุยกับหัวหน้าเรื่องงานเยอะ แต่ไม่รู้จะพูดยังไง
+# th? อยากขอความช่วยเหลือจากหัวหน้า
+# th? จะบอกเจ้านายยังไงว่าไม่ไหวแล้ว
+# en? how do i ask my boss for help
+# en? i want to tell my manager the workload is too much
+# en? how to talk to my boss about a problem
+# th= ดีมากที่อยากคุยตรง ๆ นะ ลองใช้สูตรสั้น ๆ เล่าข้อเท็จจริง บอกผลกระทบ แล้วขอสิ่งที่ต้องการ เช่น "ตอนนี้มีงาน 5 โปรเจกต์ ทำให้งานหลักช้า อยากขอคุยเรื่องจัดลำดับใหม่" พูดสั้นและชัดจะฟังดูมืออาชีพมาก
+# en= It's great that you want to speak up. Try a simple formula: state the facts, the impact, then the request. For example: "I have five projects right now, which is slowing the main one. Could we talk about priorities?" Short and clear sounds very professional.
+zh? 怎么跟领导开口求助
+zh? 想跟领导说工作量太大了
+zh? 怎么跟老板谈问题
+zh= 你想开口说出来，真好。试试一个简单的公式：事实、影响、请求。比如：“我现在手上有五个项目，主项目被拖慢了，我们能聊聊优先级吗？”简短清楚，听起来很专业。
