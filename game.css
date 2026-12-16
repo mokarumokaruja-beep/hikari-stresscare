@@ -1526,3 +1526,34 @@ html.hm-open, html.hm-open body { overflow: hidden; }
     .hm-hiker { animation: hmRambling 2.4s ease-in-out infinite alternate; }
     @keyframes hmRambling { to { transform: translate(8px,-4px) rotate(3deg); } }
 }
+.hm-explore {
+    display: block; width: 100%; clear: both; margin: 8px 0 12px; padding: 10px;
+    color: white; background: #316d5a; border-radius: 16px; min-height: 44px;
+}
+.hm-exploring :is(.hm-chips,.hm-destbar) { display: none; }
+.hx {
+    position: absolute; inset: 0; z-index: 20; overflow: hidden; isolation: isolate;
+    background: #bad899; color: #47382c; user-select: none; touch-action: none;
+}
+.hx-world { position: absolute; inset: 0; width: 100%; height: 100%; cursor: pointer; }
+.hx button,.hx-title,.hx-hint {
+    position: absolute; border-radius: 20px; background: #fff9eefa; color: #493829;
+    padding: 8px 12px; font: inherit; font-size: 14px; border: 1px solid #fff;
+    box-shadow: 0 3px 8px #55413236; line-height: 1.35; overflow-wrap: anywhere;
+}
+.hx button { min-height: 44px; min-width: 44px; cursor: pointer; }
+.hx-back { top: 12px; inset-inline-start: 8px; max-width: 24%; }
+.hx .hx-title { top: 12px; inset-inline: 26% 16%; font-weight: 700; text-align: center; }
+.hx .hx-home { top: 12px; inset-inline-end: 8px; font-size: 23px; padding: 4px; }
+.hx .hx-hint { bottom: 145px; inset-inline: 10%; text-align: center; pointer-events: none; }
+.hx .hx-act { bottom: 46px; inset-inline-end: 18px; max-width: 49%; background: #285f50; color: white; }
+.hx-pad {
+    position: absolute; bottom: 18px; inset-inline-start: 18px; width: 108px; height: 108px;
+    border-radius: 50%; border: 2px solid #fff8e6; background: #624b3a40;
+    display: grid; place-items: center; touch-action: none;
+}
+.hx-pad span { width: 46px; height: 46px; background: #fff6db; box-shadow: 0 4px 8px #59443655; border-radius: 50%; }
+@media (max-height: 460px) { .hx .hx-hint { display: none; } }
+.hx .hx-photo { top: 15%; inset-inline: 10%; width: 80%; z-index: 1; }
+.hx-photo img { display: block; width: 100%; max-height: 32vh; object-fit: contain; border-radius: 12px; }
+.hx-photo[hidden], .hx-hint[hidden] { display: none; }

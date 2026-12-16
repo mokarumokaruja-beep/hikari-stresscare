@@ -329,7 +329,7 @@ var HikariMap = (function () {
         const help = document.getElementById("helpSheet");
         if (help && help.parentNode) help.parentNode.insertBefore(sheet, help); else document.body.appendChild(sheet);
         sheet.addEventListener("keydown", function (e) {
-            if (e.key === "Escape" && (!document.getElementById("helpSheet") || document.getElementById("helpSheet").hidden)) { e.preventDefault(); close(); }
+            if (e.key === "Escape" && (!document.getElementById("helpSheet") || document.getElementById("helpSheet").hidden)) { e.preventDefault(); if (leaveExplore) leaveExplore(); else close(); }
         });
     }
     function chip(text, fn) { const b = el("button", "hm-chip", text); b.type = "button"; b.addEventListener("click", fn); return b; }
@@ -410,7 +410,8 @@ var HikariMap = (function () {
         ui.bReal = btn("👟 " + mt("real"), "btn-small hm-real-btn", openRealIntro);
         ui.bEnter = btn("✨ " + mt("enter"), "btn-small", enterScene);
         ui.cActs.append(ui.bGo, ui.bWalk, ui.bReal, ui.bEnter);
-        c.append(ui.cardX, ui.cName, ui.cStatus, ui.cFact, ui.cInfo, ui.cNote, ui.pace, ui.cActs);
+        ui.explore = btn("🐾 " + HikariExplore.label(lang), "hm-explore", explorePlace);
+        c.append(ui.cardX, ui.cName, ui.cStatus, ui.cFact, ui.explore, ui.cInfo, ui.cNote, ui.pace, ui.cActs);
     }
     function renderPace() {
         Object.keys(ui.paceBtns).forEach(function (k) {
@@ -802,6 +803,7 @@ var HikariMap = (function () {
         if (sel && arrived) view.drawRoute(sel.route);
     }
     function open(id, from) {
+        if (leaveExplore) leaveExplore();
         build();
         if (!sheet.hidden) { const q = id && byId(id); if (q && !walkState) select(q); return; }
         openFrom = from || document.activeElement;
@@ -820,7 +822,38 @@ var HikariMap = (function () {
         startView(PROVIDER === "google" ? "google" : "osm");
         if (p) select(p); else ui.close.focus();
     }
+    // ===== v32 map design · manual exploration is separate from route/GPS tracking =====
+    let leaveExplore = null;
+    async function explorePlace() {
+        const place = sel;
+        if (!place || walkState || leaveExplore) return;
+        await loadAttr(true).catch(() => {});
+        if (place !== sel || sheet.hidden || walkState || leaveExplore || ui.card.hidden) return;
+        const lead = artFor(place);
+        const nearby = recsFor(regionKeyOf(place)).filter(a => a !== lead);
+        const stage = ui.card.parentElement;
+        const hidden = [ui.chips, ui.chipDest, ...stage.children].filter(e => !e.hidden);
+        const pet = (WORLDS[S.world] || WORLDS.cat).pet;
+        const stop = HikariExplore.start(stage, {
+            id: place.id, name: pname(place), lang, back: mt("back"),
+            pet, type: lead ? kind(lead) : "nature", lead, nearby, kind, aN,
+            exit(next) {
+                leaveExplore();
+                if (next) pickAttr(next);
+            }
+        });
+        hidden.forEach(e => e.inert = true);
+        sheet.classList.add("hm-exploring");
+        leaveExplore = function () {
+            leaveExplore = null;
+            stop();
+            hidden.forEach(e => e.inert = false);
+            sheet.classList.remove("hm-exploring");
+            ui.explore.focus({ preventScroll: true });
+        };
+    }
     function close() {
+        if (leaveExplore) leaveExplore();
         if (!sheet || sheet.hidden) return;
         if (walkState) stopWalk(true);
         loadToken++;
@@ -1542,7 +1575,7 @@ var HikariMap = (function () {
     }
     // เติมการ์ด (เรียกท้าย renderCard)
     function regionCard(p) {
-        if (!ui.cRec) { ui.cRec = el("div", "hm-crec"); ui.cFact.after(ui.cRec); ui.cCredit = el("p", "hm-note hm-ccredit"); ui.cNote.after(ui.cCredit); }
+        if (!ui.cRec) { ui.cRec = el("div", "hm-crec"); ui.explore.after(ui.cRec); ui.cCredit = el("p", "hm-note hm-ccredit"); ui.cNote.after(ui.cCredit); }
         ui.cRec.textContent = "";
         const oldCover = ui.card.querySelector(":scope > .hm-cover");
         if (oldCover) oldCover.remove();
