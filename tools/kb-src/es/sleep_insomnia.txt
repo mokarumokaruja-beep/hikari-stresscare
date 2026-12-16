@@ -1,0 +1,62 @@
+# sleep_insomnia — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? no puedo dormir
+es? no consigo dormirme
+es? otra noche sin poder dormir
+es= No poder dormir es horrible. Prueba conmigo un minuto: inhala contando cuatro y exhala contando ocho. No intentes dormir, solo deja que tu cuerpo descanse. Descansar así también le hace bien a tu cuerpo.
+es= {s} En noches así, prueba a soltar la presión de dormir. Dite: solo estar aquí descansando ya es suficiente. Cuando baja la presión, el sueño muchas veces llega solo.
+
+@02
+es? llevo horas despierta en la cama
+es? dos horas dando vueltas en la cama
+es? toda la noche desvelado en la cama
+es? no pego ojo en toda la noche
+es= Si ya pasaron unos veinte minutos sin dormir, levántate y haz algo tranquilo con luz tenue, como leer un libro en papel, y vuelve a la cama cuando tengas sueño. Así la cama vuelve a ser un lugar para dormir, no para preocuparte.
+
+@03
+es? estoy cansada pero acelerada
+es? agotado pero mi cerebro no se apaga
+es? tengo sueño pero no me duermo
+es= Cansancio con el cuerpo acelerado muchas veces significa que sigues en modo alerta por el día. Prueba a tensar y soltar los músculos una parte a la vez, desde los dedos de los pies hacia arriba, con exhalaciones largas. Le dice a tu cuerpo que ya es seguro descansar.
+
+@04
+es? hace muchas noches que no duermo bien
+es? una semana de insomnio todas las noches
+es? llevo semanas con insomnio
+es= Muchas noches de mal sueño desgastan cuerpo y mente. Prueba a levantarte a la misma hora cada mañana, aunque hayas dormido poco, y a tomar algo de luz por la mañana. Ayuda a reajustar tu reloj interno. Si esto sigue varias semanas, habla también con un médico, por favor.
+
+@05
+es? me da miedo no poder dormir otra vez esta noche
+es? me pongo ansiosa cuando se acerca la hora de dormir
+es? preocuparme por dormir me mantiene despierto
+es= El miedo a no dormir puede quitarte el sueño, un círculo frustrante. Esta noche, cambia la meta de "tengo que dormir" a "solo voy a descansar a gusto". Quedarte en reposo también ayuda a tu cuerpo. Suelta el aire despacio y deja que el sueño llegue cuando esté listo.
+
+@06
+es? tengo el horario de sueño hecho un desastre
+es? duermo a horas random
+es? me acuesto a las tres de la mañana y me despierto al mediodía
+es= Un horario de sueño desordenado se puede recuperar poco a poco. Empieza por la hora de despertar: ponla igual todos los días y toma luz del día en cuanto te levantes. El sueño de la noche se irá ajustando poco a poco. No hace falta cambiarlo todo de golpe.
+
+@07
+es? casi no dormí y me preocupa mañana
+es? mañana es un día importante y no puedo dormir
+es? dormí fatal, miedo de no rendir hoy
+es= Dormir mal antes de un día importante es muy común. Una noche corta no te va a impedir sacar adelante el día de mañana. Dite: mañana me las arreglo. Luego inhala contando cuatro y exhala contando ocho. No hace falta apurar el sueño, descansar es suficiente.
+
+@08
+es? trabajo de noche y no puedo dormir de día
+es? los turnos me están arruinando el sueño
+es? después del turno de noche no me puedo dormir
+es= Los turnos de noche significan dormir contra tu reloj interno, así que es comprensible que cueste. Deja tu cuarto lo más oscuro y fresco posible, usa antifaz, y ponte gafas de sol de camino a casa para que tu cuerpo reciba el mensaje de que es hora de dormir.
+
+@09
+es? hace demasiado calor para dormir
+es? los vecinos ruidosos no me dejan dormir
+es? el ruido de afuera no me deja dormir
+es= El ruido y el calor de verdad alteran el sueño. Prueba con tapones para los oídos, o el zumbido suave de un ventilador para tapar sonidos. Una ducha tibia una hora antes de acostarte ayuda a que el cuerpo se enfríe después. Tensar y soltar los músculos también puede ayudarte a asentarte.
+
+@10
+es? algún truco para dormirme más rápido
+es? cómo me duermo rápido
+es? trucos para poder dormir
+es= Algunas cosas ayudan: la misma hora de despertar cada día, luz tenue y nada de móvil en la última hora, nada de café después de primera hora de la tarde, y levantarte un rato si no puedes dormir. Esta noche, empieza solo por la más fácil.

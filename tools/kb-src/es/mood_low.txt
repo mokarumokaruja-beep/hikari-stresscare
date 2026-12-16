@@ -1,0 +1,63 @@
+# mood_low — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? hoy estoy de bajón
+es? me siento mal hoy
+es? llevo todo el día sintiéndome mal
+es? hoy no estoy bien
+es= Gracias por contármelo. En los días bajos no tienes que echar el sentimiento con prisas. Prueba un pequeño gesto amable contigo: una bebida caliente, un poco de luz del día o un paseo lento conmigo. ¿Quieres contarme qué pasó?
+es= {s} Aquí estoy. Sentirse mal es parte de ser humano, no significa que hayas hecho algo mal. Hoy, hacer solo lo que puedas ya es suficiente.
+
+@02
+es? triste sin motivo
+es? no sé por qué estoy triste
+es? de repente me puse triste de la nada
+es= La tristeza no siempre necesita un motivo claro. A veces el cuerpo está cansado, dormiste poco o las cosas se fueron acumulando sin que lo notáramos. Deja que la tristeza se quede un momento, pon una mano en el pecho y dite con suavidad: hoy mi corazón pesa, y está bien.
+
+@03
+es? llevo días triste
+es? llevo semanas con el ánimo por los suelos
+es? hace mucho que estoy decaída
+es= Sentir tristeza durante tanto tiempo pesa mucho, y gracias por seguir contándomelo. Si has estado con el ánimo bajo casi todos los días durante más de dos semanas, el cuestionario corto de abajo puede ayudar. Es una primera revisión, no es un diagnóstico. Y por favor, comparte cómo te sientes con alguien de confianza.
+
+@04
+es? ya nada me divierte
+es? no disfruto las cosas como antes
+es? lo que antes me encantaba ahora me da igual
+es= Cuando la alegría se va de las cosas que antes te encantaban, puede sentirse solitario y confuso. Prueba un pedacito de algo que antes disfrutabas, sin esperar que sea divertido, solo cinco minutos. A veces los buenos sentimientos llegan después de actuar, no antes. Si esto dura más de dos semanas, piensa en hablar con un profesional, por favor.
+
+@05
+es? todo se ve gris
+es? me siento pesada por dentro
+es? como si tuviera una nube negra encima
+es? tengo el corazón muy cansado
+es= Parece que vives bajo una nube gris y pesada. Prueba a darle algo de luz a tu cuerpo: abre las cortinas o quédate cinco minutos al sol. La luz y los movimientos pequeños a veces aligeran un poco el peso. No hace falta esperar que desaparezca enseguida.
+
+@06
+es? me dieron una mala noticia y estoy muy triste
+es? hoy pasó algo triste
+es? acabo de recibir una mala noticia y me siento fatal
+es= Lo siento mucho. Una mala noticia puede dejarte sin aire. Todavía no hace falta decidir qué hacer, deja primero que te llegue el sentimiento. Si hay alguien de confianza, cuéntale que tuviste un día duro. Tener a alguien al lado ayuda mucho.
+
+@07
+es? me pongo triste todas las tardes
+es? cuando llego a casa del trabajo me pongo triste
+es? las noches me bajonean
+es= Al final del día se nos acaba la energía y el silencio hace que los sentimientos suenen más fuerte. Planea algo pequeño que te ilusione por la tarde, como tu comida favorita, un paseo corto o una llamada con alguien. Dale a tu tarde un rincón cálido.
+
+@08
+es? no quiero ver a nadie
+es? solo quiero estar sola y no hablar
+es? llevo todo el día encerrado en mi cuarto
+es= Algunos días el corazón quiere esconderse y descansar, es comprensible. Pero aislarse mucho tiempo puede hacer las cosas más pesadas. Prueba un contacto ligero con alguien, sin conversación larga, aunque sea un sticker o una foto. Solo mantén un hilito de conexión.
+
+@09
+es? siento como un peso en el pecho
+es? tengo el corazón muy pesado
+es? tengo una pesadez por dentro
+es= Ese peso en el pecho dice que tu corazón carga mucho. Pon las dos manos sobre el pecho y respira despacio, sintiendo cómo suben y bajan. Pregúntate con suavidad qué estás cargando. Si la opresión se vuelve dolor o te cuesta respirar, consulta a un médico, por favor.
+
+@10
+es? cómo dejo de estar triste
+es? cómo puedo sentirme mejor
+es? qué ayuda cuando estás de bajón
+es= No tienes que salir de la tristeza con prisas, pero tres cosas pequeñas suelen ayudar: moverte o tomar luz del día, hacer una cosa pequeña con sentido y escribirle a alguien de confianza. Elige solo una para hoy. Si has estado con el ánimo bajo casi todos los días durante más de dos semanas, piensa en hablar con un profesional.

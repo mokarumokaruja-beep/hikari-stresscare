@@ -1,0 +1,61 @@
+# fam_parents — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? discutí con mi mamá
+es? me peleé con mi papá
+es? acabo de tener una discusión con mis padres
+es= Pelear con tus padres pesa de una forma especial, porque los quieres y quieres que te entiendan. Primero date un momento para enfriarte, una exhalación larga o un paseo corto. ¿Quieres contarme de qué iba el desacuerdo?
+es= {s} Pelear con la familia y seguir viéndoles cada día es muy incómodo. No hace falta hacer las paces enseguida. Deja que pase un tiempo para que todo se asiente y luego vuelve a empezar con algo pequeño que no sea el tema de la pelea.
+
+@02
+es? mis papás no me entienden
+es? no hay manera de que mi mamá me entienda
+es? mis padres nunca escuchan mi versión
+es= Sentir que tus padres no te entienden es solitario y cansa. Muchas veces ven las cosas desde la experiencia de su generación. Prueba a escuchar primero sus razones y luego comparte lo tuyo como sentimiento, "yo siento…", que suele escucharse mejor que un debate.
+
+@03
+es? mis padres critican todas mis decisiones
+es? mi mamá desaprueba todo lo que decido
+es? mis padres siempre juzgan mi vida
+es= Que critiquen cada decisión puede hacer tambalear tu confianza. Mucha crítica de los padres nace de la preocupación, aunque se diga con demasiada dureza. Prueba a decir con suavidad: "Gracias por preocuparte, pero esto me gustaría decidirlo a mí", y dales tiempo para adaptarse.
+
+@04
+es? mis padres me comparan con otros
+es? mi mamá siempre me compara con mis primos
+es? mis padres dicen que mi hermano es mejor
+es= Que te comparen duele hondo, porque te hace sentir que no eres suficiente. Pero tu valor no se mide compitiendo con nadie. Escribe tres cosas de ti que te enorgullecen. Cuando lo sientas posible, cuéntales a tus padres cómo te hacen sentir las comparaciones.
+
+@05
+es? soy adulta pero mis padres siguen controlando mi vida
+es? mis papás no me dejan tomar mis propias decisiones
+es? mi mamá me trata como a un niño
+es= Ser una persona adulta y seguir sintiendo control encima ahoga. Puedes querer a tus padres y querer tu propia vida a la vez. Empieza por decisiones pequeñas que puedas tomar tú, y compártelas con ellos cuando salgan bien. La confianza suele crecer paso a paso.
+
+@06
+es? mi mamá me regaña todos los días
+es? mi papá no para de quejarse de mí
+es? cada vez que voy a casa mis padres me sermonean
+es= Oír quejas todos los días agota mucho. Date un pequeño reinicio después, un paseo o unas cuantas exhalaciones largas. Si sale el mismo tema una y otra vez, prueba a preguntar en un momento tranquilo qué es lo que de verdad les preocupa.
+
+@07
+es? no puedo hablar abiertamente con mis padres
+es? le escondo todo a mi familia
+es? con mis papás solo hablamos de cosas superficiales
+es= Querer cercanía y no poder abrirte se siente solitario. Muchas familias no están acostumbradas a hablar de sentimientos. Empieza por algo pequeño y seguro, como contar un buen momento de tu día o preguntarles por su vida cuando eran jóvenes. La cercanía muchas veces empieza ahí.
+
+@08
+es? mis padres se pelean mucho entre ellos
+es? mi mamá y mi papá discuten todo el tiempo
+es? estoy estresada porque mis padres no se llevan bien
+es= Ver pelear a personas que quieres suele dejarte con el cuerpo inquieto. La relación de tus padres no te toca arreglarla a ti. Cuídate con un rincón tranquilo o un rato fuera de casa. Si alguien está saliendo con daño físico o no te sientes a salvo, pide ayuda enseguida, por favor.
+
+@09
+es? me siento culpable después de discutir con mi mamá
+es? me siento mal hijo por pelearme con mi papá
+es? les dije cosas duras a mis padres y me arrepiento
+es= Sentir culpa después de una pelea muestra cuánto quieres y respetas a tus padres. No te convierte en mal hijo ni mala hija. Pide perdón por la parte dura, quizá con un mensaje corto o cocinándoles algo. En muchas familias, las paces se hacen más con gestos que con palabras.
+
+@10
+es? quiero llevarme mejor con mis padres
+es? cómo me acerco más a mi mamá
+es? cómo me comunico mejor con mis papás
+es= Qué bonito que quieras cuidar esta relación. Empieza por momentos pequeños sin nada que resolver, una comida juntos o una llamada corta y regular. La cercanía se construye más con pequeños momentos relajados que con una gran conversación.

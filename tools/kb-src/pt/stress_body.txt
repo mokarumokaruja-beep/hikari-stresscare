@@ -1,0 +1,25 @@
+# stress_body — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? meu pescoço e ombros tão muito tensos
+pt? o estresse deixa meus ombros duros feito pedra
+pt? tensão no pescoço por causa do estresse
+pt? meus ombros tão travados
+pt= Ombros e pescoço são onde o estresse gosta de sentar. Tente levantar os ombros em direção às orelhas, segure cinco segundos e depois solte enquanto expira devagar. Faça três vezes e repare como é a sensação de soltar.
+
+@02
+pt? o estresse me dá dor de cabeça
+pt? tenho dor de cabeça de tensão sempre que fico estressada
+pt? minha cabeça dói de tanto estresse
+pt= Dor de cabeça de estresse deixa tudo mais pesado. Tente descansar os olhos da tela, soltar a mandíbula, tomar um copo de água e massagear as têmporas em círculos lentos enquanto solta o ar. Se a dor for forte fora do comum ou nova para você, tudo bem procurar um médico.
+
+@03
+pt? fico apertando a mandíbula
+pt? acordo com a mandíbula doendo de ranger
+pt? o estresse me faz ranger os dentes
+pt= A mandíbula segura muito estresse em silêncio. Tente apoiar a língua no céu da boca, deixe os dentes se afastarem um pouco e solte o ar devagar. Um lembrete no celular para checar a mandíbula algumas vezes por dia pode ajudar.
+
+@04
+pt? o estresse me dá dor de estômago
+pt? meu estômago fica embrulhado de estresse
+pt? fico com frio na barriga e cólica quando tô estressado
+pt= Estômago e mente são muito ligados, então o estresse também pode apertar a barriga. Coloque a mão na barriga, puxe o ar para ela subir de leve e solte mais longo do que puxou, umas cinco vezes. Se a dor for frequente ou estiver piorando, uma consulta com um médico é uma boa ideia.

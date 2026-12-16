@@ -1,0 +1,24 @@
+# stress_body — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? tengo el cuello y los hombros súper tensos
+es? el estrés me deja los hombros como piedra
+es? tensión en el cuello por el estrés
+es= Los hombros y el cuello son donde al estrés le gusta sentarse. Prueba a subir los hombros hacia las orejas, mantenlos cinco segundos y luego déjalos caer mientras sueltas el aire despacio. Hazlo tres veces y nota cómo se siente soltar.
+
+@02
+es? el estrés me da dolor de cabeza
+es? me duele la cabeza cada vez que estoy estresada
+es? me duele la cabeza de tanto estrés
+es= Los dolores de cabeza por estrés hacen que todo pese más. Prueba a descansar los ojos de la pantalla, aflojar la mandíbula, tomar un vaso de agua y masajear las sienes en círculos lentos mientras sueltas el aire. Si el dolor es inusualmente fuerte o nuevo para ti, está bien ir al médico.
+
+@03
+es? no paro de apretar la mandíbula
+es? me despierto con la mandíbula adolorida de apretar
+es? el estrés me hace rechinar los dientes
+es= La mandíbula guarda mucho estrés en silencio. Prueba a apoyar la lengua en el paladar, deja que los dientes se separen un poco y suelta el aire despacio. Un recordatorio en el móvil para revisar la mandíbula varias veces al día puede ayudar.
+
+@04
+es? el estrés me da dolor de estómago
+es? tengo el estómago hecho un nudo por el estrés
+es? cuando me estreso me dan nervios y retortijones en la panza
+es= El estómago y la mente están muy conectados, así que el estrés también puede apretarte la barriga. Pon una mano en el estómago, inhala para que suba suave y exhala más largo de lo que inhalaste, unas cinco veces. Si el dolor es frecuente o va a peor, es buena idea que te revise un médico.

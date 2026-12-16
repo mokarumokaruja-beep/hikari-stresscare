@@ -1,0 +1,19 @@
+# care_seek_help — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? quero conversar com um profissional
+pt? acho que quero procurar alguém pela minha saúde mental
+pt? onde encontro uma psicóloga
+pt? quero procurar psicólogo mas não sei como
+pt= Que bom que você quer buscar apoio. É um jeito corajoso de se cuidar. Você pode começar por um hospital ou posto de saúde perto de você, o serviço de apoio psicológico do trabalho ou da faculdade, ou a linha de saúde mental do botão de ajuda. Fazer antes o questionário rápido pode facilitar explicar.
+
+@04
+pt? não tenho dinheiro pra terapia
+pt? psicólogo é caro demais
+pt? existe atendimento psicológico de graça
+pt= Dinheiro não deveria te fazer carregar algo pesado sem apoio. Muitos lugares têm linhas de saúde mental gratuitas, e a da sua região está no botão de ajuda. Serviços públicos de saúde e muitas faculdades ou empresas também oferecem atendimento psicológico barato ou gratuito, então vale perguntar.
+
+@05
+pt? meus problemas não são sérios o bastante pra terapia
+pt? tudo bem ir no psicólogo só por estresse
+pt? sinto que meus problemas são pequenos demais pra pedir ajuda
+pt= Você não precisa esperar as coisas ficarem ruins. Conversar com um profissional enquanto ainda é pequeno é como ir ao dentista antes da dor de dente. Se está pesando no seu coração ou na sua vida, já é motivo suficiente. O questionário rápido pode ser um primeiro passo.

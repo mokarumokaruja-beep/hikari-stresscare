@@ -1,0 +1,61 @@
+# stress_relax — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? cómo me puedo relajar
+es? qué formas hay de relajarse
+es? cómo bajo el estrés
+es= Hay muchas formas, así que elige una que encaje ahora: un suspiro largo de un minuto, dos minutos de estiramiento, cinco minutos de paseo lento o algunos sonidos de la naturaleza. Al cuerpo le encanta moverse y soltar el aire despacio. ¿Cuál te gustaría probar?
+es= El estrés baja mejor cuando tu cuerpo puede cerrar el ciclo del estrés: moverse, respirar despacio, reírse con ganas, un abrazo, incluso llorar. Elige la que te resulte más fácil hoy.
+
+@02
+es? una forma rápida de calmarme ya
+es? necesito calmarme rápido
+es? cómo me calmo en un minuto
+es= Prueba conmigo un suspiro de doble inhalación: inhala por la nariz, toma un poquito más hasta llenarte, y luego suéltalo despacio por la boca. Dos o tres rondas es una de las formas más rápidas de ayudar al cuerpo a asentarse.
+
+@03
+es? no me puedo relajar ni en mis días libres
+es? ni el fin de semana logro desconectar
+es? tengo tiempo libre pero no me siento descansada
+es= A veces el cuerpo para pero la mente sigue trabajando. Prueba un pequeño ritual que marque el inicio del descanso: apaga las notificaciones del trabajo, dúchate, cámbiate de ropa y sal un rato a la luz del día. La mente suele seguir al cuerpo después de un rato.
+
+@04
+es? me enseñas un ejercicio de respiración
+es? cómo respiro para relajarme
+es? técnica de respiración para el estrés
+es= Prueba esto: inhala por la nariz contando cuatro y luego exhala despacio por la boca contando de seis a ocho. La clave es que la exhalación sea más larga que la inhalación. Haz unas cinco rondas, y si te mareas, vuelve a respirar normal.
+
+@05
+es? qué hago en un descanso corto en el trabajo
+es? tengo cinco minutos de descanso, cómo recargo pilas
+es? ideas para una pausa rápida entre tareas
+es= Cinco minutos está genial. Aléjate de la pantalla, gira el cuello y los hombros, mira algo lejano por la ventana y toma agua. Moverte y descansar la vista suele recargarte más que scrollear.
+
+@06
+es? qué puedo hacer después del trabajo para relajarme
+es? cómo desconecto después de un día largo de trabajo
+es? acabo de llegar del trabajo, cómo me desestreso
+es= Date un pequeño cambio de chip entre el trabajo y la casa: una caminata de diez minutos por la cuadra, una ducha caliente o una canción favorita. Le dice a tu cuerpo que la jornada terminó antes de pasar al resto de tu tarde.
+
+@07
+es? me siento culpable cuando descanso
+es? descansar me hace sentir vaga
+es? no puedo disfrutar el tiempo libre sin culpa
+es= Mucha gente crece creyendo que solo vale si está ocupada, así que el descanso trae culpa. Pero descansar es parte de hacerlo bien, como cargar una batería. Prueba a decirte bajito: tengo derecho a descansar, porque también soy una persona.
+
+@08
+es? cómo relajarme antes de dormir
+es? quiero calmarme antes de dormir
+es? qué me ayuda a bajar revoluciones por la noche
+es= Antes de dormir, baja las luces, deja el móvil fuera de tu alcance y luego inhala contando cuatro y exhala contando ocho durante unos minutos. O tensa y suelta los músculos una parte a la vez, desde los pies hacia arriba. Tu cuerpo va aprendiendo que es hora de descansar.
+
+@09
+es? cómo suelto la tensión del cuerpo
+es? tengo el cuerpo muy tenso, cómo lo aflojo
+es? cómo relajar los músculos tensos por el estrés
+es= Prueba tensar y soltar: aprieta los puños cinco segundos y luego suéltalos mientras exhalas. Nota la diferencia entre tenso y suelto. Luego haz lo mismo con los hombros, la cara y las piernas. Tu cuerpo va mejorando en encontrar esa sensación suelta.
+
+@10
+es? algo divertido para subirme el ánimo
+es? cómo me animo un poco
+es? quiero hacer algo que me haga sentir mejor
+es= Me encanta que quieras cuidar tu ánimo. Piensa en cosas pequeñas que antes te hacían sonreír: una canción favorita, un video gracioso, hornear algo o un paseo conmigo. ¿Quieres elegir una que lleve diez minutos o menos?

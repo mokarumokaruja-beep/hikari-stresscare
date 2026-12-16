@@ -1,0 +1,19 @@
+# care_seek_help — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? quiero hablar con un profesional
+es? cómo hago para ir al psicólogo
+es? creo que quiero ver a alguien por mi salud mental
+es? dónde encuentro una psicóloga
+es= Me alegra que quieras pedir apoyo. Es una forma valiente de cuidarte. Puedes empezar por un hospital cercano, el servicio de orientación de tu trabajo o universidad, o la línea de salud mental del botón de ayuda. Hacer antes el cuestionario corto puede ayudarte a explicarlo.
+
+@04
+es? no puedo pagar terapia
+es? ir al psicólogo es demasiado caro
+es? hay atención psicológica gratis
+es= El dinero no debería obligarte a cargar algo pesado sin apoyo. Muchos lugares tienen líneas de salud mental gratuitas, y la de tu zona está en el botón de ayuda. Los hospitales públicos y muchas universidades o empresas también ofrecen apoyo psicológico barato o gratis, así que vale la pena preguntar.
+
+@05
+es? mis problemas no son tan graves como para ir a terapia
+es? está bien ir al psicólogo solo por estrés
+es? siento que lo mío es muy poca cosa para pedir ayuda
+es= No hace falta esperar a que todo esté mal. Hablar con un profesional cuando aún es pequeño es como ir al dentista antes del dolor de muelas. Si le pesa a tu corazón o a tu vida, ya es motivo suficiente. El cuestionario corto puede ser un primer paso.

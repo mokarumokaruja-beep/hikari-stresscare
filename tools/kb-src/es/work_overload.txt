@@ -1,0 +1,61 @@
+# work_overload — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? demasiado trabajo, no llego a terminarlo todo
+es? mi carga de trabajo es imposible
+es? tengo muchísimo más trabajo del que puedo manejar
+es= El trabajo que no se acaba nunca agota, y no significa que lo hagas mal. Escribe todas las tareas y elige la que más importa hoy. Termina esa primero, y lo demás de una en una.
+es= Suena a más trabajo del que una persona puede hacer en un horario normal. Parte de esto hay que arreglarlo en el sistema, no en ti. Si puedes, lleva tu lista de tareas a tu jefe y pregunta qué debería ir primero.
+
+@02
+es? varias entregas al mismo tiempo
+es? tres entregas esta semana y estoy en pánico
+es? se me juntan todas las fechas límite
+es= Las entregas que chocan meten mucha presión. Ordénalas por fecha y por cuál dolería más si se retrasa. Luego pregúntate: ¿alguna se podría mover o compartir con alguien? Preguntar pronto es mejor que fallar una en silencio.
+
+@03
+es? mi jefe no para de darme más trabajo
+es? me llegan tareas nuevas antes de terminar las viejas
+es? me siguen cargando más y más trabajo
+es= Que lleguen tareas nuevas antes de terminar las anteriores cansaría a cualquiera. Prueba a responder: "Claro. Ahora estoy con A y B, ¿cuál va primero?" Ayuda a que tu jefe vea el panorama completo, para que no cargues con todo a la vez.
+
+@04
+es? estoy haciendo el trabajo de dos personas
+es? alguien renunció y ahora tengo todo su trabajo
+es? estoy cubriendo a una compañera y me estoy ahogando
+es= Hacer el trabajo de dos personas agotaría a cualquiera. No es debilidad, la carga de verdad es demasiada. Apunta qué tareas se sumaron a las tuyas y busca un momento para preguntarle a tu jefe qué se puede pausar por ahora.
+
+@05
+es? hago horas extra todos los días
+es? llego tarde a casa todas las noches por el trabajo
+es? trabajando hasta tarde cada noche
+es= Horas extra cada día dejan al cuerpo casi sin tiempo para recuperarse. Esta noche, date quince minutos de verdad antes de dormir sin revisar nada del trabajo, solo una ducha caliente o tensar y soltar los músculos. Si sueles quedarte sin energía, el test de burnout de abajo puede serte útil.
+
+@06
+es? volví de vacaciones y el trabajo se acumuló
+es? cientos de correos después de mis vacaciones
+es? me tomé unos días y ahora estoy sepultada en trabajo
+es= Volver a una montaña así puede borrar el buen sabor de las vacaciones. Dedica la primera hora solo a revisar, saca las pocas cosas de verdad urgentes y luego ve despejando el resto en pedacitos. No tiene que estar todo hecho el primer día.
+
+@07
+es? interrupciones constantes, no logro hacer nada
+es? lo urgente no para de interrumpir mi trabajo de verdad
+es? me paso el día apagando incendios
+es= Que te interrumpan todo el día cansa al cerebro aún más que el trabajo pesado. Prueba a bloquear veinticinco minutos con las notificaciones apagadas solo para tu tarea principal, y luego vuelve a los mensajes. Si puedes, avisa al equipo de que en ese rato responderás un poco más tarde.
+
+@08
+es? no sé qué tarea hacer primero
+es? cómo priorizo cuando todo es urgente
+es? todo parece prioridad máxima
+es= Cuando todo parece urgente, el cerebro no puede elegir. Hazle dos preguntas a cada tarea: ¿qué pasa si no se hace hoy, y quién la está esperando? Haz las que alguien espera y tienen mucho impacto. Lo demás puede esperar.
+
+@09
+es? tan ocupada que no almuerzo
+es? como en el escritorio todos los días
+es? se me olvida comer por el trabajo
+es= Tener tanto trabajo que te olvidas de ti pasa mucho. Pero un cuerpo con hambre se estresa más fácil y piensa más lento. Hoy, prueba a alejarte del escritorio quince minutos para comer. Piensa en ello como cargar combustible, no como flojear.
+
+@10
+es? siempre siento que voy atrasada en el trabajo
+es? vivo intentando ponerme al día
+es? haga lo que haga siento que voy atrasado
+es= Sentir que vas siempre por detrás puede pesar más que el propio trabajo. Prueba a terminar cada día escribiendo tres cosas que acabaste, aunque sean pequeñas. Le deja ver a tu cerebro que avanzas, no solo que te quedas atrás.

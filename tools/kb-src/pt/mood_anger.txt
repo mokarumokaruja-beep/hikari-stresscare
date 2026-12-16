@@ -1,0 +1,61 @@
+# mood_anger — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? tô com muita raiva agora
+pt? tô furioso
+pt? tô muito puta da vida
+pt= Uma raiva assim quer dizer que algo importante para você foi pisado. A raiva carrega muita energia, então deixe ela sair primeiro pelo corpo: uma caminhada rápida, apertar uma almofada ou dois suspiros longos, antes de responder alguém ou decidir qualquer coisa.
+pt= {s} Estou te ouvindo. Tudo bem sentir raiva, você não precisa engolir. Tente esperar dez minutos antes de escrever ou falar algo para alguém, para o corpo esfriar um pouco. Depois veja como quer lidar com isso. O que te deixou com mais raiva?
+
+@02
+pt? tô com raiva de alguém próximo
+pt? tô com muita raiva do meu namorado
+pt? furiosa com a minha família
+pt= Sentir raiva de alguém que você ama pode doer mais do que de qualquer outra pessoa, porque você espera mais dela. Esfrie primeiro, depois tente dizer: "Eu me sinto… quando… e eu queria…". É mais fácil de ouvir do que uma acusação.
+
+@03
+pt? tô com raiva porque é muito injusto
+pt? revoltado por ser tratado injustamente
+pt? se aproveitaram de mim e tô com raiva
+pt= A raiva diante da injustiça mostra que você se importa com o que é certo, e o sentimento faz sentido. Deixe essa energia sair primeiro pelo corpo, depois pense no que você realmente pode fazer: conversar, pedir apoio ou se proteger da próxima vez.
+
+@04
+pt? quero gritar
+pt? só quero berrar
+pt? sinto que vou explodir
+pt= Querer gritar quer dizer que tem muita coisa guardada aí dentro. Encontre um jeito seguro de soltar: grite num travesseiro, cante bem alto no carro, ou contraia o corpo todo por cinco segundos e solte. Seu corpo consegue liberar essa pressão.
+
+@05
+pt? tô com tanta raiva que não consigo me acalmar
+pt? tentei me acalmar mas não consigo
+pt? a raiva não passa
+pt= A raiva passa sozinha quando o corpo libera a energia. Não force ela a sumir na hora. Jogue água fria no rosto, faça cinco expirações longas e lentas, ou saia para uma caminhada rápida. O calor vai baixando aos poucos.
+
+@06
+pt? falei uma coisa que machucou quando tava com raiva
+pt? me arrependo do que falei com raiva
+pt? perdi a cabeça e falei coisas que não queria
+pt= Todo mundo já disse coisas com raiva e se arrependeu depois. Você se sentir mal mostra que se importa. Quando esfriar, ofereça um pedido de desculpas curto e sincero, sem uma longa defesa: diga como se sente e que quer consertar.
+
+@07
+pt? tô com raiva mas na verdade tô magoada
+pt? por baixo da raiva me sinto ferido
+pt? tô com raiva porque me senti decepcionada
+pt= A raiva muitas vezes é uma casca protegendo uma mágoa por baixo, e perceber isso é muito sábio. Coloque a mão no peito e admita com carinho: isso me machucou. Sentimentos reconhecidos costumam amolecer.
+
+@08
+pt? tô com muita raiva de mim mesma
+pt? furioso comigo mesmo
+pt? tô com raiva de mim pelo que eu fiz
+pt= Sentir raiva de você mostra que você tem padrões e quer fazer bem. Mas uma raiva dura voltada para dentro costuma cansar mais do que ajudar. Se pergunte o que você diria a um amigo que fez a mesma coisa, e depois diga isso para você.
+
+@09
+pt? coisa pequena me deixa furiosa
+pt? ultimamente fico com raiva por qualquer coisa
+pt? qualquer besteira me tira do sério
+pt= Se coisas pequenas te tiram do sério, talvez seu tanque de paciência já esteja cheio por outras coisas. Confira o básico: fome, cansaço, pouco sono ou algo mal resolvido pesando. Cuidar do básico pode diminuir muito a irritação.
+
+@10
+pt? como controlar minha raiva
+pt? dicas pra lidar com a raiva
+pt? quero ficar mais calmo quando sinto raiva
+pt= A raiva não é a inimiga, é um sinal. Pratique três passos: pausa, solte o ar longo antes de falar, e depois se pergunte do que você realmente precisa agora. Com prática, você vai notar mais espaço entre sentir raiva e agir por ela.

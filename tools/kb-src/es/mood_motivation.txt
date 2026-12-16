@@ -1,0 +1,62 @@
+# mood_motivation — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? no tengo ganas de hacer nada
+es? cero motivación últimamente
+es? no encuentro motivación para nada
+es= Perder la motivación le pasa a todo el mundo, no es culpa tuya. De hecho, la motivación suele llegar después de empezar, no antes. Elige algo diminuto que lleve dos minutos, y haz solo eso.
+es= {s} A veces la motivación desaparece por cansancio, no por pereza. Pregúntale a tu cuerpo si primero necesita descanso. Si es así, descansa de verdad, y empieza con algo pequeño más tarde.
+
+@02
+es? no quiero salir de la cama
+es? no consigo levantarme
+es? toda la mañana tirada en la cama
+es= Las mañanas en que no puedes levantarte significan que el cuerpo y la mente pesan. Divídelo en pasos diminutos: siéntate en la cama, pon los pies en el suelo, ve a por un vaso de agua. Un paso a la vez. No pienses en todo el día, solo en el siguiente paso.
+
+@03
+es? perdí el interés en mis hobbies
+es? ya no tengo ganas de hacer lo que antes me encantaba
+es? mis pasatiempos ya no me emocionan
+es= Cuando el corazón está cansado, lo que amabas puede perder su atractivo por un tiempo. Prueba una versión mini: si antes dibujabas, garabatea tres minutos sin objetivo. Si has perdido el interés en casi todo durante más de dos semanas, piensa en hablar con un profesional, por favor.
+
+@04
+es? no consigo ponerme a hacer ejercicio
+es? cero ganas de entrenar
+es? siempre planeo hacer ejercicio y nunca lo hago
+es= Una meta de ejercicio demasiado grande hace difícil empezar. Hazla tan pequeña que no quede excusa: ponte las zapatillas y camina cinco minutos. Si quieres seguir, genial. Si no, igual cuenta como un logro.
+
+@05
+es? sé lo que tengo que hacer pero no me sale hacerlo
+es? sé que debería pero no lo hago
+es? mi cabeza quiere pero mi cuerpo no se mueve
+es= La distancia entre saber y hacer es algo con lo que todo el mundo lucha, no es debilidad. Haz el primer paso aún más fácil: deja las cosas preparadas, o dite que solo vas a empezar, no a terminar. Con menos resistencia, el cuerpo se mueve más fácil.
+
+@06
+es? mi motivación va y viene
+es? empiezo con todo y a los pocos días lo dejo
+es? me desinflo enseguida
+es= Que la motivación suba y baje es completamente normal. Quienes siguen adelante no siempre tienen ganas, tienen hábitos diminutos que pueden hacer incluso en días planos. Ponle a tu meta una "versión de día malo": en días de cansancio, dos minutos también cuentan.
+
+@07
+es? me siento vaga y me da vergüenza
+es? odio lo flojo que soy
+es? soy una vaga, qué me pasa
+es= "Pereza" casi nunca es toda la verdad. Más a menudo es cansancio, miedo o una tarea que parece demasiado grande. Regañarte solo hace más difícil empezar. Háblate como a una amistad: hoy, solo un poquito está bien. Y empieza por ese poquito.
+
+@08
+es? hoy todo me parece inútil
+es? para qué hacer nada
+es? no veo para qué molestarme
+es? me rindo
+es= Los días en que todo parece inútil cansan mucho. Gracias por contármelo. Piensa en algo pequeño que te importe, una persona que quieres, una mascota, una planta que cuidas, y haz una cosita por ello. Si este sentimiento se vuelve más pesado, el botón de ayuda siempre está ahí.
+
+@09
+es? no tengo energía para las tareas de casa
+es? mi cuarto es un desastre y no me veo capaz de limpiarlo
+es? se acumulan los platos y no tengo energía
+es= Cuando la energía está baja, las tareas de casa parecen una montaña. Pon un temporizador de cinco minutos y ocúpate de un solo sitio, como la mesita de noche o cinco platos. Cuando suene, puedes parar. Un rincón limpio puede hacer que tu mente se sienta un poco más ligera.
+
+@10
+es? cómo me motivo
+es? cómo recupero la motivación
+es? tips para volver a tener ganas
+es= La motivación crece con tres cosas: empezar muy pequeño, conectar con lo que te importa y premiarte cuando lo haces. Pregúntate para quién o para qué es esto, algo que te importe, y da hoy el paso más diminuto.

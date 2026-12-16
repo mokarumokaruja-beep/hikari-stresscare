@@ -1,0 +1,60 @@
+# work_boss — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? mi jefe me gritó delante de todos
+es? me regañó mi jefa en plena reunión
+es? mi jefe me humilló delante del equipo
+es= Que te critiquen delante de otros duele y da vergüenza. Esa reacción tiene todo el sentido. Primero suelta el aire largo. Luego intenta separar el tema de trabajo que hay que corregir de la forma dura en que te lo dijeron. Esa dureza no mide tu valor.
+
+@02
+es? mi jefe nunca está conforme
+es? nada de lo que hago le parece bien a mi jefa
+es? mi jefe solo me critica
+es= Dar lo mejor y escuchar solo críticas desanima. Prueba a preguntar con claridad: "¿Cómo se vería esto bien hecho?", para tener una meta concreta. Y lleva tu propia lista de cosas que hiciste bien. Que no te feliciten no significa que no valga.
+
+@03
+es? mi jefe me controla absolutamente todo
+es? mi jefa revisa cada cosita que hago
+es? mi jefe no confía en que trabaje solo
+es= Que te vigilen a cada paso ahoga y cansa. Muchas veces el microcontrol viene de la propia ansiedad del jefe. Prueba a ponerle al tanto antes de que pregunte, como un resumen corto una vez al día. A mucha gente esto le ayuda a que el jefe afloje un poco.
+
+@04
+es? mi jefe da instrucciones confusas y luego me culpa
+es? nunca sé qué quiere realmente mi jefa
+es? instrucciones vagas de mi jefe
+es= Instrucciones poco claras seguidas de culpas frustran muchísimo. Cada vez que te den una tarea, prueba a confirmarla por escrito: "Solo para confirmar, necesitas A para el viernes, ¿verdad?" Lo aclara para ambos, y además deja constancia.
+
+@05
+es? mi jefe se llevó el mérito de mi trabajo
+es? mi jefa presenta mis ideas como suyas
+es? yo hice todo el trabajo y a mi jefe lo felicitaron
+es= Trabajar duro mientras otro se lleva el mérito duele de verdad. Ese enojo muestra que la justicia te importa. Prueba a hacer más visible tu trabajo, como mandar por correo un resumen corto de resultados o mencionar en las reuniones qué parte hiciste tú.
+
+@06
+es? mi jefe tiene favoritos y no soy yo
+es? mi jefa trata mejor a los demás
+es? mi jefe es injusto y tiene preferidos
+es= Sentir que te tratan de forma desigual puede apagarte el ánimo, y no significa mezquindad. Céntrate en lo que puedes influir, como pedir directamente comentarios sobre qué mejorar. Y compártelo también con alguien de confianza.
+
+@07
+es? me da miedo hablar con mi jefe
+es? se me acelera el corazón cada vez que tengo que hablar con mi jefa
+es? me da demasiado miedo acercarme a mi jefe
+es= Tenerle miedo al jefe es muy común. Antes de entrar, apunta en el móvil los tres puntos que quieres decir y suelta dos suspiros largos. Tener notas te ayuda a no perder el hilo aunque el corazón vaya a mil.
+
+@08
+es? mi jefe me escribe tarde por la noche
+es? mi jefa manda mensajes de trabajo a las diez de la noche
+es? mi jefe me sigue escribiendo fuera de horario
+es= Que el trabajo te siga hasta la cama hace que tu mente nunca descanse. Si no es urgente de verdad, responder por la mañana es normal. ¿Podrías acordar con tu jefe una hora a partir de la cual solo contestas lo urgente? Esta noche, prueba a dejar el móvil un poco más lejos.
+
+@09
+es? mi jefe tiene cambios de humor
+es? nunca sé con qué versión de mi jefa me voy a encontrar
+es? con mi jefe siento que camino sobre cáscaras de huevo
+es= Estar pendiente del humor de otra persona todo el día mantiene tu cuerpo en alerta. Su humor no es tu responsabilidad. Después de tratar con esa persona, prueba un pequeño reinicio, como ir a rellenar tu botella de agua soltando el aire despacio, para volver a ti.
+
+@10
+es? cómo le pido ayuda a mi jefe
+es? quiero decirle a mi jefa que tengo demasiada carga de trabajo
+es? cómo hablo con mi jefe de un problema
+es= Qué bien que quieras decirlo. Prueba una fórmula simple: hechos, impacto y luego la petición. Por ejemplo: "Ahora tengo cinco proyectos, y eso está retrasando el principal. ¿Podemos hablar de prioridades?" Corto y claro suena muy profesional.

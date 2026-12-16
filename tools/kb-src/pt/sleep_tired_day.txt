@@ -1,0 +1,19 @@
+# sleep_tired_day — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? tô com muito sono no trabalho
+pt? mal consigo manter os olhos abertos na mesa
+pt? cochilando nas reuniões
+pt? com sono o dia inteiro
+pt= Lutar contra o sono no trabalho cansa. Tente caminhar por uns minutinhos, jogar água fria no rosto ou se alongar perto de uma janela iluminada. Movimento e luz ajudam a despertar. Hoje à noite, tente deitar meia hora mais cedo.
+
+@02
+pt? durmo muito mas continuo cansado
+pt? dormi dez horas e ainda tô exausta
+pt? acordo e não me sinto descansada
+pt= Dormir muito e continuar sem energia confunde e desanima. A qualidade do sono, o estresse acumulado ou um coração cansado podem influenciar. Tente acordar no mesmo horário todo dia e pegar dez minutos de luz de manhã. Se esse cansaço durar semanas, é uma boa ideia passar por um médico.
+
+@04
+pt? preciso de três cafés por dia pra funcionar
+pt? não aguento o dia sem café
+pt? tomando café demais só pra ficar acordada
+pt= Café ajuda, mas precisar de muito pode querer dizer que o corpo está com falta de descanso. Tente tomar a última xícara antes das duas da tarde, e troque a da tarde por água e cinco minutos de caminhada com alongamento. Veja se o sono daquela noite fica diferente.

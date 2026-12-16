@@ -1,0 +1,18 @@
+# soc_friends_drift — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? meus amigos se afastaram depois da formatura
+pt? quase não falo mais com minhas amigas da escola
+pt? com o tempo meus amigos vão sumindo
+pt= Amizades próximas se afastando aos poucos podem deixar um vazio. Geralmente ninguém fez nada de errado, a vida só levou vocês para caminhos diferentes. Mande uma mensagem curta e sem pressão, tipo uma foto que te lembrou da pessoa. Amizades muitas vezes voltam por coisas pequenas.
+
+@04
+pt? sempre sou eu que mando mensagem primeiro
+pt? se eu não procuro ninguém me procura
+pt? cansado de ser sempre eu que marco os rolês
+pt= Ser sempre quem toma a iniciativa pode cansar e magoar um pouco. Tente dizer para uma amizade próxima, com carinho e clareza: "Às vezes eu ia adorar se você mandasse mensagem primeiro. Sempre fico feliz quando a gente conversa". Depois repare quem responde. Amizades de verdade costumam querer saber como você se sente.
+
+@10
+pt? quero voltar a falar com um amigo antigo
+pt? sinto falta de uma amiga antiga mas tenho medo de mandar mensagem
+pt? é estranho mandar mensagem pra um amigo depois de anos
+pt= Não é nada estranho. A maioria das pessoas fica feliz quando uma amizade antiga aparece. Comece simples: "Lembrei de você e quis dar um oi. Como você está?" Não precisa explicar o tempo sem falar. Uma resposta demorada não quer dizer que a pessoa não quer conversar.

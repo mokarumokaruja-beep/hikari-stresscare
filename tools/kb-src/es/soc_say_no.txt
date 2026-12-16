@@ -1,0 +1,25 @@
+# soc_say_no — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? mi amiga me quiere pedir dinero prestado y no sé decirle que no
+es? un amigo me pide plata prestada y nunca me la devuelve
+es? siempre presto dinero porque me sabe mal decir que no
+es= El dinero entre amistades trae mucha culpa. Prueba una frase suave pero clara: "Yo también estoy ahorrando ahora, así que esta vez de verdad no puedo prestar". No hace falta una explicación larga. Cuidar tu dinero no te hace mala amistad.
+
+@02
+es? no sé decir que no a las invitaciones
+es? salgo aunque esté agotada porque no sé negarme
+es? me da miedo que mis amigos se enojen si no voy
+es= Ir a todo por culpa estando con el cansancio encima desgasta el cuerpo y el corazón. Prueba: "Esta vez necesito descansar, cuenten conmigo la próxima". Una frase basta. Las amistades de verdad suelen entender, y la próxima vez llegarás con más energía para dar.
+
+@08
+es? tantas invitaciones de boda y no me alcanza para los regalos
+es? demasiadas bodas este mes y los regalos me están dejando sin plata
+es? siento presión de dar dinero en cada celebración
+es= Varios regalos de celebraciones en un mismo mes pesan en el bolsillo y en el corazón. Pon un presupuesto mensual para regalos y da dentro de él, sin compararte con otros. Si no puedes ir, una felicitación sincera también significa mucho. Las relaciones no se miden por el regalo.
+
+@10
+es? cómo digo que no sin perder amigos
+es? quiero una forma amable de decir que no
+es? soy complaciente y quiero aprender a decir que no
+es? no sé decirle que no a la gente
+es= El "no" se puede decir con cariño. Prueba tres partes: agradece, di que no puedes y ofrece lo que sí puedes. "Gracias por invitarme. Esta vez no puedo, pero ¿qué tal un almuerzo la semana que viene?" Si no tienes la respuesta lista, está bien pedir tiempo para pensarlo.

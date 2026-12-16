@@ -1,0 +1,62 @@
+# mood_motivation — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? tô sem motivação pra nada
+pt? zero motivação ultimamente
+pt? não consigo achar motivação
+pt= Perder a motivação acontece com todo mundo, não é culpa sua. Na verdade, a motivação costuma vir depois que a gente começa, não antes. Escolha algo bem pequenininho que leve dois minutos, e faça só isso.
+pt= {s} Às vezes a motivação some por cansaço, não por preguiça. Pergunte ao seu corpo se ele precisa descansar primeiro. Se precisar, descanse de verdade, e comece pequeno mais tarde.
+
+@02
+pt? não quero sair da cama
+pt? não consigo me forçar a levantar
+pt? a manhã inteira largada na cama
+pt= Manhãs em que você não consegue levantar mostram que corpo e mente estão pesados. Quebre em passos mínimos: sente na cama, coloque os pés no chão, vá pegar um copo de água. Um passo de cada vez. Não pense no dia todo, só no próximo passo.
+
+@03
+pt? perdi o interesse nos meus hobbies
+pt? não tenho vontade de fazer o que eu amava
+pt? meus hobbies não me animam mais
+pt= Quando o coração está cansado, o que você amava pode perder a graça por um tempo. Tente uma versão mini: se você desenhava, rabisque por três minutos sem objetivo. Se você perdeu o interesse em quase tudo por mais de duas semanas, pense em conversar com um profissional, por favor.
+
+@04
+pt? não consigo me obrigar a fazer exercício
+pt? sem motivação pra treinar
+pt? sempre planejo malhar e nunca vou
+pt= Uma meta de exercício grande demais deixa difícil começar. Diminua até não sobrar desculpa: coloque o tênis e caminhe cinco minutos. Se quiser continuar, ótimo. Se não, ainda conta como vitória.
+
+@05
+pt? sei o que fazer mas não consigo fazer
+pt? sei que devia mas não faço
+pt? minha cabeça quer mas meu corpo não sai do lugar
+pt= A distância entre saber e fazer é algo com que todo mundo luta, não é fraqueza. Deixe o primeiro passo ainda mais fácil: prepare as coisas antes, ou diga para você que só vai começar, não terminar. Com menos resistência, o corpo se mexe mais fácil.
+
+@06
+pt? minha motivação vai e volta
+pt? começo com tudo e desisto em poucos dias
+pt? perco o gás muito rápido
+pt= A motivação subir e descer é completamente normal. Quem continua nem sempre sente empolgação, tem pequenos hábitos que consegue fazer até em dias sem graça. Crie uma "versão de dia ruim" da sua meta: em dias de cansaço, dois minutos já contam.
+
+@07
+pt? me sinto preguiçosa e com vergonha
+pt? odeio o quanto eu sou preguiçoso
+pt? sou muito preguiçosa, qual é o meu problema
+pt= "Preguiça" quase nunca é a verdade inteira. Mais vezes é cansaço, medo ou uma tarefa que parece grande demais. Se dar bronca só deixa mais difícil começar. Fale com você com o carinho de uma amizade: hoje, só um pouquinho está ótimo. E comece por esse pouquinho.
+
+@08
+pt? hoje tudo parece sem propósito
+pt? pra que fazer qualquer coisa
+pt? não vejo por que me esforçar
+pt? desisto
+pt= Dias em que tudo parece sem propósito cansam muito. Que bom que você me contou. Pense em algo pequeno que importa para você, uma pessoa que você ama, um bichinho, uma planta que você cuida, e faça uma coisinha por isso. Se esse sentimento ficar mais pesado, o botão de ajuda está sempre ali.
+
+@09
+pt? sem energia pra arrumar a casa
+pt? meu quarto tá uma bagunça e não tenho coragem de arrumar
+pt? louça acumulando e eu sem energia
+pt= Com pouca energia, as tarefas de casa parecem uma montanha. Coloque um timer de cinco minutos e cuide de um lugar só, como o criado-mudo ou cinco pratos. Quando o timer tocar, você pode parar. Um cantinho arrumado pode deixar a mente um pouco mais leve.
+
+@10
+pt? como ficar motivado
+pt? como recuperar minha motivação
+pt? dicas pra voltar a ter motivação
+pt= A motivação cresce com três coisas: começar bem pequeno, se conectar com o que importa para você e se recompensar quando faz. Se pergunte para quem ou para quê é isso, algo de que você gosta, e dê hoje o menor passo possível.

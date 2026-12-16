@@ -1,0 +1,18 @@
+# mood_numb — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? não sinto nada
+pt? me sinto vazia por dentro
+pt? tô anestesiado
+pt= Não sentir nada às vezes é o jeito da mente desligar um pouco depois de cansaço demais. Comece pelos sentidos pequenos: segure uma xícara quente, perceba três sons ao redor ou caminhe na brisa comigo. Se essa sensação durar semanas, conversar com um profissional pode ajudar.
+
+@03
+pt? tô só no automático
+pt? me sinto um robô todo dia
+pt? os dias tão todos iguais
+pt= Viver no piloto automático até todo dia parecer igual pode fazer você se sentir longe de si. Coloque hoje uma coisinha diferente, como um caminho novo ou uma comida que você nunca provou. Se você tem se sentido assim quase todo dia por mais de duas semanas, o questionário rápido aqui embaixo é uma primeira checagem, não é um diagnóstico.
+
+@10
+pt? quero voltar a sentir alguma coisa
+pt? sinto falta de ficar feliz ou triste como antes
+pt? quero me sentir viva de novo
+pt= Querer voltar a sentir quer dizer que uma parte de você ainda busca a vida, e isso importa muito. Tente dez minutos de algo que você curtia, sem esperar que seja divertido. Os sentimentos costumam voltar aos poucos. Contar para alguém de confiança ou para um profissional também pode ajudar.

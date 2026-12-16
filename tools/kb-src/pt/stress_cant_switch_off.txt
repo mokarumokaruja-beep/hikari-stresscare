@@ -1,0 +1,13 @@
+# stress_cant_switch_off — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? não consigo desligar nem em casa
+pt? meu cérebro tá sempre no modo trabalho
+pt? saio do trabalho mas a cabeça nunca sai
+pt? nunca me sinto de folga
+pt= É como se o interruptor tivesse travado no modo trabalho. Sua mente precisa de um sinal de que o trabalho acabou. Tente um pequeno ritual quando chegar em casa, como trocar de roupa, lavar o rosto ou uma caminhada de cinco minutos comigo. Repita todo dia para o corpo aprender.
+
+@10
+pt? não sei mais descansar
+pt? esqueci como relaxar de verdade
+pt? esqueci como é descansar de verdade
+pt= Descansar é uma habilidade que enferruja quando não é usada por um tempo. Não é culpa sua. Se pergunte o que você amava fazer na infância que era inútil mas divertido, e tente hoje por dez minutos. Esse é o tipo de descanso que a sua mente estava sentindo falta.

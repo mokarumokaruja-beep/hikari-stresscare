@@ -1,0 +1,27 @@
+# work_mistake — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? cometi um erro no trabalho
+pt? fiz uma besteira enorme no trabalho hoje
+pt? pisei na bola numa tarefa do trabalho
+pt= Aquele frio na barriga depois de um erro é horrível, e mostra que você se importa com seu trabalho. Solte o ar longo primeiro. Depois escreva três linhas: o que aconteceu, o que isso afetou e um primeiro passo para consertar. Uma coisa de cada vez basta.
+pt= {s} Todo mundo que trabalha erra. Isso não quer dizer que você não serve para o que faz. Seja tão gentil com você agora quanto seria com uma amizade que vacilou, e depois foque só em uma coisa que dá para fazer em seguida.
+
+@02
+pt? cometi um erro e tô com medo de ser demitida
+pt? preocupado em perder o emprego por esse erro
+pt? morrendo de medo do meu chefe me mandar embora depois disso
+pt= O medo do que vem depois pode acelerar o coração. A maioria das pessoas não é mandada embora por um único erro, principalmente quando avisa cedo e propõe uma solução. Solte o ar devagar e prepare duas frases: o que aconteceu e como você vai consertar.
+
+@04
+pt? fico repassando meu erro no trabalho
+pt? não consigo parar de pensar no erro que cometi
+pt? já passaram dias e ainda tô presa no meu erro
+pt? fico revivendo meu erro do trabalho
+pt= ~a A mente repete as coisas tentando proteger a gente. Tente dizer para você: "Estou tendo o pensamento de que errei de novo", e deixe passar como uma nuvem. Não precisa expulsar nem seguir.
+pt= ~c Se pergunte: se uma amizade cometesse o mesmo erro, você julgaria com tanta dureza? Geralmente a resposta é não. Escreva o tamanho real do impacto, e o que continua indo bem.
+
+@06
+pt? cometi um erro e tenho medo de admitir
+pt? medo de contar pro meu chefe que errei
+pt? tô escondendo meu erro e isso tá me corroendo
+pt= Ter medo de falar é muito normal, mas guardar muitas vezes pesa mais do que contar. Comece com uma frase curta: "Preciso avisar de uma coisa que fiz errado, e é assim que vou consertar". Avisar cedo costuma facilitar o conserto, e a maioria das pessoas respeita essa coragem.

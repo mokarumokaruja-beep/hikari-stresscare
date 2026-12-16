@@ -1,0 +1,60 @@
+# anx_panic — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? tengo el corazón acelerado ahora mismo
+es? el corazón me late fuertísimo y tengo miedo
+es? siento el corazón a mil
+es= Estoy aquí contigo. Respira conmigo: entra el aire por la nariz, un poquito más, y luego suéltalo largo y despacio por la boca. Otra vez, despacio. Esta sensación va a bajar. Si tienes dolor en el pecho o sientes que te desmayas, toca el botón de ayuda enseguida.
+
+@02
+es? no puedo respirar bien y tengo miedo
+es? siento que me falta el aire
+es? me falta el aliento y me estoy agobiando
+es= Sentir que no te llega el aire asusta mucho. Céntrate en soltar el aire: exhala despacio por la boca, como si soplaras suave una vela, y deja que la inhalación llegue sola. Haz unas cinco. Si de verdad te cuesta respirar o no mejora, busca ayuda médica, por favor.
+
+@03
+es? siento que me viene un ataque de pánico
+es? me está entrando el pánico
+es? el pánico va subiendo
+es= Gracias por avisarme a tiempo. Apoya los pies con firmeza en el suelo y siente tu peso. Dite: esto es una ola, y las olas suben y bajan. Suelta el aire despacio y busca cinco cosas que puedas ver a tu alrededor.
+
+@04
+es? me entra pánico en lugares con mucha gente
+es? estoy en el centro comercial lleno de gente y el corazón a mil
+es? las multitudes me dan pánico
+es= Los lugares llenos de gente ponen al cuerpo en alerta con facilidad. Si puedes, muévete despacio a un sitio más abierto, toca una pared o algo fresco y suelta el aire largo y despacio. Dite: estoy a salvo, mi cuerpo solo está en alerta alta y se va a calmar.
+
+@05
+es? me está dando pánico en el metro ahora mismo
+es? ataque de pánico en plena reunión
+es? me entra el pánico en el trabajo y no quiero que nadie lo note
+es= Puedes hacerlo en silencio, nadie lo va a notar. Junta con fuerza las yemas de los dedos y siente la presión. Suelta el aire por la nariz, más largo que al tomarlo. Cuenta hacia atrás desde diez en tu cabeza. Esta ola va a pasar, y lo estás haciendo bien.
+
+@06
+es? me da miedo que me dé otro ataque de pánico
+es? tengo miedo de que vuelva el pánico
+es? evito salir porque me da miedo entrar en pánico
+es= Es lógico tener miedo a que vuelva después de algo tan aterrador. Recuerda que todas las veces hasta ahora ha pasado. Si te ocurre a menudo o empieza a impedirte vivir tu vida, hablar con un profesional puede darte más herramientas.
+
+@07
+es? me tiemblan las manos y estoy mareada
+es? temblando, mareado, el corazón a mil
+es? me tiembla todo el cuerpo y siento que me desmayo
+es= Tu cuerpo está en alerta muy alta. Primero siéntate, con la espalda apoyada en algo, y suelta el aire despacio por la boca. Si te mareas mucho, sientes que te desmayas o tienes dolor en el pecho, toca el botón de ayuda para llamar a emergencias.
+
+@08
+es? un mensaje me dio pánico
+es? un correo de mi jefe me puso en pánico
+es? vi un mensaje y se me cayó el alma a los pies
+es= Algunos mensajes sobresaltan al cuerpo al instante. No tienes que contestar ahora. Deja el móvil, suelta dos suspiros largos y espera a que el corazón se calme un poco antes de volver a leerlo. Las cosas suelen verse menos aterradoras cuando hay más calma.
+
+@09
+es? durante el pánico todo parece irreal
+es? cuando me da pánico me siento fuera de mi cuerpo
+es? es como si no estuviera aquí de verdad
+es= Durante el pánico, algunas personas se sienten flotando o como si nada fuera real. Es una forma en que el cuerpo maneja una alerta muy alta. Toca cosas a tu alrededor y siente su textura, sostén algo fresco y nombra en voz baja lo que ves. Te ayuda a volver a ti.
+
+@10
+es? qué hago durante un ataque de pánico
+es? cómo manejo los ataques de pánico
+es? consejos para el pánico
+es= Durante el pánico, recuerda tres cosas. Una: suelta el aire más largo de lo que lo tomas. Dos: pies en el suelo, ojos en las cosas que te rodean. Tres: dite que es una ola que va a pasar. Si te pasa a menudo o tienes síntomas físicos que te preocupan, consulta a un médico para quedarte con tranquilidad.

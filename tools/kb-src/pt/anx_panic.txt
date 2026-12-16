@@ -1,0 +1,60 @@
+# anx_panic — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? meu coração tá disparado agora
+pt? coração acelerado e tô com medo
+pt? meu coração tá batendo muito rápido
+pt= Estou bem aqui. Respire comigo: puxe o ar pelo nariz, mais um pouquinho, e solte longo e devagar pela boca. De novo, devagar. Essa sensação vai passar. Se tiver dor no peito ou sentir que vai desmaiar, toque no botão de ajuda agora mesmo.
+
+@02
+pt? não consigo respirar direito e tô com medo
+pt? sinto que o ar não é suficiente
+pt? falta de ar e tô entrando em pânico
+pt= Sentir que o ar não chega dá muito medo. Foque na saída do ar: solte devagar pela boca, como se soprasse uma vela de leve, e deixe a entrada do ar vir sozinha. Faça umas cinco vezes. Se respirar estiver muito difícil ou não melhorar, procure ajuda médica, por favor.
+
+@03
+pt? sinto que vem uma crise de pânico
+pt? tô começando a entrar em pânico
+pt? o pânico tá subindo
+pt= Que bom que você me avisou cedo. Pressione bem os pés no chão e sinta seu peso. Diga para você: isso é uma onda, e ondas sobem e descem. Solte o ar devagar e encontre cinco coisas que você consegue ver ao redor.
+
+@04
+pt? entro em pânico em lugar lotado
+pt? tô no shopping lotado e meu coração disparou
+pt? multidão me dá pânico
+pt= Lugares lotados deixam o corpo em alerta fácil. Se puder, vá devagar para um lugar mais aberto, toque numa parede ou em algo fresco e solte o ar longo e devagar. Diga para você: estou em segurança, meu corpo só está em alerta e vai se acalmar.
+
+@05
+pt? tô em pânico no metrô agora
+pt? crise de pânico no meio da reunião
+pt? entrando em pânico no trabalho e não quero que ninguém perceba
+pt= Dá para fazer isso em silêncio, ninguém vai perceber. Pressione com força as pontas dos dedos umas nas outras e sinta a pressão. Solte o ar pelo nariz, mais longo do que ao puxar. Conte de dez até zero de cabeça. Essa onda vai passar, e você está indo bem.
+
+@06
+pt? tenho medo de ter outra crise de pânico
+pt? medo do pânico voltar
+pt? evito sair porque tenho medo de entrar em pânico
+pt= Ter medo de que volte faz sentido depois de algo tão assustador. Lembre que todas as vezes até agora passou. Se acontece com frequência ou começa a te impedir de viver sua vida, conversar com um profissional pode te dar mais ferramentas.
+
+@07
+pt? minhas mãos tão tremendo e tô tonta
+pt? tremendo, tonto, coração disparado
+pt? meu corpo tá tremendo e sinto que vou desmaiar
+pt= Seu corpo está em alerta muito alto. Primeiro sente, com as costas apoiadas em algo, e solte o ar devagar pela boca. Se sentir muita tontura, sensação de desmaio ou dor no peito, toque no botão de ajuda para chamar a emergência.
+
+@08
+pt? uma mensagem me deixou em pânico
+pt? um email do meu chefe me fez entrar em pânico
+pt? vi uma mensagem e gelei
+pt= Algumas mensagens assustam o corpo na hora. Você não precisa responder agora. Deixe o celular de lado, dê dois suspiros longos e espere o coração acalmar um pouco antes de ler de novo. As coisas costumam parecer menos assustadoras com mais calma.
+
+@09
+pt? no pânico tudo parece irreal
+pt? quando entro em pânico me sinto fora do corpo
+pt? parece que eu não tô aqui de verdade
+pt= No pânico, algumas pessoas se sentem flutuando ou como se nada fosse real. É um jeito do corpo lidar com um alerta muito alto. Toque nas coisas ao redor e sinta a textura, segure algo fresco e diga baixinho o que está vendo. Isso ajuda a voltar para você.
+
+@10
+pt? o que fazer durante uma crise de pânico
+pt? como lidar com crise de pânico
+pt? dicas pro pânico
+pt= No pânico, lembre de três coisas. Um: solte o ar mais longo do que puxa. Dois: pés no chão, olhos nas coisas ao redor. Três: diga para você que é uma onda e vai passar. Se acontece com frequência ou você tem sintomas físicos que preocupam, procure um médico para ficar com mais tranquilidade.

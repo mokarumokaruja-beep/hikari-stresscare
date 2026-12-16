@@ -1,0 +1,61 @@
+# stress_relax — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? como posso relaxar
+pt? quais são umas formas de relaxar
+pt? como aliviar o estresse
+pt= Tem vários jeitos, então escolha um que combine com agora: um suspiro longo de um minuto, dois minutos de alongamento, cinco minutos de caminhada lenta ou alguns sons da natureza. O corpo adora se mexer e soltar o ar devagar. Qual você gostaria de tentar?
+pt= O estresse diminui melhor quando o corpo consegue fechar o ciclo do estresse: se mexer, respirar devagar, dar uma boa risada, um abraço, até chorar. Escolha o que parecer mais fácil hoje.
+
+@02
+pt? jeito rápido de me acalmar agora
+pt? preciso me acalmar rápido
+pt? como me acalmar em um minuto
+pt= Tente comigo um suspiro com inspiração dupla: puxe o ar pelo nariz, puxe mais um pouquinho até encher, e depois solte devagar pela boca. Duas ou três rodadas é um dos jeitos mais rápidos de ajudar o corpo a se acalmar.
+
+@03
+pt? não consigo relaxar nem na folga
+pt? nem no fim de semana consigo desligar
+pt? tenho tempo livre mas não me sinto descansada
+pt= Às vezes o corpo para mas a mente continua trabalhando. Tente um pequeno ritual que marque o começo do descanso: desligue as notificações do trabalho, tome banho, troque de roupa e saia um pouco para a luz do dia. A mente costuma seguir o corpo depois de um tempo.
+
+@04
+pt? me ensina um exercício de respiração
+pt? como respirar pra relaxar
+pt? técnica de respiração pro estresse
+pt= Tente assim: puxe o ar pelo nariz contando quatro, depois solte devagar pela boca contando de seis a oito. O segredo é soltar por mais tempo do que puxa. Faça umas cinco rodadas, e se sentir tontura, volte a respirar normal.
+
+@05
+pt? o que fazer numa pausa curta no trabalho
+pt? tenho cinco minutos de pausa, como recarregar
+pt? ideias pra uma pausa rápida entre tarefas
+pt= Cinco minutos é ótimo. Saia da tela, gire o pescoço e os ombros, olhe para algo longe pela janela e beba água. Se mexer e descansar os olhos costuma renovar mais do que ficar rolando o feed.
+
+@06
+pt? o que fazer depois do trabalho pra relaxar
+pt? como desestressar depois de um dia longo de trabalho
+pt? cheguei do trabalho, como eu desacelero
+pt= Dê a você uma pequena transição entre trabalho e casa: uma caminhada de dez minutos pelo quarteirão, um banho quente ou uma música favorita. Isso diz ao corpo que o expediente acabou antes de seguir para o resto da noite.
+
+@07
+pt? me sinto culpada quando descanso
+pt? descansar me faz sentir preguiçoso
+pt? não consigo curtir o tempo livre sem culpa
+pt= Muita gente cresceu acreditando que só tem valor quando está ocupada, então o descanso traz culpa. Mas descansar faz parte de ir bem, como carregar uma bateria. Tente dizer baixinho para você: eu posso descansar, porque também sou gente.
+
+@08
+pt? como relaxar antes de dormir
+pt? quero me acalmar antes de dormir
+pt? o que me ajuda a desacelerar à noite
+pt= Antes de dormir, diminua as luzes, deixe o celular longe do alcance e depois puxe o ar contando quatro e solte contando oito por alguns minutos. Ou contraia e solte os músculos uma parte de cada vez, dos pés para cima. Seu corpo vai aprendendo que é hora de descansar.
+
+@09
+pt? como soltar a tensão do corpo
+pt? meu corpo tá muito tenso, como soltar
+pt? como relaxar os músculos tensos de estresse
+pt= Tente contrair e soltar: feche as mãos com força por cinco segundos e depois solte enquanto expira. Repare na diferença entre tenso e solto. Depois faça o mesmo com os ombros, o rosto e as pernas. Seu corpo vai ficando melhor em encontrar essa sensação solta.
+
+@10
+pt? algo divertido pra melhorar meu humor
+pt? como me animar um pouco
+pt? quero fazer algo que me faça sentir melhor
+pt= Que bom que você quer cuidar do seu humor. Pense em coisinhas que costumavam te fazer sorrir: uma música favorita, um vídeo engraçado, fazer um bolo ou uma caminhada comigo. Quer escolher uma que leve dez minutos ou menos?

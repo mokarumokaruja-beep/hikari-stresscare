@@ -1,0 +1,24 @@
+# fam_money_home — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? tenho que mandar dinheiro pra família todo mês
+pt? metade do meu salário vai pros meus pais
+pt? sustentar minha família todo mês tá me esgotando
+pt= Ajudar sua família todo mês é um dever de amor que custa muito. Tudo bem sentir cansaço, e isso não quer dizer que você ama menos. Quando o salário cair, divida em três: família, custo de vida e uma partezinha só para você. Mesmo pouco, ajuda a sentir mais estabilidade.
+
+@02
+pt? depois de mandar dinheiro pra casa quase não sobra nada
+pt? dou tanto pra minha família que mal consigo comer
+pt? não sobra dinheiro pra mim depois de ajudar a família
+pt= Dar até quase não sobrar nada para você pesa muito. Cuidar de você também é cuidar da sua família, porque se você cair, todo mundo sofre. Anote primeiro seus gastos essenciais e depois veja quanto dá para mandar sem deixar de se manter de verdade.
+
+@03
+pt? minha família vive me pedindo mais dinheiro
+pt? minha mãe pediu dinheiro de novo
+pt? até os parentes me pedem dinheiro
+pt= Receber pedido atrás de pedido cansa, e dizer não pode trazer culpa. Tente dar um valor claro: "Este mês consigo dar isso. Não é que eu não queira, eu realmente não tenho mais". Uma sinceridade gentil ajuda os dois lados a se planejarem.
+
+@04
+pt? me sinto culpada gastando dinheiro comigo
+pt? comprar qualquer coisa pra mim me faz pensar na minha família
+pt? me sinto mal curtindo a vida enquanto minha família passa aperto
+pt= Sentir culpa por gastar com você mostra o quanto você ama sua família. Mas você também faz parte dessa família e merece cuidado. Se dê um pequeno mimo dentro de um orçamento que você definir, e diga para você: "Eu me cuido para continuar cuidando dos outros".

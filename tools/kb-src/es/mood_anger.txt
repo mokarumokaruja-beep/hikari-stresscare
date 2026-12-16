@@ -1,0 +1,61 @@
+# mood_anger — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? estoy muy enojada ahora mismo
+es? estoy furioso
+es? estoy cabreadísima
+es= Un enojo así significa que algo importante para ti fue pisoteado. El enojo trae mucha energía, así que déjala salir primero por el cuerpo: una caminata rápida, apretar un cojín o dos suspiros largos, antes de responder a nadie o decidir nada.
+es= {s} Te escucho. Está bien enojarse, no tienes que guardártelo. Prueba a esperar diez minutos antes de escribir o decirle algo a alguien, para que el cuerpo se enfríe un poco. Luego mira cómo quieres manejarlo. ¿Qué es lo que más te enojó?
+
+@02
+es? estoy enojada con alguien cercano
+es? estoy furiosa con mi pareja
+es? me tiene harto mi familia, estoy furioso
+es= Enojarte con alguien que quieres puede doler más que con cualquier otra persona, porque esperas más de esa persona. Primero enfríate, y luego prueba a decirle: "Me siento… cuando… y me gustaría…". Se escucha mejor que una acusación.
+
+@03
+es? estoy enojado porque es muy injusto
+es? me da rabia que me traten injustamente
+es? se aprovecharon de mí y estoy furiosa
+es= El enojo ante la injusticia muestra que te importa lo que es justo, y el sentimiento tiene sentido. Deja salir primero esa energía por el cuerpo, y luego piensa en lo que de verdad puedes hacer: hablarlo, pedir apoyo o protegerte la próxima vez.
+
+@04
+es? quiero gritar
+es? solo quiero gritar fuerte
+es? siento que voy a explotar
+es= Querer gritar significa que hay mucho guardado dentro. Busca una forma segura de soltarlo: grita contra una almohada, canta a todo volumen en el coche, o tensa todo el cuerpo cinco segundos y suelta. Tu cuerpo puede dejar ir esa presión.
+
+@05
+es? estoy tan enojada que no me puedo calmar
+es? intenté calmarme pero no puedo
+es? el enojo no se me va
+es= El enojo se va solo cuando el cuerpo ha soltado la energía. No lo obligues a desaparecer al instante. Échate agua fría en la cara, suelta cinco exhalaciones largas y lentas, o sal a caminar rápido. El calor irá bajando poco a poco.
+
+@06
+es? dije algo hiriente cuando estaba enojado
+es? me arrepiento de lo que dije con rabia
+es? perdí los estribos y dije cosas que no sentía
+es= Todo el mundo ha dicho cosas con rabia de las que luego se arrepiente. Que te sientas mal muestra que te importa. Cuando te hayas enfriado, ofrece una disculpa corta y sincera sin una larga defensa: di cómo te sientes y que quieres arreglarlo.
+
+@07
+es? estoy enojada pero en realidad estoy dolida
+es? debajo del enojo me siento herido
+es? estoy enojada porque me siento decepcionada
+es= El enojo muchas veces es una coraza que protege un dolor debajo, y verlo es muy lúcido. Pon una mano en el pecho y admite con suavidad: me duele. Los sentimientos que se reconocen suelen ablandarse.
+
+@08
+es? estoy muy enojada conmigo misma
+es? estoy furioso conmigo mismo
+es? me da rabia lo que hice
+es= Enojarte contigo muestra que tienes estándares y quieres hacerlo bien. Pero un enojo duro hacia dentro suele agotar más de lo que ayuda. Pregúntate qué le dirías a una amistad que hubiera hecho lo mismo, y luego dítelo a ti.
+
+@09
+es? las cosas pequeñas me ponen furiosa
+es? últimamente me enojo por todo
+es? cualquier tontería me hace saltar
+es= Si las cosas pequeñas te hacen saltar, quizá tu tanque de paciencia ya está lleno por otras cosas. Revisa lo básico: hambre, cansancio, falta de sueño o algo pendiente que pesa. Cuidar lo básico puede bajar mucho la irritabilidad.
+
+@10
+es? cómo controlo mi enojo
+es? consejos para manejar la ira
+es? quiero tener más calma cuando me enojo
+es= El enojo no es el enemigo, es una señal. Practica tres pasos: pausa, suelta el aire largo antes de hablar, y luego pregúntate qué necesitas de verdad ahora. Con práctica, notarás más espacio entre sentir enojo y actuar por él.

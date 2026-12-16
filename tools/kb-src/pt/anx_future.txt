@@ -1,0 +1,26 @@
+# anx_future — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? tenho medo do futuro
+pt? pensar no futuro me apavora
+pt? não sei o que me espera e isso me assusta
+pt= Um futuro que a gente não enxerga sempre pode abalar. Divida uma folha em duas: o que você controla e o que não controla. Depois escolha uma coisinha do primeiro lado para fazer hoje. Passos pequenos fazem o futuro parecer mais ao seu alcance.
+
+@02
+pt? a vida tá tão incerta
+pt? nada parece estável mais
+pt? como lidar com a incerteza
+pt= ~a A incerteza faz parte da vida e ninguém escapa dela, mas dá para praticar viver com ela. Pressione os pés no chão, sinta seu peso e diga para si: "Agora, aqui, eu estou bem". Uma pequena sensação de firmeza começa aí.
+pt= ~c Pense em quais fases incertas você já passou e o que te ajudou a atravessá-las. Anote duas ou três. Essa prova lembra que você lida com as coisas melhor do que a preocupação diz.
+
+@04
+pt? tenho medo de envelhecer sozinha
+pt? medo de ficar sozinho na velhice
+pt? quem vai cuidar de mim quando eu ficar velho
+pt= Se preocupar em não ter ninguém do seu lado um dia é um medo profundo e compreensível. O que dá para construir desde hoje são pequenas conexões. Mande mensagem para uma pessoa de quem você quer continuar perto. Uma mensagem curta já conta.
+
+@05
+pt? a economia me deixa com medo do futuro
+pt? tudo só aumenta de preço e tô preocupada com o futuro
+pt? notícia de economia me deixa ansioso
+pt? com essa inflação não sei como vai ser
+pt= Notícias de economia e preços subindo preocupam muita gente, então você não está só nisso. Tente ver notícias só uma vez por dia e depois volte para algo ao seu alcance, como revisar um tipo de gasto este mês. Agir no que você controla acalma a mente.

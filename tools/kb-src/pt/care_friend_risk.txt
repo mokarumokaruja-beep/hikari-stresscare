@@ -1,0 +1,18 @@
+# care_friend_risk — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? minha amiga posta umas coisas muito pesadas e tô preocupada
+pt? os stories do meu amigo parecem uma despedida
+pt? preocupado com os posts sombrios da minha amiga
+pt= Se preocupar assim mostra o quanto você se importa. Isso precisa de pessoas de verdade. Mande uma mensagem direta e carinhosa, e se tiver medo de que a pessoa não esteja em segurança, ligue para a linha do botão de ajuda para ter orientação ou conte agora para um adulto de confiança.
+
+@04
+pt? meu amigo mudou de repente e tá dando as coisas dele
+pt? tenho medo de que alguém da minha família não esteja em segurança
+pt? minha amiga tá muito diferente e tô com medo por ela
+pt= Mudanças assim preocupam de verdade, e você percebeu algo importante. Você não precisa lidar com isso sem ninguém. Fique com a pessoa ou mantenha contato, e ligue para a linha do botão de ajuda, ou avise agora a família dela ou um adulto de confiança.
+
+@06
+pt? minha amiga me fez prometer guardar segredo mas tô preocupada
+pt? devo contar pra alguém mesmo meu amigo pedindo pra não contar
+pt? prometi não contar mas tenho medo pelo meu amigo
+pt= Ficar entre uma promessa e a sua preocupação é muito difícil. Quando é sobre a segurança da pessoa, contar para um adulto ou alguém que possa ajudar é proteger seu amigo, não trair. Você pode ligar primeiro para a linha do botão de ajuda para conversar sobre isso.

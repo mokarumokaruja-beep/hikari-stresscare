@@ -1,0 +1,26 @@
+# study_exam — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? prova amanhã e tô em pânico
+pt? tenho prova amanhã e não terminei de estudar
+pt? prova final amanhã e tô surtando
+pt? vem aí uma prova importante e tô apavorado
+pt= Coração acelerado na noite antes da prova é muito normal. Você não precisa revisar tudo agora. Escolha os três assuntos que mais devem cair, revise só esses e vá dormir no horário. Um cérebro descansado lembra muito melhor do que você estudou.
+
+@02
+pt? dá branco na hora da prova
+pt? estudei mas esqueci tudo na prova
+pt? travo durante as provas
+pt= O branco na prova acontece quando o corpo está acelerado demais. Não quer dizer que você não sabe a matéria. Da próxima vez, solte a caneta, faça duas vezes uma inspiração dupla com uma expiração longa, e pule primeiro para a questão mais fácil. A memória muitas vezes volta sozinha.
+
+@04
+pt? tenho medo de reprovar na prova
+pt? medo de não passar na prova
+pt? preocupada que vou bombar
+pt= ~c Ter medo de reprovar mostra que isso importa para você. Se pergunte: se eu realmente não passasse, que caminhos ainda estariam abertos? Uma recuperação, refazer a matéria, pedir conselho ao professor. Ver as opções muitas vezes diminui o medo.
+pt= ~a O medo de reprovar fica mais alto logo antes da prova. Tente dizer para você: "Minha mente está contando de novo a história de que vou reprovar", e traga a atenção de volta para a página. Estude só vinte e cinco minutos e depois descanse cinco.
+
+@06
+pt? a prova foi muito mal
+pt? acho que fui muito mal na prova
+pt? não consegui responder metade da prova
+pt= Sair de uma prova sentindo que foi mal desanima demais. Você ainda não tem o resultado real, e as pessoas costumam se subestimar logo depois de uma prova. Dê a você uma pequena recompensa por ter aguentado, como seu lanche favorito ou uma caminhada curta.

@@ -1,0 +1,63 @@
+# mood_low — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? tô pra baixo hoje
+pt? hoje tô mal
+pt? passei o dia todo me sentindo mal
+pt? hoje não tô bem
+pt= Que bom que você me contou. Em dias pra baixo, você não precisa expulsar o sentimento com pressa. Tente um pequeno gesto de carinho com você: uma bebida quente, um pouco de luz do dia ou uma caminhada lenta comigo. Quer me contar o que aconteceu?
+pt= {s} Estou aqui. Ficar pra baixo faz parte de ser humano, não quer dizer que você fez algo errado. Hoje, fazer só o que você dá conta já é suficiente.
+
+@02
+pt? triste sem motivo
+pt? não sei por que tô triste
+pt? do nada fiquei triste
+pt= A tristeza nem sempre precisa de um motivo claro. Às vezes o corpo está cansado, o sono foi curto ou as coisas foram se acumulando sem a gente perceber. Deixe a tristeza ficar um pouco, coloque a mão no peito e diga com carinho para você: meu coração está pesado hoje, e tudo bem.
+
+@03
+pt? tô triste faz dias
+pt? tô na bad há semanas
+pt? faz muito tempo que tô pra baixo
+pt= Sentir tristeza por tanto tempo pesa muito, e que bom que você ainda me conta. Se você tem se sentido pra baixo quase todo dia por mais de duas semanas, o questionário rápido aqui embaixo pode ajudar. É uma primeira checagem, não é um diagnóstico. E, por favor, conte como você está para alguém de confiança.
+
+@04
+pt? nada mais tem graça
+pt? não curto mais as coisas como antes
+pt? as coisas que eu amava parecem vazias
+pt= Quando a alegria some das coisas que você amava, pode ser solitário e confuso. Experimente um pedacinho de algo que você curtia, sem esperar que seja divertido, só cinco minutos. Às vezes o sentimento bom vem depois da ação, não antes. Se isso durar mais de duas semanas, pense em conversar com um profissional, por favor.
+
+@05
+pt? tá tudo cinza
+pt? me sinto pesada por dentro
+pt? parece que tem uma nuvem escura em cima de mim
+pt? meu coração tá tão cansado
+pt= Parece que você está vivendo debaixo de uma nuvem cinza e pesada. Tente dar um pouco de luz ao corpo: abra as cortinas ou fique cinco minutos no sol. Luz e pequenos movimentos às vezes aliviam um pouco o peso. Não precisa esperar que suma de uma vez.
+
+@06
+pt? recebi uma notícia ruim e tô muito triste
+pt? aconteceu uma coisa triste hoje
+pt? acabei de saber de uma notícia ruim, tô péssima
+pt= Sinto muito. Uma notícia ruim pode tirar o ar. Ainda não precisa decidir o que fazer, deixe primeiro o sentimento chegar. Se tiver alguém de confiança, conte que você teve um dia difícil. Ter alguém do lado ajuda muito.
+
+@07
+pt? fico pra baixo todo fim de tarde
+pt? quando chego em casa do trabalho fico triste
+pt? a noite me deixa pra baixo
+pt= No fim do dia a energia acaba e o silêncio deixa os sentimentos mais altos. Planeje uma coisinha boa para esperar à noite, como sua comida favorita, uma caminhada curta ou uma ligação com alguém. Dê à sua noite um cantinho acolhedor.
+
+@08
+pt? não quero ver ninguém
+pt? só quero ficar sozinha e não falar
+pt? passei o dia trancado no quarto
+pt= Tem dias em que o coração quer se esconder e descansar, é compreensível. Mas se isolar por muito tempo pode deixar tudo mais pesado. Tente um contato leve com alguém, sem conversa longa, nem que seja uma figurinha ou uma foto. Só mantenha um fiozinho de conexão.
+
+@09
+pt? sinto um peso no peito
+pt? meu coração tá muito pesado
+pt? tem um peso dentro de mim
+pt= Esse peso no peito diz que seu coração está carregando muita coisa. Coloque as duas mãos no peito e respire devagar, sentindo elas subirem e descerem. Pergunte com carinho o que você está carregando. Se o aperto virar dor ou falta de ar, procure um médico, por favor.
+
+@10
+pt? como parar de ficar triste
+pt? como posso me sentir melhor
+pt? o que ajuda quando a gente tá pra baixo
+pt= Você não precisa sair da tristeza correndo, mas três coisinhas costumam ajudar: se mexer ou pegar luz do dia, fazer uma coisa pequena que tenha sentido e falar com alguém de confiança. Escolha só uma para hoje. Se você tem se sentido pra baixo quase todo dia por mais de duas semanas, pense em conversar com um profissional.

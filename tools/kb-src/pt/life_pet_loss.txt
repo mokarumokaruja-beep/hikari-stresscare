@@ -1,0 +1,18 @@
+# life_pet_loss — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? meu gato morreu
+pt? meu cachorro faleceu
+pt? perdi meu pet e tô de coração partido
+pt= Sinto muito, de verdade. Seu bichinho era família, uma companhia do seu lado todo dia. Essa tristeza é do tamanho do amor que você deu. Quando se sentir com forças, tente escrever três lembranças felizes de vocês juntos.
+
+@04
+pt? me sinto culpada pela morte do meu pet
+pt? me culpo por não ter levado meu bichinho no veterinário antes
+pt? se eu tivesse percebido antes, meu cachorro ainda taria aqui
+pt= A culpa depois de uma perda é muito comum, porque você amava demais. Você fez o que sabia e podia naquele momento. Coloque a mão no peito, respire devagar e lembre dos dias bons que vocês tiveram juntos. Seu bichinho recebeu muito amor.
+
+@05
+pt? as pessoas dizem que era só um bicho
+pt? ninguém entende o quanto dói perder meu cachorro
+pt? dizem que tô exagerando por causa da minha gata
+pt= O amor não se mede por ser uma pessoa ou um animal. Seu luto é real e merece respeito. Procure alguém que já amou um bicho e entende esse laço, e conte sobre o seu. Eu também estou te ouvindo.

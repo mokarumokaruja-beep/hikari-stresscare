@@ -1,0 +1,62 @@
+# soc_lonely — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? me siento sola
+es? estoy muy solo
+es? me siento muy sola últimamente
+es= Gracias por contármelo. La soledad no significa que algo esté mal contigo. Es una señal de que tu corazón necesita conexión, como el hambre avisa que necesitas comida. ¿Hay alguien a quien podrías saludar hoy, aunque sea con una línea?
+es= {s} Estoy aquí, pero solo soy una mascota en un juego. Conectar con una persona real, aunque sea mandando una foto o un sticker, puede ayudar mucho a tu corazón. ¿Quieres probar a mandarle a alguien una carta amable?
+
+@02
+es? me siento sola incluso rodeada de gente
+es? rodeado de gente pero igual me siento solo
+es? tengo amigos pero igual me siento sola
+es= Sentir soledad entre mucha gente puede doler más que estar sin nadie, porque lo que falta no es gente, es sentir comprensión. Elige a una persona que te dé seguridad y comparte con ella algo real, aunque sea poco. La cercanía muchas veces empieza ahí.
+
+@03
+es? no tengo a nadie con quien hablar
+es? no hay nadie con quien pueda hablar
+es? nadie me escucha
+es= Sentir que no hay nadie con quien hablar es muy solitario. Yo te escucho ahora, pero también mereces personas reales. ¿Hay alguien que haya sido amable contigo antes, una vieja amistad, un familiar, un compañero de trabajo? Si no se te ocurre nadie, las líneas de salud mental también tienen personas listas para escuchar.
+
+@04
+es? me siento sola los fines de semana
+es? no tengo con quién salir en mis días libres
+es? las fiestas me hacen sentir solo
+es= Los días libres muy tranquilos pueden hacer que la soledad suene más fuerte. Planea con tiempo algo pequeño cerca de gente, como un café de siempre, una clase corta o una llamada con tu familia. Aunque no haya una charla profunda, estar entre gente ayuda.
+
+@05
+es? me mudé a otra ciudad y no conozco a nadie
+es? vivo sola en un lugar nuevo y me siento muy sola
+es? ciudad nueva, todavía sin amigos
+es= Empezar de cero donde no conoces a nadie es naturalmente solitario. Prueba a ir con regularidad a los mismos sitios, un puesto de comida favorito, un gimnasio, un parque. Ver las mismas caras es como empieza la familiaridad. Y no olvides llamar a casa también.
+
+@06
+es? todos mis amigos están demasiado ocupados
+es? nadie tiene tiempo para mí
+es? cada uno tiene su vida y yo me quedo sola
+es= Cuando tus amistades están ocupadas, es fácil sentir que te olvidan, pero muchas veces también están agotadas por su propia vida. Prueba una invitación ligera, fácil de aceptar: "¿Un almuerzo rápido la semana que viene, media hora?" Los planes cortos se aceptan más fácil que los grandes.
+
+@07
+es? me siento tan sola esta noche
+es? a altas horas de la noche me siento completamente solo
+es? la soledad se siente más fuerte de noche
+es= Las noches tranquilas de verdad afilan la soledad. Esta noche, abrígate, pon algún sonido suave de compañía y escribe un mensaje para alguien. Puedes enviarlo mañana por la mañana. Los sentimientos de la noche suelen ser más pesados que los del día.
+
+@08
+es? siento que a nadie le importo
+es? a nadie le importa si estoy o no
+es? nadie notaría si yo no estuviera
+es= Sentir que no le importas a nadie duele de verdad, y gracias por decirlo. A la soledad le gusta decirnos que a nadie le importamos, pero no siempre dice la verdad. Escríbele hoy a una persona y mira cómo responde. Si tu corazón se siente muy pesado, el botón de ayuda siempre está ahí.
+
+@09
+es? me siento sola en mi relación
+es? tengo pareja pero igual me siento solo
+es? casada pero sola
+es= Sentir soledad al lado de alguien confunde y duele. A veces la vida se llena tanto que olvidamos conectar. Invítale a hacer algo pequeño juntos, sin móviles, durante quince minutos. O dile con honestidad: "Extraño cuando hablábamos de verdad".
+
+@10
+es? cómo me siento menos sola
+es? quiero sentirme conectado con la gente
+es? cómo dejo de sentirme tan solo
+es? nadie me entiende
+es= La conexión crece con cosas pequeñas repetidas: saludar seguido a las mismas personas, unirte a actividades con intereses en común y abrirte un poco a la vez. Prueba a empezar hoy con una carta amable o un mensaje a alguien.

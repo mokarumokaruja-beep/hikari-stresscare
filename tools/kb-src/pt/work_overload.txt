@@ -1,0 +1,61 @@
+# work_overload — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? trabalho demais, não consigo terminar tudo
+pt? minha carga de trabalho é impossível
+pt? tenho muito mais trabalho do que dou conta
+pt= Trabalho que não acaba nunca cansa, e isso não quer dizer que você é ruim no que faz. Escreva todas as tarefas e escolha a que mais importa hoje. Termine essa primeiro, e o resto uma de cada vez.
+pt= Parece mais trabalho do que uma pessoa consegue fazer num horário normal. Parte disso precisa ser resolvida no sistema, não em você. Se puder, leve sua lista de tarefas ao seu gestor e pergunte o que deve vir primeiro.
+
+@02
+pt? vários prazos ao mesmo tempo
+pt? três prazos essa semana e tô em pânico
+pt? todos os meus prazos tão batendo
+pt= Prazos se atropelando colocam muita pressão em você. Organize por data e por qual deles prejudicaria mais se atrasasse. Depois se pergunte: algum poderia ser adiado ou dividido com alguém? Pedir cedo é melhor do que perder um prazo em silêncio.
+
+@03
+pt? meu chefe não para de me dar mais trabalho
+pt? chegam tarefas novas antes de eu terminar as antigas
+pt? vivem jogando mais trabalho em cima de mim
+pt= Tarefas novas chegando antes de terminar as antigas cansariam qualquer um. Tente responder: "Claro. Agora estou com A e B, qual vem primeiro?" Isso ajuda seu gestor a ver o quadro completo, para você não carregar tudo de uma vez.
+
+@04
+pt? tô fazendo o trabalho de duas pessoas
+pt? alguém pediu demissão e agora o trabalho dele é todo meu
+pt? tô cobrindo uma colega e tô me afogando
+pt= Fazer o trabalho de duas pessoas esgotaria qualquer um. Não é fraqueza, a carga é realmente demais. Anote quais tarefas foram somadas às suas e encontre um momento para perguntar ao seu gestor o que dá para pausar por enquanto.
+
+@05
+pt? faço hora extra todo dia
+pt? chego tarde em casa toda noite por causa do trabalho
+pt? trabalhando até tarde todas as noites
+pt= Hora extra todo dia deixa o corpo quase sem tempo para se recuperar. Hoje, dê a você quinze minutos de verdade antes de dormir sem olhar nada do trabalho, só um banho quente ou contrair e soltar os músculos. Se você costuma ficar sem energia, o teste de burnout aqui embaixo pode ser útil.
+
+@06
+pt? voltei de férias e o trabalho acumulou
+pt? centenas de e-mails depois das férias
+pt? tirei uns dias de folga e agora tô soterrada de trabalho
+pt= Voltar para uma pilha dessas pode apagar o efeito das férias. Use a primeira hora só para dar uma olhada geral, separe as poucas coisas realmente urgentes e depois vá limpando o resto em pedacinhos. Não precisa resolver tudo no primeiro dia.
+
+@07
+pt? interrupção o tempo todo, não consigo fazer nada
+pt? coisa urgente vive interrompendo meu trabalho de verdade
+pt? passo o dia inteiro apagando incêndio
+pt= Interrupção o dia todo cansa o cérebro ainda mais do que trabalho pesado. Tente reservar vinte e cinco minutos com as notificações desligadas só para a tarefa principal, e depois volte para as mensagens. Se puder, avise a equipe que nesse tempo você vai responder um pouco depois.
+
+@08
+pt? não sei qual tarefa fazer primeiro
+pt? como priorizar quando tudo é urgente
+pt? tudo parece prioridade máxima
+pt= Quando tudo parece urgente, o cérebro não consegue escolher. Faça duas perguntas para cada tarefa: o que acontece se não for feita hoje, e quem está esperando por ela? Faça as que têm alguém esperando e impacto grande. O resto pode esperar.
+
+@09
+pt? tão ocupada que nem almoço
+pt? como na mesa do trabalho todo dia
+pt? vivo esquecendo de comer por causa do trabalho
+pt= Ficar tão na correria que você se esquece de si acontece muito. Mas um corpo com fome se estressa mais fácil e pensa mais devagar. Hoje, tente sair da mesa por quinze minutos para comer. Pense nisso como abastecer, não como enrolar.
+
+@10
+pt? sempre me sinto atrasada no trabalho
+pt? vivo correndo atrás do prejuízo
+pt? não importa o que eu faça, me sinto atrasado
+pt= Sentir que está sempre correndo atrás pode pesar mais do que o próprio trabalho. Tente terminar cada dia escrevendo três coisas que você concluiu, mesmo pequenas. Isso deixa seu cérebro ver que você está avançando, não só ficando para trás.

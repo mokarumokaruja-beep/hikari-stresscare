@@ -1,0 +1,61 @@
+# love_conflict — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? briguei com meu namorado
+pt? acabei de discutir com meu parceiro
+pt? eu e minha namorada tivemos uma briga feia
+pt= Brigar com quem você ama cansa demais. Ainda não precisa descobrir quem estava certo. Primeiro se dê um tempo para esfriar, uma expiração longa ou uma caminhada curta. A conversa flui muito melhor com mais calma. Quer me contar o que aconteceu?
+pt= {s} Depois de uma briga, o calor fica um tempo. Não precisa mandar mensagem agora. Escreva primeiro nas suas notas o que quer dizer, e releia com mais calma, para dizer o que você realmente quer dizer.
+
+@02
+pt? meu parceiro não me entende
+pt? parece que a gente fala línguas diferentes
+pt? meu namorado nunca me escuta
+pt= Sentir que a pessoa mais próxima não te entende é solitário e cansa. Tentem revezar: um fala, o outro escuta e repete o que ouviu antes de responder. Muitos casais percebem que só se sentir ouvido já ajuda muito.
+
+@03
+pt? a gente sempre tem a mesma briga
+pt? a mesma discussão de novo e de novo
+pt? nunca resolvemos nada, sempre volta
+pt= Ter a mesma briga de novo e de novo geralmente quer dizer que tem uma necessidade não atendida por baixo. Se pergunte o que você realmente quer: atenção, ajuda, respeito. Depois tente falar dessa necessidade em vez de dizer que a outra pessoa está errada.
+
+@04
+pt? meu namorado tá me dando gelo
+pt? ele não fala comigo depois da briga
+pt? ela tá me ignorando e não responde
+pt= Levar gelo traz ansiedade e tensão. Algumas pessoas ficam em silêncio porque ainda não conseguem lidar com o que sentem, não porque não se importam. Mande uma mensagem curta tipo "Quando você quiser, a gente conversa" e dê um tempo. Enquanto isso, cuide de você.
+
+@05
+pt? meu parceiro falou coisas que doeram muito na briga
+pt? ele me xingou quando a gente discutiu
+pt? ela me disse coisas muito cruéis
+pt= Palavras duras de quem você ama doem de verdade, e a sua dor importa. Você não precisa fingir que está tudo bem. Quando as coisas estiverem calmas, diga quais palavras doeram. Se acontece com frequência, ou se tem ameaça, medo ou agressão física, procure ajuda agora mesmo, por favor.
+
+@06
+pt? meu marido não ajuda em casa
+pt? faço todas as tarefas de casa sozinha
+pt? cansei de fazer tudo em casa sozinho
+pt= Carregar a casa nas costas cansa o corpo e o coração. Escolham um momento em que os dois estejam descansados e façam juntos a lista de todas as tarefas, para o quadro completo ficar visível. Depois dividam com clareza. Costuma funcionar melhor do que reclamar de uma tarefa de cada vez.
+
+@07
+pt? meu namorado vive no celular
+pt? a gente tá junto mas ele só fica rolando o feed
+pt? ela dá mais atenção pro celular do que pra mim
+pt= Estar junto mas em mundos separados pode fazer você se sentir de lado. Tente pedir sem culpar: "Será que a gente pode ter vinte minutos no jantar com os dois celulares guardados?" Um pedido pequeno e específico é mais fácil de aceitar.
+
+@08
+pt? a gente briga por dinheiro
+pt? eu e meu parceiro discutimos por causa de gastos
+pt? dinheiro tá causando briga no nosso relacionamento
+pt= Dinheiro é um dos motivos de briga mais comuns entre casais, porque está ligado à sensação de segurança. Marquem um momento calmo para conversar, comecem por um objetivo que os dois querem, e só depois entrem nos números. Ajuda a se sentirem um time.
+
+@09
+pt? tenho medo de tocar num problema com meu namorado
+pt? medo de que conversar vire briga
+pt? guardo o que sinto pra não discutir
+pt= Guardar as coisas para evitar briga só deixa o coração mais pesado com o tempo. Tente uma abertura suave: "Tem uma coisa que eu queria conversar, porque quero que a gente fique bem". Depois fale a partir do que você sente. Um começo suave costuma levar a um final melhor.
+
+@10
+pt? como fazer as pazes depois de uma briga
+pt? quero acertar as coisas com meu parceiro
+pt? como pedir desculpas pra minha namorada
+pt= Que bonito você querer consertar as coisas. Fazer as pazes não precisa ser grandioso. Peça desculpas sinceras pela sua parte, de forma curta, diga que a pessoa importa para você e proponha algo pequeno juntos, uma refeição ou uma caminhada. Um pouco de carinho vai longe.

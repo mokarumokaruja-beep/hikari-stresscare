@@ -1,0 +1,18 @@
+# care_therapy_first — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? nerviosa por mi primera cita de terapia
+es? voy al psicólogo por primera vez y tengo miedo
+es? mañana tengo mi primera sesión y estoy con ansiedad
+es= Los nervios antes de una primera cita son muy normales, y decidir ir ya es valiente. Los profesionales ven a personas nerviosas cada día, así que puedes decir sin más: "Me siento con muchos nervios". Antes de entrar, suelta dos suspiros largos.
+
+@02
+es? no sé qué decirle a un terapeuta
+es? de qué hablo en la primera sesión
+es? me da miedo no saber explicarme bien
+es= No tienes que explicarlo perfecto. Apunta tres cosas en el móvil: qué es lo que más te pesa, desde cuándo pasa y cómo afecta tu vida. Puedes leer tus notas. El profesional te ayudará con preguntas, así que no necesitas tener todas las respuestas antes.
+
+@05
+es? me preocupa la privacidad si voy a terapia
+es? se enterará mi trabajo si voy al psicólogo
+es? lo que le cuento a un psicólogo es confidencial
+es= Es muy comprensible que te preocupe la privacidad. La información de salud es un dato personal sensible. Pregunta directamente al servicio al empezar cómo guardan y usan tu información y quién puede verla. Preguntar es tu derecho.
