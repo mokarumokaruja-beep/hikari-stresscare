@@ -61,7 +61,7 @@ var HikariMap = (function () {
     // ---------- เซฟ (ค่าเริ่มต้นสำหรับเซฟเก่า ไม่เปลี่ยนชื่อช่องเดิม) ----------
     if (!S.mapStamps || typeof S.mapStamps !== "object") S.mapStamps = {};
     function stampCountMap() { return PLACES.filter(function (p) { return S.mapStamps[p.id]; }).length; }
-    function visited(p) { return !!S.mapStamps[p.id]; }
+    function visited(p) { return p && p.dyn ? regionVisited(p) : !!S.mapStamps[p.id]; }   // v31 regions: จุดหมายใหม่ใช้ S.regionStamps
 
     // ---------- ระยะทาง ----------
     function hav(a, b) {     // [lat, lng] → เมตร
@@ -317,6 +317,7 @@ var HikariMap = (function () {
         box.append(top, ui.chips, stage);
         sheet.appendChild(box);
         buildCard(); buildWalk(); buildReal();
+        buildDest();                                               // v31 regions: แผงเลือกจุดหมาย
         // ให้หน้าต่างช่วยเหลืออยู่เหนือแผนที่เสมอ (z-index เท่ากัน ลำดับใน DOM ตัดสิน)
         const help = document.getElementById("helpSheet");
         if (help && help.parentNode) help.parentNode.insertBefore(sheet, help); else document.body.appendChild(sheet);
@@ -358,6 +359,7 @@ var HikariMap = (function () {
             const f = el("div", "hm-fallback");
             f.appendChild(el("p", "", mt("fallback")));
             if (typeof openMap === "function") f.appendChild(btn(mt("illustrated"), "btn-small", function () { close(); openMap(null); }));
+            f.appendChild(btn("🧭 " + rt("dest"), "btn-small hm-fb-dest", function () { openDest(); }));   // v31 regions
             ui.list.appendChild(f);
         }
         regionPlaces().forEach(function (p) {
@@ -435,6 +437,7 @@ var HikariMap = (function () {
         const ti = tripIdx(p.id);
         ui.bEnter.hidden = !(ti >= 0 && (S.world === "trip" || typeof HikariWorld !== "undefined") && typeof goPlace === "function");
         renderPace();
+        regionCard(p);                                             // v31 regions: ที่เที่ยวแนะนำ + ปุ่ม "เดินเล่นที่นี่"
     }
     function hideCard() {
         ui.card.hidden = true; ui.real.hidden = true; sel = null; arrived = false;
@@ -589,10 +592,11 @@ var HikariMap = (function () {
         if (!w) return;
         cancelAnimationFrame(w.raf);
         walkState = null;
-        const p = w.p, first = !S.mapStamps[p.id];
+        const p = w.p, first = p.dyn ? !regionVisited(p) : !S.mapStamps[p.id];   // v31 regions
         let realM = 0;
         if (w.mode === "real") realM = endReal(w);
-        S.mapStamps[p.id] = true;
+        if (!p.dyn) S.mapStamps[p.id] = true;                      // v31 regions: จุดหมายใหม่ไม่เขียน mapStamps
+        const regionMsg = regionArrive(p);                         // v31 regions: แสตมป์จังหวัด/รัฐ + ของขวัญครบจังหวัด (ก่อนเซฟ)
         if (tripIdx(p.id) >= 0) { if (!S.stamps || typeof S.stamps !== "object") S.stamps = {}; S.stamps[p.id] = true; }
         if (realM > 0) S.realWalkM = Math.round((Number(S.realWalkM) || 0) + realM);
         if (typeof newDayCheck === "function") newDayCheck();
@@ -603,6 +607,7 @@ var HikariMap = (function () {
         let msg = first ? mt("done", { place: pname(p) }) : mt("doneAgain", { place: pname(p) });
         if (gain) msg += " " + mt("gain", { n: gain });
         if (w.mode === "real") msg += " · " + mt("realPraise", { m: num(Math.round(realM)) });
+        if (regionMsg) msg += " · " + regionMsg;                    // v31 regions
         toast(msg);
         try { window.dispatchEvent(new CustomEvent("hikari:place-arrived", { detail: { id: p.id, mode: w.mode === "real" ? "real" : "walk", first: first } })); } catch (e) { /* เบราว์เซอร์เก่า */ }
         endWalkUi();
@@ -792,6 +797,8 @@ var HikariMap = (function () {
         sel = null; arrived = false; failedMap = false; listMode = false;
         sheet.classList.remove("hm-failed");
         ui.card.hidden = true; ui.real.hidden = true; ui.walk.hidden = true; ui.chips.hidden = false;
+        if (ui.dest) { ui.dest.hidden = true; ui.chipDest.setAttribute("aria-pressed", "false"); }   // v31 regions
+        preload();                                                 // v31 regions: provinces.json + attractions.json (เล็ก)
         renderTopbar();
         renderList();
         setList(false);
@@ -856,6 +863,574 @@ var HikariMap = (function () {
         add();
     })();
 
-    return { open: function (id) { open(id || null); }, close: close, provider: PROVIDER };
+
+    // ===== v31 regions =====
+    // เลือกจุดหมาย: ทุกจังหวัด / อำเภอ (เขต) / ตำบล (แขวง) ของไทย + รัฐ/จังหวัด และเมืองของประเทศอื่น
+    // - ข้อมูลอยู่ใน geo/ (สร้างด้วย tools/geo-build.py) โหลดด้วย fetch เมื่อใช้เท่านั้น แล้วเก็บไว้ในหน่วยความจำ
+    // - จุดหมาย = "สถานที่ชั่วคราว" { id, dyn, region, lat, lng, name, fact, route, routeKm } ใช้การ์ด + การเดินเดิมทั้งหมด
+    // - id ที่ส่งใน hikari:place-arrived: th-p<ID> th-d<ID> th-s<ID> w-<CC>-s<ID> w-<CC>-c<ID> a-<attrId> (ที่คัดไว้ 40 แห่งใช้ id เดิม)
+    // - เซฟ: S.regionStamps = { th: {p:{}, d:{}, s:{}}, w: { CC: {s:{}, c:{}} }, a: {}, m: {} }  (ค่า 1 = มาแล้ว · m = ของขวัญที่รับแล้ว)
+    //   ไม่เก็บพิกัดของผู้เล่น · เดินที่ไหนในจังหวัดก็นับเป็นแสตมป์จังหวัดนั้น
+    // - ตั๋ว: ตอนนี้ฟรีทุกที่ (TICKET_MODE = "free") ดู ticketAllows()
+    // ข้อมูล: thai-province-data by kongvut (MIT) · countries-states-cities-database by dr5hn (ODbL-1.0) · ชื่อประเทศจาก Unicode CLDR
+    const GEO = "geo/";
+    // ตั๋วเที่ยวต่างประเทศ (อนาคต): ตอนนี้ทุกภูมิภาคฟรี ห้ามสร้างระบบจ่ายเงินในไฟล์นี้
+    // ถ้าวันหนึ่งจะเก็บค่าตั๋ว ต้องตรวจสิทธิ์ที่เซิร์ฟเวอร์ (ห้ามเชื่อค่าในเครื่อง) แล้วค่อยเปลี่ยน TICKET_MODE และ ticketAllows()
+    // ไทยฟรีเสมอ · ความช่วยเหลือ/การเดินเล่นพื้นฐานต้องไม่ถูกล็อก · ไม่ขายของตอนผู้เล่นอยู่ในช่วงใจไม่ไหว (HikariSafety.inDistress)
+    const TICKET_MODE = "free";
+    function ticketAllows(dest) { if (TICKET_MODE === "free" || !dest || dest.region === "th") return true; return true; }
+    const MILES = [[1, 1], [10, 2], [25, 3], [50, 3], [77, 5]];       // [จำนวนจังหวัด, แสง] รับได้ครั้งเดียว
+    const TH_ALL = { p: 77, d: 928, s: 7436 };                         // ค่าเริ่มต้น (แทนด้วยค่าจริงจาก provinces.json เมื่อโหลดแล้ว)
+    const LIDX = { th: 0, en: 1, zh: 2, hi: 3, es: 4, fr: 5, ar: 6, pt: 7, ru: 8, ja: 9 };
+    const RX = {
+        th: { dest: "เลือกจุดหมาย", searchPh: "ค้นหาจังหวัด อำเภอ ตำบล หรือประเทศ", browse: "หรือค่อย ๆ เลือกจากรายการ", nProv: "{n} จังหวัด", nDist: "{n} อำเภอ", nSub: "{n} ตำบล", nCountries: "{n} ประเทศ", nStates: "{n} รัฐ/จังหวัด", nCities: "{n} เมือง", kProv: "จังหวัด", kDist: "อำเภอ", kKhet: "เขต", kSub: "ตำบล", kKhwaeng: "แขวง", kCountry: "ประเทศ", kState: "รัฐ/จังหวัด", kCity: "เมือง", kAttr: "ที่เที่ยว", hProv: "จังหวัด", hDist: "อำเภอ / เขต", hSub: "ตำบล / แขวง", hCountry: "ประเทศ", hState: "รัฐ / จังหวัด", hCity: "เมืองและอำเภอ", rec: "ที่เที่ยวแนะนำ", noRec: "ยังไม่มีที่เที่ยวแนะนำแถวนี้ เดินเล่นรอบ ๆ ก็ดีเหมือนกันนะ", walkHere: "เดินเล่นที่นี่", loadingData: "กำลังเปิดรายชื่อสถานที่…", loadFail: "ตอนนี้เปิดรายชื่อสถานที่ไม่ได้ ไม่เป็นไรนะ ลองใหม่อีกครั้งได้เลย", retry: "ลองอีกครั้ง", noResult: "ยังหาไม่เจอ ลองพิมพ์สั้นลงหน่อย หรือเลือกจากรายการก็ได้", passport: "พาสปอร์ต", ppProv: "จังหวัด {n}/{all}", ppDist: "อำเภอ/เขต {n}/{all}", ppSub: "ตำบล/แขวง {n}/{all}", ppAbroad: "ต่างประเทศ {c} ประเทศ · {s} รัฐ/จังหวัด", ppOpen: "ดูแสตมป์จังหวัด", ppMiles: "มีของขวัญเล็ก ๆ เมื่อได้แสตมป์ครบ 1 · 10 · 25 · 50 · 77 จังหวัด ไม่ต้องรีบ ไปเมื่อพร้อมก็พอ", mile: "แสตมป์ครบ {n} จังหวัด รับของขวัญ +{g} แสง", stampNew: "แสตมป์ใหม่: {place}", dataCredit: "ข้อมูลสถานที่" },
+        en: { dest: "Choose a destination", searchPh: "Search a province, district, town or country", browse: "Or browse at your own pace", nProv: "{n} provinces", nDist: "{n} districts", nSub: "{n} subdistricts", nCountries: "{n} countries", nStates: "{n} states/provinces", nCities: "{n} towns", kProv: "Province", kDist: "District", kKhet: "District (khet)", kSub: "Subdistrict", kKhwaeng: "Subdistrict (khwaeng)", kCountry: "Country", kState: "State/province", kCity: "Town", kAttr: "Place to visit", hProv: "Provinces", hDist: "Districts", hSub: "Subdistricts", hCountry: "Countries", hState: "States / provinces", hCity: "Towns and districts", rec: "Recommended places", noRec: "No recommended places here yet. A walk around is lovely too.", walkHere: "Walk here", loadingData: "Opening the place list…", loadFail: "The place list can't open right now. That's okay, you can try again any time.", retry: "Try again", noResult: "Nothing found yet. Try a shorter name, or browse the list.", passport: "Passport", ppProv: "Provinces {n}/{all}", ppDist: "Districts {n}/{all}", ppSub: "Subdistricts {n}/{all}", ppAbroad: "Abroad: {c} countries · {s} states/provinces", ppOpen: "See province stamps", ppMiles: "A small gift when you reach 1 · 10 · 25 · 50 · 77 provinces. No rush, go whenever you like.", mile: "{n} province stamps! A small gift: +{g} light", stampNew: "New stamp: {place}", dataCredit: "Place data" },
+        zh: { dest: "选择目的地", searchPh: "搜索府、县、乡镇或国家", browse: "或者慢慢从列表中选", nProv: "{n} 个府", nDist: "{n} 个县", nSub: "{n} 个乡镇", nCountries: "{n} 个国家", nStates: "{n} 个州/省", nCities: "{n} 个城镇", kProv: "府", kDist: "县", kKhet: "区", kSub: "乡镇", kKhwaeng: "街道", kCountry: "国家", kState: "州/省", kCity: "城镇", kAttr: "景点", hProv: "府", hDist: "县 / 区", hSub: "乡镇 / 街道", hCountry: "国家", hState: "州 / 省", hCity: "城镇和区县", rec: "推荐景点", noRec: "这里还没有推荐景点，随便走走也很好。", walkHere: "在这里散步", loadingData: "正在打开地点列表…", loadFail: "地点列表暂时打不开，没关系，随时可以再试一次。", retry: "再试一次", noResult: "还没找到，试试短一点的名字，或从列表中选择。", passport: "护照", ppProv: "府 {n}/{all}", ppDist: "县/区 {n}/{all}", ppSub: "乡镇/街道 {n}/{all}", ppAbroad: "国外：{c} 个国家 · {s} 个州/省", ppOpen: "查看各府印章", ppMiles: "集满 1 · 10 · 25 · 50 · 77 个府时有小礼物。不用急，想去的时候再去。", mile: "已集满 {n} 个府的印章！小礼物：+{g} 光", stampNew: "新印章：{place}", dataCredit: "地点数据" },
+        hi: { dest: "मंज़िल चुनें", searchPh: "प्रांत, ज़िला, कस्बा या देश खोजें", browse: "या आराम से सूची में से चुनें", nProv: "{n} प्रांत", nDist: "{n} ज़िले", nSub: "{n} उप-ज़िले", nCountries: "{n} देश", nStates: "{n} राज्य/प्रांत", nCities: "{n} कस्बे", kProv: "प्रांत", kDist: "ज़िला", kKhet: "ज़िला (खेत)", kSub: "उप-ज़िला", kKhwaeng: "उप-ज़िला (ख्वाएंग)", kCountry: "देश", kState: "राज्य/प्रांत", kCity: "कस्बा", kAttr: "घूमने की जगह", hProv: "प्रांत", hDist: "ज़िले", hSub: "उप-ज़िले", hCountry: "देश", hState: "राज्य / प्रांत", hCity: "कस्बे और ज़िले", rec: "घूमने की सुझाई जगहें", noRec: "यहाँ अभी कोई सुझाई जगह नहीं है। आसपास सैर करना भी अच्छा है।", walkHere: "यहाँ सैर करें", loadingData: "जगहों की सूची खुल रही है…", loadFail: "अभी जगहों की सूची नहीं खुल पा रही। कोई बात नहीं, कभी भी फिर से कोशिश करें।", retry: "फिर से कोशिश करें", noResult: "अभी कुछ नहीं मिला। छोटा नाम लिखकर देखें या सूची से चुनें।", passport: "पासपोर्ट", ppProv: "प्रांत {n}/{all}", ppDist: "ज़िले {n}/{all}", ppSub: "उप-ज़िले {n}/{all}", ppAbroad: "विदेश: {c} देश · {s} राज्य/प्रांत", ppOpen: "प्रांतों के स्टैम्प देखें", ppMiles: "1 · 10 · 25 · 50 · 77 प्रांत पूरे होने पर एक छोटा तोहफ़ा। कोई जल्दी नहीं, जब मन हो तब जाएँ।", mile: "{n} प्रांतों के स्टैम्प! छोटा तोहफ़ा: +{g} रोशनी", stampNew: "नया स्टैम्प: {place}", dataCredit: "जगहों का डेटा" },
+        es: { dest: "Elige un destino", searchPh: "Busca una provincia, distrito, pueblo o país", browse: "O explora la lista con calma", nProv: "{n} provincias", nDist: "{n} distritos", nSub: "{n} subdistritos", nCountries: "{n} países", nStates: "{n} estados/provincias", nCities: "{n} localidades", kProv: "Provincia", kDist: "Distrito", kKhet: "Distrito (khet)", kSub: "Subdistrito", kKhwaeng: "Subdistrito (khwaeng)", kCountry: "País", kState: "Estado/provincia", kCity: "Localidad", kAttr: "Lugar para visitar", hProv: "Provincias", hDist: "Distritos", hSub: "Subdistritos", hCountry: "Países", hState: "Estados / provincias", hCity: "Localidades y distritos", rec: "Lugares recomendados", noRec: "Aún no hay lugares recomendados aquí. Pasear por la zona también es bonito.", walkHere: "Pasear aquí", loadingData: "Abriendo la lista de lugares…", loadFail: "La lista de lugares no se puede abrir ahora. No pasa nada, puedes intentarlo de nuevo cuando quieras.", retry: "Intentar de nuevo", noResult: "Aún no hay resultados. Prueba con un nombre más corto o explora la lista.", passport: "Pasaporte", ppProv: "Provincias {n}/{all}", ppDist: "Distritos {n}/{all}", ppSub: "Subdistritos {n}/{all}", ppAbroad: "En el extranjero: {c} países · {s} estados/provincias", ppOpen: "Ver sellos de provincias", ppMiles: "Un pequeño regalo al llegar a 1 · 10 · 25 · 50 · 77 provincias. Sin prisa, ve cuando te apetezca.", mile: "¡{n} sellos de provincia! Un pequeño regalo: +{g} luz", stampNew: "Nuevo sello: {place}", dataCredit: "Datos de lugares" },
+        fr: { dest: "Choisir une destination", searchPh: "Cherche une province, un district, une ville ou un pays", browse: "Ou parcours la liste à ton rythme", nProv: "{n} provinces", nDist: "{n} districts", nSub: "{n} sous-districts", nCountries: "{n} pays", nStates: "{n} États/provinces", nCities: "{n} villes", kProv: "Province", kDist: "District", kKhet: "District (khet)", kSub: "Sous-district", kKhwaeng: "Sous-district (khwaeng)", kCountry: "Pays", kState: "État/province", kCity: "Ville", kAttr: "Lieu à visiter", hProv: "Provinces", hDist: "Districts", hSub: "Sous-districts", hCountry: "Pays", hState: "États / provinces", hCity: "Villes et districts", rec: "Lieux recommandés", noRec: "Pas encore de lieu recommandé ici. Une balade dans le coin, c'est bien aussi.", walkHere: "Se promener ici", loadingData: "Ouverture de la liste des lieux…", loadFail: "La liste des lieux ne peut pas s'ouvrir pour l'instant. Ce n'est pas grave, tu peux réessayer quand tu veux.", retry: "Réessayer", noResult: "Rien trouvé pour l'instant. Essaie un nom plus court ou parcours la liste.", passport: "Passeport", ppProv: "Provinces {n}/{all}", ppDist: "Districts {n}/{all}", ppSub: "Sous-districts {n}/{all}", ppAbroad: "À l'étranger : {c} pays · {s} États/provinces", ppOpen: "Voir les tampons des provinces", ppMiles: "Un petit cadeau à 1 · 10 · 25 · 50 · 77 provinces. Rien ne presse, vas-y quand tu veux.", mile: "{n} tampons de province ! Petit cadeau : +{g} lumière", stampNew: "Nouveau tampon : {place}", dataCredit: "Données des lieux" },
+        ar: { dest: "اختر وجهة", searchPh: "ابحث عن مقاطعة أو منطقة أو بلدة أو دولة", browse: "أو تصفّح القائمة على مهلك", nProv: "{n} مقاطعة", nDist: "{n} منطقة", nSub: "{n} منطقة فرعية", nCountries: "{n} دولة", nStates: "{n} ولاية/مقاطعة", nCities: "{n} بلدة", kProv: "مقاطعة", kDist: "منطقة", kKhet: "منطقة (خيت)", kSub: "منطقة فرعية", kKhwaeng: "منطقة فرعية (خوينغ)", kCountry: "دولة", kState: "ولاية/مقاطعة", kCity: "بلدة", kAttr: "مكان للزيارة", hProv: "المقاطعات", hDist: "المناطق", hSub: "المناطق الفرعية", hCountry: "الدول", hState: "الولايات / المقاطعات", hCity: "البلدات والمناطق", rec: "أماكن مقترحة", noRec: "لا توجد أماكن مقترحة هنا بعد. التنزّه في الجوار جميل أيضًا.", walkHere: "تنزّه هنا", loadingData: "جارٍ فتح قائمة الأماكن…", loadFail: "لا يمكن فتح قائمة الأماكن الآن. لا بأس، يمكنك المحاولة مجددًا في أي وقت.", retry: "حاول مجددًا", noResult: "لم نجد شيئًا بعد. جرّب اسمًا أقصر أو تصفّح القائمة.", passport: "جواز السفر", ppProv: "المقاطعات {n}/{all}", ppDist: "المناطق {n}/{all}", ppSub: "المناطق الفرعية {n}/{all}", ppAbroad: "في الخارج: {c} دولة · {s} ولاية/مقاطعة", ppOpen: "عرض أختام المقاطعات", ppMiles: "هدية صغيرة عند الوصول إلى 1 · 10 · 25 · 50 · 77 مقاطعة. لا عجلة، اذهب متى شئت.", mile: "{n} أختام مقاطعات! هدية صغيرة: +{g} نور", stampNew: "ختم جديد: {place}", dataCredit: "بيانات الأماكن" },
+        pt: { dest: "Escolha um destino", searchPh: "Busque uma província, distrito, cidade ou país", browse: "Ou explore a lista com calma", nProv: "{n} províncias", nDist: "{n} distritos", nSub: "{n} subdistritos", nCountries: "{n} países", nStates: "{n} estados/províncias", nCities: "{n} cidades", kProv: "Província", kDist: "Distrito", kKhet: "Distrito (khet)", kSub: "Subdistrito", kKhwaeng: "Subdistrito (khwaeng)", kCountry: "País", kState: "Estado/província", kCity: "Cidade", kAttr: "Lugar para visitar", hProv: "Províncias", hDist: "Distritos", hSub: "Subdistritos", hCountry: "Países", hState: "Estados / províncias", hCity: "Cidades e distritos", rec: "Lugares recomendados", noRec: "Ainda não há lugares recomendados aqui. Passear pela região também é ótimo.", walkHere: "Passear aqui", loadingData: "Abrindo a lista de lugares…", loadFail: "A lista de lugares não abre agora. Tudo bem, você pode tentar de novo quando quiser.", retry: "Tentar de novo", noResult: "Nada encontrado ainda. Tente um nome mais curto ou explore a lista.", passport: "Passaporte", ppProv: "Províncias {n}/{all}", ppDist: "Distritos {n}/{all}", ppSub: "Subdistritos {n}/{all}", ppAbroad: "No exterior: {c} países · {s} estados/províncias", ppOpen: "Ver selos das províncias", ppMiles: "Um presentinho ao chegar a 1 · 10 · 25 · 50 · 77 províncias. Sem pressa, vá quando quiser.", mile: "{n} selos de província! Um presentinho: +{g} luz", stampNew: "Novo selo: {place}", dataCredit: "Dados dos lugares" },
+        ru: { dest: "Выбрать место", searchPh: "Найдите провинцию, район, город или страну", browse: "Или спокойно выберите из списка", nProv: "провинций: {n}", nDist: "районов: {n}", nSub: "подрайонов: {n}", nCountries: "стран: {n}", nStates: "регионов: {n}", nCities: "городов: {n}", kProv: "Провинция", kDist: "Район", kKhet: "Район (кхет)", kSub: "Подрайон", kKhwaeng: "Подрайон (кхуэнг)", kCountry: "Страна", kState: "Регион", kCity: "Город", kAttr: "Интересное место", hProv: "Провинции", hDist: "Районы", hSub: "Подрайоны", hCountry: "Страны", hState: "Регионы", hCity: "Города и районы", rec: "Рекомендуемые места", noRec: "Здесь пока нет рекомендуемых мест. Прогулка по округе — тоже хорошо.", walkHere: "Погулять здесь", loadingData: "Открываем список мест…", loadFail: "Список мест сейчас не открывается. Ничего страшного, можно попробовать снова в любое время.", retry: "Попробовать снова", noResult: "Пока ничего не нашлось. Попробуйте название покороче или выберите из списка.", passport: "Паспорт", ppProv: "Провинции {n}/{all}", ppDist: "Районы {n}/{all}", ppSub: "Подрайоны {n}/{all}", ppAbroad: "За границей: стран {c} · регионов {s}", ppOpen: "Посмотреть штампы провинций", ppMiles: "Маленький подарок за 1 · 10 · 25 · 50 · 77 провинций. Спешить некуда, отправляйтесь, когда захочется.", mile: "Штампов провинций: {n}! Маленький подарок: +{g} света", stampNew: "Новый штамп: {place}", dataCredit: "Данные о местах" },
+        ja: { dest: "行き先をえらぶ", searchPh: "県・郡・町・国の名前でさがす", browse: "またはリストからゆっくりえらぶ", nProv: "{n}県", nDist: "{n}郡", nSub: "{n}町", nCountries: "{n}か国", nStates: "{n}州・地域", nCities: "{n}都市", kProv: "県", kDist: "郡", kKhet: "区", kSub: "町", kKhwaeng: "地区", kCountry: "国", kState: "州・地域", kCity: "都市", kAttr: "見どころ", hProv: "県", hDist: "郡・区", hSub: "町・地区", hCountry: "国", hState: "州・地域", hCity: "都市・地区", rec: "おすすめの見どころ", noRec: "ここにはまだおすすめがありません。まわりをのんびり歩くのもすてきです。", walkHere: "ここを散歩する", loadingData: "場所のリストをひらいています…", loadFail: "いま場所のリストをひらけません。だいじょうぶ、いつでもまた試せます。", retry: "もう一度ためす", noResult: "まだ見つかりません。短い名前で試すか、リストからえらんでください。", passport: "パスポート", ppProv: "県 {n}/{all}", ppDist: "郡・区 {n}/{all}", ppSub: "町・地区 {n}/{all}", ppAbroad: "海外：{c}か国 · {s}州・地域", ppOpen: "県のスタンプを見る", ppMiles: "1 · 10 · 25 · 50 · 77県で小さなプレゼント。急がなくて大丈夫、行きたいときに。", mile: "{n}県のスタンプ！小さなプレゼント：+{g} ひかり", stampNew: "新しいスタンプ：{place}", dataCredit: "場所のデータ" }
+    };
+    // ประเภทที่เที่ยว (ป้ายสั้น 10 ภาษา: th en zh hi es fr ar pt ru ja)
+    const TYPES = {
+        temple: ["วัด", "Temple", "寺庙", "मंदिर", "Templo", "Temple", "معبد", "Templo", "Храм", "寺院"],
+        worship: ["ศาสนสถาน", "Place of worship", "宗教场所", "पूजा स्थल", "Lugar de culto", "Lieu de culte", "دار عبادة", "Local de culto", "Святыня", "宗教施設"],
+        beach: ["ชายหาด", "Beach", "海滩", "समुद्र तट", "Playa", "Plage", "شاطئ", "Praia", "Пляж", "ビーチ"],
+        mountain: ["ภูเขา", "Mountain", "山", "पहाड़", "Montaña", "Montagne", "جبل", "Montanha", "Гора", "山"],
+        waterfall: ["น้ำตก", "Waterfall", "瀑布", "झरना", "Cascada", "Cascade", "شلال", "Cachoeira", "Водопад", "滝"],
+        market: ["ตลาด", "Market", "市场", "बाज़ार", "Mercado", "Marché", "سوق", "Mercado", "Рынок", "市場"],
+        park: ["อุทยาน", "Park", "公园", "उद्यान", "Parque", "Parc", "حديقة", "Parque", "Парк", "公園"],
+        oldtown: ["เมืองเก่า", "Old town", "古城", "पुराना शहर", "Casco antiguo", "Vieille ville", "المدينة القديمة", "Centro histórico", "Старый город", "旧市街"],
+        museum: ["พิพิธภัณฑ์", "Museum", "博物馆", "संग्रहालय", "Museo", "Musée", "متحف", "Museu", "Музей", "博物館"],
+        viewpoint: ["จุดชมวิว", "Viewpoint", "观景点", "व्यू पॉइंट", "Mirador", "Point de vue", "نقطة مشاهدة", "Mirante", "Смотровая площадка", "展望スポット"],
+        island: ["เกาะ", "Island", "岛屿", "द्वीप", "Isla", "Île", "جزيرة", "Ilha", "Остров", "島"],
+        lake: ["แหล่งน้ำ", "Lake", "湖泊", "झील", "Lago", "Lac", "بحيرة", "Lago", "Озеро", "湖"],
+        river: ["ริมน้ำ", "Riverside", "河畔", "नदी किनारा", "Ribera", "Bord de l'eau", "ضفة النهر", "Beira-rio", "Набережная", "水辺"],
+        cave: ["ถ้ำ", "Cave", "洞穴", "गुफा", "Cueva", "Grotte", "كهف", "Caverna", "Пещера", "洞窟"],
+        historic: ["โบราณสถาน", "Historic site", "历史遗迹", "ऐतिहासिक स्थल", "Sitio histórico", "Site historique", "موقع تاريخي", "Sítio histórico", "Историческое место", "史跡"],
+        garden: ["สวน", "Garden", "花园", "बगीचा", "Jardín", "Jardin", "حديقة نباتات", "Jardim", "Сад", "庭園"],
+        landmark: ["แลนด์มาร์ก", "Landmark", "地标", "प्रसिद्ध स्थल", "Lugar emblemático", "Lieu emblématique", "معلم بارز", "Marco", "Достопримечательность", "ランドマーク"],
+        bridge: ["สะพาน", "Bridge", "桥", "पुल", "Puente", "Pont", "جسر", "Ponte", "Мост", "橋"],
+        nature: ["ธรรมชาติ", "Nature", "自然景观", "प्राकृतिक स्थल", "Naturaleza", "Nature", "طبيعة", "Natureza", "Природа", "自然"],
+        curated: ["เส้นทางเดินเล่น", "Walking route", "散步路线", "सैर का रास्ता", "Ruta de paseo", "Balade", "مسار نزهة", "Trilha de passeio", "Маршрут прогулки", "散歩コース"]
+    };
+    function rt(key, v) {
+        let s = (RX[lang] && RX[lang][key] !== undefined) ? RX[lang][key] : (RX.en[key] !== undefined ? RX.en[key] : key);
+        for (const k in v || {}) s = s.split("{" + k + "}").join(v[k]);
+        return s;
+    }
+    function typeLabel(t) { const r = TYPES[t]; return r ? (r[LIDX[lang]] || r[1]) : ""; }
+    // ชื่อ: ภาษาผู้เล่น → en → th/ชื่อท้องถิ่น
+    function thN(th, en) { return lang === "th" ? (th || en) : (en || th); }
+    function wN(o) { return (o && (o[lang] || o.en || o.n)) || ""; }
+    function cN(row) { return (row && row[1] && (row[1][LIDX[lang]] || row[1][1])) || (row && row[0]) || ""; }
+    function aN(a) { return lang === "th" ? (a[1] || a[2]) : (a[2] || a[1]); }
+    function coll(a, b) { try { return a.localeCompare(b, lang); } catch (e) { return a < b ? -1 : 1; } }
+
+    // ---------- โหลดข้อมูล (fetch ครั้งเดียว เก็บไว้ในหน่วยความจำ · พลาดแล้วลองใหม่ได้) ----------
+    const cache = {};
+    function getJSON(path) {
+        if (cache[path]) return cache[path];
+        const p = fetch(GEO + path, { cache: "force-cache" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+        cache[path] = p;
+        p.catch(function () { delete cache[path]; });
+        return p;
+    }
+    const G = { prov: null, provById: {}, countries: null, cById: {}, attr: null, thIdx: null, wIdx: null, prov2: {}, cc2: {}, distPid: {} };
+    function loadProv() {
+        return getJSON("th/provinces.json").then(function (d) {
+            if (!G.prov) {
+                G.prov = d.p;
+                d.p.forEach(function (r) { G.provById[r[0]] = r; });
+                TH_ALL.d = d.p.reduce(function (s, r) { return s + r[5]; }, 0);
+                TH_ALL.s = d.p.reduce(function (s, r) { return s + r[6]; }, 0);
+                TH_ALL.p = d.p.length;
+            }
+            return G.prov;
+        });
+    }
+    function loadCountries() { return getJSON("world/countries.json").then(function (d) { if (!G.countries) { G.countries = d.c; d.c.forEach(function (r) { G.cById[r[0]] = r; }); } return G.countries; }); }
+    function loadAttr() { return getJSON("attractions.json").then(function (d) { if (!G.attr) G.attr = d.a; return G.attr; }); }
+    function loadP(pid) { return getJSON("th/p" + pid + ".json").then(function (d) { G.prov2[pid] = d; return d; }); }
+    function loadCC(cc) {
+        return getJSON("world/" + cc + ".json").then(function (d) {
+            if (!G.cc2[cc]) { G.cc2[cc] = d; addCitiesToIndex(cc, d); }
+            return d;
+        });
+    }
+    function loadSearch() {
+        return Promise.all([loadProv(), loadCountries(), loadAttr(), getJSON("th/search.json"), getJSON("world/search.json")]).then(function (r) {
+            if (!G.thIdx) buildIndex(r[3], r[4]);
+            return true;
+        });
+    }
+
+    // ---------- ค้นหา (ไม่สนตัวพิมพ์ เครื่องหมายกำกับ วรรณยุกต์ ช่องว่าง) ----------
+    function norm(s) {
+        return String(s || "").normalize("NFKD").replace(/[̀-ͯัิ-ฺ็-๎ऀ-ःऺ-ॏॢॣً-゙゚ٰٟ]/g, "")
+            .toLowerCase().replace(/[\s\-'’‘.,()·_\/]/g, "");
+    }
+    function cleanQ(q) {
+        return String(q || "").trim().replace(/^(จังหวัด|จ\.|อำเภอ|อ\.|เขต|ตำบล|ต\.|แขวง|changwat|amphoe|khet|tambon|khwaeng)\s*/i, "");
+    }
+    function entry(k, id, names, extra) {
+        const keys = [];
+        names.forEach(function (n) { const x = norm(n); if (x && keys.indexOf(x) < 0) keys.push(x); });
+        return Object.assign({ k: k, id: id, keys: keys }, extra || {});
+    }
+    function buildIndex(ths, ws) {
+        const idx = [];
+        G.prov.forEach(function (r) { idx.push(entry("tp", r[0], [r[1], r[2]], { row: r })); });
+        ths.d.forEach(function (r) { G.distPid[r[0]] = r[1]; idx.push(entry("td", r[0], [r[2], r[3]], { pid: r[1], th: r[2], en: r[3] })); });
+        ths.s.forEach(function (r) { idx.push(entry("ts", r[0], [r[2], r[3]], { did: r[1], th: r[2], en: r[3] })); });
+        G.countries.forEach(function (r) { idx.push(entry("wc", r[0], r[1].concat([r[0]]), { row: r })); });
+        ws.s.forEach(function (r) { const ns = []; for (const k in r[2]) ns.push(r[2][k]); idx.push(entry("ws", r[0], ns, { cc: r[1], nm: r[2] })); });
+        G.attr.forEach(function (a) { idx.push(entry("a", a[0], [a[1], a[2]], { a: a })); });
+        G.thIdx = idx;
+        Object.keys(G.cc2).forEach(function (cc) { addCitiesToIndex(cc, G.cc2[cc]); });
+    }
+    function addCitiesToIndex(cc, d) {
+        if (!G.thIdx || G.thIdx.some(function (e) { return e.k === "city" && e.cc === cc; })) return;
+        d.s.forEach(function (s) {
+            s[4].forEach(function (c) {
+                const ns = []; for (const k in c[1]) ns.push(c[1][k]);
+                G.thIdx.push(entry("city", c[0], ns, { cc: cc, st: s, c: c }));
+            });
+        });
+    }
+    function lev(a, b) {           // ระยะแก้คำ (สั้น ๆ เท่านั้น)
+        const m = a.length, n = b.length;
+        let prev = []; for (let j = 0; j <= n; j++) prev[j] = j;
+        for (let i = 1; i <= m; i++) {
+            const cur = [i];
+            for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+            prev = cur;
+        }
+        return prev[n];
+    }
+    const KW = { tp: 9, wc: 8, ws: 6, a: 5, td: 4, city: 3, ts: 2 };
+    function search(q) {
+        const nq = norm(cleanQ(q));
+        if (!nq || !G.thIdx) return [];
+        const out = [];
+        G.thIdx.forEach(function (e) {
+            let best = 0;
+            for (let i = 0; i < e.keys.length; i++) {
+                const k = e.keys[i];
+                let s = 0;
+                if (k === nq) s = 100;
+                else if (k.indexOf(nq) === 0) s = 80;
+                else if (nq.length >= 2 && k.indexOf(nq) > 0) s = 60;
+                else if (nq.length >= 4 && Math.abs(k.length - nq.length) <= 3 && lev(nq, k.slice(0, nq.length)) <= 1) s = 40;
+                if (s > best) best = s;
+                if (best === 100) break;
+            }
+            if (best) out.push({ e: e, s: best + (KW[e.k] || 0) });
+        });
+        out.sort(function (a, b) { return b.s - a.s || a.e.keys[0].length - b.e.keys[0].length; });
+        return out.slice(0, 30).map(function (x) { return x.e; });
+    }
+
+    // ---------- สร้างจุดหมาย (สถานที่ชั่วคราว) + เส้นทางวงรอบเบา ๆ ----------
+    function hash(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+    function rng(seed) { let x = seed || 1; return function () { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0; return x / 4294967296; }; }
+    // วงรอบยาว ~0.8–1.5 กม. รอบจุดกลาง (startAt = เริ่มที่จุดนั้นพอดี เช่นที่เที่ยว)
+    function loopRoute(id, lat, lng, startAt) {
+        const R = rng(hash(id)), L = 800 + R() * 700, r = L / (2 * Math.PI);
+        const n = 10, a0 = R() * Math.PI * 2, mLat = 1 / 111320, mLng = 1 / (111320 * Math.max(0.2, Math.cos(lat * Math.PI / 180)));
+        let cLat = lat, cLng = lng;
+        if (startAt) { cLat = lat - Math.sin(a0) * r * mLat; cLng = lng - Math.cos(a0) * r * mLng; }
+        const pts = [];
+        for (let i = 0; i <= n; i++) {
+            const a = a0 + (i / n) * Math.PI * 2, k = (i === 0 || i === n) ? 1 : 0.88 + R() * 0.24;
+            pts.push([+(cLat + Math.sin(a) * r * k * mLat).toFixed(6), +(cLng + Math.cos(a) * r * k * mLng).toFixed(6)]);
+        }
+        if (startAt) { pts[0] = [lat, lng]; pts[n] = [lat, lng]; }
+        return pts;
+    }
+    function mkDest(id, dyn, region, lat, lng, label, facts, startAt) {
+        const route = loopRoute(id, lat, lng, startAt), info = routeInfo(route);
+        const nm = { en: label }; nm[lang] = label;
+        const ft = { en: facts }; ft[lang] = facts;
+        return { id: id, dyn: dyn, region: region, lat: lat, lng: lng, name: nm, fact: ft, route: route, routeKm: Math.round(info.total / 10) / 100 };
+    }
+    function provName(pid) { const r = G.provById[pid]; return r ? thN(r[1], r[2]) : ""; }
+    function joinPath(parts) { return parts.filter(Boolean).join(" · "); }
+    function destProv(r) { return mkDest("th-p" + r[0], { k: "p", pid: r[0] }, "th", r[3], r[4], thN(r[1], r[2]), joinPath([rt("kProv"), mt("th")])); }
+    function destDist(pid, d, bkk) { return mkDest("th-d" + d[0], { k: "d", pid: pid, did: d[0] }, "th", d[3], d[4], thN(d[1], d[2]), joinPath([rt(bkk ? "kKhet" : "kDist"), provName(pid)])); }
+    function destSub(pid, d, s, bkk) { return mkDest("th-s" + s[0], { k: "s", pid: pid, did: d[0], sid: s[0] }, "th", s[3], s[4], thN(s[1], s[2]), joinPath([rt(bkk ? "kKhwaeng" : "kSub"), thN(d[1], d[2]), provName(pid)])); }
+    function destState(cc, s) { return mkDest("w-" + cc + "-s" + s[0], { k: "ws", cc: cc, st: s[0] }, "world", s[2], s[3], wN(s[1]), joinPath([rt("kState"), cN(G.cById[cc])])); }
+    function destCity(cc, s, c) { return mkDest("w-" + cc + "-c" + c[0], { k: "wc", cc: cc, st: s[0], cid: c[0] }, "world", c[2], c[3], wN(c[1]), joinPath([rt("kCity"), wN(s[1]), cN(G.cById[cc])])); }
+    function attrRegion(a) {
+        const m = /^th-p(\d+)$/.exec(a[6]); if (m) return { th: true, pid: +m[1] };
+        const w = /^w-([A-Z]{2})-s(\d+)$/.exec(a[6]); return w ? { th: false, cc: w[1], st: +w[2] } : null;
+    }
+    function attrWhere(a) { const r = attrRegion(a); if (!r) return ""; return r.th ? provName(r.pid) : cN(G.cById[r.cc]); }
+    function destAttr(a) {
+        const r = attrRegion(a) || {};
+        return mkDest("a-" + a[0], { k: "a", aid: a[0], pid: r.pid, cc: r.cc, st: r.st }, r.th ? "th" : "world", a[4], a[5], aN(a), joinPath([typeLabel(a[3]), attrWhere(a)]), true);
+    }
+    function recsFor(regionKey) { return (G.attr || []).filter(function (a) { return a[6] === regionKey; }); }
+    function regionKeyOf(p) {
+        const d = p && p.dyn;
+        if (d) return d.pid ? "th-p" + d.pid : (d.cc && d.st ? "w-" + d.cc + "-s" + d.st : "");
+        const a = (G.attr || []).find(function (x) { return x[0] === (p && p.id) && x[8]; });
+        return a ? a[6] : "";
+    }
+
+    // ---------- แสตมป์ภูมิภาค ----------
+    function RS() {
+        let r = S.regionStamps;
+        if (!r || typeof r !== "object") r = S.regionStamps = {};
+        if (!r.th || typeof r.th !== "object") r.th = {};
+        ["p", "d", "s"].forEach(function (k) { if (!r.th[k] || typeof r.th[k] !== "object") r.th[k] = {}; });
+        ["w", "a", "m"].forEach(function (k) { if (!r[k] || typeof r[k] !== "object") r[k] = {}; });
+        return r;
+    }
+    function wOf(cc) { const r = RS(); if (!r.w[cc] || typeof r.w[cc] !== "object") r.w[cc] = { s: {}, c: {} }; if (!r.w[cc].s) r.w[cc].s = {}; if (!r.w[cc].c) r.w[cc].c = {}; return r.w[cc]; }
+    function regionVisited(p) {
+        const d = p.dyn, r = RS();
+        if (d.k === "p") return !!r.th.p[d.pid];
+        if (d.k === "d") return !!r.th.d[d.did];
+        if (d.k === "s") return !!r.th.s[d.sid];
+        if (d.k === "a") return !!r.a[d.aid];
+        const w = r.w[d.cc];
+        if (!w) return false;
+        return d.k === "wc" ? !!(w.c && w.c[d.cid]) : !!(w.s && w.s[d.st]);
+    }
+    function counts() {
+        const r = RS();
+        let c = 0, s = 0;
+        Object.keys(r.w).forEach(function (cc) { const n = Object.keys((r.w[cc] && r.w[cc].s) || {}).length; if (n) { c++; s += n; } });
+        return { p: Object.keys(r.th.p).length, d: Object.keys(r.th.d).length, s: Object.keys(r.th.s).length, wc: c, ws: s };
+    }
+    // ของขวัญเมื่อครบจำนวนจังหวัด (ครั้งเดียวต่อขั้น) · คืนข้อความ (ถ้ามี)
+    function milestones() {
+        const r = RS(), n = Object.keys(r.th.p).length;
+        let msg = "";
+        MILES.forEach(function (m) {
+            if (n >= m[0] && !r.m[m[0]]) { r.m[m[0]] = 1; S.light = (Number(S.light) || 0) + m[1]; msg = rt("mile", { n: num(m[0]), g: num(m[1]) }); }
+        });
+        return msg;
+    }
+    // เรียกจาก finishWalk ก่อนเซฟ · คืนข้อความเพิ่มท้าย toast
+    function regionArrive(p) {
+        const r = RS(), d = p.dyn;
+        let newProv = 0;
+        function prov(pid) { if (pid && !r.th.p[pid]) { r.th.p[pid] = 1; newProv = pid; } }
+        if (d) {
+            if (d.pid) prov(d.pid);
+            if (d.k === "d" || d.k === "s") r.th.d[d.did] = 1;
+            if (d.k === "s") r.th.s[d.sid] = 1;
+            if (d.k === "a") r.a[d.aid] = 1;
+            if (d.cc && d.st) { const w = wOf(d.cc); w.s[d.st] = 1; if (d.k === "wc") w.c[d.cid] = 1; }
+        } else {
+            const key = regionKeyOf(p), rr = key ? attrRegion([0, 0, 0, 0, 0, 0, key]) : null;   // 40 ที่คัดไว้: นับจังหวัด/รัฐที่ตั้ง
+            if (rr && rr.th) prov(rr.pid); else if (rr) wOf(rr.cc).s[rr.st] = 1;
+        }
+        const out = [];
+        if (newProv && !(d && d.k === "p")) out.push(rt("stampNew", { place: provName(newProv) || mt("th") }));
+        const m = milestones();
+        if (m) out.push(m);
+        return out.join(" · ");
+    }
+
+    // ---------- แผงเลือกจุดหมาย ----------
+    let nav = { lv: "root" }, navTok = 0, qTimer = 0;
+    function buildDest() {
+        if (ui.dest) return;
+        ui.dest = el("div", "hm-dest"); ui.dest.hidden = true;
+        ui.dest.setAttribute("role", "region");
+        ui.dest.setAttribute("aria-label", rt("dest"));
+        const head = el("div", "hm-dest-head");
+        ui.q = el("input", "hm-q"); ui.q.type = "search"; ui.q.placeholder = rt("searchPh"); ui.q.setAttribute("aria-label", rt("searchPh"));
+        ui.q.autocomplete = "off"; ui.q.spellcheck = false; ui.q.setAttribute("enterkeyhint", "search");
+        ui.q.addEventListener("input", function () { clearTimeout(qTimer); qTimer = setTimeout(renderDest, 160); });
+        ui.q.addEventListener("keydown", function (e) { if (e.key === "Escape") { e.stopPropagation(); if (ui.q.value) { ui.q.value = ""; renderDest(); } else closeDest(); } });
+        ui.destX = el("button", "hm-dest-x", "×"); ui.destX.type = "button"; ui.destX.setAttribute("aria-label", mt("back"));
+        ui.destX.addEventListener("click", closeDest);
+        head.append(ui.q, ui.destX);
+        ui.destBody = el("div", "hm-dest-body");
+        ui.destBody.setAttribute("aria-live", "polite");
+        const cr = el("p", "hm-dest-credit"); cr.setAttribute("dir", "ltr");
+        cr.innerHTML = rt("dataCredit").replace(/[<>&]/g, "") + ': <a href="https://github.com/kongvut/thai-province-data" target="_blank" rel="noopener">thai-province-data</a> by kongvut (MIT) · <a href="https://github.com/dr5hn/countries-states-cities-database" target="_blank" rel="noopener">countries-states-cities-database</a> by dr5hn (ODbL) · names: Unicode CLDR · map: OpenFreeMap © OpenMapTiles © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>';
+        ui.dest.append(head, ui.destBody, cr);
+        ui.list.parentNode.insertBefore(ui.dest, ui.card);
+        // ปุ่มเปิดแผง: แถบกว้างใต้แถวชิป (ไม่แทรกในแถวชิป ลำดับชิปเดิมไม่เปลี่ยน) · ซ่อนตามแถวชิปตอนเดิน (CSS)
+        ui.chipDest = el("button", "hm-destbar");
+        ui.chipDest.type = "button";
+        ui.chipDest.setAttribute("aria-pressed", "false");
+        ui.chipDest.append(el("b", "", "🧭 " + rt("dest")), el("span", "", rt("searchPh")));
+        ui.chipDest.addEventListener("click", function () { if (ui.dest.hidden) openDest(); else closeDest(); });
+        ui.chips.after(ui.chipDest);
+        // แตะชิปอื่น (ไทย/รอบโลก/รายการ) = ปิดแผงนี้ก่อน
+        ui.chips.addEventListener("click", function (e) { const b = e.target.closest && e.target.closest(".hm-chip"); if (b && b !== ui.chipDest && !ui.dest.hidden) closeDest(); }, true);
+    }
+    function openDest(at) {
+        buildDest();
+        if (walkState) return;
+        if (sel) hideCard();
+        if (at) nav = at;
+        ui.dest.hidden = false;
+        ui.chipDest.setAttribute("aria-pressed", "true");
+        renderDest();
+        loadProv().catch(function () { /* แสดงในแผง */ });
+        loadAttr().catch(function () { /* ไม่เป็นไร */ });
+        ui.destX.focus({ preventScroll: true });                 // ไม่โฟกัสช่องค้นหาเอง (คีย์บอร์ดมือถือจะเด้งขึ้น) · ดัชนีค้นหาโหลดเมื่อเริ่มพิมพ์
+    }
+    function closeDest() {
+        if (!ui.dest || ui.dest.hidden) return;
+        ui.dest.hidden = true;
+        ui.chipDest.setAttribute("aria-pressed", "false");
+        if (failedMap && !sel) setList(true);
+    }
+    function sec(text) { return el("h3", "hm-sec", text); }
+    function item(label, sub, fn, got, id) {
+        const b = el("button", "hm-item hm-ditem" + (got ? " got" : ""));
+        b.type = "button";
+        if (id !== undefined) b.dataset.id = String(id);
+        const s = el("span", "hm-item-txt");
+        s.append(el("b", "", label));
+        if (sub) s.append(el("small", "", sub));
+        b.append(s, el("span", "hm-item-st", got ? "🏅" : "›"));
+        b.addEventListener("click", fn);
+        return b;
+    }
+    function crumb(text, to) {
+        const b = el("button", "btn btn-small hm-crumb", "‹ " + text);
+        b.type = "button";
+        b.addEventListener("click", function () { nav = to; renderDest(); ui.destBody.scrollTop = 0; });
+        return b;
+    }
+    function failBox(body, retry) {
+        const f = el("div", "hm-fallback hm-dfail");
+        f.append(el("p", "", rt("loadFail")), btn(rt("retry"), "btn-small", retry));
+        body.appendChild(f);
+    }
+    function go(to) { nav = to; if (ui.q.value) ui.q.value = ""; renderDest(); ui.destBody.scrollTop = 0; }
+    function renderDest() {
+        const body = ui.destBody, tok = ++navTok;
+        const q = ui.q.value.trim();
+        body.textContent = "";
+        if (q) { renderSearch(body, q, tok); return; }
+        const n = nav;
+        const wait = el("p", "hm-dload", rt("loadingData"));
+        function later(promise, fn) {
+            body.appendChild(wait);
+            promise.then(function (v) { if (tok !== navTok) return; wait.remove(); fn(v); })
+                .catch(function () { if (tok !== navTok) return; wait.remove(); failBox(body, renderDest); });
+        }
+        if (n.lv === "root") {
+            body.appendChild(passportBox());
+            body.appendChild(sec(rt("browse")));
+            const big = el("div", "hm-big");
+            big.append(item("🇹🇭 " + mt("th"), rt("nProv", { n: num(TH_ALL.p) }), function () { go({ lv: "thp" }); }, false, "th"),
+                item("🌏 " + mt("world"), rt("nCountries", { n: num(G.countries ? G.countries.length : 228) }), function () { go({ lv: "wc" }); }, false, "world"));
+            body.appendChild(big);
+            return;
+        }
+        if (n.lv === "pp") {
+            body.appendChild(crumb(mt("back"), { lv: "root" }));
+            later(loadProv(), function (prov) {
+                body.appendChild(passportBox(true));
+                const grid = el("div", "hm-pp-grid");
+                const r = RS();
+                prov.slice().sort(function (a, b) { return coll(thN(a[1], a[2]), thN(b[1], b[2])); }).forEach(function (p) {
+                    const got = !!r.th.p[p[0]];
+                    const b = el("button", "hm-pp-st" + (got ? " got" : ""), (got ? "🏅 " : "") + thN(p[1], p[2]));
+                    b.type = "button";
+                    b.setAttribute("aria-label", thN(p[1], p[2]) + " · " + mt(got ? "visited" : "notYet"));
+                    b.addEventListener("click", function () { go({ lv: "thd", pid: p[0] }); });
+                    grid.appendChild(b);
+                });
+                body.appendChild(grid);
+            });
+            return;
+        }
+        if (n.lv === "thp") {
+            body.appendChild(crumb(mt("back"), { lv: "root" }));
+            later(loadProv(), function (prov) {
+                body.appendChild(sec("🇹🇭 " + rt("hProv") + " · " + num(prov.length)));
+                const r = RS();
+                prov.slice().sort(function (a, b) { return coll(thN(a[1], a[2]), thN(b[1], b[2])); }).forEach(function (p) {
+                    body.appendChild(item(thN(p[1], p[2]), rt("nDist", { n: num(p[5]) }) + " · " + rt("nSub", { n: num(p[6]) }), function () { go({ lv: "thd", pid: p[0] }); }, !!r.th.p[p[0]], p[0]));
+                });
+            });
+            return;
+        }
+        if (n.lv === "thd") {
+            body.appendChild(crumb(rt("hProv"), { lv: "thp" }));
+            later(Promise.all([loadProv(), loadP(n.pid), loadAttr().catch(function () { return []; })]), function (v) {
+                const pr = G.provById[n.pid], d = v[1], r = RS();
+                if (!pr) return;
+                const here = destProv(pr);
+                body.appendChild(headCard(here, recsFor("th-p" + n.pid)));
+                body.appendChild(sec(rt("hDist") + " · " + num(d.d.length)));
+                d.d.slice().sort(function (a, b) { return coll(thN(a[1], a[2]), thN(b[1], b[2])); }).forEach(function (x) {
+                    body.appendChild(item(thN(x[1], x[2]), rt(d.b ? "kKhet" : "kDist") + " · " + rt("nSub", { n: num(x[5].length) }), function () { go({ lv: "ths", pid: n.pid, did: x[0] }); }, !!r.th.d[x[0]], x[0]));
+                });
+            });
+            return;
+        }
+        if (n.lv === "ths") {
+            body.appendChild(crumb(provName(n.pid) || rt("hDist"), { lv: "thd", pid: n.pid }));
+            later(Promise.all([loadProv(), loadP(n.pid)]), function (v) {
+                const d = v[1], dist = d.d.find(function (x) { return x[0] === n.did; }), r = RS();
+                if (!dist) return;
+                body.appendChild(headCard(destDist(n.pid, dist, d.b), null));
+                body.appendChild(sec(rt("hSub") + " · " + num(dist[5].length)));
+                dist[5].slice().sort(function (a, b) { return coll(thN(a[1], a[2]), thN(b[1], b[2])); }).forEach(function (s) {
+                    body.appendChild(item(thN(s[1], s[2]), rt(d.b ? "kKhwaeng" : "kSub"), function () { pickDest(destSub(n.pid, dist, s, d.b)); }, !!r.th.s[s[0]], s[0]));
+                });
+            });
+            return;
+        }
+        if (n.lv === "wc") {
+            body.appendChild(crumb(mt("back"), { lv: "root" }));
+            later(loadCountries(), function (cs) {
+                body.appendChild(sec("🌏 " + rt("hCountry") + " · " + num(cs.length)));
+                const r = RS();
+                cs.slice().sort(function (a, b) { return coll(cN(a), cN(b)); }).forEach(function (c) {
+                    const w = r.w[c[0]], got = !!(w && w.s && Object.keys(w.s).length);
+                    body.appendChild(item(cN(c), rt("nStates", { n: num(c[4]) }), function () { go({ lv: "ws", cc: c[0] }); }, got, c[0]));
+                });
+            });
+            return;
+        }
+        if (n.lv === "ws") {
+            body.appendChild(crumb(rt("hCountry"), { lv: "wc" }));
+            later(Promise.all([loadCountries(), loadCC(n.cc), loadAttr().catch(function () { return []; })]), function (v) {
+                const d = v[1], w = RS().w[n.cc] || {};
+                body.appendChild(sec(cN(G.cById[n.cc]) + " · " + rt("hState") + " · " + num(d.s.length)));
+                const recs = (G.attr || []).filter(function (a) { return a[6].indexOf("w-" + n.cc + "-") === 0; });
+                if (recs.length) body.appendChild(recBox(recs));
+                d.s.slice().sort(function (a, b) { return coll(wN(a[1]), wN(b[1])); }).forEach(function (s) {
+                    body.appendChild(item(wN(s[1]), rt("nCities", { n: num(s[4].length) }), function () { go({ lv: "wcity", cc: n.cc, st: s[0] }); }, !!(w.s && w.s[s[0]]), s[0]));
+                });
+            });
+            return;
+        }
+        if (n.lv === "wcity") {
+            body.appendChild(crumb(cN(G.cById[n.cc]) || rt("hState"), { lv: "ws", cc: n.cc }));
+            later(Promise.all([loadCountries(), loadCC(n.cc), loadAttr().catch(function () { return []; })]), function (v) {
+                const st = v[1].s.find(function (x) { return x[0] === n.st; }), w = RS().w[n.cc] || {};
+                if (!st) return;
+                body.appendChild(headCard(destState(n.cc, st), recsFor("w-" + n.cc + "-s" + n.st)));
+                if (st[4].length) body.appendChild(sec(rt("hCity") + " · " + num(st[4].length)));
+                st[4].forEach(function (c) {
+                    body.appendChild(item(wN(c[1]), rt("kCity"), function () { pickDest(destCity(n.cc, st, c)); }, !!(w.c && w.c[c[0]]), c[0]));
+                });
+            });
+        }
+    }
+    // หัวข้อของจังหวัด/อำเภอ/รัฐ: ชื่อ + ปุ่ม "เดินเล่นที่นี่" + ที่เที่ยวแนะนำ
+    function headCard(dest, recs) {
+        const box = el("div", "hm-dhead");
+        box.append(el("b", "hm-dhead-n", (regionVisited(dest) ? "🏅 " : "") + pname(dest)), el("small", "", pfact(dest)));
+        box.appendChild(btn("🐾 " + rt("walkHere"), "btn-primary btn-small hm-walkhere", function () { pickDest(dest); }));
+        if (recs) box.appendChild(recs.length ? recBox(recs) : el("p", "hm-note", rt("noRec")));
+        return box;
+    }
+    function recBox(recs) {
+        const box = el("div", "hm-rec");
+        box.appendChild(el("b", "hm-rec-h", "✨ " + rt("rec")));
+        const row = el("div", "hm-rec-row");
+        recs.forEach(function (a) {
+            const got = a[8] ? !!S.mapStamps[a[0]] : !!RS().a[a[0]];
+            const b = el("button", "hm-rec-b" + (got ? " got" : ""));
+            b.type = "button";
+            b.dataset.id = a[0];
+            b.append(el("span", "", (got ? "🏅 " : "") + aN(a)), el("small", "", typeLabel(a[3])));
+            b.addEventListener("click", function () { pickAttr(a); });
+            row.appendChild(b);
+        });
+        box.appendChild(row);
+        return box;
+    }
+    function passportBox(full) {
+        const c = counts(), box = el("div", "hm-pp");
+        box.appendChild(el("b", "hm-pp-h", "🛂 " + rt("passport")));
+        const ul = el("ul", "hm-pp-l");
+        [rt("ppProv", { n: num(c.p), all: num(TH_ALL.p) }), rt("ppDist", { n: num(c.d), all: num(TH_ALL.d) }), rt("ppSub", { n: num(c.s), all: num(TH_ALL.s) }), rt("ppAbroad", { c: num(c.wc), s: num(c.ws) })]
+            .forEach(function (t) { ul.appendChild(el("li", "", t)); });
+        box.appendChild(ul);
+        const r = RS(), ms = el("p", "hm-pp-m");
+        ms.textContent = MILES.map(function (m) { return (r.m[m[0]] ? "🏅" : "○") + " " + num(m[0]); }).join("  ");
+        ms.setAttribute("aria-label", rt("ppMiles"));
+        box.append(ms, el("p", "hm-note", rt("ppMiles")));
+        if (!full) box.appendChild(btn(rt("ppOpen"), "btn-small", function () { go({ lv: "pp" }); }));
+        return box;
+    }
+    function renderSearch(body, q, tok) {
+        const wait = el("p", "hm-dload", rt("loadingData"));
+        body.appendChild(wait);
+        loadSearch().then(function () {
+            if (tok !== navTok) return;
+            wait.remove();
+            const res = search(q);
+            if (!res.length) { body.appendChild(el("p", "hm-note hm-noresult", rt("noResult"))); return; }
+            const r = RS();
+            res.forEach(function (e) {
+                let label = "", sub = "", fn = null, got = false;
+                if (e.k === "tp") { label = thN(e.row[1], e.row[2]); sub = rt("kProv"); got = !!r.th.p[e.id]; fn = function () { go({ lv: "thd", pid: e.id }); }; }
+                else if (e.k === "td") { label = thN(e.th, e.en); sub = joinPath([rt(e.pid === 1 ? "kKhet" : "kDist"), provName(e.pid)]); got = !!r.th.d[e.id]; fn = function () { go({ lv: "ths", pid: e.pid, did: e.id }); }; }
+                else if (e.k === "ts") {
+                    const pid = G.distPid[e.did], dn = G.thIdx.find(function (x) { return x.k === "td" && x.id === e.did; });
+                    label = thN(e.th, e.en); sub = joinPath([rt(pid === 1 ? "kKhwaeng" : "kSub"), dn ? thN(dn.th, dn.en) : "", provName(pid)]); got = !!r.th.s[e.id];
+                    fn = function () { pickSub(pid, e.did, e.id); };
+                }
+                else if (e.k === "wc") { label = cN(e.row); sub = rt("kCountry"); fn = function () { go({ lv: "ws", cc: e.id }); }; }
+                else if (e.k === "ws") { label = wN(e.nm); sub = joinPath([rt("kState"), cN(G.cById[e.cc])]); got = !!(r.w[e.cc] && r.w[e.cc].s && r.w[e.cc].s[e.id]); fn = function () { go({ lv: "wcity", cc: e.cc, st: e.id }); }; }
+                else if (e.k === "city") { label = wN(e.c[1]); sub = joinPath([rt("kCity"), wN(e.st[1]), cN(G.cById[e.cc])]); got = !!(r.w[e.cc] && r.w[e.cc].c && r.w[e.cc].c[e.id]); fn = function () { pickDest(destCity(e.cc, e.st, e.c)); }; }
+                else if (e.k === "a") { label = aN(e.a); sub = joinPath([typeLabel(e.a[3]), attrWhere(e.a)]); got = e.a[8] ? !!S.mapStamps[e.id] : !!r.a[e.id]; fn = function () { pickAttr(e.a); }; }
+                const b = item(label, sub, fn, got);
+                b.dataset.k = e.k; b.dataset.id = String(e.id);
+                body.appendChild(b);
+            });
+        }).catch(function () { if (tok !== navTok) return; wait.remove(); failBox(body, renderDest); });
+    }
+    function pickSub(pid, did, sid) {
+        const tok = ++navTok;
+        ui.destBody.textContent = "";
+        ui.destBody.appendChild(el("p", "hm-dload", rt("loadingData")));
+        loadP(pid).then(function (d) {
+            if (tok !== navTok) return;
+            const dist = d.d.find(function (x) { return x[0] === did; }), s = dist && dist[5].find(function (x) { return x[0] === sid; });
+            if (s) pickDest(destSub(pid, dist, s, d.b)); else renderDest();
+        }).catch(function () { if (tok !== navTok) return; ui.destBody.textContent = ""; failBox(ui.destBody, function () { pickSub(pid, did, sid); }); });
+    }
+    function pickAttr(a) {
+        if (a[8]) { const p = byId(a[0]); if (p) { closeDest(); select(p); return; } }
+        pickDest(destAttr(a));
+    }
+    // เลือกแล้ว: ปิดแผง → การ์ด → บินไปที่นั่นพร้อมเส้นทาง (เดินเล่นในเกมแบบเดียวกับ 40 ที่เดิม)
+    function pickDest(dest) {
+        if (walkState || !dest) return;
+        if (!ticketAllows(dest)) return;                    // ตอนนี้ฟรีทุกที่ (TICKET_MODE)
+        ui.dest.hidden = true;
+        ui.chipDest.setAttribute("aria-pressed", "false");
+        if (failedMap) { listMode = false; ui.list.hidden = true; }
+        select(dest);
+        goThere();
+    }
+    // เติมการ์ด (เรียกท้าย renderCard)
+    function regionCard(p) {
+        if (!ui.cRec) { ui.cRec = el("div", "hm-crec"); ui.cFact.after(ui.cRec); ui.cCredit = el("p", "hm-note hm-ccredit"); ui.cNote.after(ui.cCredit); }
+        ui.cRec.textContent = "";
+        ui.cCredit.textContent = "";
+        ui.bWalk.textContent = "🐾 " + (p && p.dyn ? rt("walkHere") : mt("walk"));
+        if (!p) return;
+        if (p.dyn) ui.cCredit.textContent = rt("dataCredit") + ": " + (p.region === "th" ? "thai-province-data (MIT)" : "dr5hn countries-states-cities (ODbL)");
+        const key = regionKeyOf(p);
+        if (!key) return;
+        const recs = recsFor(key).filter(function (a) { return a[0] !== (p.dyn && p.dyn.aid) && a[0] !== p.id; }).slice(0, 8);
+        if (recs.length) ui.cRec.appendChild(recBox(recs));
+    }
+    function preload() { loadProv().catch(function () { }); loadAttr().catch(function () { }); }
+
+    return { open: function (id) { open(id || null); }, close: close, provider: PROVIDER, openDest: function () { if (sheet && !sheet.hidden) openDest(); } };   // v31 regions: openDest
 })();
 window.HikariMap = HikariMap;
