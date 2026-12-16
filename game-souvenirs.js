@@ -484,7 +484,106 @@ var HikariSouvenirs = (function () {
         const p = parts(it, lang), e = parts(it, "en");
         return { name: p[it.k * 2] || e[it.k * 2] || id, desc: p[it.k * 2 + 1] || e[it.k * 2 + 1] || "" };
     }
+    // ===== v32 map design =====
+    // Names remain available if the album is opened offline before the map.
+    const provinceCards = {
+        "th-p1":["กรุงเทพมหานคร","Bangkok"],
+        "th-p2":["สมุทรปราการ","Samut Prakan"],
+        "th-p3":["นนทบุรี","Nonthaburi"],
+        "th-p4":["ปทุมธานี","Pathum Thani"],
+        "th-p5":["พระนครศรีอยุธยา","Phra Nakhon Si Ayutthaya"],
+        "th-p6":["อ่างทอง","Ang Thong"],
+        "th-p7":["ลพบุรี","Lopburi"],
+        "th-p8":["สิงห์บุรี","Sing Buri"],
+        "th-p9":["ชัยนาท","Chai Nat"],
+        "th-p10":["สระบุรี","Saraburi"],
+        "th-p11":["ชลบุรี","Chon Buri"],
+        "th-p12":["ระยอง","Rayong"],
+        "th-p13":["จันทบุรี","Chanthaburi"],
+        "th-p14":["ตราด","Trat"],
+        "th-p15":["ฉะเชิงเทรา","Chachoengsao"],
+        "th-p16":["ปราจีนบุรี","Prachin Buri"],
+        "th-p17":["นครนายก","Nakhon Nayok"],
+        "th-p18":["สระแก้ว","Sa Kaeo"],
+        "th-p19":["นครราชสีมา","Nakhon Ratchasima"],
+        "th-p20":["บุรีรัมย์","Buri Ram"],
+        "th-p21":["สุรินทร์","Surin"],
+        "th-p22":["ศรีสะเกษ","Si Sa Ket"],
+        "th-p23":["อุบลราชธานี","Ubon Ratchathani"],
+        "th-p24":["ยโสธร","Yasothon"],
+        "th-p25":["ชัยภูมิ","Chaiyaphum"],
+        "th-p26":["อำนาจเจริญ","Amnat Charoen"],
+        "th-p27":["หนองบัวลำภู","Nong Bua Lam Phu"],
+        "th-p28":["ขอนแก่น","Khon Kaen"],
+        "th-p29":["อุดรธานี","Udon Thani"],
+        "th-p30":["เลย","Loei"],
+        "th-p31":["หนองคาย","Nong Khai"],
+        "th-p32":["มหาสารคาม","Maha Sarakham"],
+        "th-p33":["ร้อยเอ็ด","Roi Et"],
+        "th-p34":["กาฬสินธุ์","Kalasin"],
+        "th-p35":["สกลนคร","Sakon Nakhon"],
+        "th-p36":["นครพนม","Nakhon Phanom"],
+        "th-p37":["มุกดาหาร","Mukdahan"],
+        "th-p38":["เชียงใหม่","Chiang Mai"],
+        "th-p39":["ลำพูน","Lamphun"],
+        "th-p40":["ลำปาง","Lampang"],
+        "th-p41":["อุตรดิตถ์","Uttaradit"],
+        "th-p42":["แพร่","Phrae"],
+        "th-p43":["น่าน","Nan"],
+        "th-p44":["พะเยา","Phayao"],
+        "th-p45":["เชียงราย","Chiang Rai"],
+        "th-p46":["แม่ฮ่องสอน","Mae Hong Son"],
+        "th-p47":["นครสวรรค์","Nakhon Sawan"],
+        "th-p48":["อุทัยธานี","Uthai Thani"],
+        "th-p49":["กำแพงเพชร","Kamphaeng Phet"],
+        "th-p50":["ตาก","Tak"],
+        "th-p51":["สุโขทัย","Sukhothai"],
+        "th-p52":["พิษณุโลก","Phitsanulok"],
+        "th-p53":["พิจิตร","Phichit"],
+        "th-p54":["เพชรบูรณ์","Phetchabun"],
+        "th-p55":["ราชบุรี","Ratchaburi"],
+        "th-p56":["กาญจนบุรี","Kanchanaburi"],
+        "th-p57":["สุพรรณบุรี","Suphan Buri"],
+        "th-p58":["นครปฐม","Nakhon Pathom"],
+        "th-p59":["สมุทรสาคร","Samut Sakhon"],
+        "th-p60":["สมุทรสงคราม","Samut Songkhram"],
+        "th-p61":["เพชรบุรี","Phetchaburi"],
+        "th-p62":["ประจวบคีรีขันธ์","Prachuap Khiri Khan"],
+        "th-p63":["นครศรีธรรมราช","Nakhon Si Thammarat"],
+        "th-p64":["กระบี่","Krabi"],
+        "th-p65":["พังงา","Phangnga"],
+        "th-p66":["ภูเก็ต","Phuket"],
+        "th-p67":["สุราษฎร์ธานี","Surat Thani"],
+        "th-p68":["ระนอง","Ranong"],
+        "th-p69":["ชุมพร","Chumphon"],
+        "th-p70":["สงขลา","Songkhla"],
+        "th-p71":["สตูล","Satun"],
+        "th-p72":["ตรัง","Trang"],
+        "th-p73":["พัทลุง","Phatthalung"],
+        "th-p74":["ปัตตานี","Pattani"],
+        "th-p75":["ยะลา","Yala"],
+        "th-p76":["นราธิวาส","Narathiwat"],
+        "th-p77":["บึงกาฬ","Bueng Kan"]
+    };
+    const abroadCard = "world-post";
+    const kindLines = [
+        ["ค่อย ๆ ไปตามจังหวะของเธอนะ", "Take your time, at your own pace.", "慢慢来，按自己的节奏走。", "अपनी गति से आराम से चलो।", "Ve a tu ritmo, sin prisa.", "Prends ton temps, à ton rythme.", "خذ وقتك وسِر على مَهلك.", "Siga no seu ritmo, sem pressa.", "Иди в своём темпе, без спешки.", "自分のペースで、ゆっくりね。"],
+        ["ขอให้วันนี้มีมุมเล็ก ๆ ให้ยิ้มได้", "May a little moment make you smile today.", "愿今天有个小瞬间让你微笑。", "आज कोई छोटा सा पल तुम्हें मुस्कान दे।", "Que un pequeño momento te haga sonreír hoy.", "Qu’un petit instant te fasse sourire aujourd’hui.", "أتمنى أن ترسم لحظة صغيرة ابتسامة على وجهك اليوم.", "Que um pequeno momento faça você sorrir hoje.", "Пусть маленький миг подарит тебе улыбку.", "今日は小さな笑顔が生まれますように。"],
+        ["ดีใจที่ได้มาเห็นวิวนี้ด้วยกัน", "I’m glad we shared this view.", "很开心能和你一起看这片风景。", "यह नज़ारा तुम्हारे साथ देखकर अच्छा लगा।", "Qué alegría compartir esta vista contigo.", "Quel bonheur de partager cette vue avec toi.", "سعدت بمشاركة هذا المنظر معك.", "Que bom dividir esta vista com você.", "Как приятно любоваться этим видом вместе.", "一緒にこの景色を見られてうれしいな。"]
+    ];
+    function isRegionCard(id) { return id === abroadCard || own(provinceCards, id); }
+    function cardArt(id) {
+        const im = el("img", "sv-landscape");
+        im.loading = "lazy";
+        im.alt = "";
+        im.src = img("bg_trip_mountain-lookout");
+        if (id !== abroadCard && GL.HikariMap && GL.HikariMap.provinceArt) {
+            GL.HikariMap.provinceArt(id).then(function (src) { if (src) im.src = src; });
+        }
+        return im;
+    }
     function region(pid) {
+        if (isRegionCard(pid)) return pid === abroadCard ? "world" : "th";
         const P = places();
         const hp = P && P.find(function (p) { return p && p.id === pid; });
         if (hp && (hp.region === "th" || hp.region === "world")) return hp.region;
@@ -496,6 +595,8 @@ var HikariSouvenirs = (function () {
     function titleCase(id) { return String(id).split("-").map(function (w) { return w.charAt(0).toUpperCase() + w.slice(1); }).join(" "); }
     // ชื่อสถานที่: HIKARI_PLACES → ชื่อทริปเดิม (PLACE_NAMES ใน game.js) → แปลงรหัสเป็นชื่อ
     function placeNameOf(pid, lang) {
+        if (pid === abroadCard) return tx("tabWorld", lang);
+        if (own(provinceCards, pid)) return provinceCards[pid][lang === "th" ? 0 : 1];
         const P = places(), hp = P && P.find(function (p) { return p && p.id === pid; });
         if (hp && hp.name && (hp.name[lang] || hp.name.en)) return hp.name[lang] || hp.name.en;
         if (isStop(pid) && typeof PLACE_NAMES !== "undefined") {
@@ -505,6 +606,10 @@ var HikariSouvenirs = (function () {
         return titleCase(pid);
     }
     function placeFact(pid, lang) {
+        if (isRegionCard(pid)) {
+            const line = kindLines[pid === abroadCard ? 2 : Number(pid.slice(4)) % kindLines.length];
+            return line[LANGS.indexOf(lang)] || line[1];
+        }
         const P = places(), hp = P && P.find(function (p) { return p && p.id === pid; });
         if (hp && hp.fact && (hp.fact[lang] || hp.fact.en)) return hp.fact[lang] || hp.fact.en;
         if (isStop(pid) && typeof t === "function") { const s = t("placeDesc_" + pid); if (s && s !== "placeDesc_" + pid) return s; }
@@ -621,7 +726,7 @@ var HikariSouvenirs = (function () {
             const n = Math.floor(Number(sv.owned[id]) || 0);
             if (!has(id) || n <= 0) delete sv.owned[id]; else sv.owned[id] = Math.min(OWN_MAX, n);
         });
-        Object.keys(sv.cards).forEach(function (pid) { if (PLACE_IDS.indexOf(pid) < 0 || !plain(sv.cards[pid])) delete sv.cards[pid]; });
+        Object.keys(sv.cards).forEach(function (pid) { if ((PLACE_IDS.indexOf(pid) < 0 && !isRegionCard(pid)) || !plain(sv.cards[pid])) delete sv.cards[pid]; });
         if (!Array.isArray(sv.shown)) sv.shown = [];
         sv.shown = sv.shown.filter(function (id, i, a) { return has(id) && sv.owned[id] > 0 && a.indexOf(id) === i; }).slice(0, SHOW_MAX);
         const sk = Object.keys(sv.sent);
@@ -652,7 +757,7 @@ var HikariSouvenirs = (function () {
     function today() { if (typeof dayStr === "function") return dayStr(); const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
     // ถึงที่เที่ยวจริง: โปสการ์ดใหม่ หรือเปลี่ยนจาก "ได้รับจากเพื่อน" เป็น "ไปมาแล้ว" · คืน true ถ้าเพิ่งได้
     function visit(pid, sv, date) {
-        if (PLACE_IDS.indexOf(pid) < 0) return false;
+        if (PLACE_IDS.indexOf(pid) < 0 && !isRegionCard(pid)) return false;
         const c = sv.cards[pid];
         if (c && !c.gift) return false;
         sv.cards[pid] = { date: date || today(), note: c && c.note ? c.note : "" };
@@ -836,7 +941,15 @@ var HikariSouvenirs = (function () {
     // game-map.js: เดินถึงที่ใดก็ได้ใน 40 ที่
     window.addEventListener("hikari:place-arrived", function (e) {
         const d = e && e.detail;
-        if (!d || typeof d.id !== "string" || PLACE_IDS.indexOf(d.id) < 0) return;
+        if (!d || typeof d.id !== "string") return;
+        const key = d.regionKey || d.id;
+        const card = /^w-[A-Z]{2}-s\d+$/.test(key) ? abroadCard : key;
+        if (isRegionCard(card) && visit(card, S.sv)) {
+            save();
+            refreshCard();
+            if (PLACE_IDS.indexOf(d.id) < 0) setTimeout(function () { toast(T("gotCard", { place: pname(card) })); }, 2200);
+        }
+        if (PLACE_IDS.indexOf(d.id) < 0) return;
         arrive(d.id, {});
     });
 
@@ -953,11 +1066,12 @@ var HikariSouvenirs = (function () {
         body.appendChild(tabs);
         if (view.tab === "shelf") { renderShelf(body); return; }
         const grid = el("div", "sv-cards");
-        PLACE_IDS.filter(function (p) { return (region(p) === "th") === (view.tab === "th"); }).forEach(function (pid) {
+        const collected = Object.keys(S.sv.cards).filter(isRegionCard).reverse();
+        collected.concat(PLACE_IDS).filter(function (p) { return (region(p) === "th") === (view.tab === "th"); }).forEach(function (pid) {
             const c = S.sv.cards[pid];
             const b = btn("sv-pc" + (c ? "" : " locked"));
             b.dataset.place = pid;
-            b.appendChild(stampEl(pid, true));
+            b.appendChild(isRegionCard(pid) ? cardArt(pid) : stampEl(pid, true));
             b.appendChild(el("b", "", pname(pid)));
             b.appendChild(el("small", "", c ? (c.gift ? "🎁 " + T("fromFriend") : T("visited", { date: dateText(c.date) })) : T("notYet")));
             b.addEventListener("click", function () { view.place = pid; render(); });
@@ -974,7 +1088,9 @@ var HikariSouvenirs = (function () {
         const tw = el("div");
         tw.appendChild(el("h3", "sv-post-name", pname(pid)));
         tw.appendChild(el("small", "sv-post-date", c ? (c.gift ? "🎁 " + T("fromFriend") : T("visited", { date: dateText(c.date) })) : T("notYet")));
-        top.append(tw, stampEl(pid, false));
+        top.appendChild(tw);
+        if (isRegionCard(pid)) pc.appendChild(cardArt(pid));
+        else top.appendChild(stampEl(pid, false));
         pc.appendChild(top);
         const fact = placeFact(pid, L);
         if (fact) pc.appendChild(el("p", "sv-post-fact", fact));
@@ -1009,6 +1125,7 @@ var HikariSouvenirs = (function () {
             pc.append(lab, row, el("p", "note", T("notePrivate")), msg);
         }
         body.appendChild(pc);
+        if (isRegionCard(pid)) return;
         // ของที่ระลึกของที่นี่ที่มีอยู่
         const mine = BY_PLACE[pid].filter(function (it) { return S.sv.owned[it.id] > 0; });
         if (mine.length) {

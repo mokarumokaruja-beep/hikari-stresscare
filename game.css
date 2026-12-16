@@ -1477,3 +1477,52 @@ html.hm-open, html.hm-open body { overflow: hidden; }
 .hm-pp-st.got { border-style: solid; border-color: var(--sage); background: #f3faf5; color: var(--ink); font-weight: 600; }
 .hm-fallback .hm-fb-dest { margin-inline-start: 6px; }
 @media (prefers-reduced-motion: reduce) { .hm-dest { animation: none; } }
+
+/* ===== v32 map design ===== */
+.hm-pin .hm-pin-art {
+    display: grid; place-items: center; width: 32px; height: 32px; font-size: 18px;
+    border-radius: 50%; background: #fffbef; border: 2px solid #bc694c; box-shadow: 0 2px 5px #55372950;
+}
+.hm-pin.got .hm-pin-art { border-color: #398466; }
+.hm-near .hm-pin-art { width: 30px; height: 30px; border-color: #527e91; }
+.hm-pp, .hm-page {
+    border: 1px solid #e6d3b3; border-inline-start: 5px solid #97745c;
+    border-radius: 7px 19px 19px 7px; background: linear-gradient(to right,#f2dfc2,#fff9ed 7%,#fffdf6);
+    box-shadow: 0 3px 0 #ebdcc3, 0 5px 0 #fff9ed, 0 6px 0 #e2cfb3;
+}
+[dir="rtl"] :is(.hm-page,.hm-pp) { background: linear-gradient(to left,#f2dfc2,#fff9ed 7%,#fffdf6); border-radius: 19px 7px 7px 19px; }
+.hm-pp-grid { grid-template-columns: minmax(0,1fr); gap: 18px; padding-block-end: 8px; }
+.hm-page { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 6px; padding: 10px; }
+.hm-folio { grid-column: 1/-1; text-align: center; color: #765c49; font-variant-numeric: tabular-nums; }
+.hm-page .hm-pp-st { display: flex; flex-direction: column; align-items: center; background: transparent; border: 0; padding: 3px; overflow-wrap: anywhere; }
+.hm-page .hm-pp-st:focus-visible, .hm-page .hm-pp-st:hover { background: #f7ebd7; }
+.hm-seal { position: relative; display: block; width: 90%; aspect-ratio: 1; border-radius: 50%; border: 3px double #c4c7c6; margin: 3px 0 10px; }
+.hm-pp-st.got .hm-seal { border-color: #537e6f; transform: rotate(-4deg); }
+.hm-pp-st.got:nth-child(2n) .hm-seal { border-color: #a65b43; transform: rotate(3deg); }
+.hm-seal .hm-cover { height: 100%; border-radius: inherit; }
+.hm-ribbon { position: absolute; inset-inline: -9%; bottom: -5px; background: #fff9ed; border: 1px solid currentColor; color: #486456; border-radius: 8px; font-size: 11px; padding: 2px; }
+.hm-dest-body, .hm-dhead, .hm-rec { grid-template-columns: minmax(0,1fr); }
+.hm-ditem { border-radius: 16px; background: #fffcf6; border-color: #e9dac5; text-align: start; }
+.hm-ditem .hm-item-txt { min-width: 0; overflow-wrap: anywhere; }
+.hm-ditem .hm-item-st { flex-shrink: 0; color: #895846; }
+.hm-noresult, .hm-dhead > .hm-note { padding: 18px 12px; background: #fff8eb; text-align: center; border-radius: 18px; }
+.hm-noresult::before { display: block; content: "🍃"; margin: 0 auto 8px; font-size: 30px; }
+.hm-cover, .sv-landscape { width: 100%; display: block; aspect-ratio: 3/2; object-fit: cover; border-radius: 12px; }
+.hm-dhead > .hm-cover { max-height: 128px; }
+.hm-card > .hm-cover { float: inline-start; width: 32%; margin-inline-end: 12px; margin-block-end: 6px; }
+.hm-card .hm-info { clear: both; }
+.hm-rec-row { flex-wrap: nowrap; overflow-x: auto; padding: 2px 2px 6px; scroll-snap-type: x proximity; }
+.hm-rec-b { flex: 0 0 43%; padding: 5px; gap: 4px; overflow-wrap: anywhere; scroll-snap-align: start; }
+.hm-rec-b span, .hm-rec-b small { padding-inline: 4px; line-height: 1.35; }
+.hm-rec-b .hm-cover { border-radius: 10px; }
+.hm-card .hm-rec-b { flex-basis: 39%; }
+.hm-card .hm-rec-b .hm-cover { height: 62px; }
+.sv-landscape { border: 5px solid #fff9ea; box-shadow: 0 1px 5px #6c533c3d; margin-block-end: 10px; }
+.sv-post:has(.sv-landscape) .sv-post-fact { padding-block: 8px; border-block: 1px dashed #cea67d; }
+.hm-scene { position: relative; height: clamp(84px,16vh,170px); overflow: hidden; border-radius: 16px; }
+.hm-landscape { width: 100%; height: 100%; object-fit: cover; }
+.hm-hiker { position: absolute; bottom: 5%; inset-inline-start: 39%; width: 22%; height: 52%; object-fit: contain; filter: drop-shadow(0 3px 3px #51392e44); }
+@media (prefers-reduced-motion: no-preference) {
+    .hm-hiker { animation: hmRambling 2.4s ease-in-out infinite alternate; }
+    @keyframes hmRambling { to { transform: translate(8px,-4px) rotate(3deg); } }
+}
