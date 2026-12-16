@@ -1,0 +1,145 @@
+# love_conflict — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? ทะเลาะกับแฟน
+# th? เพิ่งทะเลาะกับแฟนมา
+# th? มีปากเสียงกับแฟน
+# en? i had a fight with my partner
+# en? just argued with my boyfriend
+# en? my girlfriend and i had a big fight
+# th= ทะเลาะกับคนที่รักเหนื่อยใจมากเลยนะ ตอนนี้ยังไม่ต้องหาคำตอบว่าใครถูก ลองให้ใจเย็นลงก่อน หายใจออกยาว ๆ หรือออกไปเดินสักพัก พอใจนิ่งแล้ว การคุยกันจะง่ายกว่ามาก อยากเล่าไหมว่าเกิดอะไรขึ้น?
+# th= {s} หลังทะเลาะ ใจมักยังร้อนอยู่สักพัก ไม่ต้องรีบส่งข้อความตอนนี้ก็ได้ ลองเขียนสิ่งที่อยากบอกเขาไว้ในโน้ตก่อน แล้วอ่านอีกทีตอนใจเย็นลง จะได้พูดสิ่งที่ตั้งใจจริง ๆ
+# en= Fighting with someone you love is so draining. You don't need to work out who was right yet. Let yourself cool down first, a long breath out or a short walk. Talking goes much better once you're calmer. Do you want to tell me what happened?
+# en= {s} After a fight, the heat lingers for a while. There's no need to send a message right now. Write what you want to say in your notes first, and read it again once you're calmer, so you say what you really mean.
+zh? 跟对象吵架了
+zh? 刚跟男朋友吵完
+zh? 我和女朋友大吵了一架
+zh= 跟爱的人吵架真的很耗人。现在还不用弄清楚谁对谁错。先让自己冷静下来，长长呼一口气，或者走一小段路。冷静了再谈，会顺利很多。想跟我说说发生了什么吗？
+zh= {s} 吵完架，火气会留一阵子。不用现在就发消息。先把想说的话写在备忘录里，冷静下来再读一遍，这样说出来的才是你真正想说的。
+
+@02
+# th? แฟนไม่เข้าใจเราเลย
+# th? คุยกับแฟนแล้วเหมือนพูดคนละภาษา
+# th? แฟนไม่ฟังที่เราพูด
+# en? my partner doesn't understand me
+# en? it's like we speak different languages
+# en? my boyfriend never listens to me
+# th= รู้สึกว่าคนที่ใกล้ที่สุดไม่เข้าใจ เหงาและเหนื่อยมากนะ ลองเริ่มจากชวนเขาฟังแบบผลัดกัน คนหนึ่งเล่า อีกคนฟังแล้วสรุปสิ่งที่ได้ยินกลับมา ก่อนจะตอบอะไร หลายคู่พบว่าแค่รู้สึกว่าได้ยินกัน ก็ช่วยได้มากแล้ว
+# en= Feeling misunderstood by the person closest to you is lonely and tiring. Try taking turns: one talks, the other listens and repeats back what they heard before responding. Many couples find that just feeling heard helps a lot.
+zh? 对象不理解我
+zh? 我们好像在说不同的语言
+zh? 男朋友从来不听我说话
+zh= 被最亲近的人误解，又孤单又累。试试轮流来：一个人说，另一个人听，并在回应之前复述一遍听到的内容。很多情侣发现，光是感觉被听到就很有帮助。
+
+@03
+# th? ทะเลาะเรื่องเดิมซ้ำ ๆ
+# th? เถียงกันเรื่องเดิมไม่จบสักที
+# th? ปัญหาเดิมวนกลับมาทุกครั้ง
+# en? we keep having the same fight
+# en? the same argument over and over
+# en? we never resolve anything, it keeps coming back
+# th= ทะเลาะเรื่องเดิมซ้ำ ๆ มักแปลว่าข้างใต้มีความต้องการที่ยังไม่ได้รับนะ ลองถามตัวเองว่า จริง ๆ แล้วเราต้องการอะไร ความใส่ใจ ความช่วยเหลือ หรือความเคารพ แล้วลองบอกเขาเป็นความต้องการ แทนการบอกว่าเขาผิด
+# en= Having the same fight again and again usually means there's an unmet need underneath. Ask yourself what you really want: attention, help, respect? Then try telling them the need instead of telling them they're wrong.
+zh? 我们老是为同一件事吵
+zh? 同样的架吵了一遍又一遍
+zh? 什么都没解决 老问题一直回来
+zh= 一次次吵同样的架，通常说明底下有一个没被满足的需要。问问自己真正想要的是什么：关注、帮忙，还是尊重？然后试着告诉对方你的需要，而不是告诉他他错了。
+
+@04
+# th? แฟนเงียบใส่ ไม่ยอมคุย
+# th? แฟนเมินเรา ไม่ตอบแชต
+# th? ทะเลาะกันแล้วแฟนไม่พูดด้วยเลย
+# en? my partner is giving me the silent treatment
+# en? he won't talk to me after the fight
+# en? she's ignoring me and won't reply
+# th= โดนเงียบใส่ทำให้ใจหวั่นและอึดอัดมากนะ บางคนเงียบเพราะยังจัดการอารมณ์ไม่ได้ ไม่ได้แปลว่าไม่แคร์ ลองส่งข้อความสั้น ๆ ว่า "เราพร้อมคุยเมื่อเธอพร้อมนะ" แล้วให้เวลาเขาสักพัก ระหว่างนี้ดูแลใจตัวเองด้วย
+# en= The silent treatment leaves you anxious and on edge. Some people go quiet because they can't handle their feelings yet, not because they don't care. Send a short message like "I'm ready to talk when you are," then give them some time. Look after yourself meanwhile.
+zh? 对象在冷暴力我
+zh? 吵完架他就不跟我说话
+zh? 她不理我 也不回消息
+zh= 被冷着会让人很焦虑、很不安。有些人沉默，是因为还没法处理自己的情绪，不是不在乎。发一句简短的话，比如“你准备好了我们再聊”，然后给他一些时间。这段时间也照顾好自己。
+
+@05
+# th? แฟนพูดจาทำร้ายจิตใจตอนทะเลาะ
+# th? ทะเลาะกันแล้วโดนด่าแรง ๆ
+# th? แฟนพูดไม่ดีใส่ เจ็บมาก
+# en? my partner said hurtful things during the fight
+# en? he called me names when we argued
+# en? she said really mean things to me
+# th= คำพูดแรง ๆ จากคนที่รักเจ็บมากจริง ๆ นะ ความรู้สึกเจ็บของคุณสำคัญ ไม่ต้องทำเป็นไม่เป็นไร ลองบอกเขาตอนใจเย็นว่าคำไหนทำให้เจ็บ ถ้าเกิดบ่อย หรือมีการข่มขู่ ทำให้กลัว หรือทำร้ายร่างกาย ขอความช่วยเหลือได้ทันทีนะ
+# en= Harsh words from someone you love really hurt, and your hurt matters. You don't have to pretend it's fine. When things are calm, tell them which words hurt. If it happens often, or there are threats, fear, or physical harm, please reach out for help right away.
+zh? 吵架时对象说了很伤人的话
+zh? 吵架的时候他骂我
+zh? 她对我说了很难听的话
+zh= 爱的人说出刻薄的话，真的很伤，你的受伤是重要的。不用假装没事。等平静下来，告诉他哪些话伤到了你。如果经常发生，或者有威胁、让你害怕、有身体上的伤害，请马上寻求帮助。
+
+@06
+# th? แฟนไม่ช่วยงานบ้านเลย
+# th? ทำงานบ้านคนเดียว แฟนไม่ช่วย
+# th? เหนื่อยที่ต้องทำทุกอย่างในบ้านเอง
+# en? my partner doesn't help around the house
+# en? i do all the chores alone
+# en? tired of doing everything at home myself
+# th= ต้องแบกงานบ้านคนเดียวเหนื่อยทั้งกายและใจนะ ลองเลือกช่วงที่ทั้งคู่ไม่เหนื่อย แล้วเขียนรายการงานบ้านทั้งหมดออกมาด้วยกัน ให้เห็นภาพว่ามีอะไรบ้าง แล้วแบ่งกันแบบชัดเจน มักได้ผลกว่าบ่นทีละเรื่องนะ
+# en= Carrying the housework alone is tiring in body and heart. Pick a time when you're both rested and list every chore together, so the full picture is visible. Then split it clearly. That usually works better than raising chores one complaint at a time.
+zh? 对象不做家务
+zh? 家务全是我一个人干
+zh? 家里的事都我一个人做 好累
+zh= 一个人扛着家务，身心都累。挑一个你们都休息好的时间，一起列出所有家务，让全貌被看见。然后清楚地分工。这通常比一件一件地抱怨更有效。
+
+@07
+# th? แฟนเล่นมือถือทั้งวัน ไม่สนใจเรา
+# th? อยู่ด้วยกันแต่แฟนเอาแต่ดูโทรศัพท์
+# th? แฟนติดเกมจนไม่คุยกัน
+# en? my partner is always on their phone
+# en? we're together but he just scrolls all the time
+# en? she pays more attention to her phone than me
+# th= อยู่ด้วยกันแต่เหมือนอยู่คนละโลก รู้สึกถูกมองข้ามได้นะ ลองชวนเขาแบบไม่โทษกัน เช่น "เราอยากมีเวลาคุยกันสัก 20 นาทีตอนกินข้าว แบบวางมือถือทั้งคู่ ได้ไหม" ขอเป็นเรื่องเล็กที่ทำได้จริง จะง่ายกว่านะ
+# en= Being together but in separate worlds can leave you feeling overlooked. Try asking without blame: "Could we have twenty minutes at dinner with both our phones away?" A small, specific request is easier to agree to.
+zh? 对象一直在玩手机
+zh? 我们在一起他却一直刷手机
+zh? 她对手机比对我上心
+zh= 在一起却各在各的世界，会让人觉得被忽视。试着不带指责地问：“吃饭的时候，我们能不能都把手机放远二十分钟？”小而具体的请求，更容易被答应。
+
+@08
+# th? ทะเลาะกับแฟนเรื่องเงิน
+# th? ใช้เงินไม่เหมือนกัน ทะเลาะกันบ่อย
+# th? แฟนใช้เงินเยอะ เราเครียด
+# en? we fight about money
+# en? my partner and i argue about spending
+# en? money is causing fights in our relationship
+# th= เรื่องเงินเป็นหนึ่งในเรื่องที่คู่รักทะเลาะกันบ่อยที่สุดนะ เพราะมันผูกกับความรู้สึกปลอดภัย ลองนัดคุยตอนใจเย็น เริ่มจากเป้าหมายที่อยากได้ร่วมกัน แล้วค่อยคุยตัวเลข จะรู้สึกเป็นทีมเดียวกันมากขึ้น
+# en= Money is one of the things couples fight about most, because it's tied to feeling secure. Set a calm time to talk, start with a goal you both want, and only then get into numbers. It helps you feel like a team.
+zh? 我们为钱吵架
+zh? 我和对象为花钱吵
+zh? 钱的问题让我们老吵架
+zh= 钱是情侣最常吵的事情之一，因为它关系到安全感。约个平静的时间谈谈，先从你们都想要的目标开始，然后再谈数字。这能帮你们觉得是一个团队。
+
+@09
+# th? มีเรื่องอยากคุยกับแฟนแต่ไม่กล้า
+# th? กลัวคุยกับแฟนแล้วจะทะเลาะ
+# th? เก็บความรู้สึกไว้ไม่กล้าบอกแฟน
+# en? i'm afraid to bring up a problem with my partner
+# en? scared that talking will start a fight
+# en? i keep my feelings in because i don't want to argue
+# th= เก็บไว้เพราะกลัวทะเลาะ นาน ๆ ไปใจจะยิ่งหนักนะ ลองเริ่มด้วยประโยคอ่อนโยน เช่น "มีเรื่องหนึ่งที่อยากคุย เพราะเราอยากให้เราดีขึ้น" แล้วพูดเป็นความรู้สึกของตัวเอง เริ่มแบบนุ่มนวลมักทำให้คุยจบได้ดีกว่า
+# en= Holding things in to avoid a fight only makes your heart heavier over time. Try a gentle opening: "There's something I'd like to talk about, because I want us to be good." Then speak from your own feelings. A soft start often leads to a better ending.
+zh? 不敢跟对象提问题
+zh? 怕一说就吵起来
+zh? 不想吵架 所以什么都憋着
+zh= 为了不吵架把事情憋着，时间久了心只会更沉。试试一个温和的开头：“我想跟你聊件事，因为我希望我们好好的。”然后从自己的感受说起。温柔的开始，常常有更好的结尾。
+
+@10
+# th? จะง้อแฟนยังไงดี
+# th? อยากคืนดีกับแฟนหลังทะเลาะ
+# th? ทำยังไงให้หายงอนกัน
+# en? how do we make up after a fight
+# en? i want to make things right with my partner
+# en? how to apologise to my girlfriend
+# th= ดีจังที่อยากซ่อมความสัมพันธ์นะ การคืนดีไม่ต้องยิ่งใหญ่ ลองขอโทษในส่วนของตัวเองสั้น ๆ อย่างจริงใจ บอกว่าเขาสำคัญกับคุณ แล้วชวนทำอะไรเล็ก ๆ ด้วยกัน เช่น กินข้าว หรือเดินเล่น ความอบอุ่นเล็ก ๆ ช่วยได้มาก
+# en= It's lovely that you want to repair things. Making up doesn't need to be grand. Apologise sincerely for your part, keep it short, tell them they matter to you, and suggest something small together, a meal or a walk. Small warmth goes a long way.
+zh? 吵架后怎么和好
+zh? 想跟对象和好
+zh? 怎么跟女朋友道歉
+zh= 你想修复关系，真好。和好不需要很隆重。为自己的部分真诚地道歉，简短一点，告诉对方他对你很重要，再提议一起做件小事，吃顿饭或者散个步。小小的温暖很有用。

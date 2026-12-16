@@ -1,0 +1,145 @@
+# sleep_insomnia — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? นอนไม่หลับ
+# th? หลับไม่ลงเลย
+# th? นอนไม่หลับอีกแล้ว
+# en? i can't sleep
+# en? can't fall asleep
+# en? unable to sleep again tonight
+# th= นอนไม่หลับนี่ทรมานนะ ลองหายใจเข้า 4 ออก 8 ช้า ๆ กับฉันสักนาที ไม่ต้องพยายามหลับ แค่ให้ร่างกายได้พักก่อน การพักแบบนี้ก็มีประโยชน์กับร่างกายแล้วนะ
+# th= {s} คืนที่หลับยากแบบนี้ ลองเลิกพยายามบังคับให้หลับดูนะ บอกตัวเองว่า แค่นอนพักสบาย ๆ ก็พอ พอแรงกดดันลดลง ร่างกายมักง่วงขึ้นเอง
+# en= Not being able to sleep is miserable. Try breathing in for four and out for eight with me for a minute. Don't try to sleep, just let your body rest. Resting like this still does your body good.
+# en= {s} On nights like this, try letting go of forcing sleep. Tell yourself: just lying here resting is enough. When the pressure eases, sleepiness often comes on its own.
+ja? 眠れない
+ja? 寝つけない
+ja? 今夜もまた眠れない
+ja= 眠れないのは本当につらいよね。わたしと一緒に、4つで吸って8つで吐くのを1分やってみよう。眠ろうとしなくていいよ、体を休ませるだけ。こうして休むだけでも体にはいいんだ。
+ja= {s} こんな夜は「寝なきゃ」を手放してみて。「こうして横になって休んでるだけで十分」って自分に言ってみよう。プレッシャーがゆるむと、眠気は自然にやってくることが多いよ。
+
+@02
+# th? นอนพลิกไปพลิกมาเป็นชั่วโมง
+# th? นอนมาสองชั่วโมงแล้วยังไม่หลับ
+# th? ตาค้างทั้งคืน
+# en? i've been lying awake for hours
+# en? tossing and turning for two hours
+# en? wide awake in bed all night
+# th= ถ้านอนไม่หลับนานเกินประมาณ 20 นาที ลองลุกไปนั่งทำอะไรเบา ๆ ในแสงสลัว เช่น อ่านหนังสือกระดาษ แล้วค่อยกลับมานอนตอนเริ่มง่วง เตียงจะได้กลับมาเป็นที่สำหรับหลับ ไม่ใช่ที่สำหรับกังวลนะ
+# en= If you've been awake longer than about twenty minutes, get up and do something quiet in dim light, like reading a paper book, then go back to bed when you feel sleepy. That way your bed becomes a place for sleep again, not for worrying.
+ja? 何時間も横になってるのに眠れない
+ja? 2時間もゴロゴロ寝返りしてる
+ja? 一晩中ベッドで目がさえてる
+ja= 20分くらいたっても眠れないなら、一度起きて薄暗いところで静かなことをしてみて。紙の本を読むとか。眠くなったらベッドに戻ろう。そうするとベッドが「悩む場所」じゃなく「眠る場所」に戻っていくよ。
+
+@03
+# th? เหนื่อยแต่ตาสว่าง
+# th? ร่างกายล้าแต่หัวไม่ยอมหยุด
+# th? ง่วงแต่นอนไม่หลับ
+# en? i'm tired but wired
+# en? exhausted but my brain won't switch off
+# en? sleepy but can't fall asleep
+# th= เหนื่อยแต่ตาสว่างแบบนี้ ร่างกายอาจยังอยู่ในโหมดตื่นตัวจากทั้งวัน ลองเกร็งแล้วคลายกล้ามเนื้อทีละส่วนจากปลายเท้าขึ้นมา พร้อมหายใจออกยาว ๆ ช่วยบอกร่างกายว่าปลอดภัยแล้ว พักได้นะ
+# en= Tired but wired often means your body is still in alert mode from the day. Try tensing and releasing your muscles one part at a time, from your toes upward, with long breaths out. It tells your body it's safe to rest now.
+ja? 疲れてるのに目がさえてる
+ja? へとへとなのに頭が止まらない
+ja? 眠いのに眠れない
+ja= 疲れてるのに目がさえるのは、体がまだ昼間の警戒モードのままってことが多いんだ。足の指から上に向かって、一か所ずつ力を入れてゆるめてみて。長く息を吐きながらね。体に「もう安心して休んでいいよ」って伝わるよ。
+
+@04
+# th? นอนไม่หลับมาหลายคืนแล้ว
+# th? นอนไม่หลับทุกคืนเป็นอาทิตย์
+# th? อดนอนติดกันหลายวัน
+# en? i haven't slept well for many nights
+# en? insomnia every night for a week
+# en? i've had insomnia for weeks
+# th= นอนไม่หลับติดกันหลายคืน เหนื่อยทั้งกายและใจเลยนะ ลองตื่นเวลาเดิมทุกเช้าแม้คืนก่อนจะนอนน้อย และรับแดดตอนเช้า ช่วยให้นาฬิกาในร่างกายกลับมาเข้าที่ ถ้าเป็นแบบนี้นานหลายสัปดาห์ ลองปรึกษาหมอด้วยนะ
+# en= Many nights of poor sleep wear down body and mind. Try getting up at the same time every morning, even after a short night, and getting some morning daylight. It helps reset your body clock. If this goes on for several weeks, please talk to a doctor too.
+ja? 何日もよく眠れてない
+ja? 1週間ずっと不眠
+ja? 何週間も眠れない日が続いてる
+ja= 何晩もよく眠れないと、心も体もすり減っちゃうよね。短い夜のあとでも毎朝同じ時間に起きて、朝の光を浴びてみて。体内時計を整える助けになるよ。何週間も続くなら、お医者さんにも相談してみてね。
+
+@05
+# th? กลัวว่าคืนนี้จะนอนไม่หลับอีก
+# th? พอใกล้เวลานอนก็เริ่มกังวล
+# th? เครียดเรื่องนอนไม่หลับจนยิ่งไม่หลับ
+# en? i'm scared i won't sleep again tonight
+# en? i get anxious as bedtime gets closer
+# en? worrying about sleep keeps me awake
+# th= ความกลัวว่าจะนอนไม่หลับ บางทีก็ทำให้หลับยากขึ้นอีกเป็นวงวนนะ ลองเปลี่ยนเป้าหมายคืนนี้จาก "ต้องหลับ" เป็น "แค่พักสบาย ๆ" ร่างกายที่ได้นอนพักแม้ไม่หลับก็ยังได้พักอยู่ ลองหายใจออกยาว ๆ แล้วปล่อยให้การหลับมาเองนะ
+# en= Fear of not sleeping can itself keep you awake, a frustrating loop. Tonight, change the goal from "I must sleep" to "I'll just rest comfortably." Lying still and resting still helps your body. Breathe out slowly and let sleep come when it's ready.
+ja? 今夜も眠れなかったらどうしようってこわい
+ja? 寝る時間が近づくと不安になる
+ja? 眠れるか心配で余計眠れない
+ja= 眠れないこわさそのものが目をさえさせる、もどかしいループだよね。今夜はゴールを「寝なきゃ」から「心地よく休むだけ」に変えてみて。じっと横になって休むだけでも体の助けになるよ。ゆっくり吐いて、眠気が来たいときに来させてあげよう。
+
+@06
+# th? เวลานอนเละไปหมด
+# th? นอนไม่เป็นเวลาเลย
+# th? นอนตีสามตื่นเที่ยงทุกวัน
+# en? my sleep schedule is a mess
+# en? i sleep at random times
+# en? i go to bed at 3am and wake at noon
+# th= เวลานอนที่เลื่อนไปเรื่อย ๆ ค่อย ๆ ดึงกลับได้นะ เริ่มจากเวลาตื่นก่อน ตั้งเวลาตื่นให้เท่ากันทุกวัน แล้วรับแสงแดดทันทีที่ตื่น เวลาง่วงตอนกลางคืนจะค่อย ๆ ขยับตามมาเอง ไม่ต้องเปลี่ยนทีเดียวนะ
+# en= A drifting sleep schedule can be brought back gradually. Start with your wake time: set the same one every day and get daylight as soon as you're up. Your evening sleepiness will slowly shift to match. No need to change it all at once.
+ja? 生活リズムがめちゃくちゃ
+ja? 寝る時間がバラバラ
+ja? 朝3時に寝て昼に起きる生活
+ja= ずれた睡眠リズムは少しずつ戻せるよ。まずは起きる時間から。毎日同じ時間にして、起きたらすぐ光を浴びよう。夜の眠気もだんだんそれに合わせてずれてくるよ。一気に全部変えなくて大丈夫。
+
+@07
+# th? เมื่อคืนนอนไม่หลับ กลัวพรุ่งนี้ไม่ไหว
+# th? นอนน้อยมาก กังวลว่าวันนี้จะทำงานไม่ได้
+# th? คืนนี้หลับไม่ลง พรุ่งนี้มีงานสำคัญ
+# en? i barely slept and i'm worried about tomorrow
+# en? big day tomorrow and i can't sleep
+# en? slept badly, scared i won't function today
+# th= คืนก่อนวันสำคัญหลับยากเป็นเรื่องปกติมากเลยนะ ร่างกายเรายังทำงานได้ดีพอแม้นอนน้อยหนึ่งคืน ลองบอกตัวเองว่า พรุ่งนี้ฉันจะผ่านไปได้ แล้วหายใจเข้า 4 ออก 8 ช้า ๆ ไม่ต้องรีบหลับ แค่พักก็พอ
+# en= It's very common to sleep badly before a big day. One short night won't stop you from getting through tomorrow. Tell yourself: I'll manage tomorrow. Then breathe in for four, out for eight. No need to rush sleep, resting is enough.
+ja? ほとんど寝てなくて明日が心配
+ja? 明日大事な日なのに眠れない
+ja? 寝不足で今日ちゃんとできるか不安
+ja= 大事な日の前に眠れないのは、すごくよくあることだよ。一晩短いくらいで、明日を乗り切れなくなるわけじゃないからね。「明日はなんとかなる」って自分に言って、4つで吸って8つで吐こう。急いで眠らなくていい、休むだけで十分だよ。
+
+@08
+# th? ทำงานกะดึก กลับมานอนกลางวันไม่หลับ
+# th? ทำงานเป็นกะ นอนไม่เป็นเวลา
+# th? เข้าเวรดึกแล้วนอนไม่ได้
+# en? i work night shifts and can't sleep during the day
+# en? shift work is ruining my sleep
+# en? after night shift i can't fall asleep
+# th= ทำงานกะดึกต้องนอนสวนทางกับนาฬิกาในร่างกาย หลับยากเป็นเรื่องเข้าใจได้นะ ลองทำห้องให้มืดและเย็นที่สุด ใส่ที่ปิดตา และใส่แว่นกันแดดตอนขับรถกลับบ้าน เพื่อให้ร่างกายรู้ว่านี่คือเวลานอน
+# en= Night shifts mean sleeping against your body clock, so it's understandable that it's hard. Make your room as dark and cool as you can, use an eye mask, and wear sunglasses on the way home so your body gets the message that it's sleep time.
+ja? 夜勤で昼間眠れない
+ja? シフト勤務で睡眠がぐちゃぐちゃ
+ja? 夜勤明けなのに寝つけない
+ja= 夜勤は体内時計に逆らって眠ることになるから、むずかしいのは当然だよ。部屋をできるだけ暗く涼しくして、アイマスクをつけて、帰り道はサングラスをかけてみて。体に「もう寝る時間だよ」って伝わりやすくなるよ。
+
+@09
+# th? ร้อนจนนอนไม่หลับ
+# th? ข้างห้องเสียงดังนอนไม่ได้
+# th? เสียงรถเสียงหมาเห่าทำให้หลับไม่ลง
+# en? too hot to sleep
+# en? noisy neighbours keep me awake
+# en? the noise outside won't let me sleep
+# th= เสียงกับความร้อนกวนการนอนได้มากจริง ๆ นะ ลองใช้ที่อุดหูหรือเปิดเสียงพัดลมเบา ๆ กลบเสียง อาบน้ำอุ่นก่อนนอนสักชั่วโมงก็ช่วยให้ร่างกายเย็นลงทีหลังได้ แล้วลองเกร็งแล้วคลายกล้ามเนื้อช่วยด้วยนะ
+# en= Noise and heat really do disturb sleep. Try earplugs, or a fan's gentle hum to mask sounds. A warm shower about an hour before bed helps your body cool down afterwards. Tense-and-release can help you settle too.
+ja? 暑くて眠れない
+ja? 隣がうるさくて寝られない
+ja? 外の音で眠れない
+ja= 音や暑さは本当に眠りのじゃまになるよね。耳栓を使ったり、扇風機のやさしい音で周りの音を隠したりしてみて。寝る1時間くらい前にあったかいシャワーを浴びると、そのあと体が冷えやすくなるよ。力を入れてゆるめるのも、落ち着く助けになるよ。
+
+@10
+# th? มีเทคนิคช่วยให้หลับง่ายไหม
+# th? ทำยังไงให้หลับเร็ว
+# th? ขอวิธีนอนหลับง่าย ๆ หน่อย
+# en? any tips to fall asleep faster
+# en? how do i fall asleep quickly
+# en? tricks to help me sleep
+# th= มีหลายอย่างที่ช่วยได้นะ ตื่นเวลาเดิมทุกวัน หรี่ไฟและวางมือถือก่อนนอนสักชั่วโมง เลี่ยงกาแฟหลังบ่าย และถ้านอนไม่หลับนาน ลุกไปทำอะไรเบา ๆ ก่อน คืนนี้ลองเริ่มแค่ข้อเดียวที่ง่ายที่สุดดูนะ
+# en= A few things help: the same wake time every day, dim lights and no phone for the last hour, no coffee after early afternoon, and getting up for a while if you can't sleep. Tonight, just start with the easiest one.
+ja? 早く寝つくコツある？
+ja? すぐ眠れる方法おしえて
+ja? 眠るための裏ワザ
+ja= 役に立つことがいくつかあるよ。毎日同じ時間に起きる、寝る前の1時間は明かりを落としてスマホを見ない、昼過ぎからはコーヒーを飲まない、眠れないときは少し起きる。今夜はいちばん簡単なものから始めてみよう。

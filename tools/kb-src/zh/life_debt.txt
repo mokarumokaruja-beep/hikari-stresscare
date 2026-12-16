@@ -1,0 +1,60 @@
+# life_debt — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? หนี้บัตรเครดิตเยอะมาก
+# th? เป็นหนี้บัตรจนหมุนไม่ทัน
+# th? หนี้บัตรพอกพูนขึ้นทุกเดือน
+# en? my credit card debt keeps piling up
+# en? drowning in credit card debt
+# en? i can't keep up with my card payments
+# th= หนี้บัตรที่พอกขึ้นทุกเดือนทำให้ใจหนักมากเลยนะ ลองเขียนหนี้ทุกก้อนพร้อมยอดและดอกเบี้ยในกระดาษแผ่นเดียว เห็นภาพรวมแล้วมักกลัวน้อยลง ถ้าหนักเกินไป มีคลินิกแก้หนี้และหน่วยงานที่ให้คำปรึกษาฟรีอยู่ ลองหาข้อมูลดูนะ
+# en= Card debt that grows every month weighs so much on the mind. Write every debt with its balance and interest on one sheet. Seeing the whole picture often makes it less scary. If it's too much, there are free debt advice services you can look into.
+zh? 信用卡债越滚越多
+zh? 被信用卡债淹没了
+zh? 信用卡还款跟不上了
+zh= 每个月都在涨的卡债，压在心上好重。把每笔债的余额和利息写在一张纸上。看到全貌，常常就没那么可怕了。如果太多了，可以去了解一下免费的债务咨询服务。
+
+@02
+# th? โดนทวงหนี้ตลอด กลัวเสียงโทรศัพท์
+# th? เจ้าหนี้โทรมาทุกวัน เครียดมาก
+# th? ไม่กล้ารับสายเพราะกลัวโดนทวงหนี้
+# en? debt collectors keep calling me
+# en? i'm scared to answer the phone because of debt collectors
+# en? collection calls every day are stressing me out
+# th= ได้ยินเสียงโทรศัพท์แล้วใจหล่น เพราะกลัวโดนทวงหนี้ เครียดมากเลยนะ ลองหายใจออกยาว ๆ ก่อน แล้วเลือกเวลาที่ใจพร้อมโทรกลับเอง ขอคุยเรื่องการผ่อนที่ทำได้จริง ถ้าโดนพูดจาไม่ดีหรือโทรมารบกวนเกินควร ไม่ต้องทนคนเดียว ขอความช่วยเหลือได้นะ
+# en= Your heart drops every time the phone rings because of debt calls. That's so stressful. Take a long breath first, then choose a time when you feel ready to call back yourself and discuss a payment plan you can really manage. If you're threatened or harassed, you don't have to face it alone. You can get help.
+zh? 催收一直给我打电话
+zh? 怕催收 不敢接电话
+zh? 每天都有催收电话 压力好大
+zh= 因为催收电话，每次电话响心都一沉，压力真的很大。先长长呼一口气，然后挑一个你觉得准备好的时间，主动回电，商量一个你真的能承担的还款计划。如果被威胁或骚扰，你不用一个人面对，可以寻求帮助。
+
+@06
+# th? อายที่เป็นหนี้
+# th? ไม่กล้าบอกใครว่ามีหนี้
+# th? รู้สึกล้มเหลวเพราะเป็นหนี้
+# th? เป็นหนี้แล้วอายคนอื่น
+# en? i'm ashamed of my debt
+# en? i can't tell anyone i'm in debt
+# en? being in debt makes me feel like a failure
+# th= ความอายทำให้เราเก็บเรื่องหนี้ไว้คนเดียว ซึ่งยิ่งหนักนะ หนี้คือสถานการณ์ ไม่ใช่ตัวตนของคุณ และคนจำนวนมากก็กำลังเจอเหมือนกัน ลองพูดกับตัวเองแบบที่พูดกับเพื่อนที่เป็นหนี้ แล้วเลือกคนหนึ่งคนที่ไว้ใจพอจะเล่าให้ฟัง
+# en= Shame makes us keep debt secret, which makes it heavier. Debt is a situation, not who you are, and many people are going through it too. Speak to yourself the way you'd speak to a friend in debt, and pick one trusted person you could tell.
+zh? 欠债让我好丢人
+zh? 不敢告诉任何人我欠了钱
+zh? 欠债让我觉得自己很失败
+zh= 羞耻会让我们把债藏起来，反而更沉。债务是一种处境，不是你这个人，很多人也正在经历。像对一个欠债的朋友那样跟自己说话，再挑一个可以告诉的信任的人。
+
+@10
+# th? อยากหลุดจากหนี้
+# th? จะปลดหนี้ยังไงดี
+# th? อยากเริ่มจัดการหนี้แต่ไม่รู้เริ่มตรงไหน
+# th? หนี้ท่วมหัว ไม่รู้จะแก้ยังไง
+# en? i want to get out of debt
+# en? how do i start paying off my debt
+# en? i want a plan to be debt free
+# th= อยากเริ่มจัดการหนี้เป็นก้าวที่กล้ามากนะ ลองเริ่มจากเรื่องเดียว เช่น จ่ายขั้นต่ำทุกก้อนให้ตรงเวลา แล้วเลือกปิดก้อนที่เล็กที่สุดก่อนเพื่อให้ใจมีกำลัง ถ้าอยากได้แผนที่ชัดขึ้น หน่วยงานให้คำปรึกษาหนี้ฟรีช่วยดูได้นะ
+# en= Wanting to tackle your debt is a brave step. Start with one thing, like paying every minimum on time, and aim to clear the smallest debt first so you feel some momentum. For a clearer plan, free debt advice services can help.
+zh? 想把债还清
+zh? 怎么开始还债
+zh? 想要一个无债计划
+zh= 想面对债务是勇敢的一步。从一件事开始，比如每笔最低还款都按时付，再争取先还清最小的那笔，让自己感觉到进展。想要更清楚的计划，免费的债务咨询服务可以帮忙。

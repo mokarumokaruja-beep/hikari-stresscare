@@ -1,0 +1,58 @@
+# soc_say_no — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? เพื่อนขอยืมเงิน ไม่กล้าปฏิเสธ
+# th? เพื่อนยืมเงินไม่คืน แต่มาขอยืมอีก
+# th? เกรงใจจนต้องให้เพื่อนยืมเงินตลอด
+# en? my friend wants to borrow money and i can't say no
+# en? a friend keeps borrowing money and never pays back
+# en? i always lend money because i feel bad saying no
+# th= เรื่องเงินกับเพื่อนเป็นเรื่องที่เกรงใจกันมากนะ ลองพูดแบบนุ่มแต่ชัด เช่น "ช่วงนี้เราเองก็ต้องเก็บเงิน ให้ยืมไม่ได้จริง ๆ" ไม่ต้องอธิบายยาว การดูแลเงินของตัวเองไม่ได้แปลว่าเป็นเพื่อนที่ไม่ดีนะ
+# en= Money between friends brings up a lot of guilt. Try a soft but clear line: "I'm saving right now too, so I really can't lend this time." No long explanation needed. Looking after your own money doesn't make you a bad friend.
+ja? 友だちにお金を貸してって言われて断れない
+ja? 友だちがお金を借りては返さない
+ja? 断るのが悪くていつもお金を貸しちゃう
+ja= 友だちとのお金の話は、罪悪感がたくさん出てくるよね。やわらかく、でもはっきり言ってみて。「今わたしも貯金中だから、今回は本当に貸せないんだ」。長い説明はいらないよ。自分のお金を守っても、悪い友だちになるわけじゃないからね。
+
+@02
+# th? ปฏิเสธคำชวนเพื่อนไม่เป็น
+# th? เพื่อนชวนไปไหนก็ต้องไป ทั้งที่เหนื่อย
+# th? ไม่กล้าบอกว่าไม่ไป กลัวเพื่อนงอน
+# en? i can't say no to invitations
+# en? i go out even when i'm exhausted because i can't refuse
+# en? scared my friends will be upset if i don't go
+# th= ไปทุกงานทั้งที่เหนื่อยเพราะเกรงใจ ใจกับตัวจะล้าเอานะ ลองตอบว่า "รอบนี้ขอพักก่อน รอบหน้าไปแน่" ประโยคเดียวพอ เพื่อนที่รักกันจริงมักเข้าใจ และคุณจะไปรอบหน้าด้วยใจที่พร้อมกว่า
+# en= Going to everything out of guilt while exhausted wears down body and heart. Try: "I need to rest this time, count me in next time." One sentence is enough. Real friends usually understand, and you'll show up next time with more to give.
+ja? 誘いを断れない
+ja? 疲れてても断れなくて出かけちゃう
+ja? 行かないと友だちに嫌われそうで不安
+ja= 気をつかって、くたくたでも全部に行ってたら、心も体もすり減っちゃうよ。「今回は休みたいから、次は絶対行くね」って言ってみて。一文で十分。本当の友だちならたいていわかってくれるし、次はもっと元気な状態で会えるよ。
+
+@08
+# th? ซองงานแต่งเยอะมาก เงินไม่พอ
+# th? เดือนนี้งานบวชงานแต่งหลายงาน ต้องใส่ซองหมด
+# th? เกรงใจต้องใส่ซองเยอะ ทั้งที่เงินไม่มี
+# en? so many wedding invitations and i can't afford the gift money
+# en? too many weddings this month and the envelopes are draining me
+# en? i feel pressured to give money at every ceremony
+# th= ซองงานหลายงานในเดือนเดียวหนักกระเป๋าและหนักใจนะ ลองตั้งงบเรื่องนี้ไว้ต่อเดือน แล้วใส่ตามงบนั้นโดยไม่ต้องเทียบกับใคร ถ้าไปไม่ได้ ส่งคำอวยพรจริงใจก็มีความหมายนะ ความสัมพันธ์ไม่ได้วัดจากเงินในซอง
+# en= Several ceremony envelopes in one month weigh on both your wallet and your heart. Set a monthly budget for gifts and give within it, without comparing to others. If you can't go, a sincere blessing still means a lot. Relationships aren't measured by the envelope.
+ja? 結婚式が多すぎてご祝儀が払えない
+ja? 今月結婚式続きでご祝儀で金欠
+ja? 冠婚葬祭のたびにお金を包むのがしんどい
+ja= 1か月にいくつもご祝儀が重なると、お財布にも心にも重いよね。お祝い用の月の予算を決めて、人と比べずにその中で包もう。行けないときは、心をこめたお祝いの言葉だけでも十分伝わるよ。関係は包んだ金額じゃ測れないからね。
+
+@10
+# th? อยากปฏิเสธแบบไม่เสียเพื่อน
+# th? จะบอกว่าไม่ยังไงให้ไม่ดูแย่
+# th? เกรงใจคนอื่นจนเหนื่อย อยากพูดว่าไม่ได้บ้าง
+# en? how do i say no without losing friends
+# en? i want a kind way to say no
+# en? i'm a people pleaser and want to learn to say no
+# th= คำว่า "ไม่" พูดแบบใจดีได้นะ ลองสูตรสามส่วน ขอบคุณที่ชวน บอกว่าไม่ได้ แล้วเสนอสิ่งที่ทำได้ เช่น "ขอบคุณนะ รอบนี้ไม่สะดวก แต่ไว้กินข้าวกันอาทิตย์หน้าไหม" ถ้ายังไม่พร้อมตอบ ขอเวลาคิดก่อนก็ได้
+# en= "No" can be said kindly. Try three parts: thank them, say you can't, and offer what you can. "Thanks for asking. I can't this time, but how about lunch next week?" If you're not ready to answer, it's fine to ask for time to think.
+ja? 友だちを失わずに断るには
+ja? やさしく断る方法を知りたい
+ja? 八方美人をやめて断れるようになりたい
+ja= 「ノー」はやさしく言えるよ。3つのパートで言ってみて。お礼、できないこと、代わりにできること。「誘ってくれてありがとう。今回は行けないけど、来週ランチはどう？」。すぐ答えられないときは、考える時間をもらってもいいんだよ。

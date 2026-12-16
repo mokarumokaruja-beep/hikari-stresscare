@@ -1,0 +1,46 @@
+# sleep_tired_day — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? ง่วงทั้งวันตอนทำงาน
+# th? นั่งทำงานแล้วตาจะปิด
+# th? ง่วงมากในที่ประชุม
+# en? i'm so sleepy at work
+# en? i can barely keep my eyes open at my desk
+# en? falling asleep in meetings
+# en? sleepy all day long
+# th= ง่วงตอนทำงานแล้วต้องฝืนนี่เหนื่อยมากนะ ลองลุกเดินสองสามนาที ล้างหน้าด้วยน้ำเย็น หรือยืดตัวที่หน้าต่างที่มีแสง การขยับตัวกับแสงช่วยให้ตื่นตัวขึ้นได้ ส่วนคืนนี้ลองเข้านอนเร็วขึ้นสักครึ่งชั่วโมงดูนะ
+# en= Fighting sleepiness at work is exhausting. Try walking for a couple of minutes, splashing cold water on your face, or stretching by a bright window. Movement and light help you feel more alert. Tonight, try going to bed half an hour earlier.
+zh? 上班困死了
+zh? 坐在工位上眼睛都睁不开
+zh? 开会都快睡着了
+zh? 一整天都好困
+zh= 上班一直跟困意打架，真的很累。试着走两分钟，用冷水拍拍脸，或者在明亮的窗边伸展一下。动一动、晒晒光，会让人更清醒。今晚试着早半小时睡吧。
+
+@02
+# th? นอนเยอะแต่ก็ยังเพลีย
+# th? นอนตั้งสิบชั่วโมงยังไม่หายเหนื่อย
+# th? ตื่นมาก็ไม่สดชื่นเลย
+# en? i sleep a lot but i'm still tired
+# en? i slept 10 hours and still feel exhausted
+# en? i don't feel refreshed when i wake up
+# th= นอนนานแล้วยังเพลีย ทำให้งงและท้อได้นะ บางทีคุณภาพการนอน ความเครียดสะสม หรือใจที่เหนื่อยก็มีผล ลองตื่นเวลาเดิมทุกวันและออกไปรับแดดตอนเช้าสักสิบนาที ถ้าเพลียแบบนี้นานหลายสัปดาห์ ไปให้หมอตรวจได้เลยนะ
+# en= Sleeping long and still feeling drained is confusing and discouraging. Sleep quality, built-up stress, or a tired heart can all play a part. Try waking at the same time daily and getting ten minutes of morning daylight. If this tiredness lasts for weeks, it's a good idea to get checked by a doctor.
+zh? 睡了很多还是很累
+zh? 睡了十个小时还是好累
+zh? 醒来一点都不觉得精神
+zh= 睡得很久还是没精神，让人又困惑又泄气。睡眠质量、积累的压力，或者心累，都可能有影响。试着每天同一时间起床，早上晒十分钟太阳。如果这种累持续好几周，去找医生检查一下比较好。
+
+@04
+# th? ต้องพึ่งกาแฟวันละสามแก้ว
+# th? ไม่มีกาแฟทำงานไม่ได้
+# th? กินกาแฟเยอะจนใจสั่น
+# en? i need three coffees a day to function
+# en? can't get through the day without coffee
+# en? drinking so much coffee just to stay awake
+# th= กาแฟเป็นเพื่อนที่ช่วยได้ แต่ถ้าต้องพึ่งเยอะ อาจแปลว่าร่างกายขาดการพักนะ ลองให้แก้วสุดท้ายอยู่ก่อนบ่ายสอง แล้วเปลี่ยนแก้วบ่ายเป็นน้ำเปล่ากับเดินยืดตัวห้านาที ดูว่าคืนนั้นนอนต่างไปไหมนะ
+# en= Coffee helps, but needing a lot of it may mean your body is short on rest. Try having your last cup before 2 pm, and swap the afternoon one for water and a five-minute stretch walk. See whether your sleep feels different that night.
+zh? 一天要三杯咖啡才能活
+zh? 没咖啡根本撑不过一天
+zh? 为了保持清醒狂喝咖啡
+zh= 咖啡有帮助，但需要很多，可能说明身体休息不够。试着下午两点前喝完最后一杯，把下午那杯换成水加五分钟的伸展散步。看看那天晚上睡眠有没有不一样。

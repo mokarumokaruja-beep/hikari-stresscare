@@ -1,0 +1,58 @@
+# fam_expectations — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? ที่บ้านอยากให้เรียนหมอ แต่เราไม่อยาก
+# th? พ่อแม่บังคับให้ทำงานที่เราไม่ชอบ
+# th? ครอบครัวเลือกอาชีพให้ ไม่ถามเราเลย
+# en? my family wants me to have a career i don't want
+# en? my parents push me into a job i hate
+# en? my parents chose my career for me
+# th= ติดอยู่ระหว่างความหวังของที่บ้านกับสิ่งที่ใจอยาก อึดอัดมากเลยนะ ลองเขียนว่าสิ่งที่ที่บ้านกังวลจริง ๆ คืออะไร เช่น ความมั่นคง แล้วคิดว่าทางที่คุณอยากไปตอบเรื่องนั้นได้อย่างไร คุยจากความกังวลของเขามักง่ายกว่าเถียงเรื่องอาชีพ
+# en= Being caught between your family's hopes and what your heart wants is really hard. Write down what your family is truly worried about, like security, and how your chosen path could answer that. Talking about their worry is often easier than arguing about the job.
+zh? 家里想让我做我不想做的工作
+zh? 爸妈逼我做我讨厌的工作
+zh? 我的职业是爸妈替我选的
+zh= 卡在家人的期望和自己的心之间，真的很难。写下家人真正担心的是什么，比如稳定，以及你选的路可以怎么回应这份担心。聊他们的担心，往往比争论工作本身更容易。
+
+@04
+# th? ที่บ้านอยากให้รับราชการ
+# th? แม่อยากให้เป็นข้าราชการ แต่เราไม่อยาก
+# th? พ่อแม่บอกว่าเอกชนไม่มั่นคง ให้เป็นข้าราชการ
+# en? my family wants me to get a government job
+# en? my parents want me to be a civil servant
+# en? my family says only government jobs are secure
+# th= ที่บ้านอยากให้รับราชการเพราะอยากให้คุณมั่นคงนะ เป็นความรักแบบหนึ่ง แต่ทางของคุณก็สำคัญ ลองเล่าให้ที่บ้านฟังว่าจะดูแลความมั่นคงของตัวเองแบบไหน เช่น เงินเก็บหรือแผนสำรอง ให้เขาเห็นว่าคุณคิดมาแล้วนะ
+# en= Your family wanting a government job for you comes from wanting you to be secure, which is a kind of love. Your own path matters too. Share how you'll look after your security, like savings or a backup plan, so they can see you've thought it through.
+zh? 家里非要我考公
+zh? 爸妈想让我考编制
+zh? 家里说只有体制内才稳定
+zh= 家人想让你考公，是因为希望你过得安稳，这也是一种爱。你自己的路也很重要。跟他们说说你会怎么保障自己的安稳，比如存款或者备用计划，让他们看到你认真想过了。
+
+@05
+# th? เป็นลูกคนโต ต้องรับผิดชอบทุกอย่าง
+# th? พี่คนโตต้องดูแลน้องดูแลบ้าน เหนื่อยมาก
+# th? ทุกคนคาดหวังกับลูกคนโตตลอด
+# en? as the eldest child everything falls on me
+# en? being the oldest sibling is exhausting
+# en? my family expects the eldest to handle everything
+# th= เป็นลูกคนโตมักต้องแบกเยอะตั้งแต่เด็กเลยนะ ความเหนื่อยของคุณมีเหตุผล ลองเลือกหนึ่งเรื่องที่พอจะแบ่งให้น้องหรือคนอื่นช่วยได้ แล้วขอตรง ๆ การขอความช่วยเหลือไม่ได้ทำให้คุณเป็นพี่ที่แย่ลงนะ
+# en= Eldest children often carry a lot from a young age, and your tiredness makes sense. Pick one thing that a sibling or someone else could share, and ask them directly. Asking for help doesn't make you a worse big sibling.
+zh? 作为老大什么都压在我身上
+zh? 当家里老大好累
+zh? 家里觉得老大就该扛下一切
+zh= 家里的老大常常从小就扛很多，你的累是有道理的。挑一件可以让弟弟妹妹或其他人分担的事，直接开口请他们帮忙。请人帮忙，并不会让你成为一个更差的哥哥姐姐。
+
+@09
+# th? กลัวบอกที่บ้านว่าจะลาออก
+# th? ไม่กล้าบอกพ่อแม่เรื่องที่ตัดสินใจไปแล้ว
+# th? กลัวที่บ้านผิดหวังถ้ารู้เรื่องนี้
+# en? i'm scared to tell my family my decision
+# en? afraid to tell my parents i'm quitting
+# en? my parents will be so disappointed when they find out
+# th= กลัวทำให้ที่บ้านผิดหวังเป็นความกลัวที่หนักนะ เพราะเรารักเขา ลองเตรียมสามประโยค สิ่งที่ตัดสินใจ เหตุผลสั้น ๆ และแผนต่อไป แล้วเลือกเวลาที่ทุกคนไม่รีบ ปฏิกิริยาแรกของเขาอาจแรง แต่มักอ่อนลงเมื่อเวลาผ่านไปนะ
+# en= Fearing your family's disappointment is heavy because you love them. Prepare three sentences: your decision, a short reason, and your next plan. Choose a calm, unhurried time. Their first reaction may be strong, but it often softens with time.
+zh? 不敢跟家里说我的决定
+zh? 不敢告诉爸妈我要辞职
+zh? 爸妈知道了一定会很失望
+zh= 怕家人失望会很沉重，因为你爱他们。准备三句话：你的决定、简短的理由、接下来的计划。挑一个平静、不赶时间的时候说。他们的第一反应可能会很强烈，但常常会随着时间软下来。

@@ -1,0 +1,64 @@
+# study_exam — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? พรุ่งนี้สอบแล้ว ยังอ่านไม่จบเลย
+# th? พรุ่งนี้สอบ ตื่นเต้นมาก
+# th? สอบพรุ่งนี้ แพนิคสุดๆ
+# en? exam tomorrow and i'm panicking
+# en? i have a test tomorrow and i haven't finished studying
+# en? final exam tomorrow freaking out
+# en? big exam coming up and i'm terrified
+# th= คืนก่อนสอบใจเต้นแรงเป็นเรื่องปกติมากนะ ตอนนี้ไม่ต้องอ่านให้หมดทุกอย่าง ลองเลือกสามหัวข้อที่น่าจะออกมากที่สุด ทบทวนแค่นั้น แล้วเข้านอนให้ทันเวลา สมองที่ได้นอนจะดึงสิ่งที่อ่านมาใช้ได้ดีกว่านะ
+# en= A racing heart the night before an exam is very normal. You don't need to cover everything now. Pick the three topics most likely to come up, review only those, then go to bed on time. A rested brain recalls what you studied much better.
+ja? 明日テストなのにパニック
+ja? 明日テストなのに勉強終わってない
+ja? 明日期末テストでやばい
+ja? 大事な試験が近くてこわい
+ja= 試験の前の夜にドキドキするのは、すごく普通のことだよ。今から全部やらなくて大丈夫。出そうなところを3つ選んでそこだけ見直して、いつもの時間に寝よう。休んだ脳のほうが、勉強したことをずっと思い出しやすいからね。
+
+@02
+# th? เข้าห้องสอบแล้วสมองตื้อ ลืมหมด
+# th? อ่านมาแต่พอสอบจำอะไรไม่ได้เลย
+# th? ตอนสอบชอบลืมหมด หัวโล่ง
+# en? my mind goes blank in exams
+# en? i studied but forgot everything in the exam
+# en? i freeze up during tests
+# th= สมองว่างตอนสอบเกิดจากร่างกายตื่นตัวมากไป ไม่ได้แปลว่าคุณไม่รู้นะ ถ้าเกิดขึ้นอีก ลองวางปากกา หายใจเข้าสองจังหวะสั้น ๆ แล้วหายใจออกยาว ทำสองรอบ แล้วข้ามไปทำข้อที่ง่ายที่สุดก่อน ความจำมักกลับมาเอง
+# en= Blanking in an exam happens when your body is too revved up. It doesn't mean you don't know the material. Next time, put the pen down, take a double inhale and a long exhale twice, then jump to the easiest question first. Memory often comes back on its own.
+ja? テストになると頭が真っ白になる
+ja? 勉強したのに本番で全部忘れた
+ja? 試験中に固まっちゃう
+ja= 頭が真っ白になるのは、体が緊張しすぎてるとき。わかってないってことじゃないよ。次はペンを置いて、2回吸って長く吐くのを2セット。それからいちばん簡単な問題に飛んでみて。記憶は自然に戻ってくることが多いよ。
+
+@04
+# th? กลัวสอบตก
+# th? กลัวสอบไม่ผ่านมาก
+# th? กลัวเกรดออกมาแย่
+# en? i'm scared of failing my exam
+# en? afraid i won't pass the test
+# en? worried i'm going to fail
+# th= ~c กลัวสอบตกแปลว่าเรื่องนี้สำคัญกับคุณนะ ลองถามตัวเองว่า ถ้าไม่ผ่านจริง จะมีทางไปต่อแบบไหนได้บ้าง เช่น สอบซ่อม ลงใหม่ หรือขอคำแนะนำอาจารย์ พอเห็นว่ามีทางเลือก ความกลัวมักเล็กลง
+# th= ~a ความกลัวว่าจะตกมักดังที่สุดตอนใกล้สอบนะ ลองบอกตัวเองว่า "ใจกำลังเล่าเรื่องสอบตกให้ฟังอีกแล้ว" แล้วพาความสนใจกลับมาที่หน้าหนังสือ อ่านแค่ยี่สิบห้านาที แล้วพักห้านาที
+# en= ~c Being scared of failing shows this matters to you. Ask yourself: if I really didn't pass, what paths would still be open? A resit, retaking the course, asking the teacher for advice. Seeing the options often shrinks the fear.
+# en= ~a The fear of failing is loudest right before an exam. Try telling yourself, "My mind is telling me the failing story again," then bring your attention back to the page. Study for just twenty-five minutes, then rest for five.
+ja? 試験に落ちるのがこわい
+ja? 単位落としそうで不安
+ja? 赤点取りそうで心配
+ja= ~c 落ちるのがこわいのは、それだけ大事だからだよね。自分に聞いてみて。もし本当にダメだったら、どんな道が残ってる？再試験、もう一度受講する、先生に相談する。選択肢が見えると、こわさは小さくなることが多いよ。
+ja= ~a 試験の直前は、落ちるこわさがいちばん大きく聞こえるんだ。「また頭が『落ちる話』をしてるな」って自分に言って、注意をページに戻してみて。25分だけ勉強して、5分休もう。
+
+@06
+# th? สอบวันนี้ทำไม่ได้เลย
+# th? เพิ่งสอบเสร็จ รู้สึกทำพังหมด
+# th? ข้อสอบยากมาก ทำได้ไม่ถึงครึ่ง
+# th? สอบเสร็จแล้ว รู้สึกทำได้ไม่ดีเลย
+# en? the exam went really badly
+# en? i just bombed my test
+# en? i couldn't answer half the exam questions
+# th= ออกจากห้องสอบแล้วรู้สึกว่าทำได้ไม่ดี ใจห่อเหี่ยวเลยนะ ตอนนี้ยังไม่รู้ผลจริง และเรามักประเมินตัวเองต่ำกว่าความจริงหลังสอบ ลองให้รางวัลเล็ก ๆ กับตัวเองที่สู้มาจนจบ เช่น ของกินที่ชอบ หรือเดินเล่นสักพักนะ
+# en= Walking out of an exam feeling it went badly is so deflating. You don't have the real result yet, and people often underrate themselves right after a test. Give yourself a small reward for sticking it out, like a favourite snack or a short walk.
+ja? テスト全然ダメだった
+ja? 試験やらかした
+ja? 半分も答えられなかった
+ja= 試験のあと「ダメだった」って感じると、本当にがっくりくるよね。本当の結果はまだ出てないし、終わった直後は自分を低く見積もりがちなんだ。最後までやりきった自分に小さなごほうびをあげて。好きなおやつとか、ちょっとした散歩とか。

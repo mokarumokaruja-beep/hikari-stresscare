@@ -1,0 +1,148 @@
+# sleep_night_thoughts — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? ก่อนนอนคิดเยอะมาก หัวไม่หยุด
+# th? พอล้มตัวลงนอนก็เริ่มคิดนู่นคิดนี่
+# th? ความคิดวิ่งตอนจะนอน
+# en? my mind races when i go to bed
+# en? as soon as i lie down my brain starts thinking
+# en? racing thoughts at bedtime
+# th= ~a พอทุกอย่างเงียบ ความคิดก็ดังขึ้นเป็นธรรมดานะ ลองไม่ต้องไล่มัน แค่สังเกตว่า "อ้อ มีความคิดเรื่องงานมาอีกแล้ว" แล้วกลับมาที่ลมหายใจออกยาว ๆ ทำซ้ำได้เรื่อย ๆ ไม่ต้องทำให้ถูก
+# th= ~c พอทุกอย่างเงียบ ความคิดก็ดังขึ้นเป็นธรรมดานะ ลองถามตัวเองว่า เรื่องนี้แก้ได้ตอนตีหนึ่งไหม ถ้าไม่ได้ ก็บอกตัวเองว่าพรุ่งนี้เช้าคิดได้ชัดกว่า แล้วกลับมาหายใจเข้า 4 ออก 8
+# en= ~a When everything goes quiet, thoughts get louder. That's normal. Try not to chase them away. Just notice, "oh, a work thought again," and come back to a long breath out. You can repeat this as often as you need, there's no wrong way.
+# en= ~c When everything goes quiet, thoughts get louder. Ask yourself: can this be solved at 1 a.m.? If not, remind yourself your morning brain will think more clearly, then go back to breathing in for four, out for eight.
+zh? 一上床脑子就停不下来
+zh? 一躺下就开始胡思乱想
+zh? 睡前思绪乱飞
+zh= ~a 四周安静下来，想法就会变大声，这很正常。不用赶它们走，只要留意到“哦，又是工作的念头”，然后回到长长的呼气上。需要多少次就做多少次，没有做错这回事。
+zh= ~c 四周安静下来，想法就会变大声。问问自己：这件事凌晨一点能解决吗？如果不能，提醒自己早上的大脑会想得更清楚，然后回到吸气数四、呼气数八。
+
+@02
+# th? นอนแล้วคิดย้อนเรื่องทั้งวัน
+# th? ก่อนนอนชอบทวนว่าวันนี้ทำอะไรพลาด
+# th? นอนแล้วนึกถึงเรื่องที่เกิดวันนี้ซ้ำ ๆ
+# en? i replay the whole day in bed
+# en? i lie awake going over everything that happened today
+# en? at night i keep reviewing my mistakes
+# th= สมองชอบทวนเรื่องทั้งวันตอนที่เราหยุดนิ่งนะ ลองจดสั้น ๆ ก่อนนอน 2 นาที ว่าวันนี้มีอะไรค้างใจ แล้วปิดสมุดเหมือนปิดวัน บอกตัวเองว่าเรื่องนี้อยู่บนกระดาษแล้ว ไม่ต้องถือไว้ในหัวทั้งคืน
+# en= The brain loves to replay the day once we're still. Try writing for two minutes before bed about what's still on your mind, then close the notebook like closing the day. Tell yourself it's on paper now, so you don't need to hold it all night.
+zh? 躺在床上回放一整天
+zh? 躺着睡不着 一直想今天发生的事
+zh? 晚上一直复盘自己犯的错
+zh= 一静下来，大脑就爱回放今天。睡前花两分钟写下还挂在心上的事，然后合上本子，就像合上这一天。告诉自己：已经写在纸上了，不用整晚都抱着它。
+
+@03
+# th? กังวลเรื่องพรุ่งนี้จนนอนไม่หลับ
+# th? นอนแล้วคิดถึงงานพรุ่งนี้
+# th? คิดเรื่องที่ต้องทำพรุ่งนี้ทั้งคืน
+# en? worrying about tomorrow keeps me awake
+# en? i can't stop thinking about tomorrow's work
+# en? lying in bed stressing about tomorrow
+# th= กังวลเรื่องพรุ่งนี้ตอนกลางคืน ทำให้รู้สึกว่าต้องแก้ทุกอย่างเดี๋ยวนี้ ลองเขียนสิ่งที่ต้องทำพรุ่งนี้ไว้ 3 ข้อ แล้ววางไว้ข้างเตียง พรุ่งนี้เช้ามันจะรออยู่ตรงนั้น คืนนี้ร่างกายแค่ต้องพักนะ
+# en= Worrying about tomorrow at night makes it feel like everything must be solved now. Write down three things for tomorrow and leave the note by your bed. It'll be waiting for you in the morning. Tonight your body only needs to rest.
+zh? 担心明天睡不着
+zh? 停不下来想明天的工作
+zh? 躺在床上为明天发愁
+zh= 晚上担心明天，会觉得所有事都得现在解决。写下明天的三件事，把纸条放在床边，它早上会等着你。今晚身体只需要休息。
+
+@04
+# th? นอนแล้วคิดถึงเรื่องเก่า ๆ
+# th? กลางคืนชอบนึกถึงอดีต
+# th? ก่อนนอนนึกถึงเรื่องที่ผ่านมาแล้วเศร้า
+# en? at night i keep thinking about the past
+# en? old memories come back when i try to sleep
+# en? i lie awake thinking about things from years ago
+# th= กลางคืนเป็นช่วงที่ความทรงจำเก่า ๆ ชอบแวะมานะ ไม่แปลกเลย ลองต้อนรับมันเบา ๆ แล้วพาใจกลับมาที่ตอนนี้ด้วยการสัมผัสผ้าห่ม ฟังเสียงรอบตัว และหายใจออกช้า ๆ อดีตอยู่ไกลแล้ว ตอนนี้คุณอยู่ในที่ปลอดภัย
+# en= Night is when old memories like to visit. That's very normal. Greet them gently, then bring yourself back to now: feel the blanket, listen to the sounds around you, breathe out slowly. The past is far away, and right now you're somewhere safe.
+zh? 晚上总想起过去的事
+zh? 一要睡觉旧回忆就冒出来
+zh? 躺着想好多年前的事
+zh= 夜里，旧回忆最爱来拜访，这很正常。温柔地跟它们打个招呼，然后把自己带回现在：感受被子，听听周围的声音，慢慢呼气。过去已经很远了，此刻你在一个安全的地方。
+
+@05
+# th? กลางคืนเศร้ามาก
+# th? ตอนดึก ๆ ชอบรู้สึกดิ่ง
+# th? พอถึงกลางคืนใจก็หนัก
+# en? i feel really sad at night
+# en? my mood drops late at night
+# en? nights are the worst for my mood
+# th= หลายคนรู้สึกหนักใจตอนกลางคืนมากกว่ากลางวัน เพราะเหนื่อยและเงียบ ความคิดเลยดูมืดกว่าความจริง ลองบอกตัวเองว่า นี่คือความรู้สึกตอนกลางคืน ตอนเช้ามักเบากว่านี้ แล้วห่มผ้าอุ่น ๆ หายใจช้า ๆ ถ้ามีคนที่ไว้ใจ ลองทักไปสักประโยคนะ
+# en= Many people feel heavier at night than in the day. You're tired, it's quiet, and thoughts look darker than they really are. Remind yourself: this is a night feeling, mornings are often lighter. Wrap up warm and breathe slowly. If there's someone you trust, a single message can help.
+zh? 一到晚上就好难过
+zh? 深夜情绪就往下掉
+zh? 晚上是我心情最差的时候
+zh= 很多人晚上会比白天更沉重。累了、安静了，想法看起来就比实际更暗。提醒自己：这是夜晚的感觉，早上通常会轻一点。裹暖一点，慢慢呼吸。如果有信任的人，一条消息也会有帮助。
+
+@06
+# th? เหงาตอนกลางคืน
+# th? ตอนดึกรู้สึกโดดเดี่ยวมาก
+# th? นอนคนเดียวแล้วเหงาจับใจ
+# en? lonely at night
+# en? nights make me feel so alone
+# en? i feel lonely when i go to bed
+# th= กลางคืนเงียบ ๆ ทำให้ความเหงาชัดขึ้นนะ ขอบคุณที่บอกฉัน ลองเปิดเสียงเบา ๆ เป็นเพื่อน เช่น เสียงฝนหรือพอดแคสต์ที่ชอบ และพรุ่งนี้ลองนัดคุยกับใครสักคน แค่ข้อความเดียวก็ได้นะ
+# en= Quiet nights can make loneliness sharper. Thank you for telling me. Try some soft sound for company, like rain or a favourite podcast. And tomorrow, reach out to someone, even with just one message.
+zh? 晚上好孤单
+zh? 夜里觉得自己好孤独
+zh? 一上床就觉得好寂寞
+zh= 安静的夜晚会让孤单更明显。谢谢你告诉我。试着放点轻柔的声音陪着自己，比如雨声或者喜欢的播客。明天也联系一个人吧，哪怕只是一条消息。
+
+@07
+# th? นอนแล้วนึกถึงเรื่องน่าอายขึ้นมา
+# th? ก่อนนอนนึกถึงตอนที่ทำตัวแย่ แล้วอยากมุดดิน
+# th? กลางคืนนึกถึงเรื่องปล่อยไก่ตลอด
+# en? i remember embarrassing moments in bed
+# en? cringe memories keep me up at night
+# en? at night i think about stupid things i said years ago
+# th= ~a ความทรงจำน่าอายชอบโผล่มาตอนจะหลับ ทุกคนเป็นกันนะ ลองตั้งชื่อเล่นให้มันว่า "อ้อ หนังเรื่องเดิมมาอีกแล้ว" แล้วปล่อยให้มันเล่นไป โดยไม่ต้องดูจนจบ กลับมาที่ลมหายใจ
+# th= ~c ความทรงจำน่าอายชอบโผล่มาตอนจะหลับ ทุกคนเป็นกันนะ ลองถามตัวเองว่า คนอื่นยังจำเรื่องนี้อยู่จริงไหม ส่วนใหญ่เขาลืมไปนานแล้ว เพราะต่างคนต่างยุ่งกับเรื่องของตัวเอง
+# en= ~a Cringe memories love to show up right before sleep. Everyone gets them. Try giving it a nickname, "oh, that old movie again," and let it play without watching to the end. Come back to your breath.
+# en= ~c Cringe memories love to show up right before sleep. Everyone gets them. Ask yourself: does anyone else really still remember this? Most people forgot long ago, busy with their own lives.
+zh? 躺床上想起丢脸的事
+zh? 尴尬回忆让我半夜睡不着
+zh? 晚上想起好多年前说过的蠢话
+zh= ~a 尴尬的回忆最爱在睡前出现，每个人都会有。给它起个外号，“哦，又是那部老电影”，让它放着，不用看到结尾。回到呼吸上来。
+zh= ~c 尴尬的回忆最爱在睡前出现，每个人都会有。问问自己：真的还有别人记得这件事吗？大多数人早就忘了，忙着过自己的生活呢。
+
+@08
+# th? นึกเรื่องที่ต้องทำได้ตอนจะนอนตลอด
+# th? นอนแล้วนึกขึ้นได้ว่าลืมทำอะไร
+# th? หัวคิดแต่รายการสิ่งที่ต้องทำตอนกลางคืน
+# en? i keep remembering to-dos when i'm in bed
+# en? my brain makes lists at night
+# en? i think of everything i forgot to do at bedtime
+# th= สมองชอบนึกเรื่องที่ต้องทำได้ตอนเราหยุดพักนะ ลองวางกระดาษกับปากกาไว้ข้างเตียง นึกอะไรได้ก็จดแล้ววาง ไม่ต้องลุกไปทำ สมองจะวางใจได้ว่าไม่ลืมแน่ แล้วปล่อยให้คุณพักได้
+# en= The brain loves to remember tasks the moment we stop. Keep a pen and paper by the bed. When something pops up, jot it down and let it go, no need to get up and do it. Your brain can trust it won't be forgotten, and let you rest.
+zh? 一上床就想起要做的事
+zh? 晚上脑子自动列清单
+zh? 睡前想起一堆忘了做的事
+zh= 大脑最爱在我们停下来时想起任务。在床边放好纸笔，冒出来什么就记一下，然后放下，不用起来去做。大脑知道它不会被忘掉，就会放你休息了。
+
+@09
+# th? นอนแล้วคิดถึงแฟนเก่า
+# th? คิดถึงเขาทุกคืนก่อนนอน
+# th? กลางคืนชอบนึกถึงคนที่เลิกกันไป
+# en? i think about my ex every night
+# en? at night i can't stop thinking about them
+# en? my ex is on my mind when i try to sleep
+# th= คิดถึงคนที่เคยสำคัญตอนกลางคืนเป็นเรื่องธรรมดามาก ใจยังเรียนรู้ที่จะปรับตัวอยู่ ลองให้ความคิดถึงอยู่ได้สักพักโดยไม่ต้องตามมันไป แล้ววางมือบนอก หายใจช้า ๆ บอกตัวเองว่า ฉันกำลังค่อย ๆ ดีขึ้น
+# en= Missing someone who mattered, especially at night, is very normal. Your heart is still adjusting. Let the missing stay for a moment without following it, then rest a hand on your chest, breathe slowly, and tell yourself: I'm healing, little by little.
+zh? 每天晚上都想前任
+zh? 晚上一直忍不住想他
+zh? 一要睡觉就想起前任
+zh= 想念一个重要的人，尤其在夜里，是很正常的。你的心还在适应。让思念待一会儿，不用跟着它走，然后把手放在胸口，慢慢呼吸，告诉自己：我在一点一点好起来。
+
+@10
+# th? ทำไมกลางคืนชอบคิดมากกว่ากลางวัน
+# th? กลางวันไม่เป็นไร แต่ตกกลางคืนแย่ทุกที
+# th? กลางคืนทีไรใจหนักทุกที
+# en? why do i overthink more at night
+# en? i'm fine in the day but night is hard
+# en? why does everything feel worse at night
+# th= กลางคืนเราเหนื่อย ไม่มีอะไรมาดึงความสนใจ และสมองส่วนที่ช่วยมองเรื่องให้สมดุลก็ล้าแล้ว ความคิดเลยดูหนักกว่าความจริง ลองนัดกับตัวเองว่า เรื่องใหญ่จะคิดตอนกลางวัน ส่วนกลางคืนเป็นเวลาพักนะ
+# en= At night you're tired, there's nothing to distract you, and the part of your brain that keeps things in proportion is worn out. So thoughts feel heavier than they are. Make a deal with yourself: big thinking happens in daylight, nights are for rest.
+zh? 为什么晚上想得更多
+zh? 白天还好 一到晚上就难熬
+zh? 为什么晚上什么都感觉更糟
+zh= 晚上你累了，没什么能分散注意力，大脑里负责把事情看得合理的那部分也累坏了。所以想法会比实际更沉。跟自己约定：大事白天再想，夜晚用来休息。

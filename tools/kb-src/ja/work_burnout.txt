@@ -1,0 +1,145 @@
+# work_burnout — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? รู้สึกหมดไฟ
+# th? หมดไฟในการทำงานแล้ว
+# th? เบิร์นเอาท์มาก
+# en? i feel burnt out
+# en? i'm so burned out from work
+# en? total burnout
+# th= หมดไฟไม่ได้แปลว่าคุณไม่เก่งหรือไม่สู้นะ มันคือสัญญาณว่าคุณให้มามากเกินไปนานแล้ว วันนี้ลองหาสักเรื่องที่วางลงได้ หรือทำแค่ครึ่งเดียวพอ แล้วให้ร่างกายได้พักจริง ๆ สักช่วงหนึ่ง
+# th= {s} ฉันเห็นว่าคุณพยายามมาตลอด ความรู้สึกหมดไฟแบบนี้เป็นเรื่องที่คนทำงานเจอกันเยอะมาก ถ้าอยากรู้ว่าตอนนี้อยู่ระดับไหน ลองเช็กภาวะหมดไฟด้านล่างดูได้ เป็นการเช็กเบื้องต้น ไม่ใช่การวินิจฉัยนะ
+# en= Burnout doesn't mean you're not capable or not trying. It's a sign you've been giving too much for too long. Today, see if there's one thing you can put down, or do only halfway, and let your body truly rest for a while.
+# en= {s} I can see you've been trying so hard for so long. Burnout is something very many working people go through. If you'd like a sense of where you are, the burnout check below can help. It's a self-check, not a diagnosis.
+ja? 燃え尽きた感じ
+ja? 仕事で完全にバーンアウトしてる
+ja? もう燃え尽き症候群かも
+ja= 燃え尽きは、能力がないとか、がんばってないってことじゃないよ。長いあいだ与えすぎてきたサインなんだ。今日は一つだけ手放せること、半分だけでいいことがないか探して、体をちゃんと休ませてあげてね。
+ja= {s} 長いあいだ本当にがんばってきたんだね。燃え尽きは、働く人のとても多くが経験することだよ。今の自分の状態を知りたかったら、下の燃え尽きチェックが役に立つよ。自分で確かめるための目安で、お医者さんの判断とは別ものだよ。
+
+@02
+# th? นอนเต็มอิ่มแล้วก็ยังเหนื่อย
+# th? ตื่นมาก็เหนื่อยแล้ว
+# th? พักเท่าไหร่ก็ไม่หายเหนื่อย
+# en? exhausted even after sleeping
+# en? i wake up already tired
+# en? no amount of rest helps
+# th= เหนื่อยแบบที่นอนแล้วไม่หาย เป็นความล้าที่สะสมมานานนะ ร่างกายอาจต้องการการพักแบบอื่นด้วย เช่น พักจากการต้องรับผิดชอบ พักจากหน้าจอ หรือได้ทำอะไรที่ชอบ ถ้าเหนื่อยแบบนี้นานหลายสัปดาห์ ไปตรวจสุขภาพกับหมอด้วยก็ดีนะ
+# en= Tiredness that sleep doesn't fix is often built up over a long time. Your body may need other kinds of rest too: rest from responsibility, from screens, or time doing something you enjoy. If it lasts for weeks, a check-up with a doctor is a good idea too.
+ja? 寝ても疲れが取れない
+ja? 起きた瞬間からもう疲れてる
+ja? いくら休んでも回復しない
+ja= 寝ても取れない疲れは、長い時間をかけてたまったものが多いんだ。体には別の種類の休みも必要かも。責任から離れる休み、画面から離れる休み、好きなことをする時間。何週間も続くなら、お医者さんに診てもらうのもいいよ。
+
+@03
+# th? ไม่แคร์งานแล้ว
+# th? ไม่มีความรู้สึกกับงานเลย ทำไปวัน ๆ
+# th? ไม่อินกับงานแล้ว
+# en? i don't care about my job anymore
+# en? i just go through the motions at work
+# en? i feel nothing about my work now
+# th= จากเคยใส่ใจจนตอนนี้ไม่รู้สึกอะไรกับงาน มักเกิดเมื่อเราเหนื่อยมานานจนใจต้องปิดตัวเองเพื่อพักนะ ลองนึกดูว่ามีงานส่วนไหนที่เคยทำแล้วรู้สึกดีบ้าง แม้แค่เรื่องเล็ก ๆ อาจเป็นจุดเริ่มต้นให้ใจค่อย ๆ กลับมา
+# en= Going from caring a lot to feeling nothing often happens when you've been tired so long that your mind shuts down to protect itself. Think of any small part of the work that once felt good. That might be where your spark slowly comes back.
+ja? もう仕事がどうでもいい
+ja? 仕事はただこなしてるだけ
+ja? 仕事に何も感じなくなった
+ja= すごく大事に思ってたのに何も感じなくなるのは、疲れが長く続いて、心が自分を守るためにスイッチを切ったときによく起きるんだ。前に少しでもいいなと思えた仕事の部分を思い出してみて。そこから少しずつ火が戻ってくるかもしれないよ。
+
+@04
+# th? ไม่อยากไปทำงานเลย
+# th? ตื่นมาแล้วไม่อยากไปออฟฟิศ
+# th? ทุกเช้าฝืนมาก กว่าจะออกจากบ้านได้
+# en? i dread going to work
+# en? every morning i don't want to go to work
+# en? i hate waking up for work
+# th= ทุกเช้าที่ต้องฝืนตัวเองออกจากบ้าน เหนื่อยตั้งแต่ยังไม่เริ่มงานเลยนะ ลองหาเรื่องเล็ก ๆ ที่รอคอยได้ในวันทำงาน เช่น กาแฟแก้วโปรด หรือเพลงระหว่างทาง แล้วสังเกตด้วยว่าความไม่อยากไปมาจากเรื่องไหนมากที่สุด
+# en= Forcing yourself out the door every morning means you're tired before work even starts. Try finding one small thing to look forward to in the workday, like a favourite coffee or a song on the way. And notice which part of work the dread comes from most.
+ja? 仕事に行くのが憂うつ
+ja? 毎朝会社に行きたくない
+ja? 仕事のために起きるのがいや
+ja= 毎朝自分をむりやり送り出してたら、仕事が始まる前から疲れちゃうよね。一日の中に小さな楽しみを一つ見つけてみて。好きなコーヒーとか、通勤中の一曲とか。それから、憂うつがいちばん来るのは仕事のどの部分か、そっと気づいてみてね。
+
+@05
+# th? ช่วงนี้รู้สึกตัวเองไม่มีประโยชน์ในที่ทำงาน
+# th? ช่วงนี้รู้สึกทำงานไม่ได้เรื่อง
+# th? ทำงานไม่เก่งเหมือนเมื่อก่อน
+# en? i feel useless at work lately
+# en? i'm not as good at my job as i used to be
+# en? i feel like i'm failing at work
+# th= เวลาเหนื่อยสะสม สมองจะช้าลงและมองตัวเองแย่ลงกว่าความจริงนะ ไม่ใช่ว่าคุณเก่งน้อยลง ลองนึกถึงงานที่คุณเคยทำสำเร็จสักชิ้น แล้วบอกตัวเองว่า ตอนนี้ฉันเหนื่อย ไม่ได้แปลว่าฉันไม่ดี
+# en= When exhaustion builds up, the brain slows down and judges you more harshly than is true. You haven't become less capable. Recall one piece of work you did well, and tell yourself: I'm tired right now, that doesn't mean I'm not good.
+ja? 最近仕事で役に立ってない気がする
+ja? 前より仕事ができなくなった
+ja? 仕事で失敗ばかりしてる気がする
+ja= 疲れがたまると、脳は動きがにぶくなって、実際よりきびしく自分を評価しちゃうんだ。能力が落ちたわけじゃないよ。うまくできた仕事を一つ思い出して、自分に言ってみて。「今は疲れてるだけ、ダメなわけじゃない」。
+
+@06
+# th? อยากลาออกแต่ลาออกไม่ได้
+# th? อยากออกจากงานแต่ต้องใช้เงิน
+# th? อยากลาออกแต่ยังไม่มีงานใหม่
+# en? i want to quit but i can't
+# en? i need the money so i can't leave my job
+# en? want to resign but have nothing lined up
+# th= ติดอยู่ระหว่างอยากไปกับต้องอยู่ เป็นความรู้สึกที่อึดอัดมากนะ ระหว่างนี้ลองแยกเป็นสองทาง ทางหนึ่งคือทำให้งานตอนนี้หนักน้อยลงนิดนึง อีกทางคือเตรียมทางออกทีละก้าว เช่น อัปเดตเรซูเม่วันละ 15 นาที ทั้งสองทางเดินไปพร้อมกันได้
+# en= Being stuck between wanting to leave and needing to stay is really uncomfortable. Meanwhile, try two paths at once: make the current job a little lighter where you can, and build your way out step by step, like updating your CV for fifteen minutes a day.
+ja? 辞めたいけど辞められない
+ja? お金が必要だから仕事やめられない
+ja? 退職したいけど次が決まってない
+ja= 辞めたい気持ちと、続けなきゃいけない事情のあいだで動けないのは本当につらいよね。その間は2つの道を同時に進めてみて。今の仕事をできるところから少し軽くすること。そして、1日15分履歴書を更新するみたいに、出口を少しずつ作ること。
+
+@07
+# th? หมดไฟจนมองทุกอย่างในแง่ร้าย
+# th? เบื่อหน่ายทุกอย่างในที่ทำงาน
+# th? ช่วงนี้ประชดประชันไปหมด
+# en? burnout has made me so cynical
+# en? everything at work annoys me now
+# en? i've become so negative about my job
+# th= ความรู้สึกเบื่อหน่ายและมองแง่ร้าย เป็นอาการหนึ่งที่มักมากับความเหนื่อยสะสมนะ มันคือใจที่พยายามป้องกันตัวเอง ลองให้เวลาตัวเองได้อยู่กับสิ่งที่ไม่เกี่ยวกับงานเลย เช่น เดินเล่น หรือคุยกับเพื่อนที่ทำให้หัวเราะได้
+# en= Cynicism often comes along with long-term exhaustion. It's your mind trying to protect itself. Give yourself time with things that have nothing to do with work, like a walk or a chat with a friend who makes you laugh.
+ja? 燃え尽きて何でも冷めた目で見ちゃう
+ja? 職場のこと全部にイライラする
+ja? 仕事にすごくネガティブになった
+ja= 長く疲れが続くと、冷めた気持ちがついてくることが多いんだ。心が自分を守ろうとしてるんだよ。仕事とまったく関係ない時間を自分にあげてみて。散歩したり、笑わせてくれる友だちとおしゃべりしたり。
+
+@08
+# th? เป็นพยาบาล เหนื่อยจนหมดใจ
+# th? งานบริการต้องยิ้มทั้งวัน หมดแรงใจ
+# th? ดูแลคนอื่นทั้งวันจนไม่เหลือแรงให้ตัวเอง
+# en? i'm a nurse and i'm emotionally drained
+# en? caring for others all day has left me empty
+# en? customer service is draining my soul
+# th= งานที่ต้องดูแลหรือรับอารมณ์คนอื่นทั้งวัน ใช้พลังใจเยอะมากจริง ๆ นะ คุณให้คนอื่นมาตลอด ตอนนี้ลองให้ตัวเองบ้าง หลังเลิกงานลองมีพิธีเล็ก ๆ ปลดงานออกจากตัว เช่น ล้างหน้า เปลี่ยนเสื้อ แล้วบอกตัวเองว่า วันนี้ฉันทำพอแล้ว
+# en= Jobs where you care for people or absorb their emotions all day use so much heart. You've been giving to others constantly, so give a little to yourself now. After work, try a small ritual to set the job down: wash your face, change clothes, and tell yourself: I've done enough today.
+ja? 看護師で心がからっぽ
+ja? 一日中人の世話をしてて自分が空っぽ
+ja? 接客で魂すり減ってる
+ja= 一日中人のお世話をしたり、感情を受け止めたりする仕事は、心をたくさん使うよね。ずっと人にあげてきたんだから、今度は自分に少しあげよう。仕事のあと、顔を洗って着替えて「今日はもう十分やった」って自分に言う、小さな儀式をしてみて。
+
+@09
+# th? หยุดเสาร์อาทิตย์ก็ยังไม่หายเหนื่อย
+# th? วันหยุดไม่พอให้ฟื้นแรง
+# th? พอถึงวันจันทร์ก็หมดแรงอีกแล้ว
+# en? the weekend isn't enough to recover
+# en? i'm still exhausted on monday after resting all weekend
+# en? two days off and i'm still drained
+# th= ถ้าพักสองวันแล้วยังไม่ฟื้น แปลว่าความเหนื่อยสะสมเยอะกว่าที่วันหยุดจะเติมได้นะ ลองเพิ่มการพักเล็ก ๆ ระหว่างวันทำงานด้วย เช่น พัก 5 นาทีทุกสองชั่วโมง แทนการรอเติมแรงทีเดียวตอนวันหยุด
+# en= If two days off don't restore you, the tiredness has built up beyond what a weekend can refill. Try adding small rests during workdays too, like five minutes every two hours, instead of waiting to recharge all at once on the weekend.
+ja? 週末だけじゃ回復しない
+ja? 週末ずっと休んだのに月曜も疲れてる
+ja? 2日休んでもぐったりしたまま
+ja= 2日休んでも戻らないなら、疲れが週末だけでは埋まらないくらいたまってるんだね。平日にも小さな休みを入れてみて。2時間ごとに5分とか。週末にまとめて充電しようとしなくていいよ。
+
+@10
+# th? แบบนี้คือหมดไฟหรือเปล่า
+# th? เราเป็นเบิร์นเอาท์ไหม
+# th? จะรู้ได้ยังไงว่าหมดไฟ
+# en? is this burnout
+# en? how do i know if i'm burnt out
+# en? am i burned out or just tired
+# th= ฉันบอกแทนไม่ได้นะ แต่สิ่งที่คนหมดไฟมักเจอคือ เหนื่อยล้าทั้งกายและใจ รู้สึกห่างเหินกับงาน และรู้สึกว่าทำได้น้อยลง ถ้าอยากรู้ชัดขึ้น ลองทำแบบเช็กภาวะหมดไฟด้านล่าง เป็นการเช็กเบื้องต้น ไม่ใช่การวินิจฉัย
+# en= I can't tell for you, but people with burnout often describe three things: exhaustion of body and mind, feeling distant from their work, and feeling they get less done. The burnout check below can give you a clearer picture. It's a first self-check, not a diagnosis.
+ja? これって燃え尽き？
+ja? バーンアウトかどうかってどうやってわかるの
+ja? 燃え尽きなのかただ疲れてるだけなのか
+ja= わたしには判断できないけど、燃え尽きを経験した人はよく3つのことを話すよ。心も体もへとへと、仕事との距離を感じる、できることが減った気がする。下の燃え尽きチェックで、もう少しはっきり見えるかも。あくまで最初のセルフチェックで、お医者さんの判断とは別ものだよ。

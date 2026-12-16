@@ -1,0 +1,58 @@
+# anx_social — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? เจอคนใหม่แล้วประหม่ามาก
+# th? ไม่กล้าคุยกับคนไม่รู้จัก
+# th? เข้าสังคมไม่เก่ง เขิน ตื่นเต้นตลอด
+# en? i get so nervous meeting new people
+# en? talking to strangers makes me anxious
+# en? i'm awkward and nervous around new people
+# th= ประหม่าตอนเจอคนใหม่เป็นเรื่องที่คนเจอเยอะกว่าที่เห็นนะ ลองย้ายความสนใจออกจากตัวเองไปที่อีกคน เช่น ถามคำถามง่าย ๆ หนึ่งข้อแล้วฟังให้เต็มที่ พอสนใจเขา ความกังวลเรื่องตัวเองมักเบาลง
+# en= Feeling nervous with new people is far more common than it looks. Try moving your attention from yourself to the other person: ask one easy question and really listen. When you're curious about them, the self-focus often eases.
+ja? 初対面の人と会うとめっちゃ緊張する
+ja? 知らない人と話すのが不安
+ja? 新しい人の前だとぎこちなくなる
+ja= 初めての人の前で緊張するのは、見た目よりずっとよくあることだよ。注意を自分から相手に移してみて。かんたんな質問を一つして、しっかり聞く。相手に興味が向くと、自分ばかり気にする感じがゆるみやすいよ。
+
+@02
+# th? กลัวพูดอะไรโง่ๆออกไป
+# th? กลัวพูดผิดแล้วคนหัวเราะ
+# th? ไม่กล้าพูดเพราะกลัวดูไม่ฉลาด
+# en? i'm scared of saying something stupid
+# en? afraid people will laugh at what i say
+# en? i stay quiet because i might sound dumb
+# th= กลัวพูดแล้วดูไม่ดี ทำให้เก็บคำพูดไว้เยอะเลยนะ ลองนึกว่าคนอื่นส่วนใหญ่ก็กำลังกังวลเรื่องตัวเองอยู่ ไม่ได้จับผิดคุณขนาดนั้น วันนี้ลองพูดแค่หนึ่งประโยคในวงคุย แล้วชมตัวเองที่กล้านะ
+# en= Fear of sounding silly makes you hold back a lot. Remember that most people are busy worrying about themselves, not judging you that closely. Today, try saying just one sentence in a conversation, then give yourself credit for it.
+ja? 変なこと言っちゃいそうでこわい
+ja? 言ったことを笑われそうで不安
+ja? バカだと思われそうで黙っちゃう
+ja= 変に思われるのがこわいと、たくさん言葉を飲みこんじゃうよね。ほとんどの人は自分のことを気にするのに忙しくて、あなたをそこまで細かく見てないよ。今日は会話の中で一言だけ話してみて。それができた自分をほめてあげよう。
+
+@05
+# th? กลัวการคุยโทรศัพท์
+# th? ไม่กล้าโทรหาใคร ต้องพิมพ์อย่างเดียว
+# th? โทรศัพท์ดังแล้วใจสั่น ไม่อยากรับ
+# en? i hate phone calls
+# en? i'm scared to make phone calls
+# en? my phone rings and i panic and don't answer
+# th= หลายคนกลัวการโทรมากกว่าพิมพ์นะ เพราะไม่มีเวลาคิดก่อนตอบ ลองจดสองสามประโยคที่จะพูดไว้ก่อนโทร หายใจออกยาว ๆ หนึ่งครั้ง แล้วกดโทร สายแรกที่ผ่านไปได้มักทำให้สายต่อไปง่ายขึ้น
+# en= Lots of people find calls scarier than texting because there's no time to think. Jot down two or three lines before you call, take one long breath out, then press call. Getting through the first one usually makes the next one easier.
+ja? 電話がほんとに苦手
+ja? 電話かけるのがこわい
+ja? 電話が鳴るとパニックで出られない
+ja= 考える時間がないから、電話はメッセージよりこわいって人はたくさんいるよ。かける前に言うことを2、3行メモして、長く一回吐いてから発信してみて。最初の一本を乗り越えると、次はたいてい楽になるよ。
+
+@08
+# th? ประชุมกลุ่มแล้วไม่กล้าออกความเห็น
+# th? อยู่ในกลุ่มเพื่อนแล้วพูดไม่ออก
+# th? มีความคิดแต่ไม่กล้าพูดในวง
+# en? i can't speak up in groups
+# en? i never share my ideas in group discussions
+# en? in a group i just go quiet
+# th= มีความคิดแต่พูดไม่ออกในวง อึดอัดใจนะ ลองเตรียมประเด็นเดียวไว้ก่อน แล้วพูดในช่วงแรกของการคุย ยิ่งรอนาน ใจยิ่งเต้นแรง จะเริ่มด้วย "เห็นด้วยกับที่...พูด แล้วเพิ่มว่า..." ก็ง่ายขึ้นเยอะ
+# en= Having thoughts but not getting them out in a group feels stifling. Prepare one point and say it early in the conversation. The longer you wait, the harder your heart pounds. Starting with "I agree with what … said, and I'd add …" makes it much easier.
+ja? グループだと発言できない
+ja? グループワークで意見が言えない
+ja? 大人数になると黙っちゃう
+ja= 考えはあるのに、グループで言えないのは息苦しいよね。言いたいことを一つ準備して、会話の早めのタイミングで言ってみて。待てば待つほど、心臓はドキドキしちゃうから。「〇〇さんの意見に賛成で、付け加えると…」から始めると、ずっと言いやすいよ。

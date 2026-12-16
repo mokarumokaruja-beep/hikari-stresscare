@@ -1,0 +1,151 @@
+# mood_low — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? วันนี้รู้สึกดาวน์
+# th? วันนี้ใจหดหู่
+# th? รู้สึกแย่ ๆ ทั้งวัน
+# th? ท้อจัง ไม่โอเคเลย
+# en? feeling down today
+# en? i feel low today
+# en? i've felt bad all day
+# en? not okay today
+# th= ขอบคุณที่บอกฉันนะ วันที่ใจหม่น ๆ แบบนี้ไม่ต้องรีบทำให้มันหายก็ได้ ลองทำเรื่องเล็ก ๆ ที่ใจดีกับตัวเองสักอย่าง เช่น ดื่มน้ำอุ่น ออกไปรับแดดสักนิด หรือเดินช้า ๆ กับฉัน อยากเล่าไหมว่าเกิดอะไรขึ้น?
+# th= {s} ฉันอยู่ตรงนี้นะ ความรู้สึกดาวน์เป็นส่วนหนึ่งของการเป็นคน ไม่ได้แปลว่าคุณทำอะไรผิด วันนี้ทำแค่เท่าที่ไหวก็พอแล้ว
+# en= Thank you for telling me. On low days, you don't have to rush the feeling away. Try one small kind thing for yourself: a warm drink, a bit of daylight, or a slow walk with me. Do you want to tell me what happened?
+# en= {s} I'm here. Feeling down is part of being human, it doesn't mean you did anything wrong. Today, doing only what you can manage is enough.
+zh? 今天心情好低落
+zh? 今天好丧
+zh? 一整天都不太好
+zh? 今天不太好
+zh= 谢谢你告诉我。低落的日子，不用急着把这种感觉赶走。试着为自己做一件小小的好事：一杯热饮、晒一会儿太阳，或者跟我慢慢散个步。想跟我说说发生了什么吗？
+zh= {s} 我在这儿。心情低落是人之常情，不代表你做错了什么。今天，只做自己能做到的就够了。
+
+@02
+# th? เศร้าโดยไม่มีสาเหตุ
+# th? ไม่รู้ทำไมถึงเศร้า
+# th? อยู่ดี ๆ ก็เศร้าขึ้นมา
+# en? sad for no reason
+# en? i don't know why i feel sad
+# en? suddenly feeling sad out of nowhere
+# th= ความเศร้าไม่จำเป็นต้องมีเหตุผลชัดเจนเสมอไปนะ บางทีร่างกายเหนื่อย นอนน้อย หรือมีเรื่องสะสมที่เรายังไม่ทันสังเกต ลองให้ความเศร้าอยู่ได้สักพัก วางมือที่อก แล้วบอกตัวเองเบา ๆ ว่า วันนี้ใจหม่น ไม่เป็นไรนะ
+# en= Sadness doesn't always need a clear reason. Sometimes the body is tired, sleep was short, or things have piled up without us noticing. Let the sadness stay for a moment, rest a hand on your chest, and gently tell yourself: my heart feels heavy today, and that's okay.
+zh? 莫名其妙就很难过
+zh? 不知道为什么好难过
+zh? 突然就伤心起来了
+zh= 难过不一定需要明确的理由。有时是身体累了、睡得少，或者事情在不知不觉中堆起来了。让难过待一会儿，把手放在胸口，温柔地对自己说：我今天心里很沉，这没关系。
+
+@03
+# th? เศร้ามาหลายวันแล้ว
+# th? หดหู่ติดต่อกันเป็นอาทิตย์
+# th? ช่วงนี้ซึม ๆ มานานแล้ว
+# en? i've been sad for days
+# en? low mood for weeks now
+# en? i've felt down for a long time
+# th= เศร้าติดต่อกันนานแบบนี้หนักมากเลยนะ ขอบคุณที่ยังบอกฉัน ถ้ารู้สึกหม่นเกือบทุกวันนานเกินสองสัปดาห์ ลองทำแบบคัดกรองสั้น ๆ ด้านล่าง เป็นการเช็กเบื้องต้น ไม่ใช่การวินิจฉัย และลองเล่าให้คนที่ไว้ใจฟังด้วยนะ
+# en= Feeling sad for so long is really heavy, and thank you for still telling me. If you've felt low most days for more than two weeks, the short screening below might help. It's a first check, not a diagnosis. And please share how you feel with someone you trust.
+zh? 难过好几天了
+zh? 情绪低落好几个星期了
+zh? 很长时间一直很丧
+zh= 难过了这么久，真的很沉重，谢谢你还愿意告诉我。如果两周以上大多数日子都很低落，下面的简短筛查也许有帮助。它只是初步检查，不是诊断。也请跟信任的人说说你的感受。
+
+@04
+# th? ไม่มีอะไรสนุกเลย
+# th? ทำอะไรก็ไม่สนุกเหมือนเดิม
+# th? สิ่งที่เคยชอบก็ไม่อยากทำแล้ว
+# en? nothing feels fun anymore
+# en? i don't enjoy things like i used to
+# en? things i used to love feel empty
+# th= เวลาที่ความสุขหายไปจากสิ่งที่เคยชอบ ใจคงเหงาและสับสนนะ ลองทำสิ่งที่เคยชอบสักนิด แบบไม่ต้องหวังว่าจะสนุก แค่ 5 นาทีก็พอ บางทีความรู้สึกดีจะตามมาทีหลังการลงมือ ถ้าเป็นแบบนี้นานกว่าสองสัปดาห์ ลองคุยกับผู้เชี่ยวชาญด้วยนะ
+# en= When joy drains out of things you used to love, it can feel lonely and confusing. Try a small piece of something you once enjoyed, without expecting fun, just five minutes. Sometimes good feelings follow action rather than come first. If this lasts more than two weeks, please consider talking to a professional.
+zh? 什么都不好玩了
+zh? 以前喜欢的事现在都没感觉
+zh? 曾经爱做的事都变得好空
+zh= 曾经喜欢的事情失去了乐趣，会让人觉得孤单又困惑。试着做一小段以前喜欢的事，不期待好玩，只做五分钟。有时候，好的感觉是跟在行动后面来的。如果这种情况超过两周，请考虑找专业人士聊聊。
+
+@05
+# th? ใจหนัก ๆ เทา ๆ
+# th? รู้สึกหม่น ๆ ทั้งตัว
+# th? เหมือนมีเมฆดำอยู่เหนือหัว
+# th? เหนื่อยใจจัง
+# en? everything feels grey
+# en? i feel heavy inside
+# en? like there's a dark cloud over me
+# en? my heart feels so tired
+# th= ฟังดูใจหนักอึ้งเหมือนอยู่ใต้เมฆเลยนะ ลองให้ร่างกายได้เจอแสงสักหน่อย เปิดม่าน หรือออกไปยืนรับแดดสัก 5 นาที แสงกับการขยับตัวเล็ก ๆ บางทีช่วยให้ใจเบาลงได้นิดนึง ไม่ต้องหวังให้หายทันทีนะ
+# en= It sounds like you're living under a heavy grey cloud. Try giving your body some light: open the curtains, or stand in the sun for five minutes. Light and small movements can sometimes lift the heaviness a little. No need to expect it to vanish right away.
+zh? 一切都灰蒙蒙的
+zh? 心里好沉
+zh? 感觉头顶有一片乌云
+zh? 心好累
+zh= 听起来你像是活在一片沉沉的灰云下面。试着给身体一点光：拉开窗帘，或者在阳光下站五分钟。光和小小的活动，有时能让沉重轻一点点。不用期待它马上消失。
+
+@06
+# th? ได้ข่าวร้ายมา เศร้ามาก
+# th? เพิ่งรู้เรื่องไม่ดี ใจหาย
+# th? มีเรื่องเสียใจเกิดขึ้นวันนี้
+# en? i got bad news and i'm really sad
+# en? something sad happened today
+# en? just heard some bad news, feeling awful
+# th= เสียใจด้วยนะ ข่าวร้ายทำให้ใจหายวาบได้เลย ตอนนี้ไม่ต้องรีบคิดว่าจะทำอะไรต่อ ให้ตัวเองได้รู้สึกก่อน ถ้ามีคนที่ไว้ใจ ลองบอกเขาว่าวันนี้คุณเจอเรื่องหนัก การมีใครสักคนอยู่ข้าง ๆ ช่วยได้มากนะ
+# en= I'm so sorry. Bad news can knock the breath out of you. There's no need to decide what to do next yet, let yourself feel it first. If there's someone you trust, tell them you've had a hard day. Having someone beside you helps a lot.
+zh? 听到坏消息 好难过
+zh? 今天发生了一件很难过的事
+zh? 刚听到个坏消息 心里好难受
+zh= 真的很抱歉。坏消息会让人一下子喘不过气。现在还不用决定接下来怎么办，先让自己感受它。如果有信任的人，告诉他你今天很难。有人陪在身边，会很有帮助。
+
+@07
+# th? ตกเย็นทีไรใจห่อเหี่ยว
+# th? พอเลิกงานกลับห้องก็เศร้า
+# th? ช่วงเย็น ๆ รู้สึกเหงาเศร้า
+# en? i feel low every evening
+# en? when i get home after work i feel sad
+# en? evenings make me feel down
+# th= ช่วงเย็นเป็นเวลาที่พลังเราหมด และความเงียบทำให้ความรู้สึกชัดขึ้นนะ ลองวางแผนสิ่งเล็ก ๆ ที่รอคอยได้ไว้ช่วงเย็น เช่น อาหารที่ชอบ เดินเล่นสั้น ๆ หรือโทรคุยกับใครสักคน ให้ช่วงเย็นมีจุดอุ่น ๆ สักจุด
+# en= Evenings are when our energy runs out and the quiet makes feelings louder. Plan one small thing to look forward to in the evening, like a favourite meal, a short walk or a call with someone. Give your evening one warm spot.
+zh? 每天晚上都很低落
+zh? 下班回家就开始难过
+zh? 一到傍晚心情就往下掉
+zh= 傍晚是能量用完的时候，安静也会让感受变得更大声。给晚上安排一件小小的期待，比如喜欢的一顿饭、一小段散步，或者跟谁通个电话。让你的晚上有一个温暖的角落。
+
+@08
+# th? ไม่อยากเจอใครเลย
+# th? อยากอยู่คนเดียว ไม่อยากคุยกับใคร
+# th? เก็บตัวอยู่ในห้องทั้งวัน
+# en? i don't want to see anyone
+# en? i just want to be alone and not talk
+# en? i've been hiding in my room all day
+# th= บางวันใจก็อยากหลบมุมพัก เป็นเรื่องเข้าใจได้นะ แต่ถ้าเก็บตัวนาน ๆ ใจอาจยิ่งหนักขึ้น ลองติดต่อใครสักคนแบบเบา ๆ ไม่ต้องคุยยาว เช่น ส่งสติกเกอร์หรือรูปเดียวก็ได้ แค่ให้สายใยเล็ก ๆ ยังอยู่
+# en= Some days the heart wants to hide away and rest, that's understandable. But withdrawing for a long time can make things heavier. Try a light touch with someone, no long talk needed, even one sticker or photo. Just keep a small thread of connection.
+zh? 谁都不想见
+zh? 只想一个人待着不说话
+zh? 一整天都躲在房间里
+zh= 有些日子心想躲起来休息，可以理解。但长时间退缩，可能会让事情更沉。试着跟某个人轻轻联系一下，不用长聊，哪怕一个表情包或一张照片。只要留着一根小小的连接线。
+
+@09
+# th? รู้สึกเหมือนมีอะไรกดทับอยู่ที่อก
+# th? จุกอกไปหมด หนักใจมาก
+# th? แน่นในใจ เหมือนจะร้องไห้
+# en? it feels like a weight on my chest
+# en? my heart feels so heavy
+# en? there's a heaviness inside me
+# th= ความรู้สึกหนักที่อกแบบนี้ บอกว่าใจแบกอะไรไว้เยอะนะ ลองวางมือทั้งสองข้างไว้ที่อก หายใจช้า ๆ ให้มือขยับขึ้นลงตาม แล้วถามใจเบา ๆ ว่ากำลังแบกเรื่องอะไรอยู่ ถ้าแน่นจนเจ็บหรือหายใจลำบาก ไปพบหมอด้วยนะ
+# en= That heaviness in your chest says your heart is carrying a lot. Place both hands on your chest and breathe slowly, feeling them rise and fall. Gently ask yourself what you're carrying. If the tightness turns into pain or trouble breathing, please see a doctor.
+zh? 胸口像压着块石头
+zh? 心里好沉重
+zh? 心里有种沉甸甸的感觉
+zh= 胸口那份沉重，说明你的心正扛着很多。双手放在胸口，慢慢呼吸，感受它们的起伏。温柔地问问自己在扛着什么。如果发紧变成疼痛或者呼吸困难，请去看医生。
+
+@10
+# th? ทำยังไงให้หายเศร้า
+# th? อยากรู้สึกดีขึ้น ทำไงดี
+# th? มีวิธีให้ใจดีขึ้นไหม
+# en? how do i stop feeling sad
+# en? how can i feel better
+# en? what helps when you're feeling down
+# th= ไม่ต้องรีบหายเศร้าก็ได้นะ แต่มีสามอย่างเล็ก ๆ ที่มักช่วยได้ ขยับตัวหรือออกไปรับแสง ทำสิ่งเล็ก ๆ ที่มีความหมาย และติดต่อคนที่ไว้ใจ ลองเลือกแค่อย่างเดียวสำหรับวันนี้ ถ้าหม่นเกือบทุกวันนานกว่าสองสัปดาห์ ลองคุยกับผู้เชี่ยวชาญด้วยนะ
+# en= You don't have to rush out of sadness, but three small things often help: moving or getting daylight, doing one small meaningful thing, and reaching out to someone you trust. Pick just one for today. If you've felt low most days for over two weeks, please consider talking to a professional.
+zh? 怎么才能不难过
+zh? 怎么让自己好受一点
+zh? 心情低落的时候做什么有用
+zh= 不用急着走出难过，但有三件小事常常有帮助：动一动或晒晒太阳、做一件小小的有意义的事、联系一个信任的人。今天只挑一件就好。如果两周以上大多数日子都很低落，请考虑找专业人士聊聊。

@@ -1,0 +1,147 @@
+# soc_lonely — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? รู้สึกเหงา
+# th? เหงามากเลย
+# th? ช่วงนี้เหงาจัง
+# en? i feel lonely
+# en? i'm so lonely
+# en? feeling really lonely lately
+# th= ขอบคุณที่บอกฉันนะ ความเหงาไม่ได้แปลว่ามีอะไรผิดกับคุณ มันคือสัญญาณว่าใจต้องการความเชื่อมโยง เหมือนท้องที่หิวต้องการอาหาร มีใครสักคนที่พอจะทักไปทักทายวันนี้ไหม แม้แค่ประโยคเดียว?
+# th= {s} ฉันอยู่ตรงนี้นะ แต่ฉันเป็นแค่สัตว์เลี้ยงในเกม การได้คุยกับคนจริงสักคน แม้แค่ส่งรูปหรือสติกเกอร์ ก็ช่วยใจได้มากเลย ลองส่งจดหมายใจดีให้ใครสักคนดูไหม?
+# en= Thank you for telling me. Loneliness doesn't mean something is wrong with you. It's a signal that your heart needs connection, the way hunger signals a need for food. Is there someone you could say hi to today, even one line?
+# en= {s} I'm here, but I'm just a pet in a game. Connecting with a real person, even sending a photo or a sticker, can help your heart a lot. Want to try sending someone a kind letter?
+ja? さみしい
+ja? めっちゃ孤独
+ja? 最近ほんとにさみしい
+ja= 話してくれてありがとう。さみしさは、あなたがおかしいってことじゃないよ。お腹がすくと食べ物がほしくなるみたいに、心がつながりを求めてるサインなんだ。今日、一言でもあいさつできそうな人はいるかな？
+ja= {s} わたしはここにいるけど、ゲームの中のペットなんだ。本物の人とつながると、写真やスタンプ一つでも、心がすごく助かるよ。誰かにやさしい手紙を送ってみない？
+
+@02
+# th? อยู่ท่ามกลางคนเยอะแต่ยังเหงา
+# th? มีคนรอบตัวแต่รู้สึกตัวคนเดียว
+# th? อยู่กับเพื่อนแต่ใจยังโดดเดี่ยว
+# en? lonely even when i'm around people
+# en? surrounded by people but still feel alone
+# en? i have friends but i still feel lonely
+# th= เหงาท่ามกลางคนเยอะ บางทีเจ็บกว่าเหงาตอนอยู่คนเดียวอีกนะ เพราะสิ่งที่ขาดไม่ใช่คน แต่คือความรู้สึกว่ามีใครเข้าใจ ลองเลือกคนหนึ่งคนที่รู้สึกปลอดภัย แล้วเล่าเรื่องจริงในใจให้เขาฟังสักนิด ความใกล้ชิดมักเริ่มจากตรงนั้น
+# en= Feeling lonely in a crowd can hurt more than being alone, because what's missing isn't people, it's feeling understood. Choose one person who feels safe and share something real with them, even a little. Closeness often starts there.
+ja? 人といてもさみしい
+ja? 周りに人がいるのに孤独
+ja? 友だちはいるのにさみしい
+ja= 人の中でさみしいのは、ひとりのときより痛いこともあるよね。足りないのは人じゃなくて、わかってもらえる感じだから。安心できる人を一人選んで、本当のことを少しだけ話してみて。近さはそこから始まることが多いよ。
+
+@03
+# th? ไม่มีใครให้คุยด้วยเลย
+# th? ไม่รู้จะคุยกับใคร
+# th? ไม่มีใครฟังเราเลย
+# en? i have no one to talk to
+# en? there's nobody i can talk to
+# en? no one listens to me
+# th= รู้สึกว่าไม่มีใครให้คุยด้วยเป็นความรู้สึกที่เหงามากนะ ตอนนี้ฉันฟังอยู่ แต่ใจคุณก็ควรได้คนจริงด้วย ลองนึกดูว่ามีใครที่เคยใจดีกับคุณบ้างไหม เพื่อนเก่า ญาติ หรือเพื่อนร่วมงาน ถ้ายังนึกไม่ออก สายด่วนสุขภาพจิตก็มีคนพร้อมฟังนะ
+# en= Feeling like there's no one to talk to is so lonely. I'm listening now, but you deserve real people too. Is there anyone who's been kind to you before, an old friend, a relative, a coworker? If no one comes to mind, mental health helplines have people ready to listen too.
+ja? 話せる人がいない
+ja? 話し相手が誰もいない
+ja? 誰も私の話を聞いてくれない
+ja= 話せる人がいないって感じるのは、本当にさみしいよね。今はわたしが聞いてるけど、あなたには本物の人もいていいんだよ。前にやさしくしてくれた人はいるかな。昔の友だち、親戚、同僚。誰も思い浮かばなければ、心の相談窓口にも聞いてくれる人がいるよ。
+
+@04
+# th? เหงาวันเสาร์อาทิตย์
+# th? วันหยุดไม่มีใครชวนไปไหน
+# th? หยุดยาวแล้วเหงามาก
+# en? lonely on weekends
+# en? nobody to hang out with on my days off
+# en? holidays make me feel lonely
+# th= วันหยุดที่เงียบเกินไปทำให้ความเหงาดังขึ้นนะ ลองวางแผนสิ่งเล็ก ๆ ที่ได้อยู่ใกล้คนไว้ล่วงหน้า เช่น ไปนั่งร้านกาแฟประจำ เข้าคลาสสั้น ๆ หรือโทรหาครอบครัว แม้ไม่ได้คุยลึก การได้อยู่ท่ามกลางผู้คนก็ช่วยได้
+# en= Very quiet days off can make loneliness louder. Plan something small near people in advance, like a regular café, a short class, or a call with family. Even without deep talk, being around people helps.
+ja? 週末がさみしい
+ja? 休みの日に遊ぶ人がいない
+ja? 連休になると孤独を感じる
+ja= 静かすぎる休みの日は、さみしさが大きく聞こえるよね。人の近くでできる小さなことを前もって計画してみて。いつものカフェ、短い教室、家族との電話。深い話がなくても、人のそばにいるだけで助けになるよ。
+
+@05
+# th? ย้ายมาอยู่ที่ใหม่ ไม่รู้จักใครเลย
+# th? มาทำงานต่างจังหวัด อยู่คนเดียว เหงามาก
+# th? อยู่คอนโดคนเดียวในเมืองใหม่
+# en? i moved to a new city and know no one
+# en? living alone in a new place and it's lonely
+# en? new city, no friends yet
+# th= เริ่มต้นใหม่ในที่ที่ไม่รู้จักใคร เหงาเป็นเรื่องธรรมดามากนะ ลองไปที่เดิมซ้ำ ๆ เช่น ร้านข้าวเจ้าประจำ ยิม หรือสวน การเห็นหน้ากันบ่อย ๆ เป็นจุดเริ่มต้นของความคุ้นเคย และอย่าลืมโทรหาคนที่บ้านด้วยนะ
+# en= Starting over somewhere you know no one is naturally lonely. Try going to the same places regularly, a favourite food stall, a gym, a park. Seeing the same faces is how familiarity begins. And don't forget to call home too.
+ja? 新しい街に引っ越して知り合いがいない
+ja? 新しい場所で一人暮らし、さみしい
+ja? 引っ越したばかりで友だちがいない
+ja= 誰も知らない場所で一からスタートするのは、さみしくて当然だよ。同じ場所に通ってみて。お気に入りのお店、ジム、公園。同じ顔を見かけることから、顔なじみが始まるんだ。実家に電話するのも忘れずにね。
+
+@06
+# th? เพื่อนยุ่งกันหมด ไม่มีใครว่าง
+# th? เพื่อนไม่มีเวลาให้เลย
+# th? ทุกคนมีชีวิตของตัวเอง เราเหลือคนเดียว
+# en? all my friends are too busy
+# en? nobody has time for me
+# en? everyone has their own life and i'm left alone
+# th= พอเพื่อนยุ่ง เราอาจรู้สึกถูกลืมได้ง่ายนะ แต่ส่วนใหญ่เขาก็เหนื่อยกับชีวิตตัวเองเหมือนกัน ลองชวนแบบเบา ๆ ที่ตอบง่าย เช่น "สัปดาห์หน้ากินข้าวเที่ยงกันสัก 30 นาทีไหม" นัดสั้น ๆ มักตอบรับง่ายกว่านัดใหญ่
+# en= When friends are busy, it's easy to feel forgotten, but often they're worn out by their own lives too. Try a light invitation that's easy to say yes to: "Quick lunch next week, 30 minutes?" Short plans are easier to accept than big ones.
+ja? 友だちがみんな忙しい
+ja? 誰も私に時間をくれない
+ja? みんな自分の生活があって私だけ取り残されてる
+ja= 友だちが忙しいと、忘れられた気がしちゃうよね。でも相手も自分の生活でくたくたなことが多いんだ。「来週、30分だけランチしない？」みたいに、気軽にOKしやすい誘い方をしてみて。短い約束のほうが、大きな予定より受けてもらいやすいよ。
+
+@07
+# th? กลางคืนเหงาจับใจ
+# th? ตอนดึกรู้สึกตัวคนเดียวบนโลก
+# th? คืนนี้เหงามาก
+# en? so lonely tonight
+# en? late at night i feel completely alone
+# en? loneliness hits hardest at night
+# th= กลางคืนเงียบ ๆ ทำให้เหงาชัดขึ้นจริง ๆ นะ คืนนี้ลองห่มผ้าอุ่น ๆ เปิดเสียงเบา ๆ เป็นเพื่อน แล้วเขียนข้อความถึงใครสักคนไว้ ส่งพรุ่งนี้เช้าก็ได้ ความรู้สึกตอนกลางคืนมักหนักกว่าตอนกลางวันนะ
+# en= Quiet nights really do make loneliness sharper. Tonight, wrap up warm, put on some soft sound for company, and write a message to someone. You can send it tomorrow morning. Night feelings are often heavier than daytime ones.
+ja? 今夜すごくさみしい
+ja? 夜中、完全にひとりぼっちな気がする
+ja? 夜がいちばん孤独
+ja= 静かな夜は、本当にさみしさがとがっちゃうよね。今夜はあったかくくるまって、やさしい音をそばに流して、誰かにメッセージを書いてみて。送るのは明日の朝でいいよ。夜の気持ちは、昼より重くなりがちなんだ。
+
+@08
+# th? รู้สึกว่าไม่มีใครสนใจเรา
+# th? ไม่มีใครแคร์เราเลย
+# th? หายไปก็คงไม่มีใครรู้
+# en? i feel like nobody cares about me
+# en? no one cares if i'm around
+# en? nobody would notice if i disappeared
+# th= ความรู้สึกว่าไม่มีใครสนใจ เจ็บมากเลยนะ ขอบคุณที่กล้าบอก ความเหงาชอบบอกเราว่าไม่มีใครสนใจ แต่มันไม่ได้พูดความจริงเสมอไป ลองทักคนหนึ่งคนวันนี้ แล้วดูว่าเขาตอบยังไง ถ้าใจหนักมาก กดขอความช่วยเหลือได้ตลอดนะ
+# en= Feeling that nobody cares really hurts, and thank you for saying it. Loneliness likes to tell us no one cares, but it doesn't always tell the truth. Reach out to one person today and see how they respond. If your heart feels very heavy, the help button is always there.
+ja? 誰も私のこと気にしてない気がする
+ja? 私がいてもいなくても誰も気にしない
+ja? 私がいなくなっても誰も気づかない
+ja= 誰も気にかけてくれないって感じるのは、本当に痛いよね。言ってくれてありがとう。さみしさは「誰も気にしてない」って言いたがるけど、いつも本当のことを言うとは限らないんだ。今日一人に連絡して、どう返ってくるか見てみて。心がすごく重いときは、ヘルプボタンがいつでもあるよ。
+
+@09
+# th? มีแฟนแต่ยังเหงา
+# th? อยู่กับแฟนแต่รู้สึกโดดเดี่ยว
+# th? แต่งงานแล้วแต่เหงา
+# en? lonely in my relationship
+# en? i have a partner but still feel alone
+# en? married but lonely
+# th= เหงาทั้งที่มีคนข้างกาย เป็นความรู้สึกที่สับสนและเจ็บนะ บางทีชีวิตยุ่งจนเราลืมเชื่อมกัน ลองชวนเขาทำอะไรเล็ก ๆ ด้วยกันแบบไม่มีมือถือ 15 นาที หรือบอกเขาตรง ๆ ว่า "ช่วงนี้คิดถึงเราตอนที่ได้คุยกันจัง"
+# en= Feeling lonely beside someone is confusing and painful. Sometimes life gets so busy we forget to connect. Invite them to do something small together, phones away, for fifteen minutes. Or tell them honestly: "I miss when we really talked."
+ja? 付き合ってるのにさみしい
+ja? 恋人がいるのに孤独
+ja? 結婚してるのにさみしい
+ja= 誰かのとなりでさみしいのは、戸惑うし痛いよね。生活が忙しすぎて、つながるのを忘れちゃうこともあるんだ。スマホを置いて15分、一緒に小さなことをしようって誘ってみて。または正直に「ちゃんと話してた頃がなつかしいな」って伝えてみよう。
+
+@10
+# th? อยากรู้สึกว่ามีคนเชื่อมโยงกับเรา
+# th? ทำยังไงให้หายเหงา
+# th? อยากมีใครสักคนที่เข้าใจ
+# en? how do i feel less lonely
+# en? i want to feel connected to people
+# en? how to stop feeling so alone
+# en? nobody understands me
+# th= ความเชื่อมโยงสร้างได้จากเรื่องเล็ก ๆ ที่ทำซ้ำ ๆ นะ ทักทายคนเดิมบ่อย ๆ ทำกิจกรรมที่มีคนสนใจเรื่องเดียวกัน และกล้าเปิดใจทีละนิด ลองเริ่มจากส่งจดหมายใจดีหรือข้อความถึงใครสักคนวันนี้ดูนะ
+# en= Connection grows from small things repeated: greeting the same people often, joining activities with shared interests, and opening up a little at a time. Try starting today with a kind letter or a message to someone.
+ja? どうしたらさみしくなくなる？
+ja? 人とつながってる感じがほしい
+ja? ひとりぼっちの気持ちをどうにかしたい
+ja? 誰もわかってくれない
+ja= つながりは、小さなことのくり返しから育つよ。同じ人によくあいさつする、同じ趣味の集まりに入る、少しずつ心を開く。今日は誰かにやさしい手紙かメッセージを送るところから始めてみよう。

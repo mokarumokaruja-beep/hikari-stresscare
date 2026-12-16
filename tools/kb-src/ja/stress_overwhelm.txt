@@ -1,0 +1,142 @@
+# stress_overwhelm — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? ทุกอย่างถาโถมมาพร้อมกัน รับไม่ทันแล้ว
+# th? เรื่องประดังเข้ามาพร้อมกันหมด
+# th? ท่วมท้นไปหมดเลย
+# en? everything is happening at once
+# en? i'm completely overwhelmed
+# en? it's all too much at the same time
+# th= ทุกอย่างมาพร้อมกันแบบนี้ ใครเจอก็ตั้งตัวไม่ทัน ตอนนี้ยังไม่ต้องแก้อะไร ลองหยุดแค่ 30 วินาที วางเท้าแนบพื้น มองหาของ 3 อย่างรอบตัว แล้วหายใจออกยาว ๆ ให้สมองได้กลับมาอยู่ตรงนี้ก่อน
+# en= When everything lands at once, anyone would feel knocked off balance. You don't have to solve anything yet. For thirty seconds, press your feet into the floor, find three things you can see, and breathe out slowly. Let your mind land here first.
+ja? 全部いっぺんに来てパニック
+ja? もうキャパオーバー
+ja? 色々ありすぎて頭が追いつかない
+ja= 全部いっぺんに来たら、誰だってぐらついちゃうよ。まだ何も解決しなくていいからね。30秒だけ、足の裏で床をぐっと感じて、見えるものを3つ探して、ゆっくり息を吐いてみて。まず心をここに着地させよう。
+
+@02
+# th? งานเยอะจนไม่รู้จะเริ่มตรงไหน
+# th? มีเรื่องต้องทำเต็มไปหมด ไม่รู้จะทำอันไหนก่อน
+# th? สิ่งที่ต้องทำเยอะจนมึน
+# en? so much to do i don't know where to start
+# en? too many things to do, where do i even begin
+# en? my to-do list is endless and i'm frozen
+# th= ตอนที่ทุกอย่างกองอยู่ในหัว มันจะดูใหญ่กว่าความจริงเสมอ ลองเทออกมาบนกระดาษให้หมดก่อน แล้ววงแค่เรื่องเดียวที่ถ้าทำเสร็จจะโล่งที่สุด ที่เหลือรอได้นะ
+# en= When it all lives in your head, it always looks bigger than it is. Pour everything onto paper first, then circle just one thing that would bring the most relief once it's done. The rest can wait a little.
+ja? やること多すぎて何から手をつければいいかわからない
+ja? タスク山積みで動けない
+ja? やることリストが終わらなくて固まってる
+ja= 頭の中だけにあると、実際より大きく見えるんだよね。まず全部紙に書き出して、終わったらいちばんホッとできそうなものを一つだけ丸で囲んでみて。ほかは少し待ってもらって大丈夫。
+
+@03
+# th? หัวจะระเบิดแล้ว
+# th? สมองตื้อไปหมด เหมือนจะจมน้ำ
+# th? รู้สึกเหมือนกำลังจมอยู่ในเรื่องต่าง ๆ
+# en? i feel like my head is going to explode
+# en? i'm drowning in everything
+# en? my brain is so overloaded
+# th= ฟังดูสมองรับข้อมูลเกินกำลังไปแล้ว ไม่แปลกที่จะตื้อนะ ลองปิดหน้าจอสักนาที หลับตา หายใจเข้าช้า ๆ แล้วหายใจออกให้ยาวกว่าหายใจเข้า สมองจะได้มีที่ว่างนิดนึง ก่อนค่อยกลับไปทีละเรื่อง
+# en= It sounds like your brain is past its limit, so the fog makes sense. Step away from the screen for a minute, close your eyes, and let each breath out be longer than the breath in. That gives your mind a little room before you go back, one thing at a time.
+ja? 頭が爆発しそう
+ja? 全部に溺れてる感じ
+ja? 脳みそパンクしてる
+ja= 頭がもう限界を超えてるみたいだね、ぼんやりするのも当然だよ。1分だけ画面から離れて目を閉じて、吐く息を吸う息より長くしてみて。心に少しすき間ができたら、一つずつ戻ろうね。
+
+@04
+# th? รู้สึกจะพังแล้ว
+# th? ใกล้จะสติแตกแล้ว
+# th? ไม่ไหวจะเครียดแล้วจริง ๆ
+# en? i'm about to break down
+# en? i feel like i'm going to lose it
+# en? i'm at my breaking point
+# th= ขอบคุณที่บอกนะ ฟังดูคุณแบกมาเยอะจนใกล้ขีดสุดแล้ว ตอนนี้ขอให้ดูแลแค่นาทีนี้ก่อน ดื่มน้ำสักแก้ว หายใจออกยาว ๆ แล้วถ้ามีใครสักคนที่ไว้ใจ ลองบอกเขาว่าวันนี้หนักมากนะ
+# en= Thank you for telling me. It sounds like you've been carrying so much that you're near your limit. Right now, just look after this one minute: a glass of water, a long slow breath out. If there's someone you trust, let them know today is really hard.
+ja? もう限界かも
+ja? もうキレそう、無理
+ja? ギリギリのところにいる
+ja= 話してくれてありがとう。たくさん抱えすぎて、限界の近くにいるみたいだね。今はこの1分だけ大事にしよう。水を一杯飲んで、長くゆっくり息を吐いて。信頼できる人がいたら、今日は本当につらいって伝えてみてね。
+
+@05
+# th? ทุกคนเรียกร้องจากเราไปหมด
+# th? คนรอบตัวต้องการอะไรจากเราตลอด
+# th? ต้องเอาใจทุกคน เหนื่อยมาก
+# en? everyone needs something from me
+# en? too many people asking things of me
+# en? i'm stretched thin by everyone's demands
+# th= เป็นคนที่ทุกคนพึ่งพานี่เหนื่อยจริง ๆ นะ คุณก็ต้องการที่พักเหมือนกัน ลองดูว่ามีคำขอไหนที่บอกได้ว่า "ขอเวลาก่อนนะ" หรือ "วันนี้ยังไม่สะดวก" แค่ลดลงสักเรื่องก็ช่วยให้หายใจได้มากขึ้น
+# en= Being the one everyone leans on is tiring, and you need somewhere to rest too. Is there one request you could answer with "let me get back to you" or "not today"? Even one less thing can give you more room to breathe.
+ja? みんな私に何か頼んでくる
+ja? 頼まれごとが多すぎる
+ja? 周りの要求に振り回されてヘトヘト
+ja= みんなに頼られる側って本当に疲れるよね。あなたにも休む場所が必要だよ。「あとで返事するね」や「今日は無理なんだ」で返せそうな頼みごと、一つでもあるかな。一つ減るだけでも呼吸が楽になるよ。
+
+@06
+# th? เจอเรื่องใหญ่ในชีวิต ตั้งตัวไม่ทัน
+# th? ชีวิตเปลี่ยนกะทันหัน รับมือไม่ถูก
+# th? มีเรื่องใหญ่เกิดขึ้น ยังมึนอยู่เลย
+# en? something big happened and i can't cope
+# en? my life changed suddenly and i'm overwhelmed
+# en? a huge thing happened and i'm still in shock
+# th= เรื่องใหญ่ที่มาแบบไม่ทันตั้งตัว ทำให้ใจมึนได้เป็นธรรมดานะ ช่วงแรกไม่ต้องตัดสินใจทุกอย่างทันที ดูแลพื้นฐานไว้ก่อน กิน นอน ดื่มน้ำ และมีคนสักคนอยู่ใกล้ ๆ ถ้าอยากเล่า ฉันฟังอยู่นะ
+# en= A big change that comes out of nowhere can leave anyone stunned. You don't have to make every decision right away. Look after the basics first: eat, rest, drink water, and keep someone close. If you want to tell me about it, I'm listening.
+ja? 大きなことが起きてどうしたらいいかわからない
+ja? 急に生活が変わってついていけない
+ja? すごいことが起きてまだ呆然としてる
+ja= 突然の大きな変化には、誰だって呆然としちゃうよ。全部すぐに決めなくて大丈夫。まずは基本を大事にしよう。食べる、休む、水を飲む、そばに誰かいてもらう。話したくなったら聞くよ。
+
+@07
+# th? เครียดจนทำอะไรไม่ได้เลย ได้แต่นั่งนิ่ง
+# th? งานกองเต็มแต่ทำอะไรไม่ได้ ค้างไปหมด
+# th? ท่วมท้นจนแข็งทื่อ ไม่ขยับเลย
+# en? so overwhelmed i can't do anything
+# en? i'm frozen and doing nothing
+# en? too much to do so i just shut down
+# th= พอเรื่องเยอะเกินไป สมองบางทีก็กดปุ่มหยุดเอง ไม่ใช่ความขี้เกียจนะ ลองขยับตัวนิดเดียวก่อน ลุกยืน ดื่มน้ำ แล้วเลือกงานที่ทำได้ใน 2 นาที เช่น เปิดไฟล์เดียว พอได้เริ่มแล้วจะเบาขึ้นนิดนึง
+# en= When there's too much, the brain sometimes hits pause on its own. That isn't laziness. Start with a tiny movement: stand up, drink some water, then choose one thing you can do in two minutes, like opening one file. Starting usually makes it feel a little lighter.
+ja? キャパオーバーで何もできない
+ja? 固まって何も手につかない
+ja? やること多すぎてフリーズしてる
+ja= 多すぎると、脳が勝手に一時停止しちゃうことがあるんだ。怠けてるんじゃないよ。小さく動くところから始めよう。立ち上がって水を飲んで、2分でできることを一つ選んでみて。たとえばファイルを一つ開くだけ。始めると少し軽くなることが多いよ。
+
+@08
+# th? อยากหนีไปจากทุกอย่าง
+# th? อยากทิ้งทุกอย่างแล้วไปไกล ๆ
+# th? อยากลาออกจากทุกเรื่องในชีวิต
+# en? i want to quit everything and run away
+# en? i just want to escape from it all
+# en? i want to drop everything and leave
+# th= อยากหนีแบบนี้ แปลว่าคุณเหนื่อยมาจริง ๆ นะ ความรู้สึกนี้บอกว่าต้องการพัก ไม่ใช่ว่าคุณทำอะไรผิด ลองหาช่วงหนีสั้น ๆ ที่ทำได้วันนี้ เช่น เดินคนเดียว 10 นาที หรือปิดมือถือหนึ่งชั่วโมง ตอนนี้อยากพักจากเรื่องไหนที่สุด?
+# en= Wanting to run away tells me you're really worn out. It's a signal that you need rest, not that you did anything wrong. Maybe take a small escape today, like ten minutes walking alone or your phone off for an hour. Which part do you most need a break from?
+ja? 全部投げ出して逃げたい
+ja? どこか遠くに行きたい
+ja? もう全部やめてどっか行きたい
+ja= 逃げたくなるのは、本当にくたくたになってるサインだよ。何か間違えたわけじゃなくて、休みが必要ってこと。今日は小さな逃避をしてみよう。10分ひとりで歩くとか、1時間スマホの電源を切るとか。いちばん離れたいのはどの部分？
+
+@09
+# th? คนเยอะเสียงดังจนรู้สึกท่วมท้น
+# th? อยู่ในที่วุ่นวายแล้วเหนื่อยใจมาก
+# th? เสียงดังรอบตัวทำให้ไม่ไหว
+# en? too much noise and people, i'm overwhelmed
+# en? crowded places overwhelm me
+# en? all the noise around me is too much
+# th= เสียงและคนเยอะ ๆ ทำให้ระบบประสาทเหนื่อยได้จริงนะ ถ้าทำได้ หามุมเงียบ ๆ หรือใส่หูฟังสักพัก แล้วหายใจออกช้า ๆ ให้ร่างกายได้ลดความตื่นตัวลงทีละนิด
+# en= Lots of noise and people can genuinely tire your nervous system. If you can, find a quiet corner or put on headphones for a bit, and breathe out slowly to let your body settle little by little.
+ja? 人混みと音でぐったり
+ja? 人が多いところ苦手でしんどい
+ja? 周りがうるさすぎて無理
+ja= 音や人の多さって、本当に神経を疲れさせるんだよね。できたら静かな場所を探すか、イヤホンをしてしばらく過ごしてみて。ゆっくり息を吐いて、体を少しずつ落ち着かせよう。
+
+@10
+# th? เครียดจนร้องไห้ออกมาเลย
+# th? ท่วมท้นจนน้ำตาไหล
+# th? นั่งร้องไห้เพราะเรื่องเยอะเกิน
+# en? so overwhelmed i started crying
+# en? i'm crying because it's all too much
+# en? stress made me burst into tears
+# th= ร้องไห้ออกมาได้เลยนะ มันคือวิธีที่ร่างกายปล่อยความตึงออกไป ไม่ได้แปลว่าคุณอ่อนแอ พอน้ำตาเริ่มซา ลองวางมือที่อก หายใจช้า ๆ แล้วบอกตัวเองเบา ๆ ว่า วันนี้หนักจริง ๆ แต่ฉันกำลังดูแลตัวเองอยู่
+# en= It's okay to cry. It's one way your body lets the pressure out, and it doesn't mean you're weak. When the tears ease, rest a hand on your chest, breathe slowly, and gently tell yourself: today is really hard, and I'm taking care of myself.
+ja? キャパオーバーで泣いちゃった
+ja? いろいろありすぎて泣けてきた
+ja? ストレスで急に涙が出た
+ja= 泣いていいんだよ。体が圧を外に出すやり方の一つで、弱いってことじゃないからね。涙が落ち着いたら、胸に手を当ててゆっくり呼吸して、やさしく自分に言ってみて。「今日は本当に大変だった、私はちゃんと自分を大事にしてる」。

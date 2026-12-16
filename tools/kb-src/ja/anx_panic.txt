@@ -1,0 +1,142 @@
+# anx_panic — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? ใจเต้นแรงมากตอนนี้
+# th? ใจสั่นมาก หยุดไม่ได้
+# th? หัวใจเต้นเร็วมากตอนนี้ กลัว
+# en? my heart is racing right now
+# en? heart pounding and i'm scared
+# en? my heart is beating so fast
+# th= ฉันอยู่ตรงนี้นะ ค่อย ๆ หายใจกับฉัน สูดเข้าทางจมูก สูดต่ออีกนิด แล้วผ่อนออกทางปากยาว ๆ ทำซ้ำช้า ๆ ความรู้สึกนี้จะค่อย ๆ ลดลง ถ้ามีเจ็บหน้าอกหรือจะเป็นลม กดปุ่มขอความช่วยเหลือได้ทันทีนะ
+# en= I'm right here. Breathe with me: in through your nose, a little more, then a long slow breath out through your mouth. Again, slowly. This feeling will ease. If you have chest pain or feel faint, tap the help button right away.
+ja? 今心臓がバクバクしてる
+ja? 動悸がしてこわい
+ja? 心臓がすごく速い
+ja= わたしはここにいるよ。一緒に呼吸しよう。鼻から吸って、もう少し吸って、口から長くゆっくり吐く。もう一回、ゆっくりね。この感じはおさまっていくよ。胸が痛かったり、気が遠くなりそうなら、すぐにヘルプボタンを押してね。
+
+@02
+# th? หายใจไม่ทั่วท้อง กลัวมาก
+# th? หายใจไม่อิ่ม รู้สึกจะขาดอากาศ
+# th? หายใจติดขัด ตื่นตระหนก
+# en? i can't breathe properly and i'm scared
+# en? i feel like i can't get enough air
+# en? short of breath and panicking
+# th= รู้สึกหายใจไม่อิ่มน่ากลัวมากนะ ลองเน้นที่หายใจออกแทน ผ่อนลมออกทางปากช้า ๆ เหมือนเป่าเทียนเบา ๆ แล้วปล่อยให้ลมหายใจเข้ามาเอง ทำสัก 5 รอบ ถ้าหายใจลำบากจริง ๆ หรือไม่ดีขึ้น ขอความช่วยเหลือทางการแพทย์ได้เลยนะ
+# en= Feeling like you can't get enough air is frightening. Focus on the out-breath instead: breathe out slowly through your mouth, like gently blowing on a candle, and let the in-breath come by itself. Do about five. If breathing is truly hard or not improving, please get medical help.
+ja? うまく息ができなくてこわい
+ja? 空気が足りない感じ
+ja? 息苦しくてパニック
+ja= 空気が足りない感じって本当にこわいよね。吐くほうに集中してみて。ろうそくをそっと吹くみたいに口からゆっくり吐いて、吸うのは自然にまかせよう。5回くらい。本当に息が苦しかったり、よくならなかったりしたら、医療の助けを求めてね。
+
+@03
+# th? รู้สึกว่าอาการแพนิคกำลังจะมา
+# th? เริ่มตื่นตระหนกแล้ว
+# th? รู้สึกจะแพนิค
+# en? i feel a panic attack coming
+# en? i'm starting to panic
+# en? panic is building up
+# th= ขอบคุณที่บอกฉันก่อนนะ ลองวางเท้าแนบพื้นให้แน่น รู้สึกถึงน้ำหนักตัว แล้วบอกตัวเองว่า นี่คือคลื่น มันขึ้นแล้วก็ลงเสมอ หายใจออกยาว ๆ แล้วมองหาของ 5 อย่างรอบตัว
+# en= Thank you for telling me early. Press your feet firmly into the floor and feel your weight. Tell yourself: this is a wave, and waves rise and fall. Breathe out slowly, and find five things you can see around you.
+ja? パニック発作が来そう
+ja? パニックになりかけてる
+ja? だんだんパニックになってきた
+ja= 早めに教えてくれてありがとう。足で床をぐっと踏んで、自分の重さを感じてみて。「これは波。波は上がって、また下がる」って自分に言おう。ゆっくり吐いて、周りに見えるものを5つ探してね。
+
+@04
+# th? อยู่ในที่คนเยอะแล้วตื่นตระหนก
+# th? ในห้างคนแน่น ใจสั่นมาก
+# th? อยู่ในที่แออัดแล้วหายใจไม่ออก
+# en? i panic in crowded places
+# en? in a crowded mall and my heart is racing
+# en? crowds make me panic
+# th= ที่คนเยอะทำให้ร่างกายตื่นตัวได้ง่ายนะ ถ้าทำได้ ค่อย ๆ เดินไปมุมที่โล่งกว่า แตะผนังหรือของเย็น ๆ แล้วหายใจออกยาว ๆ บอกตัวเองว่า ฉันปลอดภัย ร่างกายแค่ตื่นตัวเกินไป มันจะค่อย ๆ สงบลง
+# en= Crowded places can easily put the body on alert. If you can, move slowly to a more open spot, touch a wall or something cool, and breathe out long and slow. Tell yourself: I'm safe, my body is just on high alert, and it will settle.
+ja? 人混みでパニックになる
+ja? 混んでるショッピングモールで動悸がする
+ja? 人が多いとパニックになりそう
+ja= 人の多い場所は、体を警戒モードにしやすいんだ。できたら、ゆっくり広いところへ移動して、壁やひんやりしたものに触れて、長くゆっくり吐こう。「わたしは安全。体が警戒してるだけ、ちゃんと落ち着いていく」って自分に言ってみて。
+
+@05
+# th? ใจสั่นตอนอยู่บนรถไฟฟ้า
+# th? กำลังประชุมแล้วตื่นตระหนก
+# th? แพนิคที่ทำงาน ไม่อยากให้ใครเห็น
+# en? panicking on the train right now
+# en? panic attack in the middle of a meeting
+# en? panicking at work and don't want anyone to notice
+# th= ทำได้เงียบ ๆ ไม่มีใครเห็นนะ กดปลายนิ้วเข้าหากันแน่น ๆ รู้สึกถึงแรงกด หายใจออกทางจมูกช้า ๆ ให้ยาวกว่าเข้า นับถอยหลังจาก 10 ในใจ คลื่นนี้จะผ่านไป คุณทำได้ดีแล้ว
+# en= You can do this quietly, no one will notice. Press your fingertips together firmly and feel the pressure. Breathe out through your nose, longer than the in-breath. Count down from ten in your head. This wave will pass, and you're doing well.
+ja? 今電車の中でパニック
+ja? 会議中にパニックになった
+ja? 仕事中にパニック、誰にも気づかれたくない
+ja= こっそりできるから、誰にも気づかれないよ。指先同士をぐっと押し合わせて、その圧を感じてみて。鼻から、吸うより長く吐く。心の中で10から数を下っていこう。この波は過ぎていくよ、ちゃんとできてるよ。
+
+@06
+# th? กลัวว่าจะแพนิคอีก
+# th? กลัวอาการแพนิคจะกลับมา
+# th? ไม่กล้าออกไปไหนเพราะกลัวแพนิค
+# en? i'm scared of having another panic attack
+# en? afraid the panic will come back
+# en? i avoid going out because i fear panicking
+# th= กลัวว่ามันจะกลับมา เป็นเรื่องเข้าใจได้มากหลังเคยเจอประสบการณ์ที่น่ากลัว ลองจำไว้ว่าทุกครั้งที่ผ่านมา มันก็ผ่านไปได้ ถ้าเกิดบ่อยหรือเริ่มทำให้ไม่กล้าใช้ชีวิต ลองปรึกษาผู้เชี่ยวชาญ จะได้มีเครื่องมือรับมือที่มากขึ้นนะ
+# en= Fearing it'll come back makes sense after such a frightening experience. Remember that every time so far, it has passed. If it happens often or starts stopping you from living your life, talking to a professional can give you more tools.
+ja? またパニック発作が起きるのがこわい
+ja? パニックがまた来るんじゃないかって不安
+ja? パニックがこわくて外に出られない
+ja= あんなにこわい経験のあとだもの、また来るのがこわいのは当然だよ。これまで毎回、ちゃんと過ぎていったことを思い出してね。よく起きたり、生活のじゃまになり始めたりしたら、専門家と話すともっとたくさんの方法が手に入るよ。
+
+@07
+# th? มือสั่น เวียนหัว ใจเต้นแรง
+# th? ตัวสั่น มึนหัว ตกใจกลัว
+# th? มือเท้าเย็น ใจสั่น ทำไงดี
+# en? my hands are shaking and i feel dizzy
+# en? shaking, dizzy, heart racing
+# en? my body is trembling and i feel faint
+# th= ร่างกายกำลังตื่นตัวมากเลยนะ ลองนั่งลงก่อน ให้หลังพิงอะไรสักอย่าง แล้วหายใจออกช้า ๆ ทางปาก ถ้าเวียนหัวมาก จะเป็นลม หรือเจ็บหน้าอก กดปุ่มขอความช่วยเหลือเพื่อโทรหาหน่วยฉุกเฉินได้เลย
+# en= Your body is on very high alert. Sit down first, with your back against something, and breathe out slowly through your mouth. If you feel very dizzy, faint, or have chest pain, tap the help button to call emergency services.
+ja? 手が震えてめまいがする
+ja? 震えるしクラクラするし動悸もする
+ja? 体が震えて気が遠くなりそう
+ja= 体がすごく警戒モードになってるね。まず座って、背中を何かにもたれさせて、口からゆっくり吐こう。ひどいめまいや、気が遠くなる感じ、胸の痛みがあったら、ヘルプボタンから救急に連絡してね。
+
+@08
+# th? เห็นข้อความแล้วใจสั่นเลย
+# th? ได้รับอีเมลจากหัวหน้าแล้วตื่นตระหนก
+# th? เปิดแชตแล้วใจหล่นวูบ
+# en? a message made me panic
+# en? an email from my boss sent me into panic
+# en? i saw a text and my heart dropped
+# th= ข้อความบางอย่างทำให้ร่างกายตกใจได้ทันทีเลยนะ ยังไม่ต้องตอบตอนนี้ วางมือถือลงก่อน ถอนหายใจยาวสองครั้ง แล้วรอให้ใจสงบลงอีกนิด ค่อยกลับมาอ่านใหม่ อะไรที่ดูน่ากลัวตอนนี้ มักเบาลงเมื่อเราใจเย็นแล้ว
+# en= Some messages can startle the body instantly. You don't need to reply right now. Put the phone down, take two long sighs, and wait for your heart to settle a little before reading it again. Things often look less frightening once you're calmer.
+ja? 一通のメッセージでパニックになった
+ja? 上司からのメールでパニック
+ja? 通知見た瞬間、血の気が引いた
+ja= メッセージ一つで体がびっくりすることってあるよね。今すぐ返さなくていいよ。スマホを置いて、長いため息を2回。心臓が少し落ち着いてから読み直そう。落ち着くと、そんなにこわく見えないことが多いよ。
+
+@09
+# th? รู้สึกเหมือนไม่ใช่ตัวเอง ทุกอย่างดูไม่จริง
+# th? ตอนตื่นตระหนกรู้สึกเหมือนลอย ๆ
+# th? รู้สึกหลุดออกจากตัวเองตอนแพนิค
+# en? during panic everything feels unreal
+# en? i feel detached from my body when i panic
+# en? it's like i'm not really here
+# th= ตอนตื่นตระหนก บางคนรู้สึกเหมือนลอย ๆ หรือทุกอย่างไม่จริง เป็นวิธีที่ร่างกายรับมือกับความตื่นตัวสูงนะ ลองแตะของรอบตัว รู้สึกถึงพื้นผิว ถือของเย็น ๆ แล้วพูดชื่อของที่เห็นออกมาเบา ๆ จะช่วยให้กลับมาอยู่กับตัวเองได้
+# en= During panic, some people feel floaty or like nothing is real. It's one way the body copes with very high alert. Touch things around you and feel their texture, hold something cool, and quietly name what you see. It helps bring you back to yourself.
+ja? パニックのとき全部が現実じゃない感じ
+ja? パニックになると体から離れた感じがする
+ja? 自分がここにいないみたい
+ja= パニックのとき、ふわふわしたり、何も現実じゃないように感じたりする人もいるんだ。体がすごく強い警戒に対応してるやり方の一つだよ。周りのものに触れて手ざわりを感じて、ひんやりしたものを握って、見えるものを小さく口に出してみて。自分に戻ってくる助けになるよ。
+
+@10
+# th? ตอนแพนิคควรทำยังไง
+# th? มีวิธีรับมือแพนิคไหม
+# th? ถ้าเกิดอาการตื่นตระหนกต้องทำอะไร
+# en? what should i do during a panic attack
+# en? how do i handle panic attacks
+# en? tips for panic
+# th= เวลาตื่นตระหนก ลองจำสามอย่างนะ หนึ่ง หายใจออกให้ยาวกว่าเข้า สอง วางเท้าแนบพื้นแล้วมองของรอบตัว สาม บอกตัวเองว่านี่คือคลื่นที่จะผ่านไป ถ้าเกิดบ่อยหรือมีอาการทางกายที่น่ากังวล ไปพบหมอเพื่อความสบายใจนะ
+# en= During panic, remember three things. One: breathe out longer than you breathe in. Two: feet on the floor, eyes on the things around you. Three: tell yourself it's a wave that will pass. If it happens often or you have worrying physical symptoms, see a doctor for peace of mind.
+ja? パニック発作のときどうすればいい？
+ja? パニック発作の乗り切り方
+ja? パニックになったときのコツ
+ja= パニックのときは3つを思い出して。1つ目、吸うより長く吐く。2つ目、足は床に、目は周りのものに。3つ目、「これは過ぎていく波」って自分に言う。よく起きたり、気になる体の症状があったりしたら、安心のためにお医者さんに診てもらってね。

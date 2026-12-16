@@ -1,0 +1,44 @@
+# care_friend_risk — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? เพื่อนโพสต์อะไรดาร์กๆ เป็นห่วงมาก
+# th? เพื่อนลงสตอรี่แปลกๆ ดูหม่นมาก
+# th? เพื่อนโพสต์เหมือนบอกลา
+# en? my friend posts really dark stuff and i'm worried
+# en? my friend's stories sound like goodbye
+# en? worried about my friend's dark posts
+# th= เป็นห่วงเพื่อนแบบนี้แสดงว่าคุณใส่ใจเขามากนะ เรื่องนี้ต้องการคนจริงช่วย ลองทักไปถามเขาตรง ๆ ด้วยความห่วงใย และถ้ากังวลว่าเขาอาจไม่ปลอดภัย โทรสายด่วนในปุ่มช่วยเหลือเพื่อขอคำแนะนำ หรือบอกผู้ใหญ่ที่ไว้ใจทันทีนะ
+# en= Worrying like this shows how much you care. This needs real people. Message them directly and kindly, and if you fear they may not be safe, call the line on the help button for guidance or tell a trusted adult right away.
+ja? 友だちがすごく暗い投稿をしてて心配
+ja? 友だちのストーリーがお別れみたい
+ja? 友だちの暗い投稿が気になる
+ja= こんなに心配してるのは、それだけ大切に思ってるからだね。これは本物の人の助けが必要なことだよ。やさしく直接メッセージを送って、安全じゃないかもしれないと思ったら、ヘルプボタンの相談ラインに電話してアドバイスをもらうか、信頼できる大人にすぐ伝えてね。
+
+@04
+# th? เพื่อนเปลี่ยนไปมาก เงียบ แจกของ
+# th? เพื่อนดูแปลกไป ไม่สนใจอะไรเลย กังวลว่าจะไม่ปลอดภัย
+# th? คนในบ้านพูดเหมือนไม่อยากอยู่ตรงนี้แล้ว
+# en? my friend has changed suddenly and is giving things away
+# en? i'm afraid a family member isn't safe
+# en? my friend seems very different and i'm scared for them
+# th= การเปลี่ยนแปลงแบบนี้น่าเป็นห่วงจริง ๆ และคุณสังเกตได้ดีมากนะ ไม่ต้องรับมือคนเดียว อยู่กับเขาหรือติดต่อเขาไว้ แล้วโทรสายด่วนในปุ่มช่วยเหลือ หรือบอกคนในครอบครัวของเขาหรือผู้ใหญ่ที่ไว้ใจตอนนี้เลยนะ
+# en= Changes like this are truly worrying, and you noticed something important. You don't have to handle it alone. Stay with them or keep in contact, and call the line on the help button, or tell their family or a trusted adult now.
+ja? 友だちが急に変わって、物を人にあげてる
+ja? 家族の誰かが安全じゃない気がしてこわい
+ja? 友だちの様子がすごく違って心配
+ja= こういう変化は本当に心配だよね。大事なことに気づけたよ。ひとりで抱えなくていいんだ。そばにいるか、連絡をとり続けて、ヘルプボタンの相談ラインに電話するか、その人の家族や信頼できる大人に今すぐ伝えてね。
+
+@06
+# th? เพื่อนขอให้เก็บเป็นความลับ แต่เราเป็นห่วงมาก
+# th? สัญญากับเพื่อนว่าจะไม่บอกใคร แต่กลัวเขาไม่ปลอดภัย
+# th? ควรบอกคนอื่นไหม เพื่อนห้ามบอก
+# en? my friend made me promise to keep a secret but i'm worried
+# en? should i tell someone even though my friend asked me not to
+# en? i promised not to tell but i'm scared for my friend
+# th= ติดอยู่ระหว่างสัญญากับความห่วง หนักใจมากนะ เมื่อเรื่องนี้เกี่ยวกับความปลอดภัยของเขา การบอกผู้ใหญ่หรือคนที่ช่วยได้คือการปกป้องเพื่อน ไม่ใช่การหักหลัง ลองโทรสายด่วนในปุ่มช่วยเหลือเพื่อปรึกษาก่อนก็ได้นะ
+# en= Being caught between a promise and your worry is so hard. When it's about their safety, telling an adult or someone who can help is protecting your friend, not betraying them. You can call the line on the help button first to talk it through.
+ja? 友だちに秘密にしてって言われたけど心配
+ja? 言わないでって頼まれたけど誰かに話すべき？
+ja? 言わないって約束したけど友だちが心配でこわい
+ja= 約束と心配のあいだで板ばさみになるのは、本当につらいよね。その人の安全にかかわるときは、大人や助けられる人に伝えるのは、裏切りじゃなくて友だちを守ることなんだ。まずヘルプボタンの相談ラインに電話して、一緒に考えてもらってもいいよ。

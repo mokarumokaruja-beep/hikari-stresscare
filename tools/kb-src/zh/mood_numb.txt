@@ -1,0 +1,44 @@
+# mood_numb — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? ไม่รู้สึกอะไรเลย
+# th? ใจชาๆ ไม่รู้สึกอะไร
+# th? ข้างในว่างเปล่า
+# en? i feel nothing
+# en? i feel empty inside
+# en? i'm just numb
+# th= ความรู้สึกชา ๆ บางทีเป็นวิธีที่ใจปิดตัวเองชั่วคราวหลังเหนื่อยมานานนะ ลองเริ่มจากประสาทสัมผัสเล็ก ๆ จับแก้วน้ำอุ่น ฟังเสียงรอบตัวสามเสียง หรือเดินรับลมกับฉัน ถ้าชาแบบนี้นานหลายสัปดาห์ การคุยกับผู้เชี่ยวชาญช่วยได้นะ
+# en= Feeling numb is sometimes the mind's way of switching off for a while after being tired for too long. Start with small senses: hold a warm cup, notice three sounds around you, or walk in the breeze with me. If the numbness lasts for weeks, talking with a professional can help.
+zh? 什么感觉都没有
+zh? 心里空空的
+zh? 整个人麻木了
+zh= 麻木有时是心累了太久之后，暂时关机的一种方式。从小小的感官开始：捧一杯热的、留意身边三种声音，或者跟我在微风里走走。如果麻木持续好几周，跟专业人士聊聊会有帮助。
+
+@03
+# th? ใช้ชีวิตไปวันๆ เหมือนหุ่นยนต์
+# th? ทำทุกอย่างตามหน้าที่ แต่ไม่มีความรู้สึก
+# th? แต่ละวันผ่านไปเหมือนกันหมด
+# en? i'm just going through the motions
+# en? i feel like a robot every day
+# en? the days all blur together
+# th= ใช้ชีวิตแบบอัตโนมัติจนวันเหมือนกันหมด ทำให้ใจห่างจากตัวเองได้นะ ลองใส่สิ่งเล็ก ๆ ที่ต่างไปในวันนี้หนึ่งอย่าง เช่น เดินทางอื่น หรือกินของที่ไม่เคยลอง ถ้ารู้สึกแบบนี้เกือบทุกวันนานกว่าสองสัปดาห์ แบบคัดกรองสั้น ๆ ด้านล่างช่วยเช็กเบื้องต้นได้ ไม่ใช่การวินิจฉัย
+# en= Living on autopilot until every day looks the same can make you feel far from yourself. Add one small different thing today, like a new route or a food you've never tried. If you've felt this way most days for over two weeks, the short screening below is a first check, not a diagnosis.
+zh? 每天都在机械地过日子
+zh? 感觉自己每天像个机器人
+zh? 每天都一样 分不清了
+zh= 一直像开着自动驾驶，每天都一模一样，会让人觉得离自己好远。今天加一点点不一样，比如换一条路，或者尝一种没吃过的东西。如果两周以上大多数日子都这样，下面的简短筛查是初步检查，不是诊断。
+
+@10
+# th? อยากกลับมารู้สึกอะไรบ้าง
+# th? อยากรู้สึกดีใจหรือเสียใจเหมือนเดิม
+# th? คิดถึงตอนที่ยังรู้สึกมีชีวิตชีวา
+# en? i want to feel something again
+# en? i miss feeling happy or sad like normal
+# en? i want to feel alive again
+# th= อยากกลับมารู้สึกอีกครั้ง แปลว่าใจคุณยังมองหาชีวิตอยู่นะ ซึ่งสำคัญมาก ลองทำกิจกรรมเล็กที่เคยชอบสักสิบนาที โดยไม่ต้องคาดหวังว่าจะสนุก ความรู้สึกมักกลับมาทีละนิด และการเล่าเรื่องนี้ให้คนที่ไว้ใจหรือผู้เชี่ยวชาญฟังก็ช่วยได้นะ
+# en= Wanting to feel again means part of you is still reaching for life, and that matters a lot. Try ten minutes of something you used to enjoy, without expecting it to be fun. Feelings tend to return little by little. Telling someone you trust or a professional can help too.
+zh? 想重新有感觉
+zh? 怀念正常地开心或难过
+zh? 想重新感觉自己活着
+zh= 想重新有感觉，说明你心里有一部分还在伸手够向生活，这很重要。试着做十分钟以前喜欢的事，不期待它好玩。感受往往会一点一点回来。告诉信任的人或专业人士，也会有帮助。

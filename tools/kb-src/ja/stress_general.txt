@@ -1,0 +1,145 @@
+# stress_general — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? เครียดมาก
+# th? ตอนนี้เครียดสุด ๆ เลย
+# th? ช่วงนี้เครียดจัง
+# en? i'm so stressed
+# en? feeling really stressed right now
+# en? stressed out today
+# th= เครียดแบบนี้ร่างกายคงตึงอยู่ด้วยแน่ ๆ ขอบคุณที่บอกฉันนะ ลองหายใจเข้าทางจมูก สูดต่ออีกนิด แล้วผ่อนออกทางปากยาว ๆ สัก 2 รอบ ตอนนี้อะไรหนักใจที่สุด?
+# th= ฟังดูหนักอยู่นะ {s} ไม่ต้องแก้ทุกอย่างตอนนี้ก็ได้ ขอแค่ 1 นาทีให้ร่างกายได้พักก่อน ลุกขยับตัวหรือหายใจออกยาว ๆ ก็ช่วยบอกร่างกายว่าปลอดภัยแล้ว
+# en= That sounds like a lot to carry, and thank you for telling me. Try one long sigh with me: breathe in through your nose, sip in a little more, then let it all out slowly through your mouth. What's weighing on you most right now?
+# en= Stress lives in the body too, {s}. You don't have to fix everything right now. Give your body one minute first: a stretch, a short walk, or a slow breath out tells it the danger has passed.
+ja? ストレスやばい
+ja? 今めっちゃストレスたまってる
+ja? 今日ストレスすごい
+ja= たくさん抱えてるんだね、話してくれてありがとう。一緒に長いため息をしてみよう。鼻から吸って、もうひと口吸い足して、口からゆっくり全部吐く。今いちばん重いのはどんなこと？
+ja= {s} ストレスは体にもたまるんだよ。今すぐ全部解決しなくて大丈夫。まずは体に1分あげよう。伸びをする、少し歩く、ゆっくり息を吐く。それだけで「もう大丈夫」って体に伝わるよ。
+
+@02
+# th? เครียดแต่ไม่รู้ว่าเครียดเรื่องอะไร
+# th? รู้สึกเครียดโดยไม่มีสาเหตุ
+# th? ไม่รู้ทำไมถึงเครียด
+# en? stressed but i don't know why
+# en? i feel stressed for no reason
+# en? can't figure out what's stressing me
+# th= บางทีความเครียดก็มาจากเรื่องเล็ก ๆ หลายเรื่องรวมกันจนมองไม่ออกว่ามาจากไหน ไม่แปลกเลยนะ ลองเขียนทุกอย่างที่วนในหัวออกมาสัก 2 นาที ไม่ต้องเรียง แล้วดูว่ามีเรื่องไหนโผล่มาบ่อยที่สุด
+# en= Sometimes stress comes from lots of small things piling up, so no single cause stands out. That's really common. Try a two-minute brain dump: write everything in your head, no order needed, then see which thing shows up the most.
+ja? なんかわかんないけどストレス感じる
+ja? 理由ないのにずっとストレス
+ja? 何がストレスなのか自分でもわからない
+ja= 小さなことが少しずつ積み重なると、はっきりした原因が見えないこともあるよ。よくあることだからね。2分だけ頭の中を全部書き出してみて。順番はバラバラでいいよ。いちばん何度も出てくるのはどれかな。
+
+@03
+# th? เครียดสะสมมาหลายอาทิตย์แล้ว
+# th? เครียดมานานมาก ไม่หายสักที
+# th? ความเครียดสะสมเยอะจนเหนื่อย
+# en? i've been stressed for weeks
+# en? the stress just keeps building up
+# en? stressed for a long time and it won't go away
+# th= เครียดสะสมนานแบบนี้ ไม่แปลกเลยที่จะรู้สึกล้า ร่างกายไม่ได้ปลดความตึงออกมานานแล้ว ลองให้มันได้ปล่อยวันละนิด เช่น เกร็งแล้วคลายกล้ามเนื้อ 3 นาที หรือเดินเร็ว ๆ สักพัก ถ้าอยากรู้ระดับความเครียด ลองทำแบบประเมินด้านล่างได้นะ
+# en= Weeks of stress without a real release would wear anyone down. Stress needs a way out of the body, not only a fix for the problem. A few minutes of tensing and releasing your muscles, or a brisk walk, each day can help. If you'd like a sense of your stress level, the check below takes a few minutes.
+ja? もう何週間もストレスがたまってる
+ja? ストレスがどんどん積み重なっていく
+ja? ずっとストレスが抜けない
+ja= 何週間も発散できずにいたら、誰だってすり減っちゃうよ。ストレスは問題を片づけるだけじゃなく、体の外に出してあげることも大事なんだ。毎日数分、筋肉にぎゅっと力を入れてゆるめたり、早歩きしたりしてみて。ストレス度を知りたかったら、下のチェックが数分でできるよ。
+
+@04
+# th? เรื่องเล็ก ๆ หลายเรื่องรวมกันจนเครียด
+# th? มีเรื่องจุกจิกเต็มไปหมด
+# th? เรื่องเยอะไปหมดทุกทาง ทั้งงานทั้งบ้าน
+# en? lots of little things are stressing me
+# en? so many small things piling up
+# en? stressed about everything at once, work and home
+# th= เรื่องเล็กหลายเรื่องรวมกันก็หนักพอ ๆ กับเรื่องใหญ่เรื่องเดียวนะ ลองแยกเป็นสองกอง กองที่ทำได้ภายในวันนี้ กับกองที่รอได้ แล้วเลือกจากกองแรกแค่เรื่องเดียวที่เล็กที่สุดก่อน
+# en= Lots of small things can weigh as much as one big thing. Try sorting them into two piles: things you can do today, and things that can wait. Then pick just the smallest one from the first pile.
+ja? 細かいことがいっぱいでストレス
+ja? 小さいことが山積み
+ja? 仕事も家のことも全部いっぺんに来てしんどい
+ja= 小さいことがたくさん集まると、大きなこと一つと同じくらい重くなるよね。「今日できること」と「あとでいいこと」の2つに分けてみて。それから最初の山から、いちばん小さいのを一つだけ選ぼう。
+
+@05
+# th? เครียดจนแน่นหน้าอก ไหล่ตึงไปหมด
+# th? เครียดจนปวดคอปวดบ่า
+# th? ร่างกายตึงเพราะเครียด
+# en? so stressed my shoulders are tight
+# en? my chest feels tight from stress
+# en? stress is making my whole body tense
+# th= ร่างกายเก็บความเครียดไว้จริง ๆ นะ ลองยกไหล่ขึ้นไปใกล้หูค้างไว้ 5 วินาที แล้วปล่อยลงพร้อมหายใจออก ทำ 3 ครั้ง ถ้าแน่นหน้าอกมากหรือเจ็บผิดปกติ ไปหาหมอให้สบายใจด้วยนะ
+# en= Your body really does hold on to stress. Try lifting your shoulders up toward your ears, hold for five seconds, then drop them as you breathe out. Do it three times. If the tightness is strong or feels like pain, please get it checked by a doctor so you can feel at ease.
+ja? ストレスで肩がガチガチ
+ja? ストレスで胸がぎゅっとなる
+ja? ストレスで体じゅう力が入ってる
+ja= 体って本当にストレスをためこむんだよね。肩を耳のほうへぐっと上げて5秒キープ、息を吐きながらストンと下ろす。これを3回。こわばりが強かったり痛みっぽかったりしたら、安心のためにお医者さんに診てもらってね。
+
+@06
+# th? เครียดจนหงุดหงิดใส่คนอื่น
+# th? เครียดแล้วเผลอวีนใส่คนที่บ้าน
+# th? เครียดจนพูดแรงกับเพื่อน
+# en? i'm so stressed i keep snapping at people
+# en? stress makes me snap at my family
+# en? i was rude to someone because i'm stressed
+# th= พอเครียดเต็มแก้ว อะไรนิดเดียวก็ล้นออกมาได้ ไม่ได้แปลว่าคุณเป็นคนไม่ดีนะ ลองหาจังหวะพักสั้น ๆ ก่อนตอบคน เช่น หายใจออกยาว ๆ สองครั้ง แล้วถ้าพร้อม ค่อยบอกเขาว่า ขอโทษนะ ช่วงนี้เครียดมาก
+# en= When your stress cup is full, even small things spill over. It doesn't make you a bad person. Try a tiny pause before you respond, like two long breaths out. When you're ready, a simple "sorry, I've been really stressed" goes a long way.
+ja? ストレスで人に当たっちゃう
+ja? ストレスで家族にきつく言っちゃった
+ja? イライラして人に冷たくしちゃった
+ja= ストレスのコップがいっぱいだと、小さなことでもあふれちゃうんだよね。それであなたが悪い人になるわけじゃないよ。返事する前に、長く息を吐くのを2回してみて。落ち着いたら「ごめん、最近ちょっと余裕なくて」の一言で十分伝わるよ。
+
+@07
+# th? เครียดแต่ไม่มีเวลาพักเลย
+# th? ไม่มีเวลาแม้แต่จะหายใจ
+# th? ยุ่งจนไม่ได้พักสักนาที
+# en? stressed and no time to rest
+# en? i don't even have time to breathe
+# en? too busy to take any break
+# th= ยุ่งจนไม่มีช่องว่างเลยนี่เหนื่อยจริง ๆ นะ พักไม่ต้องยาวก็ได้ แค่ 60 วินาทีระหว่างงาน ลุกยืน ยืดแขน หายใจออกยาว ๆ ก็นับเป็นการพักแล้ว ลองแทรกสักครั้งก่อนเริ่มงานถัดไปนะ
+# en= Having no gap at all is exhausting. A break doesn't need to be long. Sixty seconds between tasks to stand, stretch your arms and breathe out slowly still counts. Try slipping one in before your next task.
+ja? 忙しすぎて休む暇もない
+ja? 息つく暇もない
+ja? 休憩とる時間すらない
+ja= すき間がまったくないのは本当に疲れるよね。休憩は長くなくていいんだよ。作業の合間に60秒、立って腕を伸ばしてゆっくり息を吐く、それも立派な休憩。次の作業の前にひとつ入れてみよう。
+
+@08
+# th? ทำไมเราเครียดง่ายจัง
+# th? เป็นคนเครียดง่าย ทำไงดี
+# th? ทำไมแค่นิดเดียวก็เครียดแล้ว
+# en? why do i get stressed so easily
+# en? i stress out over everything, why
+# en? how do i stop getting stressed so easily
+# th= บางช่วงที่เราพักน้อย นอนน้อย หรือแบกหลายเรื่อง ร่างกายจะไวต่อความเครียดกว่าปกติ ไม่ใช่ว่าคุณอ่อนแอนะ ลองดูพื้นฐานก่อน วันนี้ได้กินข้าว ดื่มน้ำ และพักสายตาบ้างหรือยัง?
+# en= When we're short on rest or carrying a lot, the body gets more sensitive to stress. It's not a weakness. Start with the basics: have you eaten, had water and given your eyes a rest today?
+ja? なんでこんなにすぐストレス感じるんだろ
+ja? 何にでもストレス感じちゃう
+ja? ストレスに弱いのどうにかしたい
+ja= 休めていなかったり、たくさん抱えていたりすると、体はストレスに敏感になるんだ。弱いからじゃないよ。まずは基本から。今日はごはんと水、とれたかな。目は休ませてあげられた？
+
+@09
+# th? วันนี้แย่มาก เครียดสุด ๆ ขอระบายหน่อย
+# th? เจอวันหนัก ๆ มา เครียดมาก
+# th? เพิ่งเจอเรื่องเครียดมาทั้งวัน
+# en? had a really stressful day
+# en? today was so stressful i need to let it out
+# en? stressful day, just need to unload
+# th= เล่ามาได้เลยนะ ฉันฟังอยู่ วันที่หนักแบบนี้ บางทีแค่ได้พูดออกมาก็เบาลงนิดนึง พอเล่าเสร็จแล้ว ลองให้ร่างกายปิดวันด้วยการเดินช้า ๆ หรืออาบน้ำอุ่นนะ
+# en= Tell me about it, I'm listening. On days this heavy, just saying it out loud can lighten things a little. After you've let it out, help your body close the day too, with a slow walk or a warm shower.
+ja? 今日めっちゃストレスな日だった
+ja? 今日しんどかった、ちょっと吐き出したい
+ja? ストレスやばい一日だった、聞いて
+ja= 聞かせて、ちゃんと聞いてるよ。重い日は、口に出すだけでも少し軽くなるからね。吐き出したら、体にも一日の終わりを教えてあげよう。ゆっくり散歩したり、あったかいシャワーを浴びたり。
+
+@10
+# th? เครียดแล้วกินไม่หยุด
+# th? เครียดทีไรไถมือถือทั้งคืน
+# th? เครียดจนหาอะไรกินตลอด
+# en? i stress eat
+# en? when i'm stressed i just scroll for hours
+# en? i eat junk food every time i'm stressed
+# th= หลายคนก็หาที่พักใจแบบนี้ ไม่ต้องดุตัวเองนะ มันคือความพยายามดูแลตัวเองแบบหนึ่ง ลองเพิ่มทางเลือกอีกทางไว้ข้าง ๆ เช่น ก่อนหยิบขนมหรือมือถือ ลองเดินหรือหายใจยาว ๆ 2 นาทีก่อน แล้วค่อยตัดสินใจ
+# en= Lots of people reach for food or their phone when stressed. No need to scold yourself, it's your mind trying to find comfort. Try adding one more option: before you reach for a snack or your phone, take a two-minute walk or a few slow breaths, then decide.
+ja? ストレスでドカ食いしちゃう
+ja? ストレスたまると何時間もスマホ見ちゃう
+ja? ストレスでついジャンクフード食べる
+ja= ストレスがあると食べ物やスマホに手がのびる人は多いよ。自分を責めなくて大丈夫、心がほっとしたくてしてることだから。選択肢をもう一つ足してみよう。お菓子やスマホに手をのばす前に、2分歩くかゆっくり何回か呼吸して、それから決めてみて。

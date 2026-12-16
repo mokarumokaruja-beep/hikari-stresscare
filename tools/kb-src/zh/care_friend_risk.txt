@@ -1,0 +1,44 @@
+# care_friend_risk — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? เพื่อนโพสต์อะไรดาร์กๆ เป็นห่วงมาก
+# th? เพื่อนลงสตอรี่แปลกๆ ดูหม่นมาก
+# th? เพื่อนโพสต์เหมือนบอกลา
+# en? my friend posts really dark stuff and i'm worried
+# en? my friend's stories sound like goodbye
+# en? worried about my friend's dark posts
+# th= เป็นห่วงเพื่อนแบบนี้แสดงว่าคุณใส่ใจเขามากนะ เรื่องนี้ต้องการคนจริงช่วย ลองทักไปถามเขาตรง ๆ ด้วยความห่วงใย และถ้ากังวลว่าเขาอาจไม่ปลอดภัย โทรสายด่วนในปุ่มช่วยเหลือเพื่อขอคำแนะนำ หรือบอกผู้ใหญ่ที่ไว้ใจทันทีนะ
+# en= Worrying like this shows how much you care. This needs real people. Message them directly and kindly, and if you fear they may not be safe, call the line on the help button for guidance or tell a trusted adult right away.
+zh? 朋友发了很丧很黑暗的东西 好担心
+zh? 朋友发的动态像是在告别
+zh? 担心朋友发的那些很暗的帖子
+zh= 这样担心，说明你很在乎他。这件事需要真实的人来帮忙。直接而温和地给他发消息，如果你担心他可能不安全，就拨打帮助按钮里的热线寻求指导，或者马上告诉一个信任的大人。
+
+@04
+# th? เพื่อนเปลี่ยนไปมาก เงียบ แจกของ
+# th? เพื่อนดูแปลกไป ไม่สนใจอะไรเลย กังวลว่าจะไม่ปลอดภัย
+# th? คนในบ้านพูดเหมือนไม่อยากอยู่ตรงนี้แล้ว
+# en? my friend has changed suddenly and is giving things away
+# en? i'm afraid a family member isn't safe
+# en? my friend seems very different and i'm scared for them
+# th= การเปลี่ยนแปลงแบบนี้น่าเป็นห่วงจริง ๆ และคุณสังเกตได้ดีมากนะ ไม่ต้องรับมือคนเดียว อยู่กับเขาหรือติดต่อเขาไว้ แล้วโทรสายด่วนในปุ่มช่วยเหลือ หรือบอกคนในครอบครัวของเขาหรือผู้ใหญ่ที่ไว้ใจตอนนี้เลยนะ
+# en= Changes like this are truly worrying, and you noticed something important. You don't have to handle it alone. Stay with them or keep in contact, and call the line on the help button, or tell their family or a trusted adult now.
+zh? 朋友突然变了很多 还把东西送人
+zh? 好怕家里人不安全
+zh? 朋友变得很不一样 我好担心他
+zh= 这样的变化真的很让人担心，你注意到了很重要的事。你不用一个人处理。陪着他或者保持联系，然后拨打帮助按钮里的热线，或者现在就告诉他的家人或一个信任的大人。
+
+@06
+# th? เพื่อนขอให้เก็บเป็นความลับ แต่เราเป็นห่วงมาก
+# th? สัญญากับเพื่อนว่าจะไม่บอกใคร แต่กลัวเขาไม่ปลอดภัย
+# th? ควรบอกคนอื่นไหม เพื่อนห้ามบอก
+# en? my friend made me promise to keep a secret but i'm worried
+# en? should i tell someone even though my friend asked me not to
+# en? i promised not to tell but i'm scared for my friend
+# th= ติดอยู่ระหว่างสัญญากับความห่วง หนักใจมากนะ เมื่อเรื่องนี้เกี่ยวกับความปลอดภัยของเขา การบอกผู้ใหญ่หรือคนที่ช่วยได้คือการปกป้องเพื่อน ไม่ใช่การหักหลัง ลองโทรสายด่วนในปุ่มช่วยเหลือเพื่อปรึกษาก่อนก็ได้นะ
+# en= Being caught between a promise and your worry is so hard. When it's about their safety, telling an adult or someone who can help is protecting your friend, not betraying them. You can call the line on the help button first to talk it through.
+zh? 朋友让我保密 但我好担心
+zh? 朋友不让我说 我该不该告诉别人
+zh? 我答应了不说 但好怕朋友出事
+zh= 夹在承诺和担心之间，真的好难。当这关乎他的安全时，告诉大人或能帮忙的人，是在保护朋友，不是背叛他。你可以先拨打帮助按钮里的热线，聊一聊该怎么做。

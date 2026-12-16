@@ -1,0 +1,145 @@
+# life_money — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? เครียดเรื่องเงิน
+# th? เงินไม่พอใช้ เครียดมาก
+# th? ปัญหาการเงินทำให้เครียด
+# en? i'm stressed about money
+# en? money worries are stressing me out
+# en? financial stress is getting to me
+# th= เครียดเรื่องเงินเป็นความเครียดที่หนักมาก เพราะมันกระทบความรู้สึกปลอดภัยของเรา คุณไม่ได้อยู่คนเดียวนะ หลายคนก็เจอแบบนี้ ลองเริ่มจากก้าวเล็กที่สุด เช่น เขียนรายจ่ายที่ต้องจ่ายเดือนนี้ออกมาดูก่อน เห็นชัดแล้วใจมักสงบขึ้น
+# th= {s} เรื่องเงินทำให้นอนไม่หลับได้เลยนะ ลองแยกว่าอะไรที่ทำได้วันนี้ กับอะไรที่ต้องรอ แล้วทำแค่ข้อเดียวจากกองแรก ส่วนที่เหลือ หายใจออกยาว ๆ แล้วบอกตัวเองว่าจะจัดการทีละอย่าง
+# en= Money stress is especially heavy because it touches our sense of safety. You're not alone, so many people face this. Start with the smallest step, like writing down this month's must-pay expenses. Seeing it clearly often calms the mind.
+# en= {s} Money worries can keep you up at night. Separate what you can do today from what has to wait, and do just one thing from the first pile. For the rest, breathe out slowly and remind yourself you'll handle it one step at a time.
+ja? お金のことでストレス
+ja? お金の心配でしんどい
+ja? 金銭的なストレスがきつい
+ja= お金のストレスは、安心感に触れるから特に重いんだよね。あなただけじゃなく、たくさんの人が向き合ってることだよ。今月どうしても払うものを書き出す、みたいないちばん小さな一歩から始めよう。はっきり見えると、心は落ち着きやすいよ。
+ja= {s} お金の心配は夜も眠れなくさせるよね。今日できることと待つしかないことを分けて、最初の山から一つだけやってみて。残りは、ゆっくり息を吐いて「一歩ずつ何とかしていく」って自分に言ってあげよう。
+
+@02
+# th? เงินเดือนหมดก่อนสิ้นเดือน
+# th? ยังไม่ถึงสิ้นเดือนเงินหมดแล้ว
+# th? เงินไม่พอถึงเงินเดือนออก
+# en? my salary runs out before the end of the month
+# en? i'm broke before payday every month
+# en? money never lasts until the next paycheck
+# th= เงินหมดก่อนสิ้นเดือนทำให้กังวลวนไปทุกเดือนเลยนะ ลองดูว่าเงินไหลออกไปทางไหนบ้าง จดรายจ่ายสักหนึ่งอาทิตย์โดยไม่ต้องตัดสินตัวเอง แค่ให้เห็นภาพก่อน แล้วค่อยเลือกปรับแค่เรื่องเดียวที่ง่ายที่สุด
+# en= Running out before payday brings the same worry every month. Try seeing where the money goes: track spending for one week without judging yourself, just to get the picture. Then choose one easy thing to adjust.
+ja? 給料が月末までもたない
+ja? 毎月給料日前は金欠
+ja? 次の給料日までお金が続かない
+ja= 給料日前にお金が尽きると、毎月同じ不安がやってくるよね。お金の行き先を見てみよう。1週間だけ、自分を責めずに出費を記録して、全体をつかむだけ。それから簡単に変えられることを一つ選んでみて。
+
+@03
+# th? ไม่มีเงินเก็บเลย
+# th? ไม่มีเงินสำรองฉุกเฉิน กลัวมาก
+# th? ถ้าตกงานคงอยู่ได้ไม่ถึงเดือน
+# en? i have no savings
+# en? no emergency fund and it scares me
+# en? if i lost my job i couldn't last a month
+# th= ไม่มีเงินสำรองทำให้รู้สึกไม่มั่นคงได้มากเลยนะ และไม่ใช่เรื่องที่คุณต้องอาย คนไทยจำนวนมากก็อยู่ในสถานการณ์เดียวกัน ลองเริ่มเก็บแบบเล็กมาก ๆ เช่น วันละเหรียญหรือแบ่งไว้นิดหน่อยทุกครั้งที่เงินเข้า เริ่มเล็กแต่สม่ำเสมอช่วยให้ใจมั่นคงขึ้น
+# en= Having no safety net can make you feel very insecure, and it's nothing to be ashamed of. Many people are in the same situation. Start saving in a really small way, a coin a day or a small slice each time money comes in. Small but steady can help you feel steadier.
+ja? 貯金がまったくない
+ja? 緊急用のお金がなくてこわい
+ja? 仕事を失ったら1か月ももたない
+ja= 安全ネットがないと、すごく不安になるよね。恥ずかしいことじゃないよ、同じ状況の人はたくさんいるから。本当に小さく貯め始めてみて。1日1枚の小銭、お金が入るたびにほんの少し。小さくても続けると、気持ちが安定してくるよ。
+
+@04
+# th? มีค่าใช้จ่ายก้อนใหญ่ไม่คาดคิด
+# th? รถเสีย ต้องจ่ายเงินเยอะ เครียด
+# th? เจอค่าใช้จ่ายฉุกเฉิน ไม่รู้จะหาเงินจากไหน
+# en? an unexpected big expense came up
+# en? my car broke down and i can't afford it
+# en? emergency bill and i don't know how to pay
+# th= เจอค่าใช้จ่ายก้อนใหญ่แบบไม่ทันตั้งตัว ตกใจและเครียดเป็นธรรมดานะ ลองหายใจออกยาว ๆ ก่อน แล้วค่อยดูทางเลือกทีละข้อ เช่น ขอผ่อนจ่าย ถามราคาหลายที่ หรือขอความช่วยเหลือจากคนที่ไว้ใจ ไม่ต้องตัดสินใจทั้งหมดในวันนี้
+# en= A big surprise expense is a shock, and stress is natural. Breathe out slowly first, then look at options one by one: asking about instalments, comparing prices, or asking someone you trust for support. You don't have to decide everything today.
+ja? 急に大きな出費が来た
+ja? 車が壊れて修理代が払えない
+ja? 急な請求でどう払えばいいかわからない
+ja= 急な大きな出費はショックだよね、ストレスになって当然だよ。まずゆっくり吐いてから、選択肢を一つずつ見てみよう。分割払いができるか聞く、値段を比べる、信頼できる人に相談する。今日全部決めなくて大丈夫。
+
+@05
+# th? ไม่กล้าดูยอดเงินในบัญชี
+# th? กลัวเปิดแอปธนาคาร
+# th? หลีกเลี่ยงการดูเรื่องเงินตลอด
+# en? i'm afraid to look at my bank account
+# en? i avoid checking my balance
+# en? i can't face looking at my finances
+# th= หลบไม่ดูเพราะกลัวเป็นเรื่องที่คนเราทำบ่อยมากนะ แต่การไม่รู้มักทำให้กังวลมากกว่าความจริง ลองนั่งพร้อมเครื่องดื่มอุ่น ๆ หายใจยาว ๆ แล้วเปิดดูแค่ 5 นาที ไม่ต้องแก้อะไร แค่รู้ตัวเลขก่อน ก็เป็นก้าวที่กล้ามากแล้ว
+# en= Avoiding it out of fear is really common, but not knowing often makes the worry bigger than reality. Sit down with a warm drink, breathe slowly, and look for just five minutes. No fixing needed, just knowing the numbers is already a brave step.
+ja? 口座残高を見るのがこわい
+ja? 残高チェックを避けてる
+ja? 自分のお金の状況を直視できない
+ja= こわくて避けちゃうのはすごくよくあること。でも知らないままだと、心配が実際より大きくなりがちなんだ。あったかい飲み物を用意して座って、ゆっくり呼吸して、5分だけ見てみて。直さなくていいよ、数字を知るだけでもう勇気ある一歩だよ。
+
+@06
+# th? ทะเลาะกับแฟนเรื่องค่าใช้จ่าย
+# th? ที่บ้านทะเลาะกันเรื่องเงิน
+# th? เงินทำให้ครอบครัวมีปัญหา
+# en? money is causing fights at home
+# en? my family argues about money
+# en? money problems are hurting my relationship
+# th= เรื่องเงินทำให้คนที่รักกันทะเลาะกันได้ง่าย เพราะทุกคนต่างก็กังวลนะ ลองหาเวลาที่ทุกคนใจเย็น แล้วเริ่มด้วยประโยคว่า "เราอยู่ทีมเดียวกันนะ" ก่อนจะคุยตัวเลข การรู้สึกเป็นทีมช่วยให้คุยกันได้นุ่มนวลขึ้น
+# en= Money makes people who love each other argue easily, because everyone is worried. Find a time when everyone's calm and start with "We're on the same team" before getting into numbers. Feeling like a team makes the talk gentler.
+ja? お金のことで家でケンカになる
+ja? 家族がお金のことで言い争う
+ja? お金の問題で関係がぎくしゃくしてる
+ja= お金は、大切な人同士でもケンカになりやすいんだ。みんな不安だからね。全員が落ち着いてるときに、数字の前に「わたしたちは同じチームだよ」から始めてみて。チームだと感じられると、話し合いがやさしくなるよ。
+
+@07
+# th? เห็นเพื่อนใช้ชีวิตหรูแล้วรู้สึกจน
+# th? ใช้เงินตามเพื่อนจนหมดตัว
+# th? เปรียบเทียบไลฟ์สไตล์กับคนอื่นแล้วเครียด
+# en? seeing friends' lifestyles makes me feel poor
+# en? i overspend to keep up with friends
+# en? comparing my lifestyle with others stresses me out
+# th= เห็นชีวิตคนอื่นในโซเชียล มักเห็นแต่ด้านที่สวยที่สุดนะ ไม่ได้เห็นหนี้หรือความเครียดเบื้องหลัง ลองถามตัวเองว่า ฉันอยากใช้เงินกับอะไรที่สำคัญกับตัวเองจริง ๆ การใช้ตามคุณค่าของเราเองช่วยให้ใจเบากว่าใช้ตามคนอื่น
+# en= On social media we usually see only the prettiest side of other people's lives, not the debt or stress behind it. Ask yourself what you really want to spend on that matters to you. Spending by your own values feels lighter than spending to keep up.
+ja? 友だちの暮らしを見ると自分が貧乏に感じる
+ja? 友だちに合わせて使いすぎちゃう
+ja? 人と生活レベルを比べてストレス
+ja= SNSで見えるのは、たいてい人の暮らしのいちばんきれいな部分で、裏の借金やストレスは見えないんだ。自分にとって本当に大事なことに何を使いたいか、聞いてみて。自分の価値観で使うほうが、人に合わせるより心が軽いよ。
+
+@08
+# th? เครียดแล้วช้อปปิ้ง แล้วก็เสียดาย
+# th? ซื้อของเพื่อคลายเครียด แล้วมานั่งเครียดเรื่องเงิน
+# th? ช้อปออนไลน์ตอนเครียดจนเงินหมด
+# en? i shop when stressed and then regret it
+# en? i buy things to feel better then stress about money
+# en? stress shopping is draining my bank account
+# th= ช้อปปิ้งตอนเครียดเป็นวิธีที่ใจพยายามหาความสบายนะ ไม่ต้องดุตัวเอง ลองตั้งกติกาเล็ก ๆ ว่า ก่อนกดซื้อ ใส่ตะกร้าไว้ 24 ชั่วโมงก่อน ระหว่างนั้นลองหาวิธีคลายเครียดอื่น เช่น เดินเล่นหรือหายใจยาว ๆ
+# en= Stress shopping is your mind looking for comfort, so no need to scold yourself. Try a small rule: before buying, leave it in the cart for 24 hours. Meanwhile, try another way to unwind, like a walk or some slow breaths.
+ja? ストレスで買い物して後悔する
+ja? 気晴らしに買っては、お金のことで落ちこむ
+ja? ストレス買いで口座がピンチ
+ja= ストレス買いは心がほっとしたくてしてることだから、自分を責めなくていいよ。小さなルールを試してみて。買う前に24時間カートに入れておく。その間、散歩やゆっくりした呼吸みたいな、ほかのほぐし方もやってみよう。
+
+@09
+# th? กังวลเรื่องบิลที่ต้องจ่ายเดือนนี้
+# th? ค่าบ้านค่ารถค่าบัตรมาพร้อมกัน
+# th? บิลเยอะจนกลัวจ่ายไม่ไหว
+# en? worried about paying the bills this month
+# en? rent, car and credit card all due at once
+# en? so many bills i'm scared i can't pay
+# th= บิลมาพร้อมกันทำให้ใจหนักมากเลยนะ ลองเขียนบิลทั้งหมดพร้อมวันครบกำหนด แล้วเรียงตามความจำเป็น ถ้ามีบิลไหนที่น่าจะจ่ายไม่ทัน ลองติดต่อขอผ่อนผันก่อนครบกำหนด การติดต่อก่อนมักมีทางเลือกมากกว่านะ
+# en= Bills arriving together weigh heavily. Write them all down with their due dates and sort them by necessity. If one looks likely to be late, contact them before the due date to ask about options. Reaching out early usually gives you more choices.
+ja? 今月の支払いができるか心配
+ja? 家賃もローンもカードも全部同時に来る
+ja? 請求が多すぎて払えるかこわい
+ja= 請求がまとめて来ると、本当に重いよね。全部を期限と一緒に書き出して、必要な順に並べてみて。遅れそうなものがあったら、期限の前に連絡してどんな方法があるか聞いてみよう。早めに連絡するほど、選択肢が増えることが多いよ。
+
+@10
+# th? ทำยังไงให้เลิกกังวลเรื่องเงิน
+# th? อยากสบายใจเรื่องเงินมากขึ้น
+# th? มีวิธีจัดการความเครียดเรื่องเงินไหม
+# en? how do i stop worrying about money
+# en? how to cope with money anxiety
+# en? i want to feel calmer about my finances
+# th= ความกังวลเรื่องเงินลดลงได้เมื่อเรา "เข้าหา" มันทีละนิดแทนการหลบนะ ลองนัดกับตัวเองสัปดาห์ละครั้ง 15 นาทีดูเรื่องเงิน แล้วทำหนึ่งก้าวเล็ก ๆ ถ้ามีหนี้ที่หนักใจ มีหน่วยงานที่ให้คำปรึกษาเรื่องหนี้ฟรี ลองหาข้อมูลดูนะ
+# en= Money worry eases when we approach it a little at a time instead of avoiding it. Set a weekly fifteen-minute money date with yourself and take one small step each time. If debt is weighing on you, there are free official debt advice services worth looking into.
+ja? お金の心配をやめるには
+ja? お金の不安との付き合い方
+ja? 家計のことでもう少し落ち着きたい
+ja= お金の心配は、避けるより少しずつ近づくほうが軽くなるんだ。毎週15分、自分との「お金デート」を決めて、そのたびに小さく一歩。借金が重いなら、無料の公的な債務相談サービスを調べてみる価値があるよ。

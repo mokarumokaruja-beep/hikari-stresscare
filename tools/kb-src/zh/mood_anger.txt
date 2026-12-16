@@ -1,0 +1,145 @@
+# mood_anger — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? โกรธมากตอนนี้
+# th? โมโหสุด ๆ
+# th? ของขึ้นมาก
+# en? i'm so angry right now
+# en? i'm furious
+# en? i'm really mad
+# th= โกรธแบบนี้แปลว่ามีอะไรสำคัญกับคุณถูกกระทบนะ ความโกรธมีพลังงานเยอะ ลองให้มันได้ออกทางร่างกายก่อน เดินเร็ว ๆ บีบลูกบอล หรือถอนหายใจยาว ๆ สองครั้ง ก่อนตอบใครหรือตัดสินใจอะไรต่อ
+# th= {s} ฉันฟังอยู่นะ โกรธได้ ไม่ต้องกดไว้ ลองรอสัก 10 นาทีก่อนพิมพ์หรือพูดอะไรกับใคร ให้ร่างกายได้เย็นลงนิดนึง แล้วค่อยดูว่าอยากจัดการเรื่องนี้แบบไหน อะไรที่ทำให้โกรธที่สุด?
+# en= Anger like this means something important to you was stepped on. Anger carries a lot of energy, so let it out through your body first: a brisk walk, squeezing a cushion, or two long sighs, before you reply to anyone or decide anything.
+# en= {s} I'm listening. It's okay to be angry, you don't have to bottle it up. Try waiting ten minutes before you type or say anything to anyone, so your body can cool down a little. Then see how you want to handle it. What made you angriest?
+zh? 我现在好生气
+zh? 气炸了
+zh? 我真的很火大
+zh= 这么生气，说明对你很重要的东西被踩到了。愤怒带着很多能量，先通过身体放出来：快走一会儿、用力捏一个靠垫，或者两次长长的叹气，然后再回复别人或做决定。
+zh= {s} 我在听。生气是可以的，不用憋着。在对任何人打字或说话之前，试着等十分钟，让身体先降降温。然后再看你想怎么处理。最让你生气的是什么呢？
+
+@02
+# th? โกรธคนในบ้าน
+# th? โกรธแฟน
+# th? โมโหเพื่อนสนิท
+# en? i'm angry at someone close to me
+# en? so mad at my partner
+# en? furious with my family
+# th= โกรธคนที่เรารัก บางทีเจ็บกว่าโกรธคนอื่นอีกนะ เพราะเราคาดหวังจากเขามาก ลองให้ตัวเองเย็นลงก่อน แล้วค่อยบอกเขาแบบ "ฉันรู้สึก… เมื่อ… และอยากให้…" จะช่วยให้เขาฟังได้ง่ายกว่าการโทษกัน
+# en= Being angry with someone you love can hurt more than anger at anyone else, because you expect more from them. Cool down first, then try telling them: "I feel… when… and I'd like…" It's easier to hear than blame.
+zh? 我在生身边人的气
+zh? 对另一半好生气
+zh? 跟家里人气死了
+zh= 生所爱之人的气，可能比生别人的气更痛，因为你对他们期待更多。先冷静下来，然后试着说：“当……的时候，我觉得……，我希望……”这比指责更容易被听进去。
+
+@03
+# th? โกรธเพราะโดนเอาเปรียบ
+# th? ไม่ยุติธรรมเลย โมโหมาก
+# th? แค้นใจที่โดนแบบนี้
+# en? i'm angry because it's so unfair
+# en? furious about being treated unfairly
+# en? i got taken advantage of and i'm angry
+# th= โกรธเรื่องความไม่ยุติธรรม แปลว่าคุณให้ค่ากับความถูกต้องนะ ความรู้สึกนี้สมเหตุสมผล ลองปล่อยพลังงานโกรธออกทางร่างกายก่อน แล้วค่อยคิดว่ามีอะไรที่ทำได้จริง เช่น พูดคุย ขอความช่วยเหลือ หรือปกป้องตัวเองในครั้งหน้า
+# en= Anger at unfairness shows that you care about what's right, and the feeling makes sense. Let the anger energy out through your body first, then think about what you can actually do: talk it through, ask for support, or protect yourself next time.
+zh? 太不公平了 好气
+zh? 被不公平对待 气死了
+zh? 被人占了便宜 好生气
+zh= 对不公平生气，说明你在乎什么是对的，这种感觉很合理。先通过身体把愤怒的能量放出来，再想想实际能做什么：好好谈一谈、寻求支持，或者下次保护好自己。
+
+@04
+# th? อยากตะโกนออกมาดัง ๆ
+# th? อยากกรี๊ดมาก
+# th? อยากระเบิดอารมณ์
+# en? i want to scream
+# en? i just want to yell
+# en? i feel like exploding
+# th= อยากตะโกนแปลว่าข้างในอัดแน่นมากเลยนะ ลองหาที่ปลอดภัยปล่อยออกมา เช่น ตะโกนใส่หมอน ร้องเพลงดัง ๆ ในรถ หรือเกร็งทั้งตัวแน่น ๆ 5 วินาทีแล้วปล่อย ร่างกายจะได้คลายแรงอัดนั้น
+# en= Wanting to scream means a lot is packed up inside. Find a safe way to let it out: shout into a pillow, sing loudly in the car, or tense your whole body for five seconds and release. Your body can let go of that pressure.
+zh? 好想尖叫
+zh? 就想大吼一声
+zh? 感觉要爆炸了
+zh= 想尖叫，说明心里压了很多东西。找个安全的方式放出来：对着枕头喊、在车里大声唱歌，或者全身绷紧五秒再松开。身体可以把那份压力放掉的。
+
+@05
+# th? โกรธจนใจเย็นไม่ได้
+# th? พยายามใจเย็นแล้วแต่ไม่ได้
+# th? หายโกรธไม่ได้สักที
+# en? i'm so angry i can't calm down
+# en? i've tried to calm down but i can't
+# en? the anger won't go away
+# th= ความโกรธจะค่อย ๆ ลดลงเองเมื่อร่างกายได้ปล่อยพลังงานนะ ไม่ต้องบังคับให้หายทันที ลองล้างหน้าด้วยน้ำเย็น แล้วหายใจออกยาว ๆ ช้า ๆ 5 ครั้ง หรือเดินเร็ว ๆ สักรอบ ความร้อนในตัวจะลดลงทีละนิด
+# en= Anger fades on its own once your body has released the energy. Don't force it to disappear instantly. Splash cold water on your face, take five long slow breaths out, or go for a brisk walk. The heat will come down bit by bit.
+zh? 气得冷静不下来
+zh? 试着冷静了 但就是不行
+zh? 怒气就是消不下去
+zh= 身体把能量释放掉，怒气自己就会消。不用逼它马上消失。用冷水洗把脸，慢慢长长地呼五口气，或者去快走一圈。火气会一点一点降下来。
+
+@06
+# th? พูดแรงตอนโกรธแล้วเสียใจ
+# th? เผลอพูดไม่ดีกับเขาไปตอนโมโห
+# th? โกรธแล้วพูดอะไรไปไม่คิด
+# en? i said something hurtful when i was angry
+# en? i regret what i said in anger
+# en? i lost my temper and said things i didn't mean
+# th= ทุกคนเคยพูดอะไรที่เสียใจทีหลังตอนโกรธนะ การที่คุณรู้สึกเสียใจ แปลว่าคุณใส่ใจเขา ลองให้ใจเย็นลงก่อน แล้วขอโทษสั้น ๆ อย่างจริงใจ ไม่ต้องแก้ตัวยาว บอกว่าคุณรู้สึกยังไง และอยากทำให้ดีขึ้น
+# en= Everyone has said things in anger they later regret. Feeling bad about it shows you care. Once you've cooled down, offer a short, sincere apology without a long defence: say how you feel and that you want to make it right.
+zh? 生气的时候说了伤人的话
+zh? 后悔气头上说的话
+zh? 发脾气说了不是真心的话
+zh= 每个人都在气头上说过后悔的话。觉得难受，说明你在乎。等冷静下来，给一个简短真诚的道歉，不用长篇解释：说说你的感受，以及你想弥补。
+
+@07
+# th? โกรธแต่จริง ๆ แล้วเสียใจ
+# th? ข้างนอกโกรธแต่ข้างในเจ็บ
+# th? โมโหเพราะน้อยใจ
+# en? i'm angry but really i'm hurt
+# en? underneath the anger i feel hurt
+# en? i'm mad because i feel let down
+# th= บ่อยครั้งความโกรธเป็นเหมือนเปลือกที่ปกป้องความเจ็บข้างในนะ การที่คุณมองเห็นตรงนี้ได้ เก่งมากเลย ลองวางมือที่อก แล้วยอมรับเบา ๆ ว่า ฉันเสียใจนะ ความรู้สึกที่ได้รับการยอมรับมักจะเบาลง
+# en= Anger is often a shell protecting hurt underneath, and seeing that is really insightful. Rest a hand on your chest and gently admit: I'm hurt. Feelings that get acknowledged often soften.
+zh? 我在生气 但其实是受伤了
+zh? 愤怒下面其实是难过
+zh? 我生气是因为很失望
+zh= 愤怒常常是一层壳，保护着下面的受伤，你能看到这一点真的很有洞察力。把手放在胸口，温柔地承认：我受伤了。被承认的感受，常常会软下来。
+
+@08
+# th? โกรธตัวเองมาก
+# th? โมโหตัวเองที่ทำแบบนั้น
+# th? หงุดหงิดตัวเองสุด ๆ
+# en? i'm so angry at myself
+# en? furious with myself
+# en? i'm mad at myself for what i did
+# th= โกรธตัวเองแปลว่าคุณมีมาตรฐานและอยากทำให้ดีนะ แต่ความโกรธที่หันเข้าหาตัวเองแรง ๆ มักทำให้เหนื่อยมากกว่าช่วยให้ดีขึ้น ลองถามตัวเองว่า ถ้าเพื่อนทำแบบเดียวกัน เราจะพูดกับเขาว่าอะไร แล้วพูดแบบนั้นกับตัวเองดูนะ
+# en= Being angry with yourself shows you have standards and want to do well. But harsh anger turned inward usually drains more than it helps. Ask yourself what you'd say to a friend who did the same thing, then say that to yourself.
+zh? 好气自己
+zh? 对自己气炸了
+zh? 我在为自己做的事生自己的气
+zh= 生自己的气，说明你有标准，想做好。但对内的严厉怒气，通常消耗大于帮助。问问自己，如果朋友做了同样的事，你会对他说什么，然后把那些话说给自己听。
+
+@09
+# th? เรื่องเล็กนิดเดียวก็โมโห
+# th? ช่วงนี้ฉุนง่ายมาก
+# th? อะไรนิดหน่อยก็หัวร้อน
+# en? little things make me furious
+# en? i get angry so easily lately
+# en? the smallest things set me off
+# th= ถ้าเรื่องเล็กก็จุดชนวนได้ แปลว่าถังความอดทนอาจเต็มจากเรื่องอื่นมาแล้วนะ ลองเช็กพื้นฐาน หิวไหม เหนื่อยไหม นอนพอไหม หรือมีเรื่องค้างใจอยู่ไหม การดูแลพื้นฐานบางทีช่วยลดความฉุนได้มากเลย
+# en= If small things set you off, your patience tank may already be full from other things. Check the basics: are you hungry, tired, short on sleep, or carrying something unresolved? Looking after the basics can reduce irritability a lot.
+zh? 一点小事就让我暴躁
+zh? 最近好容易生气
+zh? 芝麻大的事都能点燃我
+zh= 小事就能点燃你，可能是耐心的油箱已经被别的事装满了。检查一下基本的：饿了吗、累了吗、睡不够，还是心里有没解决的事？照顾好基本的，能减少很多烦躁。
+
+@10
+# th? จะควบคุมอารมณ์โกรธยังไง
+# th? มีวิธีจัดการความโกรธไหม
+# th? อยากเป็นคนใจเย็นกว่านี้
+# en? how do i control my anger
+# en? tips to manage anger
+# en? i want to be calmer when i get angry
+# th= ความโกรธไม่ใช่ศัตรูนะ มันคือสัญญาณ ลองฝึกสามขั้น หยุด หายใจออกยาว ๆ ก่อนพูด แล้วถามตัวเองว่า ตอนนี้ฉันต้องการอะไรจริง ๆ ทำบ่อย ๆ จะเห็นว่ามีช่องว่างระหว่างโกรธกับการกระทำมากขึ้น
+# en= Anger isn't the enemy, it's a signal. Practise three steps: pause, breathe out long before speaking, then ask yourself what you really need right now. With practice, you'll notice more space between feeling angry and acting on it.
+zh? 怎么控制脾气
+zh? 管理愤怒的方法
+zh? 想在生气的时候冷静一点
+zh= 愤怒不是敌人，它是一个信号。练习三步：停一下、说话前长长呼气，然后问自己现在真正需要的是什么。练多了，你会发现生气和行动之间多了一些空间。

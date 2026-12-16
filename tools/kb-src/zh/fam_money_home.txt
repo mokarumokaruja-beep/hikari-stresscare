@@ -1,0 +1,58 @@
+# fam_money_home — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? ต้องส่งเงินให้ที่บ้านทุกเดือน
+# th? เงินเดือนออกก็ต้องส่งให้พ่อแม่ก่อน
+# th? ส่งเงินกลับบ้านทุกเดือนจนเหนื่อย
+# en? i have to send money home every month
+# en? half my salary goes to my parents
+# en? supporting my family every month is exhausting
+# th= ดูแลที่บ้านทุกเดือนเป็นความกตัญญูที่ใช้แรงมากนะ เหนื่อยได้ และไม่ได้แปลว่ารักเขาน้อยลง ลองแบ่งเงินเป็นสามก้อนทันทีที่เงินเดือนออก ส่วนให้บ้าน ส่วนใช้จ่าย และส่วนเล็ก ๆ ของตัวเอง แม้แค่นิดเดียวก็ช่วยให้ใจมั่นคงขึ้น
+# en= Supporting your family every month is a loving duty that takes a lot. It's okay to feel tired, and it doesn't mean you love them less. When your salary comes in, split it into three: family, living costs, and a small part just for you. Even a little helps you feel steadier.
+zh? 每个月都要给家里打钱
+zh? 工资一半都给了爸妈
+zh? 每个月养家好累
+zh= 每个月支持家里，是一份充满爱的责任，也很不容易。觉得累没关系，这不代表你爱他们少了。发工资时把钱分成三份：家里、生活费，还有一小份只属于你自己。哪怕一点点，也会让你更踏实。
+
+@02
+# th? ส่งเงินให้ที่บ้านแล้วแทบไม่เหลือใช้
+# th? ให้ที่บ้านไปหมด ตัวเองต้องกินมาม่า
+# th? เงินไม่พอใช้เองเพราะต้องส่งบ้าน
+# en? after sending money home i have almost nothing left
+# en? i give my family so much i can barely eat
+# en? not enough money for myself after supporting family
+# th= ให้ที่บ้านจนตัวเองแทบไม่เหลือ หนักมากเลยนะ การดูแลตัวเองก็เป็นส่วนหนึ่งของการดูแลครอบครัว เพราะถ้าคุณล้ม ทุกคนก็ลำบาก ลองจดรายจ่ายจำเป็นของตัวเองก่อน แล้วดูว่าส่งได้เท่าไหร่โดยที่คุณยังอยู่ได้จริง
+# en= Giving until there's almost nothing left for you is really heavy. Taking care of yourself is part of taking care of your family, because if you fall, everyone struggles. Write down your own essential costs first, then see how much you can send while still truly getting by.
+zh? 给家里打完钱我几乎啥都不剩
+zh? 给家里太多 自己都快吃不上饭
+zh? 养完家自己的钱不够花
+zh= 给到自己几乎什么都不剩，真的很沉重。照顾自己也是照顾家人的一部分，因为你倒下了，大家都会难。先写下你自己必须的开销，再看在真正过得下去的前提下能寄多少。
+
+@03
+# th? ที่บ้านขอเงินเพิ่มอีกแล้ว
+# th? แม่ขอเงินอีกแล้ว ไม่รู้จะเอาที่ไหน
+# th? ญาติก็มาขอเงินด้วย ปฏิเสธไม่ได้
+# en? my family keeps asking for more money
+# en? my mom asked for money again
+# en? relatives keep asking me for money too
+# th= โดนขอเพิ่มเรื่อย ๆ ทำให้ทั้งเหนื่อยและรู้สึกผิดถ้าจะปฏิเสธนะ ลองบอกตัวเลขที่ชัด เช่น "เดือนนี้ให้ได้เท่านี้ ไม่ใช่ไม่อยากให้ แต่ไม่มีจริง ๆ" การพูดตรงแบบอ่อนโยนช่วยให้ทั้งสองฝ่ายวางแผนได้นะ
+# en= Being asked for more again and again is draining, and saying no can bring guilt. Try giving a clear number: "This month I can give this much. It's not that I don't want to, I really don't have more." Gentle honesty helps both sides plan.
+zh? 家里一直找我要更多钱
+zh? 我妈又找我要钱了
+zh? 亲戚也老找我借钱
+zh= 一次又一次被要更多，很耗人，拒绝又会带来愧疚。试着给一个清楚的数字：“这个月我能给这么多。不是不想给，是真的没有更多了。”温和的坦诚，能帮双方都好做计划。
+
+@04
+# th? ซื้อของให้ตัวเองแล้วรู้สึกผิด
+# th? ใช้เงินกับตัวเองแล้วนึกถึงที่บ้าน
+# th? รู้สึกผิดที่อยากมีความสุขบ้าง ทั้งที่ที่บ้านลำบาก
+# en? i feel guilty spending money on myself
+# en? buying anything for me makes me think of my family
+# en? i feel bad enjoying myself when my family is struggling
+# th= รู้สึกผิดเวลาใช้เงินกับตัวเอง แปลว่าคุณรักครอบครัวมากนะ แต่คุณก็เป็นคนหนึ่งในครอบครัวที่สมควรได้รับการดูแลเหมือนกัน ลองให้ของขวัญเล็ก ๆ กับตัวเองตามงบที่ตั้งไว้ แล้วบอกตัวเองว่า "ฉันดูแลตัวเองเพื่อจะได้ดูแลคนอื่นต่อไหว"
+# en= Feeling guilty spending on yourself shows how much you love your family. But you're part of that family too, and you deserve care. Give yourself a small treat within a budget you've set, and tell yourself, "I look after myself so I can keep looking after others."
+zh? 给自己花钱就有罪恶感
+zh? 给自己买东西就会想到家里
+zh? 家里还在辛苦 我享受就觉得不对
+zh= 给自己花钱会内疚，说明你很爱家人。但你也是这个家的一份子，也值得被照顾。在自己定好的预算里给自己一个小小的犒劳，告诉自己：“我照顾好自己，才能继续照顾别人。”

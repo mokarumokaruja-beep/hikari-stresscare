@@ -1,0 +1,169 @@
+# anx_overthinking — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? คิดมากจนหยุดไม่ได้
+# th? เป็นคนคิดมาก
+# th? คิดวนไปวนมาไม่จบ
+# en? i can't stop overthinking
+# en? i'm such an overthinker
+# en? my thoughts keep going in circles
+# th= ~a ความคิดวนแบบนี้เหนื่อยมากนะ ลองเติมคำข้างหน้าว่า "ฉันกำลังมีความคิดว่า…" แล้วดูมันเหมือนเมฆที่ลอยผ่าน ไม่ต้องไล่ ไม่ต้องเชื่อทุกคำ แค่มองมันผ่านไป
+# th= ~c ความคิดวนแบบนี้เหนื่อยมากนะ ลองเขียนความคิดที่วนอยู่ออกมาหนึ่งประโยค แล้วถามว่า มีหลักฐานอะไรที่ยืนยัน และมีอะไรที่ค้านบ้าง พอเห็นบนกระดาษ มันมักจะดูเล็กลง
+# en= ~a Looping thoughts are exhausting. Try adding "I'm having the thought that…" in front of the thought, then watch it drift like a cloud. No need to push it away or believe every word, just let it pass.
+# en= ~c Looping thoughts are exhausting. Try writing the thought down as one sentence, then ask: what evidence supports it, and what goes against it? On paper, it often looks smaller.
+ja? 考えすぎが止まらない
+ja? 私ってほんと考えすぎるタイプ
+ja? 頭の中で同じことがぐるぐる
+ja= ~a ぐるぐる回る考えって疲れるよね。考えの前に「…という考えが浮かんでる」ってつけてみて。それから雲みたいに流れていくのを眺めよう。押しのけなくても、全部信じなくてもいい、ただ通りすぎさせてね。
+ja= ~c ぐるぐる回る考えって疲れるよね。その考えを一文で書いて、聞いてみて。それを支える証拠と、反対の証拠はどれくらいある？紙に書くと、たいてい小さく見えるよ。
+
+@02
+# th? คิดถึงบทสนทนาเมื่อกี้ซ้ำ ๆ
+# th? เอาเรื่องที่คุยกับเขามาคิดวนทั้งวัน
+# th? ทวนคำพูดตัวเองไม่หยุด
+# en? i keep replaying a conversation
+# en? i can't stop going over what i said
+# en? i replay every word of yesterday's talk
+# th= ~a ใจเรากำลังเปิดฉากเดิมซ้ำเพื่อหาว่าพูดผิดตรงไหน ลองบอกมันเบา ๆ ว่า "ขอบใจที่ห่วงนะ" แล้วพาตัวเองไปทำอย่างอื่นที่ใช้มือ เช่น ล้างจาน หรือเดิน ความคิดจะค่อย ๆ จางไปเอง
+# th= ~c ใจเรากำลังเปิดฉากเดิมซ้ำเพื่อหาว่าพูดผิดตรงไหน ลองถามตัวเองว่า ถ้าเพื่อนพูดแบบเดียวกัน เราจะคิดว่าเขาแย่ไหม ส่วนใหญ่คำตอบคือไม่เลย คนอื่นก็ไม่ได้จับผิดเราขนาดนั้นนะ
+# en= ~a Your mind keeps replaying the scene, looking for what went wrong. Gently tell it, "thanks for looking out for me," then do something with your hands, like washing dishes or walking. The thought tends to fade on its own.
+# en= ~c Your mind keeps replaying the scene, looking for what went wrong. Ask yourself: if a friend had said the same thing, would I think badly of them? Usually not. Other people aren't judging you that closely either.
+ja? 会話を何度も思い返しちゃう
+ja? 自分が言ったことをずっと考えてる
+ja? 昨日の会話を一言一句リピートしてる
+ja= ~a 心は何がまずかったのか探そうとして、あの場面を再生し続けてるんだね。「守ってくれてありがとう」ってそっと伝えて、手を動かしてみて。お皿を洗うとか、散歩するとか。考えは自然に薄れていくことが多いよ。
+ja= ~c 心は何がまずかったのか探そうとして、あの場面を再生し続けてるんだね。自分に聞いてみて。友だちが同じことを言ったら、その人を悪く思う？たいてい思わないよね。周りもそこまで細かくあなたを見てないよ。
+
+@03
+# th? ตีความข้อความเขาไปเยอะ
+# th? เขาตอบสั้น ๆ แล้วเราคิดไปไกล
+# th? อ่านแชตเขาแล้วคิดมากว่าเขาโกรธ
+# en? i read too much into a text
+# en? they replied with one word and i'm spiralling
+# en? i think they're mad at me because of their message
+# th= ~a ข้อความสั้น ๆ ทำให้ใจเติมช่องว่างด้วยเรื่องที่น่ากลัวที่สุดได้ง่ายมาก ลองสังเกตว่า "อ้อ ใจกำลังเล่าเรื่องว่าเขาโกรธ" แล้ววางมือถือไว้ก่อนสักพัก ไม่ต้องตอบตอนที่ใจยังเต้นแรง
+# th= ~c ข้อความสั้น ๆ ทำให้ใจเติมช่องว่างด้วยเรื่องที่น่ากลัวที่สุดได้ง่ายมาก ลองคิดคำอธิบายอื่นอีกสามแบบ เช่น เขายุ่ง เขาเหนื่อย หรือเขาพิมพ์สั้นเป็นปกติ แบบไหนที่น่าจะเป็นมากกว่ากัน?
+# en= ~a A short message lets the mind fill the gaps with the scariest story. Notice, "ah, my mind is telling the story that they're angry," and put the phone down for a while. No need to reply while your heart is still racing.
+# en= ~c A short message lets the mind fill the gaps with the scariest story. Try thinking of three other explanations: they're busy, they're tired, or they always text briefly. Which one is actually more likely?
+ja? LINEの文面を深読みしちゃう
+ja? 返信が一言だけで不安が止まらない
+ja? あのメッセージ、怒ってるのかなって思っちゃう
+ja= ~a 短いメッセージだと、心はいちばんこわい話ですき間を埋めちゃうんだ。「あ、心が『怒ってる』って話をしてるな」って気づいて、しばらくスマホを置こう。ドキドキしてる間は返さなくていいよ。
+ja= ~c 短いメッセージだと、心はいちばんこわい話ですき間を埋めちゃうんだ。ほかの説明を3つ考えてみて。忙しい、疲れてる、もともと返信が短い人。実際にありそうなのはどれかな？
+
+@04
+# th? คิดแต่ว่า ถ้า... จะทำยังไง
+# th? คิดเรื่องที่ยังไม่เกิดไปไกลมาก
+# th? จินตนาการเรื่องแย่ ๆ ไปล่วงหน้า
+# en? my brain keeps asking what if
+# en? i imagine worst case scenarios all the time
+# en? i think about things that haven't even happened
+# th= ~a สมองชอบเล่นเกม "ถ้าเกิด…" วนไปไม่จบ ลองตอบมันสั้น ๆ ว่า "อาจจะ" แล้วกลับมาที่ตอนนี้ มองของ 5 อย่างรอบตัว สัมผัสของ 4 อย่าง ปล่อยให้ความคิดอยู่ตรงนั้นได้ โดยไม่ต้องเล่นตาม
+# th= ~c สมองชอบเล่นเกม "ถ้าเกิด…" วนไปไม่จบ ลองถามต่ออีกข้อว่า ถ้าเกิดขึ้นจริง ฉันจะรับมือยังไง พอเห็นว่ามีทางรับมือ ความกลัวมักลดลง และเรื่องที่กลัวส่วนใหญ่ก็ไม่ได้เกิดขึ้นจริงนะ
+# en= ~a The brain loves the "what if" game. Try answering it simply: "maybe." Then come back to now: five things you can see, four you can touch. Let the thought stay there without playing along.
+# en= ~c The brain loves the "what if" game. Add one more question: if it did happen, how would I cope? Seeing that you'd have a way to handle it usually shrinks the fear, and most feared things never actually happen.
+ja? 頭の中で「もしも」が止まらない
+ja? いつも最悪のパターンを想像しちゃう
+ja? まだ起きてないことばかり考える
+ja= ~a 脳は「もしも」ゲームが大好きなんだ。「かもね」とシンプルに返してみて。それから今に戻ろう。見えるものを5つ、触れるものを4つ。考えはそこに置いたまま、相手しなくていいよ。
+ja= ~c 脳は「もしも」ゲームが大好きなんだ。質問をもう一つ足してみて。もし本当に起きたら、どう乗り切る？対処できそうだとわかると、こわさは小さくなるし、心配したことのほとんどは実際には起きないんだよ。
+
+@05
+# th? เรื่องเล็กนิดเดียวก็คิดนาน
+# th? จะเลือกอะไรนิดหน่อยก็คิดนานมาก
+# th? คิดมากแม้แต่เรื่องจะกินอะไร
+# en? i overthink even small decisions
+# en? choosing anything takes me forever
+# en? i overthink tiny things like what to eat
+# th= ~a เรื่องเล็กแต่ใจใช้พลังเยอะแบบนี้เหนื่อยนะ ลองตั้งเวลา 1 นาทีสำหรับเรื่องเล็ก หมดเวลาก็เลือกอันที่ใจเอนไปนิดนึง แล้วสังเกตว่าความไม่แน่ใจยังอยู่ได้ แม้เราจะเดินหน้าต่อแล้ว
+# th= ~c เรื่องเล็กแต่ใจใช้พลังเยอะแบบนี้เหนื่อยนะ ลองถามตัวเองว่า อีกหนึ่งอาทิตย์เรื่องนี้ยังสำคัญไหม ถ้าไม่ ก็เลือกอันที่ "ดีพอ" แล้วไปต่อ ไม่ต้องหาตัวเลือกที่ดีที่สุดทุกครั้ง
+# en= ~a Small choices eating up so much energy is tiring. Give small decisions one minute. When time's up, pick whichever one you lean toward slightly, and notice that the uncertainty can come along while you move on.
+# en= ~c Small choices eating up so much energy is tiring. Ask yourself: will this matter in a week? If not, pick the "good enough" option and move on. You don't need the perfect choice every time.
+ja? 小さいことでも考えすぎちゃう
+ja? 何を選ぶにもめちゃくちゃ時間かかる
+ja? 何食べるかみたいなことで延々迷う
+ja= ~a 小さな選択にこんなにエネルギーを取られるのは疲れるよね。小さなことは1分で決めることにしよう。時間が来たら、ちょっとでも気持ちが傾いてるほうを選んで。迷いを連れたままでも前に進めるって気づいてみてね。
+ja= ~c 小さな選択にこんなにエネルギーを取られるのは疲れるよね。「これ、1週間後も大事？」って自分に聞いてみて。そうじゃなければ「これで十分」を選んで次へ。毎回完ぺきな選択じゃなくていいんだよ。
+
+@06
+# th? คิดตลอดว่าคนอื่นมองเรายังไง
+# th? กลัวคนอื่นคิดไม่ดีกับเรา คิดวนทั้งวัน
+# th? คิดมากว่าเพื่อนจะไม่ชอบเรา
+# en? i overthink what people think of me
+# en? i keep wondering if people dislike me
+# en? obsessing over how others see me
+# th= ~a ใจที่อยากให้ทุกคนชอบเรา เป็นเรื่องปกติของมนุษย์นะ ลองสังเกตความคิด "เขาไม่ชอบเรา" ว่าเป็นแค่ความคิดหนึ่ง แล้วถามตัวเองว่า วันนี้อยากเป็นคนแบบไหน แล้วทำสิ่งเล็ก ๆ ตามนั้น
+# th= ~c ใจที่อยากให้ทุกคนชอบเรา เป็นเรื่องปกติของมนุษย์นะ แต่จริง ๆ แล้วคนส่วนใหญ่สนใจเรื่องของตัวเองมากกว่าเรามาก ลองถามตัวเองว่า มีหลักฐานจริงไหมว่าเขาคิดแบบนั้น หรือเป็นแค่สิ่งที่เรากลัว
+# en= ~a Wanting everyone to like us is deeply human. Notice the thought "they don't like me" as just one thought. Then ask: what kind of person do I want to be today? Do one small thing in that direction.
+# en= ~c Wanting everyone to like us is deeply human. But most people think about themselves far more than about us. Ask yourself: is there real evidence they think that, or is it what I'm afraid of?
+ja? 人にどう思われてるか考えすぎる
+ja? みんなに嫌われてるんじゃないかって気になる
+ja? 周りの目が気になってしかたない
+ja= ~a みんなに好かれたいって、すごく人間らしい気持ちだよ。「嫌われてる」っていう考えを、ただの一つの考えとして眺めてみて。それから聞いてみよう。今日はどんな自分でいたい？その方向に小さなことを一つ。
+ja= ~c みんなに好かれたいって、すごく人間らしい気持ちだよ。でもほとんどの人は、わたしたちのことより自分のことをずっと多く考えてるんだ。本当にそう思われてる証拠はあるかな。それとも、こわがってることなのかな。
+
+@07
+# th? คิดถึงเรื่องที่ทำพลาดในอดีตซ้ำ ๆ
+# th? เรื่องเก่าที่ทำผิดยังวนอยู่ในหัว
+# th? ลืมความผิดพลาดตัวเองไม่ได้
+# en? i keep thinking about a past mistake
+# en? an old mistake keeps looping in my head
+# en? i can't let go of something i did wrong
+# th= ~a เรื่องที่เคยพลาดชอบกลับมาเหมือนเพลงที่ติดหูนะ ลองให้มันเล่นไป โดยไม่ต้องร้องตาม แล้ววางมือที่อก บอกตัวเองว่า ฉันเรียนรู้จากมันแล้ว ตอนนี้ฉันเลือกจะทำสิ่งที่สำคัญต่อ
+# th= ~c เรื่องที่เคยพลาดชอบกลับมาเหมือนเพลงที่ติดหูนะ ลองถามตัวเองว่า ถ้าเพื่อนทำพลาดแบบนี้ เราจะให้อภัยเขาไหม แล้วลองให้ความยุติธรรมเดียวกันกับตัวเองดูนะ
+# en= ~a Old mistakes come back like a catchy song. Let it play without singing along. Rest a hand on your chest and tell yourself: I've learned from it, and now I choose to get on with what matters.
+# en= ~c Old mistakes come back like a catchy song. Ask yourself: if a friend had made this mistake, would I forgive them? Then try offering yourself that same fairness.
+ja? 昔のミスのことばかり考えちゃう
+ja? 前の失敗が頭の中でループしてる
+ja? やっちゃったことが忘れられない
+ja= ~a 昔のミスは、耳に残る歌みたいに戻ってくるよね。流れさせておいて、一緒に歌わなくていいよ。胸に手を当てて言ってみて。「もうそこから学んだ。今は大事なことを進めるって選ぶ」。
+ja= ~c 昔のミスは、耳に残る歌みたいに戻ってくるよね。自分に聞いてみて。友だちが同じミスをしたら、ゆるせる？そのフェアさを、自分にも向けてみよう。
+
+@08
+# th? หัวไม่เคยเงียบเลย
+# th? สมองไม่เคยหยุดพัก
+# th? ความคิดเยอะจนเหนื่อย
+# en? my mind is never quiet
+# en? my brain never stops
+# en? i'm exhausted by my own thoughts
+# th= หัวที่ไม่เคยเงียบเหนื่อยกว่าที่คนอื่นมองเห็นเยอะเลยนะ ลองพาตัวเองไปเดินช้า ๆ แล้วตั้งใจฟังเสียงรอบตัวแค่ 2 นาที เสียงลม เสียงนก เสียงเท้า ความคิดจะยังอยู่ แต่จะเบาลงนิดนึง
+# en= A mind that's never quiet is more tiring than others can see. Try a slow walk and spend two minutes just listening: wind, birds, your own footsteps. The thoughts will still be there, but a little softer.
+ja? 頭が全然静かにならない
+ja? 脳がずっと止まらない
+ja? 自分の考えにくたくた
+ja= 静かにならない頭は、周りが思うよりずっと疲れるよね。ゆっくり歩きながら、2分だけ音を聞いてみて。風、鳥、自分の足音。考えはまだあるけど、少しやわらかくなるよ。
+
+@09
+# th? ส่งข้อความไปแล้วเขาไม่ตอบ คิดมากเลย
+# th? เขาอ่านแล้วไม่ตอบ คิดวนไปหมด
+# th? ทักไปแล้วเงียบ ใจคิดไปต่าง ๆ นานา
+# en? they haven't replied and i'm overthinking
+# en? left on read and my mind is spiralling
+# en? no reply yet and i'm imagining the worst
+# th= ~a การรอคำตอบเป็นช่วงที่ใจแต่งเรื่องเก่งที่สุดเลยนะ ลองสังเกตว่า "ใจกำลังแต่งเรื่องอยู่" แล้ววางมือถือคว่ำไว้ ไปทำอะไรสัก 20 นาที ความคิดไม่ต้องหายก็ได้ แค่ไม่ต้องตามมันทุกบรรทัด
+# th= ~c การรอคำตอบเป็นช่วงที่ใจแต่งเรื่องเก่งที่สุดเลยนะ ลองนึกถึงครั้งที่ตัวเองตอบช้า ส่วนใหญ่เพราะยุ่งหรือลืม ไม่ได้โกรธใครเลยใช่ไหม เขาก็อาจเป็นแบบเดียวกัน
+# en= ~a Waiting for a reply is when the mind writes the most stories. Notice, "my mind is writing a story," then put the phone face down and do something else for twenty minutes. The thoughts don't need to vanish, you just don't need to follow every line.
+# en= ~c Waiting for a reply is when the mind writes the most stories. Think of times you replied late yourself: usually you were busy or forgot, not angry at anyone. They might be the same.
+ja? 返信来なくて考えすぎてる
+ja? 既読スルーされて頭がぐるぐる
+ja? まだ返事なくて最悪のことを想像してる
+ja= ~a 返事を待ってるときは、心がいちばん物語を書きたがるんだ。「心がお話を書いてるな」って気づいたら、スマホを伏せて20分ほかのことをしてみて。考えは消えなくていい、一行ずつ追いかけなくていいだけ。
+ja= ~c 返事を待ってるときは、心がいちばん物語を書きたがるんだ。自分が返信遅れたときを思い出してみて。たいてい忙しかったか忘れてただけで、誰かに怒ってたわけじゃないよね。相手も同じかもしれないよ。
+
+@10
+# th? ทำยังไงให้หยุดคิดมาก
+# th? มีวิธีเลิกคิดมากไหม
+# th? อยากเลิกเป็นคนคิดมาก
+# en? how do i stop overthinking
+# en? tips to stop overthinking
+# en? i want to be less of an overthinker
+# th= ~a ความคิดไม่ได้มีปุ่มปิดนะ แต่เราเปลี่ยนวิธีอยู่กับมันได้ ลองมองความคิดเหมือนใบไม้ลอยตามลำธาร วางมันบนใบไม้แล้วปล่อยให้ไหลไป ฝึกทุกวันวันละนิด จะเห็นว่ามันจับเราไว้ได้น้อยลง
+# th= ~c ความคิดไม่ได้มีปุ่มปิดนะ แต่เราตรวจสอบมันได้ ลองจดความคิดที่วนบ่อยที่สุดไว้ แล้วถามว่า นี่คือข้อเท็จจริงหรือความกลัว ถ้าเป็นความกลัว ลองเขียนประโยคที่สมดุลกว่าไว้ข้าง ๆ
+# en= ~a Thoughts don't have an off switch, but you can change how you live with them. Picture each thought on a leaf floating down a stream, and let it drift away. Practise a little each day and you'll notice they grip you less.
+# en= ~c Thoughts don't have an off switch, but you can check them. Write down the thought that loops most often and ask: is this a fact or a fear? If it's a fear, write a more balanced sentence next to it.
+ja? 考えすぎをやめるには
+ja? 考えすぎ防止のコツ
+ja? もうちょっと考えすぎない人になりたい
+ja= ~a 考えにオフスイッチはないけど、付き合い方は変えられるよ。一つひとつの考えを葉っぱに乗せて、小川を流れていくのを想像してみて。毎日少しずつ練習すると、つかまれる感じが弱くなっていくよ。
+ja= ~c 考えにオフスイッチはないけど、確かめることはできるよ。いちばんよくループする考えを書いて、聞いてみて。これは事実、それとも不安？不安なら、となりにもう少しバランスのいい一文を書いてみよう。

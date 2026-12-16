@@ -1,0 +1,61 @@
+# anx_future — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? กลัวอนาคต
+# th? คิดถึงอนาคตแล้วกลัวไปหมด
+# th? ไม่รู้ว่าอนาคตจะเป็นยังไง กลัวมาก
+# en? i'm scared of the future
+# en? thinking about the future terrifies me
+# en? i don't know what my future holds and it scares me
+# th= อนาคตที่มองไม่เห็นทำให้ใจหวั่นได้เสมอนะ ลองแบ่งกระดาษเป็นสองฝั่ง ฝั่งหนึ่งเขียนสิ่งที่ควบคุมได้ อีกฝั่งสิ่งที่ควบคุมไม่ได้ แล้วเลือกทำเรื่องเล็ก ๆ หนึ่งอย่างจากฝั่งแรกวันนี้ ก้าวเล็ก ๆ ทำให้อนาคตดูใกล้มือขึ้น
+# en= A future you can't see can always shake you. Split a page in two: what you can control and what you can't. Then pick one small thing from the first side to do today. Small steps make the future feel more within reach.
+zh? 我好害怕未来
+zh? 一想到未来就好怕
+zh? 不知道未来会怎样 好慌
+zh= 看不清的未来，总是会让人动摇。把一张纸分成两半：能控制的，和不能控制的。然后从第一边挑一件小事今天去做。小小的步伐，会让未来感觉更触手可及。
+
+@02
+# th? ชีวิตไม่แน่นอนเลย
+# th? รู้สึกว่าทุกอย่างไม่มั่นคง
+# th? ทำยังไงให้อยู่กับความไม่แน่นอนได้
+# en? life feels so uncertain
+# en? nothing feels stable anymore
+# en? how do i deal with uncertainty
+# th= ~a ความไม่แน่นอนเป็นส่วนหนึ่งของชีวิตที่ไม่มีใครหนีได้ แต่เราฝึกอยู่กับมันได้นะ ลองวางเท้าแนบพื้น รู้สึกถึงน้ำหนักตัว แล้วบอกตัวเองว่า "ตอนนี้ ตรงนี้ ฉันโอเค" ความมั่นคงเล็ก ๆ เริ่มจากตรงนี้
+# th= ~c ลองถามตัวเองว่า ที่ผ่านมาเคยผ่านช่วงที่ไม่แน่นอนอะไรมาแล้วบ้าง แล้วเราผ่านมาได้ด้วยอะไร เขียนไว้สักสองสามข้อ หลักฐานแบบนี้ช่วยเตือนว่าคุณรับมือได้มากกว่าที่ความกังวลบอก
+# en= ~a Uncertainty is part of life that nobody escapes, but we can practise living with it. Press your feet into the floor, feel your weight, and tell yourself, "Right now, right here, I'm okay." A small sense of steadiness starts there.
+# en= ~c Ask yourself what uncertain times you've already been through, and what helped you get through them. Write down two or three. That kind of evidence reminds you that you cope better than worry says.
+zh? 生活好不确定
+zh? 感觉什么都不稳定了
+zh? 怎么面对不确定性
+zh= ~a 不确定是生活的一部分，没人能躲开，但我们可以练习跟它相处。双脚踩地，感受自己的重量，告诉自己：“此时此地，我还好。”一点点安稳感就从这里开始。
+zh= ~c 问问自己，以前经历过哪些不确定的时候，又是什么帮你熬过来的。写下两三个。这样的证据会提醒你，你比担心说的更会应对。
+
+@04
+# th? กลัวแก่ไปแล้วต้องอยู่คนเดียว
+# th? กลัวบั้นปลายไม่มีใคร
+# th? คิดว่าแก่ตัวไปใครจะดูแลเรา
+# en? i'm afraid of growing old alone
+# en? scared i'll end up alone when i'm old
+# en? who will take care of me when i'm older
+# th= กลัวว่าวันหนึ่งจะไม่มีใครข้าง ๆ เป็นความกังวลที่ลึกและเข้าใจได้มากนะ สิ่งที่สร้างได้ตั้งแต่วันนี้คือสายสัมพันธ์เล็ก ๆ ลองทักใครสักคนที่อยากใกล้ชิดกันไว้ ส่งข้อความสั้น ๆ หนึ่งข้อความก็นับแล้ว
+# en= Worrying you'll have no one by your side someday is a deep, understandable fear. What you can build starting today is small connections. Reach out to one person you'd like to stay close to. One short message counts.
+zh? 好怕老了孤单一个人
+zh? 怕自己老了以后只剩一个人
+zh? 以后老了谁来照顾我
+zh= 担心以后身边没人，是一种很深、也很能理解的害怕。从今天就能开始建立的，是小小的连接。联系一个你想保持亲近的人吧，一条短短的消息也算数。
+
+@05
+# th? เศรษฐกิจแย่ กลัวอนาคตไม่มีกิน
+# th? ข่าวเศรษฐกิจทำให้กลัวตกงาน
+# th? ของแพงขึ้นทุกวัน กลัวอนาคตไม่รอด
+# en? the economy makes me scared about the future
+# en? prices keep going up and i'm worried about the future
+# en? economic news makes me anxious
+# th= ข่าวเศรษฐกิจกับของแพงทำให้หลายคนกังวลเหมือนกันนะ คุณไม่ได้คิดมากไปคนเดียว ลองจำกัดเวลาอ่านข่าววันละครั้ง แล้วหันมาทำเรื่องที่อยู่ในมือ เช่น ดูรายจ่ายเดือนนี้หนึ่งหมวด ทำเรื่องเล็กที่ควบคุมได้ช่วยให้ใจนิ่งขึ้น
+# en= Economic news and rising prices worry a lot of people, so you're not alone in this. Try limiting news to once a day, then turn to something within reach, like reviewing one spending category this month. Acting on what you can control steadies the mind.
+zh? 经济这么差 对未来好害怕
+zh? 物价一直涨 担心以后
+zh? 看经济新闻就焦虑
+zh= 经济新闻和物价上涨让很多人担心，你不是一个人。试着把看新闻限制在一天一次，然后转向能做到的事，比如这个月看看一项开支。去做能控制的事，心会稳一些。

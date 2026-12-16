@@ -1,0 +1,60 @@
+# life_debt — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? หนี้บัตรเครดิตเยอะมาก
+# th? เป็นหนี้บัตรจนหมุนไม่ทัน
+# th? หนี้บัตรพอกพูนขึ้นทุกเดือน
+# en? my credit card debt keeps piling up
+# en? drowning in credit card debt
+# en? i can't keep up with my card payments
+# th= หนี้บัตรที่พอกขึ้นทุกเดือนทำให้ใจหนักมากเลยนะ ลองเขียนหนี้ทุกก้อนพร้อมยอดและดอกเบี้ยในกระดาษแผ่นเดียว เห็นภาพรวมแล้วมักกลัวน้อยลง ถ้าหนักเกินไป มีคลินิกแก้หนี้และหน่วยงานที่ให้คำปรึกษาฟรีอยู่ ลองหาข้อมูลดูนะ
+# en= Card debt that grows every month weighs so much on the mind. Write every debt with its balance and interest on one sheet. Seeing the whole picture often makes it less scary. If it's too much, there are free debt advice services you can look into.
+ja? カードの借金がどんどん増えてる
+ja? カードの借金で首が回らない
+ja? カードの支払いが追いつかない
+ja= 毎月増えていくカードの借金は、心にずっしりのしかかるよね。全部の借金の残高と利息を一枚の紙に書いてみて。全体が見えると、こわさが小さくなることが多いよ。多すぎるなら、無料の債務相談サービスを調べてみてね。
+
+@02
+# th? โดนทวงหนี้ตลอด กลัวเสียงโทรศัพท์
+# th? เจ้าหนี้โทรมาทุกวัน เครียดมาก
+# th? ไม่กล้ารับสายเพราะกลัวโดนทวงหนี้
+# en? debt collectors keep calling me
+# en? i'm scared to answer the phone because of debt collectors
+# en? collection calls every day are stressing me out
+# th= ได้ยินเสียงโทรศัพท์แล้วใจหล่น เพราะกลัวโดนทวงหนี้ เครียดมากเลยนะ ลองหายใจออกยาว ๆ ก่อน แล้วเลือกเวลาที่ใจพร้อมโทรกลับเอง ขอคุยเรื่องการผ่อนที่ทำได้จริง ถ้าโดนพูดจาไม่ดีหรือโทรมารบกวนเกินควร ไม่ต้องทนคนเดียว ขอความช่วยเหลือได้นะ
+# en= Your heart drops every time the phone rings because of debt calls. That's so stressful. Take a long breath first, then choose a time when you feel ready to call back yourself and discuss a payment plan you can really manage. If you're threatened or harassed, you don't have to face it alone. You can get help.
+ja? 取り立ての電話がずっとかかってくる
+ja? 督促の電話がこわくて出られない
+ja? 毎日の督促電話でストレス
+ja= 電話が鳴るたびに心臓が止まりそうになるよね。本当にストレスだと思う。まず長く息を吐いて、準備ができたと思える時間に自分からかけ直して、本当に払える返済プランを相談してみて。脅されたり嫌がらせを受けたりしたら、ひとりで向き合わなくていいよ。助けを求められるからね。
+
+@06
+# th? อายที่เป็นหนี้
+# th? ไม่กล้าบอกใครว่ามีหนี้
+# th? รู้สึกล้มเหลวเพราะเป็นหนี้
+# th? เป็นหนี้แล้วอายคนอื่น
+# en? i'm ashamed of my debt
+# en? i can't tell anyone i'm in debt
+# en? being in debt makes me feel like a failure
+# th= ความอายทำให้เราเก็บเรื่องหนี้ไว้คนเดียว ซึ่งยิ่งหนักนะ หนี้คือสถานการณ์ ไม่ใช่ตัวตนของคุณ และคนจำนวนมากก็กำลังเจอเหมือนกัน ลองพูดกับตัวเองแบบที่พูดกับเพื่อนที่เป็นหนี้ แล้วเลือกคนหนึ่งคนที่ไว้ใจพอจะเล่าให้ฟัง
+# en= Shame makes us keep debt secret, which makes it heavier. Debt is a situation, not who you are, and many people are going through it too. Speak to yourself the way you'd speak to a friend in debt, and pick one trusted person you could tell.
+ja? 借金があるのが恥ずかしい
+ja? 借金してること誰にも言えない
+ja? 借金があると自分がダメ人間に思える
+ja= 恥ずかしさがあると借金を隠したくなって、もっと重くなっちゃうんだ。借金は状況であって、あなたそのものじゃないよ。同じ経験をしてる人もたくさんいる。借金を抱えた友だちに話すように自分に話しかけて、打ち明けられそうな信頼できる人を一人選んでみて。
+
+@10
+# th? อยากหลุดจากหนี้
+# th? จะปลดหนี้ยังไงดี
+# th? อยากเริ่มจัดการหนี้แต่ไม่รู้เริ่มตรงไหน
+# th? หนี้ท่วมหัว ไม่รู้จะแก้ยังไง
+# en? i want to get out of debt
+# en? how do i start paying off my debt
+# en? i want a plan to be debt free
+# th= อยากเริ่มจัดการหนี้เป็นก้าวที่กล้ามากนะ ลองเริ่มจากเรื่องเดียว เช่น จ่ายขั้นต่ำทุกก้อนให้ตรงเวลา แล้วเลือกปิดก้อนที่เล็กที่สุดก่อนเพื่อให้ใจมีกำลัง ถ้าอยากได้แผนที่ชัดขึ้น หน่วยงานให้คำปรึกษาหนี้ฟรีช่วยดูได้นะ
+# en= Wanting to tackle your debt is a brave step. Start with one thing, like paying every minimum on time, and aim to clear the smallest debt first so you feel some momentum. For a clearer plan, free debt advice services can help.
+ja? 借金から抜け出したい
+ja? 借金返済ってどう始めればいい？
+ja? 借金ゼロになる計画を立てたい
+ja= 借金と向き合おうとするのは、勇気ある一歩だよ。まずは一つ、毎月の最低支払いを全部期限どおりに。それから一番小さい借金から先に返して、前に進んでる感じをつかもう。もっとはっきりした計画がほしいなら、無料の債務相談サービスが手伝ってくれるよ。

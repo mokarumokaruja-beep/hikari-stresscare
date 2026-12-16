@@ -1,0 +1,157 @@
+# self_critic — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? รู้สึกตัวเองโง่
+# th? ฉันมันโง่จริง ๆ
+# th? ทำไมเราโง่แบบนี้
+# en? i feel so stupid
+# en? i'm such an idiot
+# en? why am i so dumb
+# th= ~a ฟังดูเสียงในหัวกำลังดุคุณแรงมากเลยนะ ลองสังเกตมันว่า "อ้อ เสียงดุตัวเองมาอีกแล้ว" แล้วขอบคุณมันเบา ๆ ว่าขอบใจที่ห่วง เสียงนี้ดังได้ แต่ไม่จำเป็นต้องเป็นความจริง
+# th= ~c ฟังดูเสียงในหัวกำลังดุคุณแรงมากเลยนะ คำว่า "โง่" เป็นการติดป้ายทั้งตัวจากเรื่องเดียว ลองเปลี่ยนเป็นประโยคที่ตรงกว่า เช่น "ครั้งนี้ฉันพลาดเรื่องหนึ่ง" แล้วดูว่าใจรู้สึกต่างไปไหม
+# en= ~a It sounds like the voice in your head is being really harsh. Try noticing it: "ah, the critic again," and quietly thank it for trying to protect you. The voice can be loud without being true.
+# en= ~c It sounds like the voice in your head is being really harsh. "Stupid" labels your whole self because of one thing. Try a more accurate sentence, like "I got one thing wrong this time," and notice whether it feels different.
+ja? 自分がバカすぎる
+ja? 私ってほんとアホ
+ja? なんでこんなにダメなんだろ
+ja= ~a 頭の中の声が、すごくきびしくなってるみたいだね。「あ、また批評家だ」って気づいて、守ろうとしてくれてありがとうってそっと伝えてみて。声が大きくても、それが本当とは限らないよ。
+ja= ~c 頭の中の声が、すごくきびしくなってるみたいだね。「バカ」は一つのことで自分全体にラベルを貼っちゃう言葉なんだ。「今回は一つ間違えた」みたいに、もっと正確な一文にしてみて。感じ方が変わるか見てみよう。
+
+@02
+# th? รู้สึกว่าตัวเองไม่ดีพอ
+# th? ทำเท่าไหร่ก็ไม่ดีพอ
+# th? เราไม่เคยดีพอสำหรับใคร
+# en? i feel like i'm not good enough
+# en? no matter what i do it's never enough
+# en? i'll never be good enough
+# th= ความรู้สึกว่าไม่ดีพอเป็นสิ่งที่คนจำนวนมากแบกไว้เงียบ ๆ นะ คุณไม่ได้อยู่คนเดียว ลองวางมือที่อก แล้วพูดกับตัวเองช้า ๆ ว่า ตอนนี้มันยาก ใคร ๆ ก็รู้สึกแบบนี้ได้ ขอให้ฉันใจดีกับตัวเองสักนิด
+# en= Feeling not good enough is something so many people carry quietly. You're not alone in it. Rest a hand on your chest and say slowly to yourself: this is hard right now, many people feel this way, may I be a little kind to myself.
+ja? 自分は足りてない気がする
+ja? 何をしても足りない
+ja? どうせ一生いまいちなまま
+ja= 自分は足りないって気持ちは、たくさんの人がひっそり抱えてるものだよ。ひとりじゃないからね。胸に手を当てて、ゆっくり言ってみて。「今は本当につらい。同じ気持ちの人はたくさんいる。少しだけ自分にやさしくしよう」。
+
+@03
+# th? เสียงในหัวด่าตัวเองตลอด
+# th? ด่าตัวเองในใจทั้งวัน
+# th? ใจร้ายกับตัวเองมาก
+# en? my inner voice is so harsh
+# en? i bully myself in my head all day
+# en? i'm really mean to myself
+# th= ~a เสียงดุในหัวเหมือนวิทยุที่เปิดค้างไว้นะ เราอาจปิดมันไม่ได้ แต่ลดความสำคัญได้ ลองตั้งชื่อเล่นให้มัน เช่น "คุณครูจู้จี้" แล้วเวลามันพูด บอกว่า "อ้อ คุณครูมาอีกแล้ว" แล้วกลับไปทำสิ่งที่สำคัญต่อ
+# th= ~c เสียงดุในหัวเหมือนวิทยุที่เปิดค้างไว้นะ ลองจดคำที่มันพูดบ่อยที่สุดไว้หนึ่งประโยค แล้วถามว่า ถ้าเพื่อนสนิทพูดกับตัวเองแบบนี้ เราจะเห็นด้วยไหม แล้วลองเขียนประโยคที่ยุติธรรมกว่าไว้ข้าง ๆ
+# en= ~a The inner critic is like a radio left on. You may not switch it off, but you can turn down its importance. Give it a nickname, like "the fussy teacher," and when it speaks, say "oh, the teacher's back," then return to what matters.
+# en= ~c The inner critic is like a radio left on. Write down the sentence it says most often, then ask: if my best friend said this about themselves, would I agree? Write a fairer sentence next to it.
+ja? 心の声がきびしすぎる
+ja? 一日中頭の中で自分をいじめてる
+ja? 自分に対してほんと意地悪
+ja= ~a 心の中の批評家は、つけっぱなしのラジオみたいなもの。消せなくても、その重みは下げられるよ。「口うるさい先生」みたいなあだ名をつけて、しゃべりだしたら「あ、先生また来た」って言って、大事なことに戻ろう。
+ja= ~c 心の中の批評家は、つけっぱなしのラジオみたいなもの。いちばんよく言われる一文を書いて、聞いてみて。親友が自分のことをこう言ってたら、わたしは賛成する？となりに、もっとフェアな一文を書いてみよう。
+
+@04
+# th? ทุกอย่างเป็นความผิดของเรา
+# th? โทษตัวเองตลอด
+# th? รู้สึกว่าเราทำให้ทุกอย่างพัง
+# en? everything is my fault
+# en? i always blame myself
+# en? i feel like i ruin everything
+# th= ~a ความคิดว่าทุกอย่างเป็นความผิดเรา หนักมากที่จะแบกไว้คนเดียวนะ ลองสังเกตว่ามันเป็นความคิดหนึ่ง แล้ววางมันลงสักครู่ ถามตัวเองว่า ตอนนี้อยากทำอะไรเล็ก ๆ ที่สอดคล้องกับคนที่อยากเป็น
+# th= ~c ความคิดว่าทุกอย่างเป็นความผิดเรา หนักมากที่จะแบกไว้คนเดียวนะ ลองวาดวงกลมแล้วแบ่งชิ้นว่า เรื่องนี้มีปัจจัยอะไรบ้าง คนอื่น เวลา โชค สถานการณ์ แล้วดูว่าส่วนของคุณจริง ๆ มีขนาดเท่าไหร่
+# en= ~a Believing everything is your fault is a lot to carry alone. Notice it as a thought and set it down for a moment. Then ask: what small thing could I do right now that fits the person I want to be?
+# en= ~c Believing everything is your fault is a lot to carry alone. Draw a circle and slice it into everything that played a part: other people, timing, luck, the situation. Then see how big your share really is.
+ja? 全部私のせい
+ja? いつも自分を責めちゃう
+ja? 私が全部台無しにしてる気がする
+ja= ~a 全部自分のせいだって思うのは、ひとりで抱えるには重すぎるよ。それを一つの考えとして気づいて、少しだけ下ろしてみて。それから聞いてみよう。なりたい自分に合う小さなこと、今何ができる？
+ja= ~c 全部自分のせいだって思うのは、ひとりで抱えるには重すぎるよ。円を描いて、関わったもの全部で切り分けてみて。ほかの人、タイミング、運、状況。それから、自分の分が実際どれくらいか見てみよう。
+
+@05
+# th? ให้อภัยตัวเองไม่ได้
+# th? ยังโกรธตัวเองที่ทำพลาด
+# th? ทำผิดไปแล้วยกโทษให้ตัวเองไม่ได้
+# en? i can't forgive myself
+# en? i'm still angry at myself for my mistake
+# en? how do i forgive myself
+# th= การให้อภัยตัวเองไม่ได้แปลว่าบอกว่าเรื่องนั้นไม่สำคัญนะ แต่คือยอมให้ตัวเองเดินต่อได้ ลองเขียนจดหมายถึงตัวเองในวันนั้น แบบที่เพื่อนใจดีจะเขียนให้ ยอมรับสิ่งที่เกิด และบอกว่าตอนนี้คุณเรียนรู้อะไรแล้ว
+# en= Forgiving yourself doesn't mean pretending it didn't matter. It means allowing yourself to keep going. Try writing a letter to yourself back then, the way a kind friend would: acknowledge what happened, and say what you've learned since.
+ja? 自分を許せない
+ja? ミスした自分にまだ腹が立ってる
+ja? どうやったら自分を許せる？
+ja= 自分を許すのは、なかったことにするんじゃなくて、前に進み続けることを自分に許すってことなんだ。やさしい友だちみたいに、あのときの自分に手紙を書いてみて。起きたことを認めて、それから学んだことを伝えよう。
+
+@06
+# th? เห็นคนอื่นแล้วรู้สึกตัวเองแย่
+# th? เทียบกับเพื่อนแล้วเราห่วยมาก
+# th? ทุกคนเก่งกว่าเรา
+# en? comparing myself makes me feel worthless
+# en? everyone is better than me
+# en? i look at others and feel like a loser
+# th= ~a เวลาเทียบกับคนอื่น ใจมักหยิบด้านดีที่สุดของเขามาเทียบกับด้านที่เหนื่อยที่สุดของเรานะ ลองสังเกตความคิดนั้น แล้วหันกลับมาถามว่า วันนี้ฉันอยากก้าวไปทางไหนในแบบของฉันเอง
+# th= ~c เวลาเทียบกับคนอื่น ใจมักหยิบด้านดีที่สุดของเขามาเทียบกับด้านที่เหนื่อยที่สุดของเรานะ ลองถามว่า เรารู้เรื่องราวทั้งหมดของเขาจริงไหม แล้วลองเทียบตัวเองวันนี้กับตัวเองเมื่อปีที่แล้วแทน
+# en= ~a When we compare, the mind lines up someone's best side against our most tired side. Notice that thought, then turn back and ask: which way do I want to grow today, in my own way?
+# en= ~c When we compare, the mind lines up someone's best side against our most tired side. Ask yourself: do I really know their whole story? Then try comparing yourself today with yourself a year ago instead.
+ja? 人と比べると自分に価値がない気がする
+ja? みんな私より上
+ja? 周り見てると自分が負け組に思える
+ja= ~a 比べるとき、心は誰かのいちばんいい面と、自分のいちばん疲れた面を並べちゃうんだ。その考えに気づいたら、向きを変えて聞いてみて。今日は自分らしく、どっちの方向に伸びたい？
+ja= ~c 比べるとき、心は誰かのいちばんいい面と、自分のいちばん疲れた面を並べちゃうんだ。その人の全部のストーリーを本当に知ってる？今日の自分を、1年前の自分と比べてみよう。
+
+@07
+# th? รู้สึกตัวเองล้มเหลว
+# th? ชีวิตล้มเหลวไปหมด
+# th? เป็นคนล้มเหลว
+# en? i feel like a failure
+# en? i'm a complete failure
+# en? i've failed at everything
+# th= ~a ความรู้สึกว่าล้มเหลวหนักมากเลยนะ ขอบคุณที่บอกฉัน ลองแยกว่า "ฉันกำลังมีความคิดว่าฉันล้มเหลว" ความคิดนี้มาแล้วก็ไปได้ ส่วนตัวคุณยังเลือกทำสิ่งเล็ก ๆ ที่สำคัญได้ในวันนี้
+# th= ~c ความรู้สึกว่าล้มเหลวหนักมากเลยนะ ขอบคุณที่บอกฉัน คำว่าล้มเหลวทั้งชีวิตมักเป็นการมองแบบทั้งหมดหรือไม่มีเลย ลองนึกถึงสิ่งที่คุณผ่านมาได้หรือทำได้ แม้เรื่องเล็ก ๆ สักสามอย่าง
+# en= ~a Feeling like a failure is so heavy, and thank you for telling me. Try separating it: "I'm having the thought that I'm a failure." Thoughts come and go, and you can still choose a small thing that matters today.
+# en= ~c Feeling like a failure is so heavy, and thank you for telling me. "A failure at everything" is all-or-nothing thinking. Try recalling three things you've got through or managed, even small ones.
+ja? 自分は失敗作だと思う
+ja? 私って完全に負け犬
+ja? 何もかもうまくいかなかった
+ja= ~a 失敗してるって感じるのは本当に重いよね、話してくれてありがとう。「『自分は失敗作だ』という考えが浮かんでる」って切り離してみて。考えは来ては去っていくもの。今日も大事な小さなことは選べるよ。
+ja= ~c 失敗してるって感じるのは本当に重いよね、話してくれてありがとう。「何もかも失敗」は、ゼロか百かの考え方なんだ。乗り越えたことやできたことを3つ思い出してみて。小さなことでいいよ。
+
+@08
+# th? เกลียดตัวเองที่ทำแบบนั้น
+# th? ไม่ชอบตัวเองเลยตอนที่ทำแบบนั้น
+# th? รับไม่ได้กับสิ่งที่ตัวเองทำ
+# en? i hate how i acted
+# en? i can't stand what i did
+# en? i'm disgusted with how i behaved
+# th= การที่คุณรู้สึกแย่กับสิ่งที่ทำ แปลว่าคุณมีคุณค่าที่อยากยึดไว้นะ การกระทำหนึ่งครั้งไม่ใช่ตัวตนทั้งหมดของคุณ ลองถามว่า ถ้าจะซ่อมหรือทำให้ดีขึ้น ก้าวเล็ก ๆ ก้าวแรกคืออะไร แล้วใจดีกับตัวเองระหว่างทาง
+# en= Feeling bad about what you did shows you have values you want to live by. One action isn't the whole of who you are. Ask: if I wanted to repair or do better, what's the first small step? And be gentle with yourself along the way.
+ja? あのときの自分の態度がいや
+ja? 自分のしたことが許せない
+ja? 自分の振る舞いにうんざりしてる
+ja= 自分のしたことがいやだと感じるのは、大事にしたい価値観があるからだよね。一つの行動が、あなたの全部じゃないよ。「直したり、もっとよくしたりするなら、最初の小さな一歩は何？」って聞いてみて。その途中も、自分にやさしくね。
+
+@09
+# th? ไม่เคยภูมิใจในตัวเองเลย
+# th? ทำอะไรสำเร็จก็ไม่รู้สึกภูมิใจ
+# th? ไม่เคยชมตัวเอง
+# en? i'm never proud of myself
+# en? even when i succeed i don't feel proud
+# en? i never give myself credit
+# th= ถ้าเราไม่เคยหยุดชมตัวเอง ความสำเร็จก็จะผ่านไปเหมือนไม่เคยเกิดนะ ลองตอนก่อนนอน จดเรื่องเล็ก ๆ หนึ่งเรื่องที่ทำได้ดีวันนี้ แล้วอ่านออกเสียงเบา ๆ อาจรู้สึกแปลกในช่วงแรก แต่ใจจะค่อย ๆ คุ้นเคย
+# en= If we never pause to give ourselves credit, successes slip by as if they never happened. Before bed, write down one small thing you did well today and read it softly out loud. It may feel strange at first, but your heart will get used to it.
+ja? 自分を誇りに思えない
+ja? うまくいっても全然嬉しくない
+ja? 自分を全然認めてあげられない
+ja= 自分を認める時間をとらないと、うまくいったこともなかったみたいに流れていっちゃうんだ。寝る前に、今日うまくできた小さなことを一つ書いて、そっと声に出して読んでみて。最初は変な感じでも、心はだんだん慣れてくるよ。
+
+@10
+# th? อยากใจดีกับตัวเองมากกว่านี้
+# th? ทำยังไงให้เลิกดุตัวเอง
+# th? อยากรักตัวเองให้เป็น
+# en? how can i be kinder to myself
+# en? how do i stop being so hard on myself
+# en? i want to learn to love myself
+# th= ดีจังที่อยากใจดีกับตัวเองนะ ลองฝึกสามขั้นเล็ก ๆ หนึ่ง สังเกตว่าตอนนี้ยาก สอง เตือนตัวเองว่าทุกคนก็เจอความยากได้ สาม พูดกับตัวเองเหมือนพูดกับเพื่อนรัก ทำวันละครั้ง ใจจะค่อย ๆ นุ่มลง
+# en= I'm so glad you want to be kinder to yourself. Practise three small steps: notice that this is hard, remember that everyone struggles sometimes, and speak to yourself as you would to a dear friend. Once a day is enough, and your heart will slowly soften.
+ja? どうしたら自分にやさしくなれる？
+ja? 自分に厳しすぎるのをやめたい
+ja? 自分を好きになりたい
+ja= 自分にやさしくなりたいって思えたの、すごく嬉しいよ。3つの小さなステップを練習してみて。「今つらいんだ」と気づく、誰でもつまずくことがあると思い出す、大切な友だちに話すように自分に話しかける。1日1回で十分。心は少しずつやわらかくなるよ。

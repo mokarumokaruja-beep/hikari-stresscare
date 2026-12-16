@@ -1,0 +1,33 @@
+# stress_cant_switch_off — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? อยู่บ้านแล้วหัวยังทำงานอยู่เลย
+# th? ปิดสวิตช์ตัวเองไม่ได้
+# th? กลับบ้านแล้วก็ยังไม่หลุดจากโหมดงาน
+# th? เลิกงานแล้วแต่สมองยังไม่เลิก
+# en? i can't switch off even at home
+# en? my brain is always in work mode
+# en? off work but my head never clocks out
+# en? i never feel off duty
+# th= เหมือนสวิตช์ค้างอยู่ที่โหมดทำงานตลอดเลยนะ ใจต้องการสัญญาณว่า "หมดเวลางานแล้ว" ลองทำพิธีเล็ก ๆ ตอนกลับถึงบ้าน เช่น เปลี่ยนเสื้อ ล้างหน้า หรือเดินกับฉันห้านาที ทำซ้ำทุกวันให้ร่างกายจำได้
+# en= It's like the switch is stuck on work mode. Your mind needs a signal that work is over. Try a small ritual when you get home, like changing clothes, washing your face, or a five-minute walk with me. Repeat it daily so your body learns it.
+ja? 家にいてもオフにできない
+ja? 頭がずっと仕事モード
+ja? 退勤しても頭が退勤しない
+ja? 仕事から離れた気がしない
+ja= スイッチが仕事モードで止まっちゃってるみたいだね。心には「仕事はおしまい」の合図が必要なんだ。帰ったら小さな儀式をしてみて。着替える、顔を洗う、わたしと5分お散歩する。毎日くり返すと体が覚えてくれるよ。
+
+@10
+# th? พักไม่เป็นแล้ว
+# th? ลืมไปแล้วว่าพักผ่อนจริงๆต้องทำยังไง
+# th? วันหยุดก็ไม่รู้จะพักยังไง
+# en? i don't know how to rest anymore
+# en? i forgot how to actually relax
+# en? i've forgotten what real rest feels like
+# th= การพักเป็นทักษะที่ลืมได้ถ้าไม่ได้ใช้นานนะ ไม่ใช่ความผิดคุณ ลองถามตัวเองว่า ตอนเด็ก ๆ ชอบทำอะไรที่ไม่มีประโยชน์แต่สนุก แล้วลองทำสักสิบนาทีวันนี้ พักแบบนั้นแหละที่ใจคิดถึง
+# en= Resting is a skill that fades when it isn't used for a while. That's not your fault. Ask yourself what you loved doing as a kid that was useless but fun, and try it for ten minutes today. That's the kind of rest your mind has been missing.
+ja? もう休み方がわからない
+ja? どうやってリラックスするのか忘れた
+ja? 本当に休むってどんな感じだっけ
+ja= 休むのはスキルだから、しばらく使わないと鈍っちゃうんだ。あなたのせいじゃないよ。子どものころ好きだった「役に立たないけど楽しいこと」って何だったかな。今日10分だけやってみて。それこそ心が足りてなかった休みなんだ。

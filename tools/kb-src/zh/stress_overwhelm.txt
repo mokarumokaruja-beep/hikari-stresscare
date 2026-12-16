@@ -1,0 +1,142 @@
+# stress_overwhelm — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? ทุกอย่างถาโถมมาพร้อมกัน รับไม่ทันแล้ว
+# th? เรื่องประดังเข้ามาพร้อมกันหมด
+# th? ท่วมท้นไปหมดเลย
+# en? everything is happening at once
+# en? i'm completely overwhelmed
+# en? it's all too much at the same time
+# th= ทุกอย่างมาพร้อมกันแบบนี้ ใครเจอก็ตั้งตัวไม่ทัน ตอนนี้ยังไม่ต้องแก้อะไร ลองหยุดแค่ 30 วินาที วางเท้าแนบพื้น มองหาของ 3 อย่างรอบตัว แล้วหายใจออกยาว ๆ ให้สมองได้กลับมาอยู่ตรงนี้ก่อน
+# en= When everything lands at once, anyone would feel knocked off balance. You don't have to solve anything yet. For thirty seconds, press your feet into the floor, find three things you can see, and breathe out slowly. Let your mind land here first.
+zh? 所有事情一下子全来了
+zh? 我整个人要崩了 事太多
+zh? 太多事同时砸过来
+zh= 所有事同时砸过来，谁都会站不稳的。现在还不用解决任何事。花三十秒，双脚踩稳地面，找三样你能看到的东西，慢慢呼气。先让心落回到这里。
+
+@02
+# th? งานเยอะจนไม่รู้จะเริ่มตรงไหน
+# th? มีเรื่องต้องทำเต็มไปหมด ไม่รู้จะทำอันไหนก่อน
+# th? สิ่งที่ต้องทำเยอะจนมึน
+# en? so much to do i don't know where to start
+# en? too many things to do, where do i even begin
+# en? my to-do list is endless and i'm frozen
+# th= ตอนที่ทุกอย่างกองอยู่ในหัว มันจะดูใหญ่กว่าความจริงเสมอ ลองเทออกมาบนกระดาษให้หมดก่อน แล้ววงแค่เรื่องเดียวที่ถ้าทำเสร็จจะโล่งที่สุด ที่เหลือรอได้นะ
+# en= When it all lives in your head, it always looks bigger than it is. Pour everything onto paper first, then circle just one thing that would bring the most relief once it's done. The rest can wait a little.
+zh? 事情太多 不知道从哪开始
+zh? 要做的事一大堆 根本无从下手
+zh? 待办清单没完没了 我直接卡住了
+zh= 事情都堆在脑子里的时候，看起来总比实际更多。先把所有事倒到纸上，然后只圈出一件做完会最轻松的。其他的可以先等一等。
+
+@03
+# th? หัวจะระเบิดแล้ว
+# th? สมองตื้อไปหมด เหมือนจะจมน้ำ
+# th? รู้สึกเหมือนกำลังจมอยู่ในเรื่องต่าง ๆ
+# en? i feel like my head is going to explode
+# en? i'm drowning in everything
+# en? my brain is so overloaded
+# th= ฟังดูสมองรับข้อมูลเกินกำลังไปแล้ว ไม่แปลกที่จะตื้อนะ ลองปิดหน้าจอสักนาที หลับตา หายใจเข้าช้า ๆ แล้วหายใจออกให้ยาวกว่าหายใจเข้า สมองจะได้มีที่ว่างนิดนึง ก่อนค่อยกลับไปทีละเรื่อง
+# en= It sounds like your brain is past its limit, so the fog makes sense. Step away from the screen for a minute, close your eyes, and let each breath out be longer than the breath in. That gives your mind a little room before you go back, one thing at a time.
+zh? 脑袋要炸了
+zh? 感觉被所有事淹没了
+zh? 脑子过载了
+zh= 听起来你的大脑已经超负荷了，脑子发懵很正常。离开屏幕一分钟，闭上眼睛，让每次呼气都比吸气长一点。给心腾出一点空间，再回去一件一件来。
+
+@04
+# th? รู้สึกจะพังแล้ว
+# th? ใกล้จะสติแตกแล้ว
+# th? ไม่ไหวจะเครียดแล้วจริง ๆ
+# en? i'm about to break down
+# en? i feel like i'm going to lose it
+# en? i'm at my breaking point
+# th= ขอบคุณที่บอกนะ ฟังดูคุณแบกมาเยอะจนใกล้ขีดสุดแล้ว ตอนนี้ขอให้ดูแลแค่นาทีนี้ก่อน ดื่มน้ำสักแก้ว หายใจออกยาว ๆ แล้วถ้ามีใครสักคนที่ไว้ใจ ลองบอกเขาว่าวันนี้หนักมากนะ
+# en= Thank you for telling me. It sounds like you've been carrying so much that you're near your limit. Right now, just look after this one minute: a glass of water, a long slow breath out. If there's someone you trust, let them know today is really hard.
+zh? 我快崩溃了
+zh? 感觉自己要绷不住了
+zh? 我已经到极限了
+zh= 谢谢你告诉我。听起来你扛了太多，快到极限了。现在只照顾好这一分钟就好：喝一杯水，长长地慢慢呼一口气。如果有信任的人，今天让他们知道你真的很难吧。
+
+@05
+# th? ทุกคนเรียกร้องจากเราไปหมด
+# th? คนรอบตัวต้องการอะไรจากเราตลอด
+# th? ต้องเอาใจทุกคน เหนื่อยมาก
+# en? everyone needs something from me
+# en? too many people asking things of me
+# en? i'm stretched thin by everyone's demands
+# th= เป็นคนที่ทุกคนพึ่งพานี่เหนื่อยจริง ๆ นะ คุณก็ต้องการที่พักเหมือนกัน ลองดูว่ามีคำขอไหนที่บอกได้ว่า "ขอเวลาก่อนนะ" หรือ "วันนี้ยังไม่สะดวก" แค่ลดลงสักเรื่องก็ช่วยให้หายใจได้มากขึ้น
+# en= Being the one everyone leans on is tiring, and you need somewhere to rest too. Is there one request you could answer with "let me get back to you" or "not today"? Even one less thing can give you more room to breathe.
+zh? 每个人都找我要东西
+zh? 太多人找我帮忙了
+zh? 被所有人的要求拉扯得好累
+zh= 当大家都靠着你的那个人真的很累，你也需要地方歇一歇。有没有哪一个请求，可以回一句“我晚点回复你”或者“今天不行”？哪怕少一件事，也能多一点喘息的空间。
+
+@06
+# th? เจอเรื่องใหญ่ในชีวิต ตั้งตัวไม่ทัน
+# th? ชีวิตเปลี่ยนกะทันหัน รับมือไม่ถูก
+# th? มีเรื่องใหญ่เกิดขึ้น ยังมึนอยู่เลย
+# en? something big happened and i can't cope
+# en? my life changed suddenly and i'm overwhelmed
+# en? a huge thing happened and i'm still in shock
+# th= เรื่องใหญ่ที่มาแบบไม่ทันตั้งตัว ทำให้ใจมึนได้เป็นธรรมดานะ ช่วงแรกไม่ต้องตัดสินใจทุกอย่างทันที ดูแลพื้นฐานไว้ก่อน กิน นอน ดื่มน้ำ และมีคนสักคนอยู่ใกล้ ๆ ถ้าอยากเล่า ฉันฟังอยู่นะ
+# en= A big change that comes out of nowhere can leave anyone stunned. You don't have to make every decision right away. Look after the basics first: eat, rest, drink water, and keep someone close. If you want to tell me about it, I'm listening.
+zh? 发生了一件大事 我扛不住
+zh? 生活突然变了 好乱
+zh? 出了件大事 我到现在还懵着
+zh= 突如其来的大变化，谁都会被震住的。不用马上做所有决定。先顾好最基本的：吃饭、休息、喝水，身边留一个人陪着。想跟我说说的话，我在听。
+
+@07
+# th? เครียดจนทำอะไรไม่ได้เลย ได้แต่นั่งนิ่ง
+# th? งานกองเต็มแต่ทำอะไรไม่ได้ ค้างไปหมด
+# th? ท่วมท้นจนแข็งทื่อ ไม่ขยับเลย
+# en? so overwhelmed i can't do anything
+# en? i'm frozen and doing nothing
+# en? too much to do so i just shut down
+# th= พอเรื่องเยอะเกินไป สมองบางทีก็กดปุ่มหยุดเอง ไม่ใช่ความขี้เกียจนะ ลองขยับตัวนิดเดียวก่อน ลุกยืน ดื่มน้ำ แล้วเลือกงานที่ทำได้ใน 2 นาที เช่น เปิดไฟล์เดียว พอได้เริ่มแล้วจะเบาขึ้นนิดนึง
+# en= When there's too much, the brain sometimes hits pause on its own. That isn't laziness. Start with a tiny movement: stand up, drink some water, then choose one thing you can do in two minutes, like opening one file. Starting usually makes it feel a little lighter.
+zh? 压力大到什么都做不了
+zh? 整个人僵住了 啥也没干
+zh? 事太多 我直接摆烂了
+zh= 事情太多的时候，大脑有时会自己按下暂停键，这不是懒。从一个小动作开始：站起来，喝口水，然后挑一件两分钟能做的事，比如打开一个文件。开始了之后，通常会觉得轻一点。
+
+@08
+# th? อยากหนีไปจากทุกอย่าง
+# th? อยากทิ้งทุกอย่างแล้วไปไกล ๆ
+# th? อยากลาออกจากทุกเรื่องในชีวิต
+# en? i want to quit everything and run away
+# en? i just want to escape from it all
+# en? i want to drop everything and leave
+# th= อยากหนีแบบนี้ แปลว่าคุณเหนื่อยมาจริง ๆ นะ ความรู้สึกนี้บอกว่าต้องการพัก ไม่ใช่ว่าคุณทำอะไรผิด ลองหาช่วงหนีสั้น ๆ ที่ทำได้วันนี้ เช่น เดินคนเดียว 10 นาที หรือปิดมือถือหนึ่งชั่วโมง ตอนนี้อยากพักจากเรื่องไหนที่สุด?
+# en= Wanting to run away tells me you're really worn out. It's a signal that you need rest, not that you did anything wrong. Maybe take a small escape today, like ten minutes walking alone or your phone off for an hour. Which part do you most need a break from?
+zh? 想丢下一切逃走
+zh? 好想逃离这一切
+zh? 想把所有事扔下一走了之
+zh= 想逃走，说明你真的累坏了。这是你需要休息的信号，不是你做错了什么。今天也许可以来一次小小的逃离，比如一个人散步十分钟，或者关机一小时。你最想从哪一部分喘口气呢？
+
+@09
+# th? คนเยอะเสียงดังจนรู้สึกท่วมท้น
+# th? อยู่ในที่วุ่นวายแล้วเหนื่อยใจมาก
+# th? เสียงดังรอบตัวทำให้ไม่ไหว
+# en? too much noise and people, i'm overwhelmed
+# en? crowded places overwhelm me
+# en? all the noise around me is too much
+# th= เสียงและคนเยอะ ๆ ทำให้ระบบประสาทเหนื่อยได้จริงนะ ถ้าทำได้ หามุมเงียบ ๆ หรือใส่หูฟังสักพัก แล้วหายใจออกช้า ๆ ให้ร่างกายได้ลดความตื่นตัวลงทีละนิด
+# en= Lots of noise and people can genuinely tire your nervous system. If you can, find a quiet corner or put on headphones for a bit, and breathe out slowly to let your body settle little by little.
+zh? 太吵人太多 受不了
+zh? 人多的地方让我好难受
+zh? 周围太吵了 好烦躁
+zh= 噪音和人群真的会让神经系统很累。可以的话，找个安静的角落或者戴上耳机待一会儿，慢慢呼气，让身体一点点安定下来。
+
+@10
+# th? เครียดจนร้องไห้ออกมาเลย
+# th? ท่วมท้นจนน้ำตาไหล
+# th? นั่งร้องไห้เพราะเรื่องเยอะเกิน
+# en? so overwhelmed i started crying
+# en? i'm crying because it's all too much
+# en? stress made me burst into tears
+# th= ร้องไห้ออกมาได้เลยนะ มันคือวิธีที่ร่างกายปล่อยความตึงออกไป ไม่ได้แปลว่าคุณอ่อนแอ พอน้ำตาเริ่มซา ลองวางมือที่อก หายใจช้า ๆ แล้วบอกตัวเองเบา ๆ ว่า วันนี้หนักจริง ๆ แต่ฉันกำลังดูแลตัวเองอยู่
+# en= It's okay to cry. It's one way your body lets the pressure out, and it doesn't mean you're weak. When the tears ease, rest a hand on your chest, breathe slowly, and gently tell yourself: today is really hard, and I'm taking care of myself.
+zh? 压力大到哭出来了
+zh? 事太多 我哭了
+zh? 压力大得突然就哭了
+zh= 哭出来没关系，那是身体释放压力的一种方式，不代表你软弱。等眼泪缓下来，把手放在胸口，慢慢呼吸，温柔地对自己说：今天真的很难，我在好好照顾自己。

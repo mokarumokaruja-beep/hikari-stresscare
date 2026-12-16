@@ -1,0 +1,44 @@
+# life_pet_loss — ja translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ja --partial
+
+@01
+# th? แมวที่เลี้ยงมาตายแล้ว
+# th? หมาที่บ้านเพิ่งจากไป
+# th? สัตว์เลี้ยงตาย เสียใจมาก
+# en? my cat died
+# en? my dog passed away
+# en? i lost my pet and i'm heartbroken
+# th= ฉันเสียใจด้วยจริง ๆ นะ เขาเป็นครอบครัว เป็นเพื่อนที่อยู่ข้าง ๆ ทุกวัน ความเศร้านี้ใหญ่เท่ากับความรักที่มีให้เขา ลองเขียนถึงความทรงจำดี ๆ กับเขาสักสามเรื่อง เขียนเมื่อพร้อมก็ได้นะ
+# en= I'm so sorry. They were family, a friend by your side every day. This grief is as big as the love you gave them. When you're ready, try writing down three happy memories with them.
+ja? うちの猫が亡くなった
+ja? 愛犬が虹の橋を渡った
+ja? ペットを亡くして心がボロボロ
+ja= 本当につらいね。その子は家族で、毎日そばにいてくれた友だちだったんだよね。この悲しみは、あなたがあげた愛と同じくらい大きいんだ。気持ちが向いたら、その子との楽しい思い出を3つ書いてみてね。
+
+@04
+# th? รู้สึกผิดที่ดูแลน้องไม่ดีพอ
+# th? โทษตัวเองที่พาน้องไปหาหมอช้า
+# th? ถ้าสังเกตเร็วกว่านี้น้องอาจยังอยู่
+# en? i feel guilty about my pet's death
+# en? i blame myself for not taking my pet to the vet sooner
+# en? if i'd noticed earlier my pet might still be here
+# th= รู้สึกผิดหลังการสูญเสียเป็นเรื่องที่เจอบ่อยมาก เพราะคุณรักเขามากนะ ตอนนั้นคุณทำเท่าที่รู้และทำได้ ลองวางมือที่อก หายใจช้า ๆ แล้วนึกถึงวันดี ๆ ที่เขาได้อยู่กับคุณ เขาได้รับความรักจากคุณเยอะมากนะ
+# en= Guilt after a loss is very common, because you loved them so much. You did what you knew and could at the time. Rest a hand on your chest, breathe slowly, and remember the good days they had with you. They were loved so much.
+ja? ペットが亡くなったことに罪悪感がある
+ja? もっと早く動物病院に連れて行けばよかった
+ja? 早く気づいてたらまだ一緒にいられたかも
+ja= 失ったあとの罪悪感は、とてもよくあることだよ。それだけ大好きだったから。あのとき知ってたこと、できたことを、あなたはちゃんとしたんだよ。胸に手を当ててゆっくり呼吸して、その子があなたと過ごした楽しい日々を思い出してみて。すごく愛されてたよ。
+
+@05
+# th? คนอื่นบอกว่าแค่หมาตัวเดียว
+# th? โดนว่าเสียใจเกินเหตุเพราะสัตว์เลี้ยง
+# th? ไม่มีใครเข้าใจว่าเสียแมวไปมันเจ็บแค่ไหน
+# en? people say it was just a pet
+# en? nobody understands how much losing my dog hurts
+# en? i'm told i'm overreacting about my cat
+# th= ความรักไม่ได้วัดจากว่าเป็นคนหรือสัตว์นะ ความเศร้าของคุณจริงและสมควรได้รับการเคารพ ลองหาคนที่เคยเลี้ยงสัตว์และเข้าใจความผูกพันแบบนี้ เล่าเรื่องของเขาให้ฟัง ฉันเองก็ฟังอยู่ตรงนี้นะ
+# en= Love isn't measured by whether it was a person or an animal. Your grief is real and deserves respect. Find someone who has loved a pet and understands that bond, and tell them about yours. I'm listening too.
+ja? 「たかがペットでしょ」って言われた
+ja? 犬を亡くしたつらさを誰もわかってくれない
+ja? 猫のことで大げさだって言われる
+ja= 愛の大きさは、相手が人か動物かで決まるものじゃないよ。あなたの悲しみは本物で、大切にされていいものなんだ。ペットを愛したことがあって、その絆をわかってくれる人を探して、その子の話をしてみて。わたしも聞いてるよ。

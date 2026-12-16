@@ -1,0 +1,157 @@
+# self_critic — zh translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,zh --partial
+
+@01
+# th? รู้สึกตัวเองโง่
+# th? ฉันมันโง่จริง ๆ
+# th? ทำไมเราโง่แบบนี้
+# en? i feel so stupid
+# en? i'm such an idiot
+# en? why am i so dumb
+# th= ~a ฟังดูเสียงในหัวกำลังดุคุณแรงมากเลยนะ ลองสังเกตมันว่า "อ้อ เสียงดุตัวเองมาอีกแล้ว" แล้วขอบคุณมันเบา ๆ ว่าขอบใจที่ห่วง เสียงนี้ดังได้ แต่ไม่จำเป็นต้องเป็นความจริง
+# th= ~c ฟังดูเสียงในหัวกำลังดุคุณแรงมากเลยนะ คำว่า "โง่" เป็นการติดป้ายทั้งตัวจากเรื่องเดียว ลองเปลี่ยนเป็นประโยคที่ตรงกว่า เช่น "ครั้งนี้ฉันพลาดเรื่องหนึ่ง" แล้วดูว่าใจรู้สึกต่างไปไหม
+# en= ~a It sounds like the voice in your head is being really harsh. Try noticing it: "ah, the critic again," and quietly thank it for trying to protect you. The voice can be loud without being true.
+# en= ~c It sounds like the voice in your head is being really harsh. "Stupid" labels your whole self because of one thing. Try a more accurate sentence, like "I got one thing wrong this time," and notice whether it feels different.
+zh? 觉得自己好蠢
+zh? 我真是个白痴
+zh? 我怎么这么笨
+zh= ~a 听起来你脑子里的那个声音真的很严厉。试着留意它：“啊，批评家又来了”，然后悄悄谢谢它想保护你。那个声音可以很大声，但不一定是真的。
+zh= ~c 听起来你脑子里的那个声音真的很严厉。“蠢”是因为一件事就给整个人贴了标签。试着换一句更准确的话，比如“这次我有一件事做错了”，看看感觉会不会不一样。
+
+@02
+# th? รู้สึกว่าตัวเองไม่ดีพอ
+# th? ทำเท่าไหร่ก็ไม่ดีพอ
+# th? เราไม่เคยดีพอสำหรับใคร
+# en? i feel like i'm not good enough
+# en? no matter what i do it's never enough
+# en? i'll never be good enough
+# th= ความรู้สึกว่าไม่ดีพอเป็นสิ่งที่คนจำนวนมากแบกไว้เงียบ ๆ นะ คุณไม่ได้อยู่คนเดียว ลองวางมือที่อก แล้วพูดกับตัวเองช้า ๆ ว่า ตอนนี้มันยาก ใคร ๆ ก็รู้สึกแบบนี้ได้ ขอให้ฉันใจดีกับตัวเองสักนิด
+# en= Feeling not good enough is something so many people carry quietly. You're not alone in it. Rest a hand on your chest and say slowly to yourself: this is hard right now, many people feel this way, may I be a little kind to myself.
+zh? 觉得自己不够好
+zh? 不管做什么都不够
+zh? 我永远都不够好
+zh= 觉得自己不够好，是很多人默默背着的东西，你不是一个人。把手放在胸口，慢慢对自己说：现在真的很难，很多人也有这种感觉，愿我对自己温柔一点。
+
+@03
+# th? เสียงในหัวด่าตัวเองตลอด
+# th? ด่าตัวเองในใจทั้งวัน
+# th? ใจร้ายกับตัวเองมาก
+# en? my inner voice is so harsh
+# en? i bully myself in my head all day
+# en? i'm really mean to myself
+# th= ~a เสียงดุในหัวเหมือนวิทยุที่เปิดค้างไว้นะ เราอาจปิดมันไม่ได้ แต่ลดความสำคัญได้ ลองตั้งชื่อเล่นให้มัน เช่น "คุณครูจู้จี้" แล้วเวลามันพูด บอกว่า "อ้อ คุณครูมาอีกแล้ว" แล้วกลับไปทำสิ่งที่สำคัญต่อ
+# th= ~c เสียงดุในหัวเหมือนวิทยุที่เปิดค้างไว้นะ ลองจดคำที่มันพูดบ่อยที่สุดไว้หนึ่งประโยค แล้วถามว่า ถ้าเพื่อนสนิทพูดกับตัวเองแบบนี้ เราจะเห็นด้วยไหม แล้วลองเขียนประโยคที่ยุติธรรมกว่าไว้ข้าง ๆ
+# en= ~a The inner critic is like a radio left on. You may not switch it off, but you can turn down its importance. Give it a nickname, like "the fussy teacher," and when it speaks, say "oh, the teacher's back," then return to what matters.
+# en= ~c The inner critic is like a radio left on. Write down the sentence it says most often, then ask: if my best friend said this about themselves, would I agree? Write a fairer sentence next to it.
+zh? 我心里的声音好刻薄
+zh? 我一整天都在脑子里欺负自己
+zh? 我对自己特别狠
+zh= ~a 内心的批评家就像一台没关的收音机。你也许关不掉它，但可以把它的重要性调低。给它起个外号，比如“挑剔老师”，它说话时就说“哦，老师又来了”，然后回到重要的事上。
+zh= ~c 内心的批评家就像一台没关的收音机。写下它最常说的那句话，然后问：如果我最好的朋友这样说自己，我会同意吗？在旁边写一句更公平的话。
+
+@04
+# th? ทุกอย่างเป็นความผิดของเรา
+# th? โทษตัวเองตลอด
+# th? รู้สึกว่าเราทำให้ทุกอย่างพัง
+# en? everything is my fault
+# en? i always blame myself
+# en? i feel like i ruin everything
+# th= ~a ความคิดว่าทุกอย่างเป็นความผิดเรา หนักมากที่จะแบกไว้คนเดียวนะ ลองสังเกตว่ามันเป็นความคิดหนึ่ง แล้ววางมันลงสักครู่ ถามตัวเองว่า ตอนนี้อยากทำอะไรเล็ก ๆ ที่สอดคล้องกับคนที่อยากเป็น
+# th= ~c ความคิดว่าทุกอย่างเป็นความผิดเรา หนักมากที่จะแบกไว้คนเดียวนะ ลองวาดวงกลมแล้วแบ่งชิ้นว่า เรื่องนี้มีปัจจัยอะไรบ้าง คนอื่น เวลา โชค สถานการณ์ แล้วดูว่าส่วนของคุณจริง ๆ มีขนาดเท่าไหร่
+# en= ~a Believing everything is your fault is a lot to carry alone. Notice it as a thought and set it down for a moment. Then ask: what small thing could I do right now that fits the person I want to be?
+# en= ~c Believing everything is your fault is a lot to carry alone. Draw a circle and slice it into everything that played a part: other people, timing, luck, the situation. Then see how big your share really is.
+zh? 都是我的错
+zh? 我总是怪自己
+zh? 感觉什么都被我搞砸了
+zh= ~a 相信一切都是自己的错，一个人扛着太重了。把它当成一个念头，暂时放下。然后问：我现在能做一件什么小事，符合我想成为的那个人？
+zh= ~c 相信一切都是自己的错，一个人扛着太重了。画一个圆，按所有起作用的因素切分：别人、时机、运气、当时的情况。然后看看你那一份到底有多大。
+
+@05
+# th? ให้อภัยตัวเองไม่ได้
+# th? ยังโกรธตัวเองที่ทำพลาด
+# th? ทำผิดไปแล้วยกโทษให้ตัวเองไม่ได้
+# en? i can't forgive myself
+# en? i'm still angry at myself for my mistake
+# en? how do i forgive myself
+# th= การให้อภัยตัวเองไม่ได้แปลว่าบอกว่าเรื่องนั้นไม่สำคัญนะ แต่คือยอมให้ตัวเองเดินต่อได้ ลองเขียนจดหมายถึงตัวเองในวันนั้น แบบที่เพื่อนใจดีจะเขียนให้ ยอมรับสิ่งที่เกิด และบอกว่าตอนนี้คุณเรียนรู้อะไรแล้ว
+# en= Forgiving yourself doesn't mean pretending it didn't matter. It means allowing yourself to keep going. Try writing a letter to yourself back then, the way a kind friend would: acknowledge what happened, and say what you've learned since.
+zh? 没法原谅自己
+zh? 还在为犯的错生自己的气
+zh? 怎么原谅自己
+zh= 原谅自己，不代表假装那件事不重要，而是允许自己继续往前走。试着像一个温柔的朋友那样，给当时的自己写封信：承认发生了什么，说说从那以后你学到了什么。
+
+@06
+# th? เห็นคนอื่นแล้วรู้สึกตัวเองแย่
+# th? เทียบกับเพื่อนแล้วเราห่วยมาก
+# th? ทุกคนเก่งกว่าเรา
+# en? comparing myself makes me feel worthless
+# en? everyone is better than me
+# en? i look at others and feel like a loser
+# th= ~a เวลาเทียบกับคนอื่น ใจมักหยิบด้านดีที่สุดของเขามาเทียบกับด้านที่เหนื่อยที่สุดของเรานะ ลองสังเกตความคิดนั้น แล้วหันกลับมาถามว่า วันนี้ฉันอยากก้าวไปทางไหนในแบบของฉันเอง
+# th= ~c เวลาเทียบกับคนอื่น ใจมักหยิบด้านดีที่สุดของเขามาเทียบกับด้านที่เหนื่อยที่สุดของเรานะ ลองถามว่า เรารู้เรื่องราวทั้งหมดของเขาจริงไหม แล้วลองเทียบตัวเองวันนี้กับตัวเองเมื่อปีที่แล้วแทน
+# en= ~a When we compare, the mind lines up someone's best side against our most tired side. Notice that thought, then turn back and ask: which way do I want to grow today, in my own way?
+# en= ~c When we compare, the mind lines up someone's best side against our most tired side. Ask yourself: do I really know their whole story? Then try comparing yourself today with yourself a year ago instead.
+zh? 一比较就觉得自己一文不值
+zh? 每个人都比我强
+zh? 看看别人觉得自己是个loser
+zh= ~a 比较的时候，心会拿别人最好的一面，对比我们最累的一面。留意到这个念头，然后转回来问：今天我想用自己的方式往哪个方向成长？
+zh= ~c 比较的时候，心会拿别人最好的一面，对比我们最累的一面。问问自己：我真的知道他们的全部故事吗？然后试着拿今天的自己和一年前的自己比。
+
+@07
+# th? รู้สึกตัวเองล้มเหลว
+# th? ชีวิตล้มเหลวไปหมด
+# th? เป็นคนล้มเหลว
+# en? i feel like a failure
+# en? i'm a complete failure
+# en? i've failed at everything
+# th= ~a ความรู้สึกว่าล้มเหลวหนักมากเลยนะ ขอบคุณที่บอกฉัน ลองแยกว่า "ฉันกำลังมีความคิดว่าฉันล้มเหลว" ความคิดนี้มาแล้วก็ไปได้ ส่วนตัวคุณยังเลือกทำสิ่งเล็ก ๆ ที่สำคัญได้ในวันนี้
+# th= ~c ความรู้สึกว่าล้มเหลวหนักมากเลยนะ ขอบคุณที่บอกฉัน คำว่าล้มเหลวทั้งชีวิตมักเป็นการมองแบบทั้งหมดหรือไม่มีเลย ลองนึกถึงสิ่งที่คุณผ่านมาได้หรือทำได้ แม้เรื่องเล็ก ๆ สักสามอย่าง
+# en= ~a Feeling like a failure is so heavy, and thank you for telling me. Try separating it: "I'm having the thought that I'm a failure." Thoughts come and go, and you can still choose a small thing that matters today.
+# en= ~c Feeling like a failure is so heavy, and thank you for telling me. "A failure at everything" is all-or-nothing thinking. Try recalling three things you've got through or managed, even small ones.
+zh? 觉得自己好失败
+zh? 我就是个彻底的失败者
+zh? 我什么都失败了
+zh= ~a 觉得自己失败，真的很沉重，谢谢你告诉我。试着把它分开：“我注意到我有一个‘我很失败’的想法。”想法来来去去，你今天依然可以选一件重要的小事去做。
+zh= ~c 觉得自己失败，真的很沉重，谢谢你告诉我。“什么都失败了”是全有或全无的想法。试着回想三件你挺过来或做到了的事，小事也算。
+
+@08
+# th? เกลียดตัวเองที่ทำแบบนั้น
+# th? ไม่ชอบตัวเองเลยตอนที่ทำแบบนั้น
+# th? รับไม่ได้กับสิ่งที่ตัวเองทำ
+# en? i hate how i acted
+# en? i can't stand what i did
+# en? i'm disgusted with how i behaved
+# th= การที่คุณรู้สึกแย่กับสิ่งที่ทำ แปลว่าคุณมีคุณค่าที่อยากยึดไว้นะ การกระทำหนึ่งครั้งไม่ใช่ตัวตนทั้งหมดของคุณ ลองถามว่า ถ้าจะซ่อมหรือทำให้ดีขึ้น ก้าวเล็ก ๆ ก้าวแรกคืออะไร แล้วใจดีกับตัวเองระหว่างทาง
+# en= Feeling bad about what you did shows you have values you want to live by. One action isn't the whole of who you are. Ask: if I wanted to repair or do better, what's the first small step? And be gentle with yourself along the way.
+zh? 讨厌自己当时的表现
+zh? 受不了自己做的事
+zh? 对自己的行为感到恶心
+zh= 对自己做的事感到难受，说明你有想要坚守的价值观。一个行为不代表你整个人。问问：如果我想弥补或做得更好，第一小步是什么？一路上也对自己温柔一点。
+
+@09
+# th? ไม่เคยภูมิใจในตัวเองเลย
+# th? ทำอะไรสำเร็จก็ไม่รู้สึกภูมิใจ
+# th? ไม่เคยชมตัวเอง
+# en? i'm never proud of myself
+# en? even when i succeed i don't feel proud
+# en? i never give myself credit
+# th= ถ้าเราไม่เคยหยุดชมตัวเอง ความสำเร็จก็จะผ่านไปเหมือนไม่เคยเกิดนะ ลองตอนก่อนนอน จดเรื่องเล็ก ๆ หนึ่งเรื่องที่ทำได้ดีวันนี้ แล้วอ่านออกเสียงเบา ๆ อาจรู้สึกแปลกในช่วงแรก แต่ใจจะค่อย ๆ คุ้นเคย
+# en= If we never pause to give ourselves credit, successes slip by as if they never happened. Before bed, write down one small thing you did well today and read it softly out loud. It may feel strange at first, but your heart will get used to it.
+zh? 从来不为自己骄傲
+zh? 就算成功了也不觉得骄傲
+zh? 从来不肯定自己
+zh= 如果从不停下来肯定自己，成功就会像没发生过一样溜走。睡前写下今天做得好的一件小事，轻轻念出来。一开始可能会觉得怪，但心会慢慢习惯的。
+
+@10
+# th? อยากใจดีกับตัวเองมากกว่านี้
+# th? ทำยังไงให้เลิกดุตัวเอง
+# th? อยากรักตัวเองให้เป็น
+# en? how can i be kinder to myself
+# en? how do i stop being so hard on myself
+# en? i want to learn to love myself
+# th= ดีจังที่อยากใจดีกับตัวเองนะ ลองฝึกสามขั้นเล็ก ๆ หนึ่ง สังเกตว่าตอนนี้ยาก สอง เตือนตัวเองว่าทุกคนก็เจอความยากได้ สาม พูดกับตัวเองเหมือนพูดกับเพื่อนรัก ทำวันละครั้ง ใจจะค่อย ๆ นุ่มลง
+# en= I'm so glad you want to be kinder to yourself. Practise three small steps: notice that this is hard, remember that everyone struggles sometimes, and speak to yourself as you would to a dear friend. Once a day is enough, and your heart will slowly soften.
+zh? 怎么对自己好一点
+zh? 怎么才能不对自己那么苛刻
+zh? 想学会爱自己
+zh= 你想对自己好一点，我真的好开心。练习三个小步骤：留意到现在很难、记得每个人都会有挣扎的时候、像对亲爱的朋友那样对自己说话。一天一次就够了，心会慢慢变软的。
