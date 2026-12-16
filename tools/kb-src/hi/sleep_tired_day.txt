@@ -1,0 +1,17 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? ऑफ़िस में बहुत नींद आती है
+hi? desk pe aankhein khuli hi nahi rehti
+hi? meeting me neend aa jaati hai
+hi? pure din neend aati rehti hai
+hi= काम पर नींद से लड़ना बहुत थकाता है। दो मिनट टहलो, चेहरे पर ठंडा पानी डालो, या किसी रोशन खिड़की के पास स्ट्रेच करो। हलचल और रोशनी ज़्यादा सतर्क महसूस कराते हैं। आज रात आधा घंटा पहले सोने की कोशिश करो।
+@02
+hi? बहुत सोता हूँ फिर भी थका रहता हूँ
+hi? 10 ghante soyi phir bhi thakan hai
+hi? uthne ke baad fresh feel nahi hota
+hi= लंबा सोकर भी थका महसूस करना उलझन भरा और निराश करने वाला है। नींद की क्वालिटी, जमा हुआ तनाव, या थका हुआ दिल, सबका हिस्सा हो सकता है। रोज़ एक ही समय उठो और सुबह दस मिनट धूप लो। अगर यह थकान हफ़्तों रहे, तो डॉक्टर से जाँच करवाना अच्छा रहेगा।
+@04
+hi? दिन चलाने के लिए तीन कॉफ़ी चाहिए
+hi? chai coffee ke bina din nahi nikalta
+hi? jaagte rehne ke liye bahut coffee pi raha hoon
+hi= कॉफ़ी मदद करती है, पर उसकी बहुत ज़रूरत पड़ना बता सकता है कि शरीर को आराम कम मिल रहा है। आखिरी कप दोपहर दो बजे से पहले रखो, और दोपहर बाद वाले की जगह पानी और पाँच मिनट की स्ट्रेच वॉक लो। देखो उस रात नींद में कोई फ़र्क आता है या नहीं।

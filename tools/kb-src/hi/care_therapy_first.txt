@@ -1,0 +1,16 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? पहली थेरेपी अपॉइंटमेंट को लेकर घबराहट है
+hi? pehli baar psychologist ke paas ja rahi hoon, dar lag raha
+hi? kal pehla counselling session hai, anxiety ho rahi
+hi= पहली अपॉइंटमेंट से पहले घबराहट बिल्कुल आम है, और जाने का फैसला लेना ही हिम्मत की बात है। प्रोफ़ेशनल हर दिन घबराए हुए लोगों से मिलते हैं, तो तुम सीधे कह सकते हो, "मुझे बहुत घबराहट हो रही है।" अंदर जाने से पहले दो लंबी आहें भर लो।
+@02
+hi? थेरेपिस्ट से क्या बोलूँ समझ नहीं आता
+hi? pehle session me kya baat karte hain
+hi? dar hai theek se samjha nahi paunga
+hi= परफ़ेक्ट तरीके से समझाना ज़रूरी नहीं। फ़ोन में तीन बातें लिख लो: सबसे ज़्यादा क्या भारी लग रहा है, यह कब से चल रहा है, और ज़िंदगी पर इसका क्या असर है। तुम अपने नोट्स से पढ़ सकते हो। प्रोफ़ेशनल सवालों से मदद करेंगे, सारे जवाब पहले से तैयार रखना ज़रूरी नहीं।
+@05
+hi? थेरेपी में प्राइवेसी की चिंता है
+hi? psychologist ke paas gaya to office ko pata chal jayega kya
+hi? counsellor ko jo bataungi wo confidential rahega na
+hi= प्राइवेसी की चिंता बिल्कुल समझ में आती है। सेहत की जानकारी संवेदनशील निजी जानकारी होती है। शुरुआत में ही सेवा से सीधे पूछो कि तुम्हारी जानकारी कैसे रखी और इस्तेमाल की जाती है, और कौन देख सकता है। पूछना तुम्हारा हक है।

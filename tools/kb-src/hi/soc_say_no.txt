@@ -1,0 +1,21 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? दोस्त पैसे उधार माँग रहा है और मना नहीं कर पाता
+hi? dost baar baar udhaar leta hai aur lautata nahi
+hi? mana karna bura lagta hai isliye hamesha paise de deti hoon
+hi= दोस्तों के बीच पैसा बहुत अपराधबोध जगाता है। एक नरम पर साफ़ लाइन आज़माओ: "मैं भी अभी बचत कर रहा हूँ, तो इस बार सच में उधार नहीं दे सकता।" लंबी सफ़ाई ज़रूरी नहीं। अपने पैसों का ख्याल रखना तुम्हें बुरा दोस्त नहीं बनाता।
+@02
+hi? किसी न्योते को मना नहीं कर पाता
+hi? thaka hota hoon phir bhi chala jaata hoon kyunki mana nahi kar pata
+hi? dar hai nahi gayi to dost naraz ho jayenge
+hi= थके होने पर भी अपराधबोध में हर जगह जाना शरीर और दिल को घिसा देता है। आज़माओ: "इस बार मुझे आराम चाहिए, अगली बार पक्का।" एक वाक्य काफ़ी है। सच्चे दोस्त आमतौर पर समझते हैं, और अगली बार तुम ज़्यादा ऊर्जा के साथ आओगे।
+@08
+hi? इतनी शादियों के न्योते हैं, शगुन के पैसे नहीं हैं
+hi? is mahine itni shaadiyan hain, shagun dete dete jeb khaali
+hi? har function pe paise dene ka pressure lagta hai
+hi= एक महीने में कई शगुन के लिफ़ाफ़े जेब और दिल दोनों पर भारी पड़ते हैं। तोहफ़ों के लिए एक मासिक बजट तय करो और उसी में दो, दूसरों से तुलना किए बिना। न जा सको, तो दिल से दी गई शुभकामना भी बहुत मायने रखती है। रिश्ते लिफ़ाफ़े से नहीं नापे जाते।
+@10
+hi? दोस्त खोए बिना मना कैसे करूँ
+hi? mana karne ka koi pyaara tareeka chahiye
+hi? main sabko khush rakhne wali hoon, na kehna seekhna hai
+hi= "ना" प्यार से भी कहा जा सकता है। तीन हिस्से आज़माओ: शुक्रिया कहो, बताओ कि नहीं कर सकते, और जो कर सकते हो वो पेश करो। "पूछने के लिए शुक्रिया। इस बार नहीं हो पाएगा, पर अगले हफ़्ते लंच करें?" अगर अभी जवाब के लिए तैयार नहीं, तो सोचने का वक़्त माँगना भी ठीक है।

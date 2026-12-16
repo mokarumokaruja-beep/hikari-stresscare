@@ -1,0 +1,22 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? मेरा सहकर्मी अपने हिस्से का काम नहीं करता
+hi? phir se colleague ka kaam main kar raha hoon
+hi? teammate kaamchori karta hai aur sab mujhe sambhalna padta hai
+hi= बार-बार किसी और का काम संभालना थकाऊ और चिढ़ाने वाला है। सीधे पर प्यार से, तथ्यों पर टिककर बात करके देखो: "हिस्सा A अभी बाकी है। मैं बस कल तक मदद कर सकता हूँ।" अगर कुछ न बदले, तो मैनेजर को बताना चुगली नहीं है। यह बताना है कि काम कहाँ खड़ा है।
+@02
+hi? सहकर्मी मेरे बारे में गॉसिप करते हैं
+hi? office me log peeth peeche baatein karte hain
+hi? pata chala ek colleague mere baare me baatein faila raha hai
+hi? office wale meri burai karte hain
+hi= यह पता चलना कि लोग पीठ पीछे बात करते हैं, दुख देता है। कुछ करने से पहले लंबी साँस छोड़ो और पूछो: क्या यह सच में मेरे काम पर असर डाल रहा है? अगर हाँ, तो किसी भरोसेमंद या HR से बात करना ठीक है। अगर नहीं, तो उनकी बातें तुमसे ज़्यादा उनके बारे में बताती हैं।
+@08
+hi? सहकर्मी अपना काम मुझ पर डालता रहता है
+hi? colleagues hamesha apne task mujhe pakda dete hain
+hi? sabka kaam mere sar aa jata hai
+hi= अच्छे लोगों के हिस्से अक्सर सबका काम आ जाता है। सीधे ना कहने के बजाय आज़माओ: "मैं अभी X पर हूँ। अगर यह लूँ, तो कौन सा आगे खिसकाऊँ?" इससे दिखता है कि तुम्हारा वक़्त सीमित है, और यह ना कहने से आसान है।
+@09
+hi? सहकर्मी ताने भरे मैसेज भेजता है
+hi? ek colleague baat baat pe taunt karta hai
+hi? office me ghuma phira ke chubhne wale email aate hain
+hi= ताने भरे मैसेज तुम्हें मतलब का अंदाज़ा लगाते-लगाते थका देते हैं। तुरंत जवाब मत दो। शांत होने तक रुको, फिर सिर्फ़ काम वाले हिस्से का साफ़ और विनम्र जवाब दो: "बताने के लिए शुक्रिया। मैं बुधवार तक ठीक कर दूँगा।" भावनाओं के चारे में न फँसना तुम्हें काबू में रखता है।

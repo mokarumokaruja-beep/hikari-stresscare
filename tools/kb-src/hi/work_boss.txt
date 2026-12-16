@@ -1,0 +1,51 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? बॉस ने सबके सामने डाँटा
+hi? meeting me manager ne sabke saamne suna diya
+hi? boss ne puri team ke saamne bezzati kar di
+hi= दूसरों के सामने डाँट खाना दुख भी देता है और शर्मिंदा भी करता है। यह प्रतिक्रिया पूरी तरह समझ में आती है। पहले एक लंबी साँस छोड़ो। फिर काम की उस बात को, जिसे ठीक करना है, कहने के कड़वे तरीके से अलग करके देखो। वो कड़वाहट तुम्हारी कीमत नहीं नापती।
+@02
+hi? बॉस कभी खुश ही नहीं होता
+hi? kuch bhi karun boss ko kaafi nahi lagta
+hi? manager bas galtiyan hi nikalta hai
+hi= पूरी कोशिश के बाद भी सिर्फ़ आलोचना सुनना मायूस करता है। साफ़ पूछकर देखो, "इसमें अच्छा काम कैसा दिखेगा?" ताकि एक ठोस लक्ष्य मिले। और अपनी अच्छी की हुई चीज़ों की अपनी लिस्ट रखो। तारीफ़ न मिलने का मतलब कीमत न होना नहीं।
+@03
+hi? बॉस हर चीज़ में दखल देता है
+hi? manager meri har chhoti cheez check karta hai
+hi? boss mujh pe bharosa hi nahi karta ki khud kaam karun
+hi= हर कदम पर नज़र रखा जाना घुटन भरा और थकाऊ है। अक्सर ज़्यादा दखल बॉस की अपनी चिंता से आता है। उनके पूछने से पहले अपडेट देकर देखो, जैसे दिन में एक बार छोटा सा सारांश। बहुत लोगों को लगता है कि इससे बॉस की पकड़ ढीली होती है।
+@04
+hi? बॉस साफ़ बताता नहीं फिर गलती मुझ पर डालता है
+hi? samajh hi nahi aata manager ko chahiye kya
+hi? boss ke instructions bilkul clear nahi hote
+hi= अस्पष्ट निर्देश और फिर इल्ज़ाम सच में चिढ़ाते हैं। हर बार काम मिलने पर लिखकर दोहरा दो: "बस पक्का कर लूँ, आपको A शुक्रवार तक चाहिए?" इससे दोनों के लिए बात साफ़ होती है, और रिकॉर्ड भी रहता है।
+@05
+hi? बॉस ने मेरे काम का क्रेडिट ले लिया
+hi? manager mere ideas apne naam se present karta hai
+hi? saara kaam maine kiya aur taareef boss ko mili
+hi= मेहनत तुम करो और श्रेय कोई और ले, यह सच में चुभता है। यह गुस्सा दिखाता है कि इंसाफ़ तुम्हारे लिए मायने रखता है। अपने काम को और दिखने लायक बनाओ, जैसे नतीजों का छोटा सारांश ईमेल करना या मीटिंग में बताना कि कौन सा हिस्सा तुमने किया।
+@06
+hi? बॉस के चहेते हैं और मैं उनमें नहीं
+hi? manager doosron ke saath achha behave karta hai
+hi? boss pakshpaat karta hai, bilkul unfair hai
+hi= बराबरी से न बरते जाने का एहसास हौसला तोड़ सकता है, और इससे तुम ओछे नहीं हो जाते। उस पर ध्यान दो जिस पर असर डाल सकते हो, जैसे सीधे पूछना कि किस चीज़ में सुधार करूँ। और किसी भरोसेमंद से भी यह बात बाँटो।
+@07
+hi? बॉस से बात करने में डर लगता है
+hi? manager se baat karni ho to dil tez dhadakne lagta hai
+hi? boss ke paas jaane ki himmat nahi hoti
+hi= बॉस से डर लगना बहुत आम है। अंदर जाने से पहले फ़ोन में वो तीन बातें लिख लो जो कहनी हैं, फिर दो लंबी आहें भरो। नोट्स होने से दिल तेज़ धड़कने पर भी तुम पटरी पर रहते हो।
+@08
+hi? बॉस देर रात मैसेज करता है
+hi? manager raat 10 baje kaam ke message bhejta hai
+hi? office time ke baad bhi boss message karta rehta hai
+hi= काम का बिस्तर तक पीछा करना मतलब मन को कभी आराम नहीं मिलता। अगर सच में ज़रूरी नहीं, तो सुबह जवाब देना सामान्य है। क्या बॉस से एक समय तय हो सकता है जिसके बाद सिर्फ़ ज़रूरी चीज़ों का जवाब दो? आज रात फ़ोन थोड़ा दूर रखकर देखो।
+@09
+hi? बॉस का मूड बदलता रहता है
+hi? pata nahi hota aaj boss kis mood me hoga
+hi? manager ke aas paas phoonk phoonk ke chalna padta hai
+hi= पूरे दिन किसी और का मूड देखते रहना शरीर को अलर्ट पर रखता है। उनका मूड तुम्हारी ज़िम्मेदारी नहीं। उनसे निपटने के बाद एक छोटा रीसेट आज़माओ, जैसे पानी भरने जाना और धीरे से साँस छोड़ना, ताकि खुद में लौट सको।
+@10
+hi? बॉस से मदद कैसे माँगूँ
+hi? manager ko batana hai ki kaam bahut zyada hai
+hi? boss se kisi problem ke baare me kaise baat karun
+hi= बहुत अच्छा है कि तुम अपनी बात रखना चाहते हो। एक आसान फ़ॉर्मूला आज़माओ: तथ्य, असर, फिर गुज़ारिश। जैसे: "अभी मेरे पास पाँच प्रोजेक्ट हैं, जिससे मुख्य वाला धीमा हो रहा है। क्या हम प्राथमिकताओं पर बात कर सकते हैं?" छोटा और साफ़ बहुत प्रोफ़ेशनल लगता है।

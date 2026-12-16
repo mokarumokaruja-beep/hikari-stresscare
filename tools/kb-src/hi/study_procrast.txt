@@ -1,0 +1,23 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? मैं काम टालता रहता हूँ
+hi? hamesha kaam kal pe taal deti hoon
+hi? assignment baar baar postpone karta hoon
+hi= टालने का मतलब यह नहीं कि तुम आलसी हो। अक्सर मन किसी असहज एहसास से बच रहा होता है, जैसे खराब करने का डर या बहुत बड़ा लगने वाला काम। पाँच मिनट का टाइमर लगाओ और खुद से कहो कि पाँच मिनट काफ़ी हैं। एक बार शुरू हो जाए, तो अक्सर चलता रहता है।
+@02
+hi? यह बड़ा प्रोजेक्ट शुरू ही नहीं हो पा रहा
+hi? kaam itna bada hai ki pata nahi kahan se shuru karun
+hi? document khol ke bas ghoorti rehti hoon
+hi= बहुत बड़ा काम दिमाग को उलझा देता है कि अंदर कहाँ से जाए। उसे इतना छोटा काटो कि लगभग मज़ाक लगे, जैसे फ़ाइल का नाम रखना या तीन हेडिंग लिखना। एक छोटा पहला कदम दिमाग को पूरे काम से डरना बंद करने में मदद करता है।
+@03
+hi? पढ़ाई की जगह फ़ोन चलाता रहता हूँ
+hi? padhna tha par do ghante reels dekhti rahi
+hi? phone meri saari padhai ka time kha jata hai
+hi? padhai chhod ke ghanton phone pe barbaad karta hoon
+hi= फ़ोन इस तरह बनाए जाते हैं कि उन्हें छोड़ना मुश्किल हो। यह इच्छाशक्ति की कमी नहीं। पच्चीस मिनट के काम के लिए उसे दूसरे कमरे या दराज़ में रख दो, फिर ब्रेक में पाँच मिनट देखने दो। थोड़ी सी दूरी भी बहुत मदद करती है।
+@04
+hi? हमेशा डेडलाइन से एक रात पहले शुरू करता हूँ
+hi? deadline paas aaye tabhi kaam karti hoon
+hi? der kar di isliye phir se poori raat jaagna pad raha
+hi? har cheez aakhri minute tak chhod deta hoon
+hi= आखिरी रात की भागदौड़ शरीर और मन दोनों को थका देती है। अगली बार अपनी खुद की जल्दी वाली डेडलाइन बनाकर देखो, जैसे दो दिन पहले किसी दोस्त को पहला ड्राफ़्ट भेजना। किसी का इंतज़ार करना जल्दी शुरू करने में मदद करता है। आज रात एक बार में एक हिस्सा करो और पानी के लिए रुकते रहो।

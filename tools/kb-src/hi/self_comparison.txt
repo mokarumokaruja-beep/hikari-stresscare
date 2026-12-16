@@ -1,0 +1,16 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? मेरे सारे दोस्त मुझसे ज़्यादा सफल हैं
+hi? doston ki success dekh ke jalan hoti hai
+hi? sab aage badh rahe hain bas main peeche hoon
+hi= दोस्तों को आगे जाते देखना चुपचाप चुभ सकता है। जलन तुम्हें बुरा इंसान नहीं बनाती। यह बस दिखाती है कि तुम क्या चाहते हो। खुद से पूछो कि ठीक-ठीक किस बात से जलन है, फिर उस दिशा में एक छोटा कदम उठाओ।
+@02
+hi? इंस्टाग्राम देखकर लगता है मैं पीछे रह गया
+hi? social media dekh ke apni life bekaar lagti hai
+hi? scroll karte karte khud ko failure feel karti hoon
+hi= सोशल मीडिया दूसरों के चुने हुए बेहतरीन पल हैं, जबकि तुम अपना पूरा पर्दे के पीछे का हिस्सा देखते हो, तो यह बराबर की तुलना नहीं। ध्यान दो कि कौन सा ऐप तुम्हें उदास छोड़ता है, और उससे एक दिन का ब्रेक लो। उस वक़्त को सैर या किसी असली बातचीत में लगाओ।
+@08
+hi? अपनी उम्र के हिसाब से ज़िंदगी में बहुत पीछे हूँ
+hi? meri umar ke sab logon ki shaadi, ghar sab ho gaya
+hi? doosron ke mukable life me late ho gayi hoon
+hi= ज़िंदगी का कोई एक टाइमटेबल नहीं जिसे सबको मानना हो। हर किसी की अपनी रफ़्तार है। पिछले कुछ सालों में जिन तीन चीज़ों से गुज़रे या जो सीखा, उन्हें लिखो। जो तरक्की कभी पोस्ट में नहीं आती, वो भी गिनी जाती है।
