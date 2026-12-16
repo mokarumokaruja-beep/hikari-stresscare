@@ -25,7 +25,7 @@ async function toRoot(page) {
 }
 async function search(page, q) {
   await page.fill('.hm-q', q);
-  await page.waitForFunction(() => document.querySelector('.hm-dest-body .hm-ditem, .hm-noresult, .hm-dfail'), null, { timeout: 15000 });
+  await page.waitForFunction(() => !document.querySelector('.hm-dest-body .hm-dload') && document.querySelector('.hm-dest-body .hm-ditem, .hm-noresult, .hm-dfail'), null, { timeout: 15000 });
   await sleep(250);
   return page.$$eval('.hm-dest-body .hm-ditem', (x) => x.map((b) => ({ k: b.dataset.k, id: b.dataset.id, t: b.innerText.replace(/\s+/g, ' ') })));
 }
