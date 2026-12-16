@@ -1,0 +1,12 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? घर पर भी दिमाग बंद नहीं होता
+hi? dimaag hamesha work mode me rehta hai
+hi? office khatam par dimaag me office chalta rehta hai
+hi? kabhi chhutti wala feel hi nahi hota
+hi= ऐसा लगता है जैसे स्विच काम वाले मोड पर अटक गया है। मन को संकेत चाहिए कि काम खत्म हुआ। घर आने पर एक छोटी सी रस्म आज़माओ, जैसे कपड़े बदलना, मुँह धोना, या मेरे साथ पाँच मिनट टहलना। रोज़ दोहराओ ताकि शरीर सीख जाए।
+@10
+hi? अब आराम करना ही नहीं आता
+hi? sach me relax kaise karte hain bhool gaya
+hi? asli aaraam kaisa hota hai yaad hi nahi
+hi= आराम एक हुनर है जो कुछ समय इस्तेमाल न होने पर फीका पड़ जाता है। यह तुम्हारी गलती नहीं। खुद से पूछो कि बचपन में ऐसा क्या करना पसंद था जो बेकार पर मज़ेदार था, और आज दस मिनट वो करके देखो। तुम्हारे मन को इसी तरह के आराम की कमी थी।

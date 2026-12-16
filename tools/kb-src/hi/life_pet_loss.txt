@@ -1,0 +1,16 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? मेरी बिल्ली नहीं रही
+hi? mera kutta guzar gaya
+hi? apna pet kho diya, dil toot gaya hai
+hi= मुझे बहुत दुख है। वो परिवार थे, हर दिन तुम्हारे साथ रहने वाले दोस्त। यह दुख उतना ही बड़ा है जितना प्यार तुमने उन्हें दिया। जब तैयार हो, उनके साथ की तीन खुशनुमा यादें लिखकर देखो।
+@04
+hi? अपने पालतू की मौत का गिल्ट हो रहा है
+hi? khud ko kosta hoon ki vet ke paas jaldi kyun nahi le gaya
+hi? pehle notice kar leti to shayad wo abhi yahan hota
+hi= किसी को खोने के बाद अपराधबोध बहुत आम है, क्योंकि तुमने उन्हें बहुत प्यार किया। उस वक़्त जो तुम जानते थे और कर सकते थे, वो तुमने किया। सीने पर हाथ रखो, धीरे साँस लो, और उन अच्छे दिनों को याद करो जो उन्होंने तुम्हारे साथ बिताए। उन्हें बहुत प्यार मिला था।
+@05
+hi? लोग कहते हैं बस एक जानवर ही तो था
+hi? koi nahi samajhta mere dog ke jaane ka dard
+hi? log kehte hain billi ke liye itna kyun ro rahi ho
+hi= प्यार इस बात से नहीं नापा जाता कि वो इंसान था या जानवर। तुम्हारा दुख असली है और इज़्ज़त का हकदार है। किसी ऐसे को ढूंढो जिसने कभी किसी पालतू से प्यार किया हो और वो रिश्ता समझता हो, और उसे अपने साथी के बारे में बताओ। मैं भी सुन रहा हूँ।

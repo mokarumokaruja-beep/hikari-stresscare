@@ -1,0 +1,16 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? मेरे पापा अभी-अभी गुज़र गए
+hi? mummy nahi rahi, yakeen nahi ho raha
+hi? dadi ko gaye kuch din hue hain, unki bahut yaad aati hai
+hi= मुझे सच में बहुत दुख है। किसी अपने को खोने का दर्द ऐसा है जिसे कोई शब्द नहीं थाम सकते। ठीक होने की कोई जल्दी नहीं, और शोक मनाने का कोई सही या गलत तरीका नहीं होता। उन लोगों के पास रहने की कोशिश करो जो उन्हें भी प्यार करते थे, और साथ मिलकर उनकी बातें याद करो।
+@03
+hi? लगा था ठीक हूँ पर दुख फिर लौट आया
+hi? kabhi theek rehta hoon, kabhi unki bahut yaad aati hai
+hi? mahine ho gaye par ab bhi unke jaane ka gham hai
+hi= दुख अक्सर लहरों में आता है, उठता है और उतरता है। इसका मतलब यह नहीं कि तुम पीछे जा रहे हो। जब लहर आए, धीरे-धीरे साँस लो और उसे गुज़र जाने दो। अगर यह इतना भारी बना रहे कि लंबे समय तक रोज़ की ज़िंदगी मुश्किल हो जाए, तो किसी प्रोफ़ेशनल से बात करना बहुत मदद कर सकता है।
+@05
+hi? उन्हें अलविदा भी नहीं कह पाया
+hi? kuch baatein thi jo unhe bolni thi, bol nahi paayi
+hi? afsos hai ki unse milne zyada nahi gaya
+hi= अनकहे शब्द अक्सर हमारे साथ रह जाते हैं, और यह एहसास प्यार से ही आता है। उन्हें एक खत लिखकर देखो, वो सब जो तुम कहना चाहते थे। उसे संभालकर रख सकते हो या किसी खास जगह रख सकते हो। बहुत लोगों को लगता है कि लिखने से दिल को अलविदा कहने में मदद मिलती है।

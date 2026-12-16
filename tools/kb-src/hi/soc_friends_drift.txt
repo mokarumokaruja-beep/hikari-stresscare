@@ -1,0 +1,16 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? कॉलेज के बाद दोस्त दूर हो गए
+hi? school ke doston se ab baat hi nahi hoti
+hi? umar badhne ke saath dost gayab ho rahe hain
+hi= करीबी दोस्तों का धीरे-धीरे दूर होना एक खालीपन छोड़ सकता है। अक्सर किसी की गलती नहीं होती, ज़िंदगी बस अलग दिशाओं में ले गई। एक छोटा, बिना दबाव वाला मैसेज भेजो, जैसे कोई फ़ोटो जिसने उनकी याद दिलाई। दोस्तियाँ अक्सर छोटी चीज़ों से लौट आती हैं।
+@04
+hi? हमेशा मैं ही पहले मैसेज करता हूँ
+hi? main contact na karun to koi nahi karta
+hi? hamesha plan banane wali main hi hoti hoon, thak gayi
+hi= हमेशा शुरुआत करने वाला होना थकाऊ और थोड़ा दुख देने वाला हो सकता है। किसी करीबी दोस्त से प्यार से और सीधे कहकर देखो: "कभी-कभी अच्छा लगेगा अगर तुम पहले मैसेज करो। हमारी बात होने पर मुझे हमेशा खुशी होती है।" फिर देखो कौन जवाब देता है। सही दोस्त आमतौर पर जानना चाहते हैं कि तुम्हें कैसा लगता है।
+@10
+hi? एक पुराने दोस्त से फिर से जुड़ना चाहता हूँ
+hi? purane dost ki yaad aati hai par message karne me dar lagta hai
+hi? saalon baad dost ko text karna ajeeb hai kya
+hi= बिल्कुल अजीब नहीं है। ज़्यादातर लोग खुश होते हैं जब कोई पुराना दोस्त हाल पूछता है। सीधे शुरू करो: "तुम्हारी याद आई तो सोचा हाय बोल दूँ। कैसे हो?" बीच के समय की सफ़ाई ज़रूरी नहीं। धीमे जवाब का मतलब यह नहीं कि वो बात नहीं करना चाहते।

@@ -1,0 +1,16 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? मेरा दोस्त बहुत डार्क चीज़ें पोस्ट कर रहा है, डर लग रहा है
+hi? dost ki stories alvida jaisi lag rahi hain
+hi? friend ke dark posts dekh ke chinta ho rahi hai
+hi= ऐसी चिंता दिखाती है कि तुम्हें उसकी कितनी परवाह है। इसके लिए असली लोगों की ज़रूरत है। उसे सीधे और प्यार से मैसेज करो, और अगर डर है कि वो सुरक्षित नहीं है, तो सलाह के लिए मदद वाले बटन पर दी गई लाइन पर कॉल करो या तुरंत किसी भरोसेमंद बड़े को बताओ।
+@04
+hi? दोस्त अचानक बदल गया है और अपनी चीज़ें बाँट रहा है
+hi? dar hai ghar me koi safe nahi hai
+hi? meri friend bilkul alag lag rahi hai, uske liye dar lag raha
+hi= ऐसे बदलाव सच में चिंता की बात हैं, और तुमने कुछ ज़रूरी चीज़ नोटिस की है। तुम्हें यह अकेले नहीं संभालना है। उसके साथ रहो या संपर्क में रहो, और मदद वाले बटन पर दी गई लाइन पर कॉल करो, या अभी उसके परिवार या किसी भरोसेमंद बड़े को बताओ।
+@06
+hi? दोस्त ने राज़ रखने का वादा लिया है पर मुझे डर है
+hi? dost ne mana kiya hai phir bhi kisi ko batana chahiye kya
+hi? promise kiya tha nahi bataunga par friend ki fikar ho rahi
+hi= वादे और चिंता के बीच फँसना बहुत मुश्किल है। जब बात उसकी सुरक्षा की हो, तो किसी बड़े या मदद कर सकने वाले को बताना दोस्त की रक्षा करना है, धोखा नहीं। पहले बात करने के लिए तुम मदद वाले बटन पर दी गई लाइन पर कॉल कर सकते हो।

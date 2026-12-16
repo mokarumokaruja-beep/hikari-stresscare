@@ -1,0 +1,16 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? मेरा दोस्त डिप्रेस्ड है, कैसे मदद करूँ
+hi? friend bahut down hai, uski help karni hai
+hi? mere partner kai hafton se udaas hai, fikar ho rahi
+hi= इतनी परवाह करना तुम्हारी अच्छाई है। चीज़ें ठीक करने की जल्दी किए बिना सुनना बहुत मदद करता है। पूछकर देखो, "सच में कैसे हो? मैं यहाँ हूँ," और बस सुनो। अगर वो लंबे समय से उदास हैं, तो प्यार से किसी प्रोफ़ेशनल से बात करने का सुझाव दो, या साथ चलने की पेशकश करो।
+@03
+hi? रोते हुए किसी को कैसे चुप कराऊँ
+hi? mujhe kisi ko comfort karna nahi aata
+hi? dost ro raha hai aur samajh nahi aa raha kya bolu
+hi= परफ़ेक्ट शब्दों की ज़रूरत नहीं। बस वहाँ होना ही बहुत मदद करता है। कहकर देखो, "रोना ठीक है। मैं यहाँ हूँ," टिश्यू या पानी दो, और "मत रो" या "कुछ नहीं हुआ" कहने से बचो। उन्हें बिना जल्दी के महसूस करने दो।
+@06
+hi? किसी को सहारा देते-देते मैं थक गया हूँ
+hi? dost ki problems sun sun ke thak gayi hoon
+hi? sab mujh pe nirbhar hain par mera haal koi nahi poochta
+hi= जो दूसरों का ख्याल रखते हैं, उन्हें भी ख्याल की ज़रूरत होती है। थकान महसूस करना तुम्हें बुरा इंसान नहीं बनाता। धीरे से कहो, "आज मैं थका हुआ हूँ, थोड़ा ब्रेक चाहिए," और कोई ऐसा ढूंढो जिससे तुम अपनी बातें बाँट सको।

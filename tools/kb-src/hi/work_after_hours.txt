@@ -1,0 +1,21 @@
+# hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@02
+hi? ऑफ़िस का ग्रुप चैट कभी रुकता ही नहीं
+hi? office ke baad bhi work group pe message aate rehte hain
+hi? office ka whatsapp group puri raat bajta rehta hai
+hi= जो ग्रुप चैट कभी न रुके, वो ऐसा महसूस कराता है जैसे काम कभी खत्म नहीं होता। ऑफ़िस के बाद ग्रुप म्यूट करो और देखने का एक समय तय करो, जैसे रात नौ बजे। सच में ज़रूरी बातें आमतौर पर ग्रुप मैसेज के बजाय कॉल से आती हैं।
+@03
+hi? लगता है ऑफ़िस के मैसेज का तुरंत जवाब देना ही है
+hi? work message ka turant reply na karun to dar lagta hai
+hi? raat ko bhi office ke message ka fauran jawab deti hoon
+hi= तुरंत जवाब देने की मजबूरी अक्सर अच्छा करने और किसी को निराश न करने की चाह से आती है। एक छोटा प्रयोग करो: गैर-ज़रूरी मैसेज का जवाब देने से पहले दस मिनट रुको। लंबी साँस लो और देखो कि कुछ नहीं बिगड़ता। ज़्यादातर बार किसी को फ़र्क पता भी नहीं चलता।
+@05
+hi? छुट्टी पर हूँ पर फिर भी ऑफ़िस के मैसेज का जवाब दे रहा हूँ
+hi? chhutti ke din bhi boss call karta hai
+hi? office ke message ne meri chhuttiyan kharab kar di
+hi= जिस छुट्टी के पीछे काम लगा रहे, वो असली आराम नहीं। ब्रेक से पहले टीम को बता दो कि हर सुबह एक बार मैसेज देखोगे, और ज़रूरी चीज़ों के लिए किसी से कवर करने को कहो। उस एक बार देखने के बाद फ़ोन बैग में रखो और बाकी दिन अपना होने दो।
+@10
+hi? ऑफ़िस मैसेज के जवाब के घंटे तय करना चाहता हूँ
+hi? boss ko kaise bolun ki 6 baje ke baad reply nahi karunga
+hi? work message ke saath boundary kaise banaun
+hi= अच्छा है कि तुम अपने समय की रक्षा करना चाहते हो। नरमी से पर साफ़ कहकर देखो: "छह बजे के बाद मेरा जवाब देर से आ सकता है। ज़रूरी हो तो कॉल कर लेना।" फिर लगातार उस पर टिके रहो। आसपास के लोग अक्सर उम्मीद से जल्दी ढल जाते हैं।

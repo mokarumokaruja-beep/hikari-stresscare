@@ -1,0 +1,17 @@
+# anx_decision — hi translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+@01
+hi? फैसला नहीं ले पा रहा
+hi? decide hi nahi kar pa rahi, pagal ho jaungi
+hi? samajh nahi aa raha kaun sa option chunu
+hi? दो रास्ते हैं, कौन सा चुनूं समझ नहीं आता
+hi= दो विकल्पों के बीच अटके रहना दिमाग को बहुत थका देता है। हर विकल्प कागज़ पर लिखो और खुद से एक सवाल पूछो: इनमें से कौन सा मेरे लिए सबसे ज़रूरी चीज़ के सबसे करीब है? फिर एक साफ़ डेडलाइन तय करो, जैसे इस शुक्रवार तक। "काफ़ी अच्छा" फैसला भी काफ़ी होता है।
+@02
+hi? गलत फैसला लेने से डर लगता है
+hi? jo bhi chununga baad me pachtaunga, yahi dar hai
+hi? galat choice ho gayi to kya hoga
+hi= गलत चुनने का डर इसलिए है क्योंकि तुम चाहते हो कि ज़िंदगी अच्छी चले। ज़्यादातर फैसले हमेशा के लिए नहीं होते, ठीक न लगे तो बदल सकते हैं। एक सिक्का उछालकर देखो, उसे फैसला करने के लिए नहीं, बल्कि यह महसूस करने के लिए कि मन ही मन तुम किस तरफ़ गिरने की उम्मीद कर रहे थे।
+@04
+hi? एक फैसले पर बहुत पछतावा है
+hi? kaash wapas ja pata to kuch aur chunta
+hi? jo raasta nahi chuna uske baare me sochta rehta hoon
+hi= पीछे मुड़कर पछताना बहुत भारी लगता है। पर उस वक़्त तुमने जो जानकारी और ताकत थी, उसी से फैसला लिया था। उस पुराने "तुम" को एक छोटा, समझदारी भरा खत लिखकर देखो, फिर सोचो कि आज जहाँ खड़े हो, वहाँ से आगे क्या करना चाहोगे।

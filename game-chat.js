@@ -113,7 +113,8 @@ const HikariChat = (function () {
         return false;
     }
     function detect(text, lang) {
-        const f = forms(text);
+        // v31 kb3: Hinglish "hi" means "just/only" ("mann hi nahi karta"); only a message-initial "hi" is the English greeting
+        const f = forms(lang === "hi" ? String(text == null ? "" : text).replace(/(\S\s+)hi(?=\s|$)/gi, "$1") : text);
         if (!f.tight) return { intent: "unknown", score: 0 };
         const langs = [lang];
         if (lang !== "en") langs.push("en");             // พิมพ์อังกฤษปนได้เสมอ
@@ -202,8 +203,12 @@ const HikariChat = (function () {
             fr: "je me moi mon ma mes le la les un une et ou mais est suis de du des en avec pour que qui tres ne pas".split(" "),
             pt: "eu me meu minha o a os as um uma e ou mas e sou estou de do da em com por para que muito ja".split(" "),
             ru: "я меня мне мой моя и а но в на с по для что это очень уже не".split(" "),
-            hi: "मैं मुझे मेरा मेरी है हूँ हूं हैं और का की के को में से पर बहुत भी".split(" "),
+            hi: "मैं मुझे मेरा मेरी है हूँ हूं हैं और का की के को में से पर बहुत भी".split(" ")
+                // v31 kb3: Hinglish (romanised) function words + more Devanagari ones, so they do not decide the topic
+                .concat("रहा रही रहे था थी थे हो तो ही यह ये वो वह कुछ एक अब बस ना नहीं क्या कर करता करती hai hain ho hoon hu hun tha thi the main mai mujhe mujhse mera meri mere ye yeh wo woh ka ki ke ko me mein se par pe bhi aur to toh hi bahut bohot bahot kya raha rahi rahe hota hoti hote kar karta karti nahi nahin na ek kuch ab abhi bas yaar".split(" ")),
             ar: "انا انني لي في من على عن و او لكن هذا هذه جدا".split(" ")
+                // v31 kb3: common dialect function words (Gulf, Egyptian, Levantine) and negations
+                .concat("ما مش مو مب بس شي شيء اي ايش وش ليش ليه انت انتي هو هي مع كل كان كانت عشان علشان لان الحين دايما دايم مره كثير اوي قوي يعني حتى لسه اللي الي التي الذي ده دي هذي كذا والله وانا عندي فيه".split(" "))
         };
         // v31 kb: ข้อความที่พูดถึงการตี/ตบ/ข่มขู่/ทำร้ายคนอื่น → ไม่ใช้คำตอบ KB (ไปที่ระบบเดิม)
         // v31 kb2: ชก(?!าร) — "ราชการ" มี "ชก" อยู่ข้างใน (ข้าราชการ ≠ ชกต่อย)
