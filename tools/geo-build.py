@@ -256,11 +256,7 @@ for cc in sorted(roots):
         n_cities += len(crow)
         nm = names(s)
         srows.append([s["id"], nm, r4(s["latitude"]), r4(s["longitude"]), crow])
-        alt = []
-        for k, v in nm.items():
-            if k != "en" and v not in alt:
-                alt.append(v)
-        wsearch.append([s["id"], cc, nm["en"], "|".join(alt)])
+        wsearch.append([s["id"], cc, nm])
     n_states += len(srows)
     dump(os.path.join(OUT, "world", cc + ".json"), {"c": cc, "s": srows})
     lats = sorted(r[2] for r in srows)

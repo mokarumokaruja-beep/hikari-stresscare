@@ -360,4 +360,4 @@ CUR  W  cape-town-table-mountain     → ZA/Western Cape (3.1 km)
 CUR  W  marrakech                    → MA/Marrakesh-Safi (1.3 km)
 attractions: TH 101 · world 160 · curated 40 · dropped 0 []
 Thai provinces without any attraction: 0 []
-== Size: 310 files, 9.80 MB total · th/provinces 5.0 KB · th/search 416.5 KB · world/countries 46.9 KB · world/search 488.3 KB · attractions 36.7 KB · largest p-file 19.6 KB · largest country 576.6 KB
+== Size: 310 files, 9.97 MB total · th/provinces 5.0 KB · th/search 416.5 KB · world/countries 46.9 KB · world/search 664.7 KB · attractions 36.7 KB · largest p-file 19.6 KB · largest country 576.6 KB
