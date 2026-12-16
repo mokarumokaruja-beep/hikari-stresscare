@@ -879,7 +879,7 @@ var HikariMap = (function () {
     // ไทยฟรีเสมอ · ความช่วยเหลือ/การเดินเล่นพื้นฐานต้องไม่ถูกล็อก · ไม่ขายของตอนผู้เล่นอยู่ในช่วงใจไม่ไหว (HikariSafety.inDistress)
     const TICKET_MODE = "free";
     function ticketAllows(dest) { if (TICKET_MODE === "free" || !dest || dest.region === "th") return true; return true; }
-    const MILES = [[1, 1], [10, 2], [25, 3], [50, 3], [77, 5]];       // [จำนวนจังหวัด, แสง] รับได้ครั้งเดียว
+    const MILES = [[1, 1], [10, 1], [25, 2], [50, 2], [77, 3]];       // [จำนวนจังหวัด, แสง] รับได้ครั้งเดียว · เจ้าของ: ไม่เกิน 3 แสงต่อครั้ง
     const TH_ALL = { p: 77, d: 928, s: 7436 };                         // ค่าเริ่มต้น (แทนด้วยค่าจริงจาก provinces.json เมื่อโหลดแล้ว)
     const LIDX = { th: 0, en: 1, zh: 2, hi: 3, es: 4, fr: 5, ar: 6, pt: 7, ru: 8, ja: 9 };
     const RX = {
