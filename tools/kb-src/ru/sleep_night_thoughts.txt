@@ -1,0 +1,148 @@
+# sleep_night_thoughts — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? ก่อนนอนคิดเยอะมาก หัวไม่หยุด
+# th? พอล้มตัวลงนอนก็เริ่มคิดนู่นคิดนี่
+# th? ความคิดวิ่งตอนจะนอน
+# en? my mind races when i go to bed
+# en? as soon as i lie down my brain starts thinking
+# en? racing thoughts at bedtime
+# th= ~a พอทุกอย่างเงียบ ความคิดก็ดังขึ้นเป็นธรรมดานะ ลองไม่ต้องไล่มัน แค่สังเกตว่า "อ้อ มีความคิดเรื่องงานมาอีกแล้ว" แล้วกลับมาที่ลมหายใจออกยาว ๆ ทำซ้ำได้เรื่อย ๆ ไม่ต้องทำให้ถูก
+# th= ~c พอทุกอย่างเงียบ ความคิดก็ดังขึ้นเป็นธรรมดานะ ลองถามตัวเองว่า เรื่องนี้แก้ได้ตอนตีหนึ่งไหม ถ้าไม่ได้ ก็บอกตัวเองว่าพรุ่งนี้เช้าคิดได้ชัดกว่า แล้วกลับมาหายใจเข้า 4 ออก 8
+# en= ~a When everything goes quiet, thoughts get louder. That's normal. Try not to chase them away. Just notice, "oh, a work thought again," and come back to a long breath out. You can repeat this as often as you need, there's no wrong way.
+# en= ~c When everything goes quiet, thoughts get louder. Ask yourself: can this be solved at 1 a.m.? If not, remind yourself your morning brain will think more clearly, then go back to breathing in for four, out for eight.
+ru? ложусь и мысли несутся
+ru? как только ложусь, мозг начинает думать
+ru? перед сном мысли скачут
+ru= ~a Когда всё затихает, мысли становятся громче. Это нормально. Не пытайся их прогнать. Просто заметь: «о, опять мысль о работе» — и вернись к долгому выдоху. Можно повторять сколько угодно, неправильного способа нет.
+ru= ~c Когда всё затихает, мысли становятся громче. Спроси себя: это можно решить в час ночи? Если нет, напомни себе, что утром голова будет думать яснее, и вернись к дыханию: вдох на четыре, выдох на восемь.
+
+@02
+# th? นอนแล้วคิดย้อนเรื่องทั้งวัน
+# th? ก่อนนอนชอบทวนว่าวันนี้ทำอะไรพลาด
+# th? นอนแล้วนึกถึงเรื่องที่เกิดวันนี้ซ้ำ ๆ
+# en? i replay the whole day in bed
+# en? i lie awake going over everything that happened today
+# en? at night i keep reviewing my mistakes
+# th= สมองชอบทวนเรื่องทั้งวันตอนที่เราหยุดนิ่งนะ ลองจดสั้น ๆ ก่อนนอน 2 นาที ว่าวันนี้มีอะไรค้างใจ แล้วปิดสมุดเหมือนปิดวัน บอกตัวเองว่าเรื่องนี้อยู่บนกระดาษแล้ว ไม่ต้องถือไว้ในหัวทั้งคืน
+# en= The brain loves to replay the day once we're still. Try writing for two minutes before bed about what's still on your mind, then close the notebook like closing the day. Tell yourself it's on paper now, so you don't need to hold it all night.
+ru? в кровати прокручиваю весь день
+ru? лежу и перебираю всё что сегодня было
+ru? ночью перебираю свои ошибки
+ru= Мозг любит прокручивать день, как только мы останавливаемся. Перед сном две минуты попиши о том, что ещё крутится в голове, а потом закрой блокнот, как закрываешь день. Скажи себе: теперь это на бумаге, не нужно держать это всю ночь.
+
+@03
+# th? กังวลเรื่องพรุ่งนี้จนนอนไม่หลับ
+# th? นอนแล้วคิดถึงงานพรุ่งนี้
+# th? คิดเรื่องที่ต้องทำพรุ่งนี้ทั้งคืน
+# en? worrying about tomorrow keeps me awake
+# en? i can't stop thinking about tomorrow's work
+# en? lying in bed stressing about tomorrow
+# th= กังวลเรื่องพรุ่งนี้ตอนกลางคืน ทำให้รู้สึกว่าต้องแก้ทุกอย่างเดี๋ยวนี้ ลองเขียนสิ่งที่ต้องทำพรุ่งนี้ไว้ 3 ข้อ แล้ววางไว้ข้างเตียง พรุ่งนี้เช้ามันจะรออยู่ตรงนั้น คืนนี้ร่างกายแค่ต้องพักนะ
+# en= Worrying about tomorrow at night makes it feel like everything must be solved now. Write down three things for tomorrow and leave the note by your bed. It'll be waiting for you in the morning. Tonight your body only needs to rest.
+ru? переживания о завтра не дают уснуть
+ru? не могу перестать думать о завтрашней работе
+ru? лежу и нервничаю из-за завтра
+ru= Когда ночью переживаешь о завтра, кажется, что всё нужно решить прямо сейчас. Запиши три дела на завтра и оставь записку у кровати. Утром она тебя дождётся. Этой ночью телу нужно только отдохнуть.
+
+@04
+# th? นอนแล้วคิดถึงเรื่องเก่า ๆ
+# th? กลางคืนชอบนึกถึงอดีต
+# th? ก่อนนอนนึกถึงเรื่องที่ผ่านมาแล้วเศร้า
+# en? at night i keep thinking about the past
+# en? old memories come back when i try to sleep
+# en? i lie awake thinking about things from years ago
+# th= กลางคืนเป็นช่วงที่ความทรงจำเก่า ๆ ชอบแวะมานะ ไม่แปลกเลย ลองต้อนรับมันเบา ๆ แล้วพาใจกลับมาที่ตอนนี้ด้วยการสัมผัสผ้าห่ม ฟังเสียงรอบตัว และหายใจออกช้า ๆ อดีตอยู่ไกลแล้ว ตอนนี้คุณอยู่ในที่ปลอดภัย
+# en= Night is when old memories like to visit. That's very normal. Greet them gently, then bring yourself back to now: feel the blanket, listen to the sounds around you, breathe out slowly. The past is far away, and right now you're somewhere safe.
+ru? ночью всё время думаю о прошлом
+ru? когда пытаюсь уснуть, всплывают старые воспоминания
+ru? не сплю и думаю о том что было много лет назад
+ru= Ночью старые воспоминания любят заглядывать в гости. Это очень нормально. Мягко поздоровайся с ними и вернись в сейчас: почувствуй одеяло, послушай звуки вокруг, медленно выдохни. Прошлое далеко, а прямо сейчас ты в безопасном месте.
+
+@05
+# th? กลางคืนเศร้ามาก
+# th? ตอนดึก ๆ ชอบรู้สึกดิ่ง
+# th? พอถึงกลางคืนใจก็หนัก
+# en? i feel really sad at night
+# en? my mood drops late at night
+# en? nights are the worst for my mood
+# th= หลายคนรู้สึกหนักใจตอนกลางคืนมากกว่ากลางวัน เพราะเหนื่อยและเงียบ ความคิดเลยดูมืดกว่าความจริง ลองบอกตัวเองว่า นี่คือความรู้สึกตอนกลางคืน ตอนเช้ามักเบากว่านี้ แล้วห่มผ้าอุ่น ๆ หายใจช้า ๆ ถ้ามีคนที่ไว้ใจ ลองทักไปสักประโยคนะ
+# en= Many people feel heavier at night than in the day. You're tired, it's quiet, and thoughts look darker than they really are. Remind yourself: this is a night feeling, mornings are often lighter. Wrap up warm and breathe slowly. If there's someone you trust, a single message can help.
+ru? ночью мне очень грустно
+ru? поздно вечером настроение падает
+ru? ночи хуже всего для настроения
+ru= Многим ночью тяжелее, чем днём. Ты устал, вокруг тихо, и мысли кажутся мрачнее, чем есть. Напомни себе: это ночное чувство, утром часто бывает легче. Укутайся потеплее и дыши медленно. Если есть человек, которому доверяешь, даже одно сообщение может помочь.
+
+@06
+# th? เหงาตอนกลางคืน
+# th? ตอนดึกรู้สึกโดดเดี่ยวมาก
+# th? นอนคนเดียวแล้วเหงาจับใจ
+# en? lonely at night
+# en? nights make me feel so alone
+# en? i feel lonely when i go to bed
+# th= กลางคืนเงียบ ๆ ทำให้ความเหงาชัดขึ้นนะ ขอบคุณที่บอกฉัน ลองเปิดเสียงเบา ๆ เป็นเพื่อน เช่น เสียงฝนหรือพอดแคสต์ที่ชอบ และพรุ่งนี้ลองนัดคุยกับใครสักคน แค่ข้อความเดียวก็ได้นะ
+# en= Quiet nights can make loneliness sharper. Thank you for telling me. Try some soft sound for company, like rain or a favourite podcast. And tomorrow, reach out to someone, even with just one message.
+ru? одиноко по ночам
+ru? ночью чувствую себя такой одинокой
+ru? ложусь спать и накрывает одиночество
+ru= Тихие ночи делают одиночество острее. Спасибо, что рассказываешь. Включи какой-нибудь мягкий звук для компании, например дождь или любимый подкаст. А завтра напиши кому-нибудь, хотя бы одно сообщение.
+
+@07
+# th? นอนแล้วนึกถึงเรื่องน่าอายขึ้นมา
+# th? ก่อนนอนนึกถึงตอนที่ทำตัวแย่ แล้วอยากมุดดิน
+# th? กลางคืนนึกถึงเรื่องปล่อยไก่ตลอด
+# en? i remember embarrassing moments in bed
+# en? cringe memories keep me up at night
+# en? at night i think about stupid things i said years ago
+# th= ~a ความทรงจำน่าอายชอบโผล่มาตอนจะหลับ ทุกคนเป็นกันนะ ลองตั้งชื่อเล่นให้มันว่า "อ้อ หนังเรื่องเดิมมาอีกแล้ว" แล้วปล่อยให้มันเล่นไป โดยไม่ต้องดูจนจบ กลับมาที่ลมหายใจ
+# th= ~c ความทรงจำน่าอายชอบโผล่มาตอนจะหลับ ทุกคนเป็นกันนะ ลองถามตัวเองว่า คนอื่นยังจำเรื่องนี้อยู่จริงไหม ส่วนใหญ่เขาลืมไปนานแล้ว เพราะต่างคนต่างยุ่งกับเรื่องของตัวเอง
+# en= ~a Cringe memories love to show up right before sleep. Everyone gets them. Try giving it a nickname, "oh, that old movie again," and let it play without watching to the end. Come back to your breath.
+# en= ~c Cringe memories love to show up right before sleep. Everyone gets them. Ask yourself: does anyone else really still remember this? Most people forgot long ago, busy with their own lives.
+ru? в кровати вспоминаю неловкие моменты
+ru? испанский стыд за старое не даёт спать
+ru? ночью думаю о глупостях которые сказала много лет назад
+ru= ~a Неловкие воспоминания обожают появляться прямо перед сном. Они есть у всех. Дай такому воспоминанию прозвище, «о, опять это старое кино», и пусть идёт, не досматривая до конца. Вернись к дыханию.
+ru= ~c Неловкие воспоминания обожают появляться прямо перед сном. Они есть у всех. Спроси себя: кто-нибудь ещё правда это помнит? Большинство давно забыли, у них своя жизнь.
+
+@08
+# th? นึกเรื่องที่ต้องทำได้ตอนจะนอนตลอด
+# th? นอนแล้วนึกขึ้นได้ว่าลืมทำอะไร
+# th? หัวคิดแต่รายการสิ่งที่ต้องทำตอนกลางคืน
+# en? i keep remembering to-dos when i'm in bed
+# en? my brain makes lists at night
+# en? i think of everything i forgot to do at bedtime
+# th= สมองชอบนึกเรื่องที่ต้องทำได้ตอนเราหยุดพักนะ ลองวางกระดาษกับปากกาไว้ข้างเตียง นึกอะไรได้ก็จดแล้ววาง ไม่ต้องลุกไปทำ สมองจะวางใจได้ว่าไม่ลืมแน่ แล้วปล่อยให้คุณพักได้
+# en= The brain loves to remember tasks the moment we stop. Keep a pen and paper by the bed. When something pops up, jot it down and let it go, no need to get up and do it. Your brain can trust it won't be forgotten, and let you rest.
+ru? в кровати вспоминаю все дела
+ru? мозг ночью составляет списки
+ru? перед сном вспоминаю всё что забыла сделать
+ru= Мозг обожает вспоминать дела именно тогда, когда мы останавливаемся. Держи ручку и бумагу у кровати. Когда что-то всплывает, запиши и отпусти, вставать и делать не нужно. Мозг будет знать, что ничего не забудется, и даст тебе отдохнуть.
+
+@09
+# th? นอนแล้วคิดถึงแฟนเก่า
+# th? คิดถึงเขาทุกคืนก่อนนอน
+# th? กลางคืนชอบนึกถึงคนที่เลิกกันไป
+# en? i think about my ex every night
+# en? at night i can't stop thinking about them
+# en? my ex is on my mind when i try to sleep
+# th= คิดถึงคนที่เคยสำคัญตอนกลางคืนเป็นเรื่องธรรมดามาก ใจยังเรียนรู้ที่จะปรับตัวอยู่ ลองให้ความคิดถึงอยู่ได้สักพักโดยไม่ต้องตามมันไป แล้ววางมือบนอก หายใจช้า ๆ บอกตัวเองว่า ฉันกำลังค่อย ๆ ดีขึ้น
+# en= Missing someone who mattered, especially at night, is very normal. Your heart is still adjusting. Let the missing stay for a moment without following it, then rest a hand on your chest, breathe slowly, and tell yourself: I'm healing, little by little.
+ru? каждую ночь думаю о бывшем
+ru? ночью не могу перестать думать о ней
+ru? бывшая не выходит из головы когда пытаюсь уснуть
+ru= Скучать по тому, кто был важен, особенно ночью, очень нормально. Сердце ещё привыкает. Позволь тоске побыть рядом, не идя за ней, потом положи руку на грудь, дыши медленно и скажи себе: мне становится легче, понемногу.
+
+@10
+# th? ทำไมกลางคืนชอบคิดมากกว่ากลางวัน
+# th? กลางวันไม่เป็นไร แต่ตกกลางคืนแย่ทุกที
+# th? กลางคืนทีไรใจหนักทุกที
+# en? why do i overthink more at night
+# en? i'm fine in the day but night is hard
+# en? why does everything feel worse at night
+# th= กลางคืนเราเหนื่อย ไม่มีอะไรมาดึงความสนใจ และสมองส่วนที่ช่วยมองเรื่องให้สมดุลก็ล้าแล้ว ความคิดเลยดูหนักกว่าความจริง ลองนัดกับตัวเองว่า เรื่องใหญ่จะคิดตอนกลางวัน ส่วนกลางคืนเป็นเวลาพักนะ
+# en= At night you're tired, there's nothing to distract you, and the part of your brain that keeps things in proportion is worn out. So thoughts feel heavier than they are. Make a deal with yourself: big thinking happens in daylight, nights are for rest.
+ru? почему ночью я больше накручиваю себя
+ru? днём нормально, а ночью тяжело
+ru? почему ночью всё кажется хуже
+ru= Ночью ты устал, ничего не отвлекает, а часть мозга, которая держит всё в правильном масштабе, выдохлась. Поэтому мысли кажутся тяжелее, чем есть. Договорись с собой: большие размышления — при дневном свете, а ночь для отдыха.

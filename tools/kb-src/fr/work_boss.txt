@@ -1,0 +1,142 @@
+# work_boss — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? หัวหน้าด่าต่อหน้าคนอื่น
+# th? โดนเจ้านายดุกลางที่ประชุม
+# th? หัวหน้าตำหนิเราต่อหน้าทุกคน อายมาก
+# en? my boss yelled at me in front of everyone
+# en? got scolded by my manager in a meeting
+# en? my boss humiliated me in front of the team
+# th= โดนตำหนิต่อหน้าคนอื่นนี่ทั้งเจ็บทั้งอายเลยนะ ความรู้สึกแบบนี้เข้าใจได้มาก ตอนนี้ลองหายใจออกยาว ๆ ก่อน แล้วแยกให้ออกว่า เรื่องงานที่ต้องแก้คืออะไร กับคำพูดที่แรงเกินไปของเขา อย่างหลังไม่ได้วัดคุณค่าของคุณนะ
+# en= Being criticised in front of others hurts and feels embarrassing. That reaction makes complete sense. Take a long breath out first. Then try to separate the work issue that needs fixing from the harsh way it was said. The harshness doesn't measure your worth.
+fr? mon chef m'a hurlé dessus devant tout le monde
+fr? je me suis fait engueuler par ma manager en réunion
+fr? ma cheffe m'a humiliée devant l'équipe
+fr= Se faire reprocher des choses devant les autres, ça blesse et c'est gênant. Ta réaction est tout à fait logique. Commence par une longue expiration. Puis essaie de séparer le point de travail à corriger de la façon dure dont il a été dit. Cette dureté ne mesure pas ta valeur.
+
+@02
+# th? ทำยังไงหัวหน้าก็ไม่พอใจ
+# th? ทำดีแค่ไหนเจ้านายก็ติ
+# th? หัวหน้าไม่เคยชมเลย มีแต่ติ
+# en? my boss is never satisfied
+# en? nothing i do is good enough for my boss
+# en? my manager only ever criticises me
+# th= ทำเต็มที่แล้วยังโดนติตลอด ใครก็ท้อนะ ลองขอให้เขาบอกชัด ๆ ว่า "งานแบบไหนที่ถือว่าดีแล้ว" จะได้มีเป้าที่จับต้องได้ และอย่าลืมจดงานที่คุณทำได้ดีไว้เองด้วย เพราะไม่มีใครชมไม่ได้แปลว่าไม่ดีนะ
+# en= Giving your best and still only hearing criticism is disheartening. Try asking clearly, "What would good look like for this?" so you have a concrete target. And keep your own list of things you did well. No praise doesn't mean no value.
+fr? mon chef est jamais content
+fr? rien de ce que je fais n'est assez bien pour ma boss
+fr? mon manager fait que me critiquer
+fr= Donner le meilleur de soi et n'entendre que des critiques, c'est décourageant. Essaie de demander clairement : « Pour toi, ce serait quoi un bon résultat ? » pour avoir un objectif concret. Et garde ta propre liste de ce que tu as bien fait. Pas de compliments ne veut pas dire pas de valeur.
+
+@03
+# th? หัวหน้าจู้จี้ คุมทุกอย่าง
+# th? เจ้านายจับผิดทุกรายละเอียด
+# th? หัวหน้าไม่ไว้ใจให้ทำเองเลย
+# en? my boss micromanages everything
+# en? my manager checks every little thing i do
+# en? my boss doesn't trust me to work on my own
+# th= โดนจับตาทุกจังหวะนี่อึดอัดและเหนื่อยใจนะ บางทีหัวหน้าที่คุมเยอะ ๆ ก็มาจากความกังวลของเขาเอง ลองอัปเดตงานให้เขาก่อนที่เขาจะถาม เช่น สรุปสั้น ๆ วันละครั้ง หลายคนพบว่าแบบนี้ช่วยให้เขาปล่อยมือได้มากขึ้น
+# en= Being watched at every step is suffocating and tiring. Often micromanaging comes from a boss's own anxiety. Try updating them before they ask, like a short summary once a day. Many people find that helps the boss loosen their grip.
+fr? mon chef me flique sur tout
+fr? ma manager vérifie le moindre truc que je fais
+fr? mon boss me fait pas confiance pour bosser seul
+fr= Être surveillé·e à chaque pas, c'est étouffant et fatigant. Souvent, le micro-management vient de l'anxiété du chef lui-même. Essaie de le tenir au courant avant qu'il demande, comme un petit résumé une fois par jour. Beaucoup trouvent que ça l'aide à lâcher prise.
+
+@04
+# th? หัวหน้าสั่งงานไม่ชัด แล้วมาว่าทีหลัง
+# th? เจ้านายสั่งงานกำกวม
+# th? ไม่รู้ว่าหัวหน้าต้องการอะไรกันแน่
+# en? my boss gives unclear instructions then blames me
+# en? i never know what my manager actually wants
+# en? vague instructions from my boss
+# th= สั่งไม่ชัดแล้วมาโทษทีหลังนี่น่าหงุดหงิดจริง ๆ ลองทวนกลับทุกครั้งที่รับงาน เช่น พิมพ์สั้น ๆ ว่า "สรุปว่าต้องการ A ส่งวันศุกร์ใช่ไหม" จะช่วยให้ชัดขึ้นทั้งสองฝ่าย และมีหลักฐานไว้ด้วย
+# en= Unclear instructions followed by blame are really frustrating. Each time you get a task, try confirming it back in writing: "Just to check, you need A by Friday?" It makes things clearer for both of you, and it leaves a record too.
+fr? mon chef donne des consignes floues et après c'est ma faute
+fr? je sais jamais ce que ma manager veut vraiment
+fr? instructions hyper vagues de mon boss
+fr= Des consignes floues suivies de reproches, c'est vraiment frustrant. À chaque tâche, essaie de reformuler par écrit : « Juste pour vérifier, tu as besoin de A pour vendredi ? » Ça clarifie les choses pour vous deux, et ça laisse une trace.
+
+@05
+# th? หัวหน้าเอาผลงานเราไปเป็นของตัวเอง
+# th? เจ้านายเคลมงานเรา
+# th? ทำงานแทบตายแต่หัวหน้าได้หน้า
+# en? my boss took credit for my work
+# en? my manager presents my ideas as theirs
+# en? i did all the work and my boss got the praise
+# th= ทำงานหนักแล้วคนอื่นได้หน้า เจ็บใจจริง ๆ นะ ความโกรธนี้บอกว่าความยุติธรรมสำคัญกับคุณ ลองทำให้งานของคุณมองเห็นได้มากขึ้น เช่น ส่งสรุปผลงานทางอีเมลโดยใส่ชื่อทีม หรือเล่าในที่ประชุมว่าคุณทำส่วนไหน
+# en= Working hard while someone else gets the credit really stings. That anger shows fairness matters to you. Try making your work more visible, like emailing a short summary of results or mentioning in meetings which part you did.
+fr? mon chef s'est approprié mon travail
+fr? ma manager présente mes idées comme les siennes
+fr? j'ai tout fait et c'est mon boss qui a eu les félicitations
+fr= Bosser dur pendant que quelqu'un d'autre récolte les lauriers, ça fait vraiment mal. Cette colère montre que la justice compte pour toi. Essaie de rendre ton travail plus visible, comme envoyer un court résumé des résultats par mail ou dire en réunion quelle partie tu as faite.
+
+@06
+# th? หัวหน้าลำเอียง รักคนอื่นมากกว่า
+# th? เจ้านายเลือกปฏิบัติ
+# th? หัวหน้ามีลูกรัก เราไม่ใช่
+# en? my boss has favourites and it's not me
+# en? my manager treats others better
+# en? my boss is unfair and plays favourites
+# th= รู้สึกว่าโดนปฏิบัติไม่เท่ากัน ทำให้ใจห่อเหี่ยวได้ง่ายเลยนะ ความรู้สึกนี้ไม่ได้แปลว่าคุณขี้อิจฉา ลองโฟกัสสิ่งที่ควบคุมได้ เช่น ขอฟีดแบ็กตรง ๆ ว่าจะพัฒนาส่วนไหนได้ และเล่าให้คนที่ไว้ใจฟังด้วยนะ
+# en= Feeling treated unequally can really drain your spirit, and it doesn't make you petty. Focus on what you can influence, like asking directly for feedback on what to improve. And share it with someone you trust, too.
+fr? mon chef a ses chouchous et c'est pas moi
+fr? ma manager traite mieux les autres
+fr? mon boss est injuste, il fait du favoritisme
+fr= Se sentir traité·e de façon inégale peut vraiment miner le moral, et ça ne fait pas de toi quelqu'un de mesquin. Concentre-toi sur ce que tu peux influencer, comme demander directement un retour sur ce que tu peux améliorer. Et parles-en aussi à quelqu'un de confiance.
+
+@07
+# th? กลัวหัวหน้า ไม่กล้าคุยด้วย
+# th? เวลาต้องคุยกับเจ้านายใจสั่นทุกที
+# th? ไม่กล้าเข้าไปหาหัวหน้า
+# en? i'm scared to talk to my boss
+# en? my heart races whenever i have to talk to my manager
+# en? i'm too afraid to approach my boss
+# th= เกรงใจหรือกลัวหัวหน้าเป็นเรื่องที่คนไทยเจอบ่อยมากนะ ก่อนเข้าไปคุย ลองจดสามประเด็นที่อยากพูดไว้ในมือถือ แล้วถอนหายใจยาว ๆ สองครั้ง มีโน้ตไว้จะช่วยให้ไม่ลืมแม้ใจจะสั่น
+# en= Feeling afraid of your boss is very common. Before you go in, jot down the three points you want to make on your phone, then take two long sighs. Having notes helps you stay on track even if your heart is pounding.
+fr? j'ai peur de parler à mon chef
+fr? mon cœur s'emballe dès que je dois parler à ma manager
+fr? j'ose pas aller voir mon boss
+fr= Avoir peur de son chef, c'est très courant. Avant d'y aller, note sur ton téléphone les trois points que tu veux dire, puis fais deux longs soupirs. Avoir des notes t'aide à garder le fil, même si ton cœur bat fort.
+
+@08
+# th? หัวหน้าทักไลน์ตอนดึก
+# th? เจ้านายสั่งงานตอนสี่ทุ่ม
+# th? หัวหน้าส่งข้อความเรื่องงานตอนกลางคืน
+# en? my boss messages me late at night
+# en? my manager sends work texts at 10pm
+# en? boss keeps texting me after hours
+# th= งานตามมาถึงที่นอนแบบนี้ ใจไม่ได้พักเลยนะ ถ้าไม่ใช่เรื่องด่วนจริง การตอบตอนเช้าก็เป็นเรื่องปกติ ลองคุยกับหัวหน้าดีไหมว่า หลังกี่โมงคุณจะตอบเฉพาะเรื่องด่วน แล้วคืนนี้ก็วางมือถือไว้ไกลตัวหน่อยนะ
+# en= Work following you into bed means your mind never gets to rest. If it isn't truly urgent, replying in the morning is normal. Could you agree with your boss on a time after which you only answer urgent things? Tonight, try leaving your phone a little further away.
+fr? mon chef m'écrit tard le soir
+fr? ma manager m'envoie des messages pro à 22h
+fr? mon boss me texte en dehors des heures
+fr= Quand le travail te suit jusqu'au lit, ton esprit ne se repose jamais. Si ce n'est pas vraiment urgent, répondre le matin est normal. Pourriez-vous convenir d'une heure après laquelle tu ne réponds qu'aux urgences ? Ce soir, essaie de laisser ton téléphone un peu plus loin.
+
+@09
+# th? หัวหน้าอารมณ์แปรปรวน เดาไม่ถูก
+# th? เจ้านายอารมณ์ขึ้นลง ทำงานลำบาก
+# th? ต้องคอยดูอารมณ์หัวหน้าทุกวัน
+# en? my boss has mood swings
+# en? i never know which version of my boss i'll get
+# en? walking on eggshells around my manager
+# th= ต้องคอยระวังอารมณ์คนอื่นทั้งวัน ทำให้ร่างกายตื่นตัวตลอดเวลาเลยนะ อารมณ์ของเขาไม่ใช่ความรับผิดชอบของคุณ ลองมีวิธีพักเล็ก ๆ หลังเจอเขา เช่น เดินไปเติมน้ำ แล้วหายใจออกยาว ๆ ให้ตัวเองกลับมาเป็นตัวเอง
+# en= Watching someone else's moods all day keeps your body on alert. Their mood isn't your responsibility. After dealing with them, try a small reset, like walking to refill your water and breathing out slowly, to come back to yourself.
+fr? mon chef est lunatique
+fr? je sais jamais sur quelle version de ma boss je vais tomber
+fr? je marche sur des œufs avec mon manager
+fr= Surveiller l'humeur de quelqu'un toute la journée garde ton corps en alerte. Son humeur n'est pas ta responsabilité. Après l'avoir croisé, fais un petit reset, comme aller remplir ta gourde en soufflant lentement, pour revenir à toi.
+
+@10
+# th? อยากคุยกับหัวหน้าเรื่องงานเยอะ แต่ไม่รู้จะพูดยังไง
+# th? อยากขอความช่วยเหลือจากหัวหน้า
+# th? จะบอกเจ้านายยังไงว่าไม่ไหวแล้ว
+# en? how do i ask my boss for help
+# en? i want to tell my manager the workload is too much
+# en? how to talk to my boss about a problem
+# th= ดีมากที่อยากคุยตรง ๆ นะ ลองใช้สูตรสั้น ๆ เล่าข้อเท็จจริง บอกผลกระทบ แล้วขอสิ่งที่ต้องการ เช่น "ตอนนี้มีงาน 5 โปรเจกต์ ทำให้งานหลักช้า อยากขอคุยเรื่องจัดลำดับใหม่" พูดสั้นและชัดจะฟังดูมืออาชีพมาก
+# en= It's great that you want to speak up. Try a simple formula: state the facts, the impact, then the request. For example: "I have five projects right now, which is slowing the main one. Could we talk about priorities?" Short and clear sounds very professional.
+fr? comment demander de l'aide à mon chef
+fr? je veux dire à ma manager que j'ai trop de travail
+fr? comment parler d'un problème à mon boss
+fr= C'est super que tu veuilles en parler. Essaie une formule simple : les faits, l'impact, puis la demande. Par exemple : « J'ai cinq projets en ce moment, ça ralentit le principal. On peut parler des priorités ? » Court et clair, ça fait très pro.

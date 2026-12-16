@@ -1,0 +1,145 @@
+# love_conflict — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? ทะเลาะกับแฟน
+# th? เพิ่งทะเลาะกับแฟนมา
+# th? มีปากเสียงกับแฟน
+# en? i had a fight with my partner
+# en? just argued with my boyfriend
+# en? my girlfriend and i had a big fight
+# th= ทะเลาะกับคนที่รักเหนื่อยใจมากเลยนะ ตอนนี้ยังไม่ต้องหาคำตอบว่าใครถูก ลองให้ใจเย็นลงก่อน หายใจออกยาว ๆ หรือออกไปเดินสักพัก พอใจนิ่งแล้ว การคุยกันจะง่ายกว่ามาก อยากเล่าไหมว่าเกิดอะไรขึ้น?
+# th= {s} หลังทะเลาะ ใจมักยังร้อนอยู่สักพัก ไม่ต้องรีบส่งข้อความตอนนี้ก็ได้ ลองเขียนสิ่งที่อยากบอกเขาไว้ในโน้ตก่อน แล้วอ่านอีกทีตอนใจเย็นลง จะได้พูดสิ่งที่ตั้งใจจริง ๆ
+# en= Fighting with someone you love is so draining. You don't need to work out who was right yet. Let yourself cool down first, a long breath out or a short walk. Talking goes much better once you're calmer. Do you want to tell me what happened?
+# en= {s} After a fight, the heat lingers for a while. There's no need to send a message right now. Write what you want to say in your notes first, and read it again once you're calmer, so you say what you really mean.
+fr? je me suis disputée avec mon copain
+fr? on vient de s'engueuler avec mon mec
+fr? grosse dispute avec ma copine
+fr= Se disputer avec quelqu'un qu'on aime, c'est tellement épuisant. Pas besoin de savoir qui avait raison pour l'instant. Laisse-toi d'abord redescendre, une longue expiration ou une petite marche. Parler se passe bien mieux une fois plus calme. Tu veux me raconter ce qui s'est passé ?
+fr= {s} Après une dispute, la chaleur reste un moment. Pas besoin d'envoyer un message maintenant. Écris d'abord ce que tu veux dire dans tes notes, et relis-le une fois calmé·e, pour dire ce que tu penses vraiment.
+
+@02
+# th? แฟนไม่เข้าใจเราเลย
+# th? คุยกับแฟนแล้วเหมือนพูดคนละภาษา
+# th? แฟนไม่ฟังที่เราพูด
+# en? my partner doesn't understand me
+# en? it's like we speak different languages
+# en? my boyfriend never listens to me
+# th= รู้สึกว่าคนที่ใกล้ที่สุดไม่เข้าใจ เหงาและเหนื่อยมากนะ ลองเริ่มจากชวนเขาฟังแบบผลัดกัน คนหนึ่งเล่า อีกคนฟังแล้วสรุปสิ่งที่ได้ยินกลับมา ก่อนจะตอบอะไร หลายคู่พบว่าแค่รู้สึกว่าได้ยินกัน ก็ช่วยได้มากแล้ว
+# en= Feeling misunderstood by the person closest to you is lonely and tiring. Try taking turns: one talks, the other listens and repeats back what they heard before responding. Many couples find that just feeling heard helps a lot.
+fr? mon copain me comprend pas
+fr? on dirait qu'on parle pas la même langue
+fr? mon mec m'écoute jamais
+fr= Se sentir incompris·e par la personne la plus proche, c'est solitaire et fatigant. Essayez de parler chacun votre tour : l'un parle, l'autre écoute et répète ce qu'il a entendu avant de répondre. Beaucoup de couples trouvent que se sentir écouté aide énormément.
+
+@03
+# th? ทะเลาะเรื่องเดิมซ้ำ ๆ
+# th? เถียงกันเรื่องเดิมไม่จบสักที
+# th? ปัญหาเดิมวนกลับมาทุกครั้ง
+# en? we keep having the same fight
+# en? the same argument over and over
+# en? we never resolve anything, it keeps coming back
+# th= ทะเลาะเรื่องเดิมซ้ำ ๆ มักแปลว่าข้างใต้มีความต้องการที่ยังไม่ได้รับนะ ลองถามตัวเองว่า จริง ๆ แล้วเราต้องการอะไร ความใส่ใจ ความช่วยเหลือ หรือความเคารพ แล้วลองบอกเขาเป็นความต้องการ แทนการบอกว่าเขาผิด
+# en= Having the same fight again and again usually means there's an unmet need underneath. Ask yourself what you really want: attention, help, respect? Then try telling them the need instead of telling them they're wrong.
+fr? on se dispute toujours pour la même chose
+fr? la même engueulade encore et encore
+fr? on règle jamais rien, ça revient toujours
+fr= Avoir la même dispute encore et encore, ça veut souvent dire qu'il y a un besoin non comblé en dessous. Demande-toi ce que tu veux vraiment : de l'attention, de l'aide, du respect ? Puis essaie de dire ce besoin au lieu de dire à l'autre qu'il a tort.
+
+@04
+# th? แฟนเงียบใส่ ไม่ยอมคุย
+# th? แฟนเมินเรา ไม่ตอบแชต
+# th? ทะเลาะกันแล้วแฟนไม่พูดด้วยเลย
+# en? my partner is giving me the silent treatment
+# en? he won't talk to me after the fight
+# en? she's ignoring me and won't reply
+# th= โดนเงียบใส่ทำให้ใจหวั่นและอึดอัดมากนะ บางคนเงียบเพราะยังจัดการอารมณ์ไม่ได้ ไม่ได้แปลว่าไม่แคร์ ลองส่งข้อความสั้น ๆ ว่า "เราพร้อมคุยเมื่อเธอพร้อมนะ" แล้วให้เวลาเขาสักพัก ระหว่างนี้ดูแลใจตัวเองด้วย
+# en= The silent treatment leaves you anxious and on edge. Some people go quiet because they can't handle their feelings yet, not because they don't care. Send a short message like "I'm ready to talk when you are," then give them some time. Look after yourself meanwhile.
+fr? mon copain me fait la tête
+fr? il me parle plus depuis la dispute
+fr? elle m'ignore et répond plus
+fr= Quand l'autre se mure dans le silence, ça laisse anxieux·se et à cran. Certaines personnes se taisent parce qu'elles n'arrivent pas encore à gérer leurs émotions, pas parce qu'elles s'en fichent. Envoie un court message comme « Je suis prêt·e à parler quand tu veux », puis laisse-lui du temps. Prends soin de toi en attendant.
+
+@05
+# th? แฟนพูดจาทำร้ายจิตใจตอนทะเลาะ
+# th? ทะเลาะกันแล้วโดนด่าแรง ๆ
+# th? แฟนพูดไม่ดีใส่ เจ็บมาก
+# en? my partner said hurtful things during the fight
+# en? he called me names when we argued
+# en? she said really mean things to me
+# th= คำพูดแรง ๆ จากคนที่รักเจ็บมากจริง ๆ นะ ความรู้สึกเจ็บของคุณสำคัญ ไม่ต้องทำเป็นไม่เป็นไร ลองบอกเขาตอนใจเย็นว่าคำไหนทำให้เจ็บ ถ้าเกิดบ่อย หรือมีการข่มขู่ ทำให้กลัว หรือทำร้ายร่างกาย ขอความช่วยเหลือได้ทันทีนะ
+# en= Harsh words from someone you love really hurt, and your hurt matters. You don't have to pretend it's fine. When things are calm, tell them which words hurt. If it happens often, or there are threats, fear, or physical harm, please reach out for help right away.
+fr? mon copain m'a dit des trucs blessants pendant la dispute
+fr? il m'a insultée quand on s'est disputés
+fr? elle m'a dit des choses vraiment méchantes
+fr= Des mots durs de quelqu'un qu'on aime font vraiment mal, et ta blessure compte. Pas besoin de faire comme si ça allait. Quand c'est calme, dis-lui quels mots t'ont blessé·e. Si ça arrive souvent, ou s'il y a des menaces, de la peur ou de la violence physique, demande de l'aide tout de suite.
+
+@06
+# th? แฟนไม่ช่วยงานบ้านเลย
+# th? ทำงานบ้านคนเดียว แฟนไม่ช่วย
+# th? เหนื่อยที่ต้องทำทุกอย่างในบ้านเอง
+# en? my partner doesn't help around the house
+# en? i do all the chores alone
+# en? tired of doing everything at home myself
+# th= ต้องแบกงานบ้านคนเดียวเหนื่อยทั้งกายและใจนะ ลองเลือกช่วงที่ทั้งคู่ไม่เหนื่อย แล้วเขียนรายการงานบ้านทั้งหมดออกมาด้วยกัน ให้เห็นภาพว่ามีอะไรบ้าง แล้วแบ่งกันแบบชัดเจน มักได้ผลกว่าบ่นทีละเรื่องนะ
+# en= Carrying the housework alone is tiring in body and heart. Pick a time when you're both rested and list every chore together, so the full picture is visible. Then split it clearly. That usually works better than raising chores one complaint at a time.
+fr? mon copain aide pas à la maison
+fr? je fais toutes les tâches ménagères seule
+fr? marre de tout faire à la maison
+fr= Porter les tâches de la maison seul·e, c'est fatigant pour le corps et le cœur. Choisis un moment où vous êtes tous les deux reposés et listez ensemble toutes les tâches, pour que tout soit visible. Puis partagez clairement. Ça marche souvent mieux que de soulever les corvées une plainte à la fois.
+
+@07
+# th? แฟนเล่นมือถือทั้งวัน ไม่สนใจเรา
+# th? อยู่ด้วยกันแต่แฟนเอาแต่ดูโทรศัพท์
+# th? แฟนติดเกมจนไม่คุยกัน
+# en? my partner is always on their phone
+# en? we're together but he just scrolls all the time
+# en? she pays more attention to her phone than me
+# th= อยู่ด้วยกันแต่เหมือนอยู่คนละโลก รู้สึกถูกมองข้ามได้นะ ลองชวนเขาแบบไม่โทษกัน เช่น "เราอยากมีเวลาคุยกันสัก 20 นาทีตอนกินข้าว แบบวางมือถือทั้งคู่ ได้ไหม" ขอเป็นเรื่องเล็กที่ทำได้จริง จะง่ายกว่านะ
+# en= Being together but in separate worlds can leave you feeling overlooked. Try asking without blame: "Could we have twenty minutes at dinner with both our phones away?" A small, specific request is easier to agree to.
+fr? mon copain est toujours sur son téléphone
+fr? on est ensemble mais il scrolle tout le temps
+fr? elle fait plus attention à son tel qu'à moi
+fr= Être ensemble mais chacun dans son monde peut te donner l'impression d'être invisible. Essaie de demander sans reproche : « On pourrait avoir vingt minutes au dîner avec nos deux téléphones rangés ? » Une petite demande précise est plus facile à accepter.
+
+@08
+# th? ทะเลาะกับแฟนเรื่องเงิน
+# th? ใช้เงินไม่เหมือนกัน ทะเลาะกันบ่อย
+# th? แฟนใช้เงินเยอะ เราเครียด
+# en? we fight about money
+# en? my partner and i argue about spending
+# en? money is causing fights in our relationship
+# th= เรื่องเงินเป็นหนึ่งในเรื่องที่คู่รักทะเลาะกันบ่อยที่สุดนะ เพราะมันผูกกับความรู้สึกปลอดภัย ลองนัดคุยตอนใจเย็น เริ่มจากเป้าหมายที่อยากได้ร่วมกัน แล้วค่อยคุยตัวเลข จะรู้สึกเป็นทีมเดียวกันมากขึ้น
+# en= Money is one of the things couples fight about most, because it's tied to feeling secure. Set a calm time to talk, start with a goal you both want, and only then get into numbers. It helps you feel like a team.
+fr? on se dispute pour l'argent
+fr? avec mon copain on s'engueule sur les dépenses
+fr? l'argent crée des disputes dans notre couple
+fr= L'argent est un des sujets de dispute les plus fréquents dans un couple, parce qu'il touche au sentiment de sécurité. Choisissez un moment calme pour en parler, commencez par un objectif que vous voulez tous les deux, et seulement après, parlez chiffres. Ça aide à se sentir dans la même équipe.
+
+@09
+# th? มีเรื่องอยากคุยกับแฟนแต่ไม่กล้า
+# th? กลัวคุยกับแฟนแล้วจะทะเลาะ
+# th? เก็บความรู้สึกไว้ไม่กล้าบอกแฟน
+# en? i'm afraid to bring up a problem with my partner
+# en? scared that talking will start a fight
+# en? i keep my feelings in because i don't want to argue
+# th= เก็บไว้เพราะกลัวทะเลาะ นาน ๆ ไปใจจะยิ่งหนักนะ ลองเริ่มด้วยประโยคอ่อนโยน เช่น "มีเรื่องหนึ่งที่อยากคุย เพราะเราอยากให้เราดีขึ้น" แล้วพูดเป็นความรู้สึกของตัวเอง เริ่มแบบนุ่มนวลมักทำให้คุยจบได้ดีกว่า
+# en= Holding things in to avoid a fight only makes your heart heavier over time. Try a gentle opening: "There's something I'd like to talk about, because I want us to be good." Then speak from your own feelings. A soft start often leads to a better ending.
+fr? j'ai peur d'aborder un problème avec mon copain
+fr? peur que parler déclenche une dispute
+fr? je garde tout pour moi pour éviter les disputes
+fr= Tout garder pour éviter une dispute alourdit le cœur avec le temps. Essaie une ouverture douce : « Il y a un truc dont j'aimerais parler, parce que je veux qu'on aille bien. » Puis parle de ce que toi tu ressens. Un début doux mène souvent à une meilleure fin.
+
+@10
+# th? จะง้อแฟนยังไงดี
+# th? อยากคืนดีกับแฟนหลังทะเลาะ
+# th? ทำยังไงให้หายงอนกัน
+# en? how do we make up after a fight
+# en? i want to make things right with my partner
+# en? how to apologise to my girlfriend
+# th= ดีจังที่อยากซ่อมความสัมพันธ์นะ การคืนดีไม่ต้องยิ่งใหญ่ ลองขอโทษในส่วนของตัวเองสั้น ๆ อย่างจริงใจ บอกว่าเขาสำคัญกับคุณ แล้วชวนทำอะไรเล็ก ๆ ด้วยกัน เช่น กินข้าว หรือเดินเล่น ความอบอุ่นเล็ก ๆ ช่วยได้มาก
+# en= It's lovely that you want to repair things. Making up doesn't need to be grand. Apologise sincerely for your part, keep it short, tell them they matter to you, and suggest something small together, a meal or a walk. Small warmth goes a long way.
+fr? comment se réconcilier après une dispute
+fr? je veux arranger les choses avec mon copain
+fr? comment m'excuser auprès de ma copine
+fr= C'est beau que tu veuilles réparer. Se réconcilier n'a pas besoin d'être grandiose. Excuse-toi sincèrement pour ta part, en restant bref, dis-lui qu'il ou elle compte pour toi, et propose une petite chose ensemble, un repas ou une balade. Un peu de chaleur va loin.

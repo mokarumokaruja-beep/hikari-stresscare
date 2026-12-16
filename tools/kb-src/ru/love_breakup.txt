@@ -1,0 +1,146 @@
+# love_breakup — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? เพิ่งเลิกกับแฟน
+# th? เลิกกันแล้ว
+# th? อกหัก
+# en? i just broke up
+# en? we broke up
+# en? i'm heartbroken after a breakup
+# th= เสียใจด้วยนะ อกหักเจ็บจริง ๆ ทั้งใจและบางทีก็ทั้งร่างกาย ช่วงนี้ไม่ต้องเข้มแข็งก็ได้ ร้องไห้ได้ คิดถึงได้ ขอแค่ดูแลพื้นฐาน กินข้าว นอน และมีคนที่ไว้ใจอยู่ใกล้ ๆ อยากเล่าให้ฉันฟังไหม?
+# th= {s} การเลิกกันคือการสูญเสียอย่างหนึ่งนะ ใจต้องใช้เวลาเหมือนตอนเสียอะไรสำคัญไป ไม่มีกำหนดว่าต้องหายภายในกี่วัน วันนี้ขอแค่ผ่านไปทีละชั่วโมงก็พอ
+# en= I'm so sorry. Heartbreak really hurts, in the heart and sometimes in the body too. You don't have to be strong right now. You can cry, you can miss them. Just look after the basics: eat, sleep, and keep someone you trust close. Would you like to tell me about it?
+# en= {s} A breakup is a real loss, and the heart needs time just like after losing anything important. There's no deadline for feeling better. Today, getting through one hour at a time is enough.
+ru? мы только что расстались
+ru? мы расстались
+ru? разбито сердце после расставания
+ru= Мне так жаль. Разбитое сердце правда болит, и в душе, а иногда и в теле. Не нужно сейчас быть сильным. Можно плакать, можно скучать. Просто позаботься о базовом: есть, спать и держать рядом того, кому доверяешь. Хочешь рассказать?
+ru= {s} Расставание — настоящая потеря, и сердцу нужно время, как после потери чего-то важного. У «станет легче» нет дедлайна. Сегодня достаточно проживать по одному часу.
+
+@02
+# th? โดนบอกเลิก
+# th? แฟนขอเลิก
+# th? เขาทิ้งเราไป
+# th? โดนเทแล้ว
+# en? i got dumped
+# en? my partner broke up with me
+# en? he left me
+# th= ถูกบอกเลิกทำให้ใจทั้งเจ็บและสับสนได้มากนะ การที่ความสัมพันธ์นี้จบลงไม่ได้ลดคุณค่าของคุณเลย ลองวางมือที่อก แล้วบอกตัวเองเบา ๆ ว่า ตอนนี้มันเจ็บจริง ๆ และฉันจะค่อย ๆ ดูแลตัวเอง
+# en= Being broken up with can leave you hurt and confused. You aren't worthless because this relationship ended. Rest a hand on your chest and gently tell yourself: this really hurts right now, and I'll take care of myself bit by bit.
+ru? меня бросили
+ru? парень меня бросил
+ru? он ушёл от меня
+ru= Когда тебя бросают, остаются боль и растерянность. Ты не стал менее ценным из-за того, что эти отношения закончились. Положи руку на грудь и мягко скажи себе: сейчас правда очень больно, и я буду заботиться о себе понемногу.
+
+@03
+# th? เราเป็นคนบอกเลิกเอง แต่รู้สึกผิด
+# th? ขอเลิกเขาเองแต่ก็เศร้า
+# th? บอกเลิกแฟนแล้วรู้สึกแย่
+# en? i ended it but i feel guilty
+# en? i broke up with him and i'm still sad
+# en? i was the one who left and i feel awful
+# th= แม้คุณจะเป็นคนตัดสินใจ ก็ยังเศร้าและรู้สึกผิดได้นะ การจบความสัมพันธ์ที่ไม่ใช่ไม่ได้แปลว่าคุณใจร้าย ลองบอกตัวเองว่า ฉันตัดสินใจจากสิ่งที่รู้สึกจริง และฉันก็มีสิทธิ์เสียใจด้วย
+# en= Even when you made the decision, you can still feel sad and guilty. Ending something that wasn't right doesn't make you cruel. Tell yourself: I decided based on what I truly felt, and I'm allowed to grieve too.
+ru? я сама порвала, но чувствую вину
+ru? я его бросила и мне всё равно грустно
+ru? это я ушёл и мне ужасно
+ru= Даже если решение было твоим, можно грустить и чувствовать вину. Закончить то, что не подходило, не делает тебя жестоким. Скажи себе: я решил исходя из того, что правда чувствовал, и мне тоже можно горевать.
+
+@04
+# th? อกหักจนร้องไห้ไม่หยุด
+# th? เลิกกันแล้วร้องไห้ทุกวัน
+# th? น้ำตาไหลตลอดตั้งแต่เลิกกัน
+# en? i can't stop crying since the breakup
+# en? i cry every day after we broke up
+# en? heartbroken and crying all the time
+# th= ร้องไห้หลังเลิกกันเป็นวิธีที่ใจค่อย ๆ ปล่อยความเจ็บออกมานะ ไม่ต้องห้ามตัวเอง หลังร้องไห้ลองล้างหน้าด้วยน้ำเย็น ดื่มน้ำอุ่น แล้วห่มผ้านุ่ม ๆ ให้ร่างกายรู้สึกได้รับการปลอบ ถ้ามีเพื่อนที่ไว้ใจ ชวนเขามาอยู่ด้วยนะ
+# en= Crying after a breakup is how the heart slowly lets the pain out. You don't have to stop yourself. Afterwards, splash cool water on your face, have a warm drink and wrap up in something soft so your body feels comforted. If there's a friend you trust, ask them to be with you.
+ru? не могу перестать плакать после расставания
+ru? плачу каждый день с тех пор как расстались
+ru? сердце разбито и я всё время плачу
+ru= Слёзы после расставания — так сердце понемногу выпускает боль. Не нужно себя останавливать. Потом умойся прохладной водой, выпей что-нибудь тёплое и закутайся во что-то мягкое, чтобы тело почувствовало утешение. Если есть друг, которому доверяешь, попроси его побыть рядом.
+
+@05
+# th? คิดถึงแฟนเก่ามาก
+# th? ยังคิดถึงเขาอยู่ทุกวัน
+# th? อยากกลับไปหาเขา
+# en? i miss my ex so much
+# en? i still miss them every day
+# en? i want to go back to my ex
+# th= คิดถึงคนที่เคยสำคัญเป็นเรื่องธรรมดามากนะ ไม่ได้แปลว่าคุณต้องกลับไป ลองให้ความคิดถึงอยู่ได้สักพัก แล้วถามตัวเองว่า สิ่งที่คิดถึงคือตัวเขา หรือความรู้สึกที่มีคนอยู่ข้าง ๆ บางทีสิ่งที่ใจต้องการ หาได้จากคนรอบตัวด้วยนะ
+# en= Missing someone who mattered is so normal. It doesn't mean you have to go back. Let the missing be there for a while, then ask yourself: do I miss them, or the feeling of having someone beside me? Sometimes what the heart needs can come from others around you too.
+ru? очень скучаю по бывшему
+ru? до сих пор скучаю по ней каждый день
+ru? хочу вернуться к бывшему
+ru= Скучать по тому, кто был важен, совершенно нормально. Это не значит, что нужно возвращаться. Позволь тоске побыть, а потом спроси себя: я скучаю по этому человеку или по ощущению, что кто-то рядом? Иногда то, что нужно сердцу, могут дать и другие люди вокруг.
+
+@06
+# th? แฟนเก่ามีคนใหม่แล้ว
+# th? เขามีแฟนใหม่เร็วมาก
+# th? เห็นแฟนเก่าโพสต์กับคนใหม่
+# en? my ex already has someone new
+# en? he moved on so fast
+# en? saw my ex posting with their new partner
+# th= เห็นเขามีคนใหม่ เหมือนโดนกดแผลซ้ำเลยนะ ความเจ็บนี้เข้าใจได้ ลองพักจากการดูโซเชียลของเขาสักพัก กดซ่อนหรือเลิกติดตามก็ได้ ไม่ใช่เพราะแพ้ แต่เพราะใจคุณควรได้มีที่พักฟื้นนะ
+# en= Seeing them with someone new feels like the wound being pressed again. That pain makes sense. Consider taking a break from their social media, mute or unfollow. Not because you lost, but because your heart deserves space to recover.
+ru? у бывшего уже кто-то новый
+ru? он так быстро забыл меня
+ru? увидела как бывший постит фото с новой девушкой
+ru= Видеть бывшего с кем-то новым — будто снова надавили на рану. Эта боль понятна. Подумай о перерыве от его соцсетей: отключить показ или отписаться. Не потому что ты проиграл, а потому что сердцу нужно пространство, чтобы восстановиться.
+
+@07
+# th? เลิกกันหลังคบกันมาหลายปี
+# th? คบกันมาห้าปีแล้วเลิก
+# th? เลิกกับคนที่คบมานาน ชีวิตเปลี่ยนหมด
+# en? we broke up after years together
+# en? a long relationship just ended
+# en? five years together and now it's over
+# th= เลิกหลังจากอยู่ด้วยกันมานาน เหมือนชีวิตทั้งชีวิตต้องจัดใหม่เลยนะ ทั้งกิจวัตร เพื่อน และภาพอนาคต ใจจะสับสนเป็นธรรมดา ลองค่อย ๆ สร้างกิจวัตรเล็ก ๆ ของตัวเองขึ้นมาใหม่ทีละอย่าง และให้คนที่ห่วงใยได้อยู่ใกล้ ๆ
+# en= Ending something after many years can feel like rebuilding your whole life, routines, friends, the future you pictured. Confusion is natural. Slowly create small routines of your own, one at a time, and let the people who care about you stay close.
+ru? расстались после многих лет вместе
+ru? закончились долгие отношения
+ru? пять лет вместе и теперь всё
+ru= Закончить что-то после стольких лет — как перестраивать всю жизнь: привычки, друзей, будущее, которое ты представлял. Растерянность естественна. Понемногу создавай свои маленькие ритуалы, по одному, и пусть рядом остаются те, кому ты дорог.
+
+@08
+# th? เลิกกันแล้วกินไม่ได้นอนไม่หลับ
+# th? อกหักจนไม่อยากกินข้าว
+# th? ตั้งแต่เลิกกันนอนไม่ได้เลย
+# en? i can't eat or sleep since the breakup
+# en? heartbreak has killed my appetite
+# en? since we split i can barely sleep
+# th= อกหักกระทบร่างกายได้จริง ๆ นะ ทั้งการกินและการนอน ลองกินทีละน้อยแต่บ่อยขึ้น เช่น โจ๊กหรือผลไม้ และก่อนนอนลองหายใจเข้า 4 ออก 8 ถ้าผ่านไปหลายสัปดาห์แล้วยังกินนอนไม่ได้ ลองคุยกับหมอหรือผู้เชี่ยวชาญนะ
+# en= Heartbreak really can affect the body, eating and sleeping included. Try small, frequent bites, like soup or fruit, and before bed breathe in for four and out for eight. If weeks pass and you still can't eat or sleep, please talk to a doctor or a professional.
+ru? после расставания не могу ни есть ни спать
+ru? от разбитого сердца пропал аппетит
+ru? с тех пор как расстались почти не сплю
+ru= Разбитое сердце правда может влиять на тело, в том числе на еду и сон. Ешь понемногу и часто, например суп или фрукты, а перед сном дыши: вдох на четыре, выдох на восемь. Если проходят недели, а есть и спать всё ещё не получается, пожалуйста, поговори с врачом или специалистом.
+
+@09
+# th? กลัวจะไม่เจอใครอีกแล้ว
+# th? คงไม่มีใครรักเราอีก
+# th? กลัวต้องอยู่คนเดียวไปตลอด
+# en? i'm scared i'll never find love again
+# en? no one will ever love me again
+# en? afraid i'll be alone forever
+# th= หลังเลิกกัน ใจมักบอกว่าจะไม่มีใครอีกแล้ว เพราะมันยังเจ็บอยู่ แต่ความรู้สึกตอนนี้ไม่ใช่คำทำนายอนาคตนะ ลองนึกถึงคนที่รักคุณอยู่ตอนนี้ เพื่อน ครอบครัว ความรักมีหลายแบบ และคุณยังมีที่ให้ได้รับมันเสมอ
+# en= After a breakup, the heart often says there will never be anyone again, because it still hurts. But a feeling now isn't a prediction about the future. Think of the people who love you right now, friends, family. Love comes in many forms, and there's still room for it in your life.
+ru? боюсь что больше никогда не найду любовь
+ru? меня больше никто никогда не полюбит
+ru? боюсь остаться одна навсегда
+ru= После расставания сердце часто говорит, что больше никого не будет, потому что ещё болит. Но чувство сейчас — не предсказание будущего. Подумай о людях, которые любят тебя прямо сейчас: друзья, семья. У любви много форм, и для неё ещё есть место в твоей жизни.
+
+@10
+# th? อยากมูฟออนจากแฟนเก่า
+# th? ทำยังไงให้ลืมเขา
+# th? อยากเริ่มชีวิตใหม่หลังเลิกกัน
+# en? how do i move on from my ex
+# en? how do i get over a breakup
+# en? i want to start fresh after the breakup
+# th= มูฟออนไม่ได้แปลว่าต้องลืม แต่คือค่อย ๆ ให้ชีวิตมีที่ว่างสำหรับเรื่องใหม่นะ ลองทำทีละนิด เว้นระยะการติดต่อ เติมวันด้วยคนและกิจกรรมที่ชอบ และถามตัวเองว่า ชีวิตบทต่อไปอยากให้เป็นแบบไหน
+# en= Moving on doesn't mean forgetting. It means slowly making room for new things in your life. Take it step by step: keep some distance from contact, fill your days with people and things you enjoy, and ask yourself what you want your next chapter to look like.
+ru? как отпустить бывшего
+ru? как пережить расставание
+ru? хочу начать с чистого листа после расставания
+ru= Отпустить не значит забыть. Это значит понемногу освобождать в жизни место для нового. Иди шаг за шагом: держи дистанцию в общении, наполняй дни людьми и делами, которые нравятся, и спроси себя, какой ты хочешь видеть свою следующую главу.

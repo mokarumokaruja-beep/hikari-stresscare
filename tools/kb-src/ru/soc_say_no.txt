@@ -1,0 +1,58 @@
+# soc_say_no — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? เพื่อนขอยืมเงิน ไม่กล้าปฏิเสธ
+# th? เพื่อนยืมเงินไม่คืน แต่มาขอยืมอีก
+# th? เกรงใจจนต้องให้เพื่อนยืมเงินตลอด
+# en? my friend wants to borrow money and i can't say no
+# en? a friend keeps borrowing money and never pays back
+# en? i always lend money because i feel bad saying no
+# th= เรื่องเงินกับเพื่อนเป็นเรื่องที่เกรงใจกันมากนะ ลองพูดแบบนุ่มแต่ชัด เช่น "ช่วงนี้เราเองก็ต้องเก็บเงิน ให้ยืมไม่ได้จริง ๆ" ไม่ต้องอธิบายยาว การดูแลเงินของตัวเองไม่ได้แปลว่าเป็นเพื่อนที่ไม่ดีนะ
+# en= Money between friends brings up a lot of guilt. Try a soft but clear line: "I'm saving right now too, so I really can't lend this time." No long explanation needed. Looking after your own money doesn't make you a bad friend.
+ru? подруга хочет занять денег, а я не могу отказать
+ru? друг постоянно занимает и никогда не отдаёт
+ru? всегда даю в долг, потому что неудобно отказать
+ru= Деньги между друзьями вызывают много вины. Попробуй мягкую, но ясную фразу: «Я сейчас тоже коплю, так что в этот раз правда не могу одолжить». Длинные объяснения не нужны. Забота о своих деньгах не делает тебя плохим другом.
+
+@02
+# th? ปฏิเสธคำชวนเพื่อนไม่เป็น
+# th? เพื่อนชวนไปไหนก็ต้องไป ทั้งที่เหนื่อย
+# th? ไม่กล้าบอกว่าไม่ไป กลัวเพื่อนงอน
+# en? i can't say no to invitations
+# en? i go out even when i'm exhausted because i can't refuse
+# en? scared my friends will be upset if i don't go
+# th= ไปทุกงานทั้งที่เหนื่อยเพราะเกรงใจ ใจกับตัวจะล้าเอานะ ลองตอบว่า "รอบนี้ขอพักก่อน รอบหน้าไปแน่" ประโยคเดียวพอ เพื่อนที่รักกันจริงมักเข้าใจ และคุณจะไปรอบหน้าด้วยใจที่พร้อมกว่า
+# en= Going to everything out of guilt while exhausted wears down body and heart. Try: "I need to rest this time, count me in next time." One sentence is enough. Real friends usually understand, and you'll show up next time with more to give.
+ru? не могу отказаться от приглашений
+ru? хожу везде даже уставшая, потому что не умею отказывать
+ru? боюсь что друзья обидятся если не приду
+ru= Ходить везде из чувства вины, когда ты вымотан, изматывает и тело, и сердце. Попробуй: «Мне нужно отдохнуть в этот раз, в следующий я с вами». Одной фразы достаточно. Настоящие друзья обычно понимают, а в следующий раз ты придёшь с большими силами.
+
+@08
+# th? ซองงานแต่งเยอะมาก เงินไม่พอ
+# th? เดือนนี้งานบวชงานแต่งหลายงาน ต้องใส่ซองหมด
+# th? เกรงใจต้องใส่ซองเยอะ ทั้งที่เงินไม่มี
+# en? so many wedding invitations and i can't afford the gift money
+# en? too many weddings this month and the envelopes are draining me
+# en? i feel pressured to give money at every ceremony
+# th= ซองงานหลายงานในเดือนเดียวหนักกระเป๋าและหนักใจนะ ลองตั้งงบเรื่องนี้ไว้ต่อเดือน แล้วใส่ตามงบนั้นโดยไม่ต้องเทียบกับใคร ถ้าไปไม่ได้ ส่งคำอวยพรจริงใจก็มีความหมายนะ ความสัมพันธ์ไม่ได้วัดจากเงินในซอง
+# en= Several ceremony envelopes in one month weigh on both your wallet and your heart. Set a monthly budget for gifts and give within it, without comparing to others. If you can't go, a sincere blessing still means a lot. Relationships aren't measured by the envelope.
+ru? столько свадеб, а денег на подарки нет
+ru? в этом месяце куча свадеб и конверты меня разоряют
+ru? чувствую давление дарить деньги на каждом торжестве
+ru= Несколько конвертов на торжества за один месяц давят и на кошелёк, и на сердце. Задай месячный бюджет на подарки и дари в его пределах, не сравнивая с другими. Если не можешь прийти, искреннее пожелание тоже очень много значит. Отношения не измеряются суммой в конверте.
+
+@10
+# th? อยากปฏิเสธแบบไม่เสียเพื่อน
+# th? จะบอกว่าไม่ยังไงให้ไม่ดูแย่
+# th? เกรงใจคนอื่นจนเหนื่อย อยากพูดว่าไม่ได้บ้าง
+# en? how do i say no without losing friends
+# en? i want a kind way to say no
+# en? i'm a people pleaser and want to learn to say no
+# th= คำว่า "ไม่" พูดแบบใจดีได้นะ ลองสูตรสามส่วน ขอบคุณที่ชวน บอกว่าไม่ได้ แล้วเสนอสิ่งที่ทำได้ เช่น "ขอบคุณนะ รอบนี้ไม่สะดวก แต่ไว้กินข้าวกันอาทิตย์หน้าไหม" ถ้ายังไม่พร้อมตอบ ขอเวลาคิดก่อนก็ได้
+# en= "No" can be said kindly. Try three parts: thank them, say you can't, and offer what you can. "Thanks for asking. I can't this time, but how about lunch next week?" If you're not ready to answer, it's fine to ask for time to think.
+ru? как отказать и не потерять друзей
+ru? хочу научиться вежливо отказывать
+ru? я всем угождаю и хочу научиться говорить нет
+ru= «Нет» можно сказать по-доброму. Попробуй три части: поблагодари, скажи, что не можешь, и предложи то, что можешь. «Спасибо, что позвал. В этот раз не смогу, но давай пообедаем на следующей неделе?» Если не готов ответить сразу, можно попросить время подумать.

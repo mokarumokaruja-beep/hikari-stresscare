@@ -1,0 +1,44 @@
+# self_comparison — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? เพื่อนได้ดีกันหมด มีเราที่ยังย่ำอยู่ที่เดิม
+# th? อิจฉาเพื่อนที่ประสบความสำเร็จ
+# th? เห็นเพื่อนก้าวหน้าแล้วรู้สึกแย่
+# en? all my friends are more successful than me
+# en? i'm jealous of my friends' success
+# en? everyone is moving ahead except me
+# th= เห็นเพื่อนไปไกลแล้วรู้สึกตัวเองช้า เจ็บใจเงียบ ๆ นะ ความอิจฉาไม่ได้ทำให้คุณเป็นคนไม่ดี มันแค่บอกว่าคุณอยากได้อะไร ลองถามตัวเองว่า สิ่งที่อิจฉาคืออะไรจริง ๆ แล้วเลือกก้าวเล็ก ๆ ไปทางนั้นหนึ่งก้าว
+# en= Seeing friends go further can quietly sting. Envy doesn't make you a bad person. It just shows what you want. Ask yourself what exactly you envy, then take one small step in that direction.
+fr? tous mes potes réussissent mieux que moi
+fr? je suis jalouse de la réussite de mes amis
+fr? tout le monde avance sauf moi
+fr= Voir des ami·e·s aller plus loin peut piquer en silence. L'envie ne fait pas de toi quelqu'un de mauvais. Elle montre juste ce que tu veux. Demande-toi ce que tu envies exactement, puis fais un petit pas dans cette direction.
+
+@02
+# th? เล่นไอจีแล้วรู้สึกชีวิตตัวเองแย่
+# th? ดูโซเชียลแล้วรู้สึกว่าตามคนอื่นไม่ทัน
+# th? เห็นชีวิตคนอื่นในเฟซแล้วเศร้า
+# en? instagram makes me feel like i'm behind
+# en? social media makes my life look bad
+# en? scrolling makes me feel like a failure
+# th= โซเชียลคือไฮไลต์ที่คนอื่นเลือกมาแล้ว ส่วนเราเห็นชีวิตตัวเองทั้งเบื้องหลังนะ เลยเทียบกันไม่ได้ ลองสังเกตว่าเปิดแอปไหนแล้วใจตก แล้วลองพักแอปนั้นสักวัน ใช้เวลานั้นออกไปเดินหรือคุยกับคนจริงแทน
+# en= Social media is other people's chosen highlights, while you see all of your own behind-the-scenes, so it's not a fair comparison. Notice which app leaves you feeling low, and take a one-day break from it. Use that time for a walk or a real conversation.
+fr? insta me donne l'impression d'être à la traîne
+fr? les réseaux sociaux font paraître ma vie nulle
+fr? scroller me fait sentir comme une ratée
+fr= Les réseaux, ce sont les meilleurs moments choisis par les autres, alors que toi tu vois tout ton propre envers du décor, donc la comparaison n'est pas juste. Remarque quelle appli te laisse le moral en bas, et fais une pause d'un jour. Utilise ce temps pour une balade ou une vraie conversation.
+
+@08
+# th? อายุเท่านี้แล้วยังไม่มีอะไรเลย
+# th? รู้สึกช้ากว่าคนอื่นในชีวิต
+# th? เพื่อนรุ่นเดียวกันมีบ้านมีรถแต่งงานกันหมดแล้ว
+# en? i feel so behind in life for my age
+# en? everyone my age has a house and a family already
+# en? i'm late in life compared to others
+# th= ชีวิตไม่มีตารางเวลากลางที่ทุกคนต้องตามนะ แต่ละคนมีจังหวะของตัวเอง ลองเขียนสามอย่างที่คุณผ่านหรือเรียนรู้มาในช่วงไม่กี่ปีนี้ สิ่งที่ไม่ได้อยู่ในรูปโพสต์ก็นับเป็นการเติบโตเหมือนกันนะ
+# en= Life has no master timetable everyone must follow. Each person has their own pace. Write down three things you've been through or learned in the last few years. Growth that never makes it into a post still counts.
+fr? je me sens tellement en retard dans la vie pour mon âge
+fr? tout le monde de mon âge a déjà une maison et une famille
+fr? j'ai du retard dans la vie par rapport aux autres
+fr= La vie n'a pas d'emploi du temps officiel que tout le monde doit suivre. Chacun a son rythme. Écris trois choses que tu as traversées ou apprises ces dernières années. Une évolution qui ne finit jamais en post compte quand même.

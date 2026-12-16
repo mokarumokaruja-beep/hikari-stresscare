@@ -1,0 +1,145 @@
+# mood_anger — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? โกรธมากตอนนี้
+# th? โมโหสุด ๆ
+# th? ของขึ้นมาก
+# en? i'm so angry right now
+# en? i'm furious
+# en? i'm really mad
+# th= โกรธแบบนี้แปลว่ามีอะไรสำคัญกับคุณถูกกระทบนะ ความโกรธมีพลังงานเยอะ ลองให้มันได้ออกทางร่างกายก่อน เดินเร็ว ๆ บีบลูกบอล หรือถอนหายใจยาว ๆ สองครั้ง ก่อนตอบใครหรือตัดสินใจอะไรต่อ
+# th= {s} ฉันฟังอยู่นะ โกรธได้ ไม่ต้องกดไว้ ลองรอสัก 10 นาทีก่อนพิมพ์หรือพูดอะไรกับใคร ให้ร่างกายได้เย็นลงนิดนึง แล้วค่อยดูว่าอยากจัดการเรื่องนี้แบบไหน อะไรที่ทำให้โกรธที่สุด?
+# en= Anger like this means something important to you was stepped on. Anger carries a lot of energy, so let it out through your body first: a brisk walk, squeezing a cushion, or two long sighs, before you reply to anyone or decide anything.
+# en= {s} I'm listening. It's okay to be angry, you don't have to bottle it up. Try waiting ten minutes before you type or say anything to anyone, so your body can cool down a little. Then see how you want to handle it. What made you angriest?
+ru? я сейчас так злюсь
+ru? я в бешенстве
+ru? я реально зла
+ru= Такая злость значит, что задели что-то важное для тебя. В злости много энергии, поэтому сначала выпусти её через тело: быстрая прогулка, сжать подушку или два долгих вздоха, прежде чем кому-то отвечать или что-то решать.
+ru= {s} Я слушаю. Злиться нормально, не нужно держать это в себе. Попробуй подождать десять минут, прежде чем кому-то писать или говорить, чтобы тело немного остыло. А потом реши, как хочешь с этим поступить. Что разозлило тебя сильнее всего?
+
+@02
+# th? โกรธคนในบ้าน
+# th? โกรธแฟน
+# th? โมโหเพื่อนสนิท
+# en? i'm angry at someone close to me
+# en? so mad at my partner
+# en? furious with my family
+# th= โกรธคนที่เรารัก บางทีเจ็บกว่าโกรธคนอื่นอีกนะ เพราะเราคาดหวังจากเขามาก ลองให้ตัวเองเย็นลงก่อน แล้วค่อยบอกเขาแบบ "ฉันรู้สึก… เมื่อ… และอยากให้…" จะช่วยให้เขาฟังได้ง่ายกว่าการโทษกัน
+# en= Being angry with someone you love can hurt more than anger at anyone else, because you expect more from them. Cool down first, then try telling them: "I feel… when… and I'd like…" It's easier to hear than blame.
+ru? злюсь на близкого человека
+ru? так злюсь на своего парня
+ru? в бешенстве на свою семью
+ru= Злость на того, кого любишь, бывает больнее, чем на кого-то ещё, ведь от близких ждёшь большего. Сначала остынь, а потом попробуй сказать: «Я чувствую… когда… и мне бы хотелось…» Такое легче услышать, чем упрёк.
+
+@03
+# th? โกรธเพราะโดนเอาเปรียบ
+# th? ไม่ยุติธรรมเลย โมโหมาก
+# th? แค้นใจที่โดนแบบนี้
+# en? i'm angry because it's so unfair
+# en? furious about being treated unfairly
+# en? i got taken advantage of and i'm angry
+# th= โกรธเรื่องความไม่ยุติธรรม แปลว่าคุณให้ค่ากับความถูกต้องนะ ความรู้สึกนี้สมเหตุสมผล ลองปล่อยพลังงานโกรธออกทางร่างกายก่อน แล้วค่อยคิดว่ามีอะไรที่ทำได้จริง เช่น พูดคุย ขอความช่วยเหลือ หรือปกป้องตัวเองในครั้งหน้า
+# en= Anger at unfairness shows that you care about what's right, and the feeling makes sense. Let the anger energy out through your body first, then think about what you can actually do: talk it through, ask for support, or protect yourself next time.
+ru? злюсь потому что это так несправедливо
+ru? в ярости что со мной поступили нечестно
+ru? меня использовали и я злюсь
+ru= Злость на несправедливость показывает, что тебе важно, что правильно, и это чувство понятно. Сначала выпусти энергию злости через тело, а потом подумай, что реально можно сделать: обсудить, попросить поддержки или защитить себя в следующий раз.
+
+@04
+# th? อยากตะโกนออกมาดัง ๆ
+# th? อยากกรี๊ดมาก
+# th? อยากระเบิดอารมณ์
+# en? i want to scream
+# en? i just want to yell
+# en? i feel like exploding
+# th= อยากตะโกนแปลว่าข้างในอัดแน่นมากเลยนะ ลองหาที่ปลอดภัยปล่อยออกมา เช่น ตะโกนใส่หมอน ร้องเพลงดัง ๆ ในรถ หรือเกร็งทั้งตัวแน่น ๆ 5 วินาทีแล้วปล่อย ร่างกายจะได้คลายแรงอัดนั้น
+# en= Wanting to scream means a lot is packed up inside. Find a safe way to let it out: shout into a pillow, sing loudly in the car, or tense your whole body for five seconds and release. Your body can let go of that pressure.
+ru? хочется кричать
+ru? хочу просто наорать
+ru? чувствую что сейчас взорвусь
+ru= Желание закричать значит, что внутри много всего сжато. Найди безопасный способ выпустить: покричи в подушку, громко пой в машине или напряги всё тело на пять секунд и отпусти. Тело может сбросить это давление.
+
+@05
+# th? โกรธจนใจเย็นไม่ได้
+# th? พยายามใจเย็นแล้วแต่ไม่ได้
+# th? หายโกรธไม่ได้สักที
+# en? i'm so angry i can't calm down
+# en? i've tried to calm down but i can't
+# en? the anger won't go away
+# th= ความโกรธจะค่อย ๆ ลดลงเองเมื่อร่างกายได้ปล่อยพลังงานนะ ไม่ต้องบังคับให้หายทันที ลองล้างหน้าด้วยน้ำเย็น แล้วหายใจออกยาว ๆ ช้า ๆ 5 ครั้ง หรือเดินเร็ว ๆ สักรอบ ความร้อนในตัวจะลดลงทีละนิด
+# en= Anger fades on its own once your body has released the energy. Don't force it to disappear instantly. Splash cold water on your face, take five long slow breaths out, or go for a brisk walk. The heat will come down bit by bit.
+ru? так злюсь что не могу успокоиться
+ru? пыталась успокоиться, но не получается
+ru? злость никак не проходит
+ru= Злость уходит сама, когда тело выпускает энергию. Не заставляй её исчезнуть мгновенно. Умой лицо холодной водой, сделай пять долгих медленных выдохов или пройдись быстрым шагом. Жар будет спадать понемногу.
+
+@06
+# th? พูดแรงตอนโกรธแล้วเสียใจ
+# th? เผลอพูดไม่ดีกับเขาไปตอนโมโห
+# th? โกรธแล้วพูดอะไรไปไม่คิด
+# en? i said something hurtful when i was angry
+# en? i regret what i said in anger
+# en? i lost my temper and said things i didn't mean
+# th= ทุกคนเคยพูดอะไรที่เสียใจทีหลังตอนโกรธนะ การที่คุณรู้สึกเสียใจ แปลว่าคุณใส่ใจเขา ลองให้ใจเย็นลงก่อน แล้วขอโทษสั้น ๆ อย่างจริงใจ ไม่ต้องแก้ตัวยาว บอกว่าคุณรู้สึกยังไง และอยากทำให้ดีขึ้น
+# en= Everyone has said things in anger they later regret. Feeling bad about it shows you care. Once you've cooled down, offer a short, sincere apology without a long defence: say how you feel and that you want to make it right.
+ru? наговорила обидного когда злилась
+ru? жалею о том что сказал в гневе
+ru? сорвалась и наговорила того что не думала
+ru= Каждый хоть раз говорил в злости то, о чём потом жалел. То, что тебе плохо от этого, показывает, что тебе не всё равно. Когда остынешь, извинись коротко и искренне, без долгих оправданий: скажи, что чувствуешь и что хочешь всё исправить.
+
+@07
+# th? โกรธแต่จริง ๆ แล้วเสียใจ
+# th? ข้างนอกโกรธแต่ข้างในเจ็บ
+# th? โมโหเพราะน้อยใจ
+# en? i'm angry but really i'm hurt
+# en? underneath the anger i feel hurt
+# en? i'm mad because i feel let down
+# th= บ่อยครั้งความโกรธเป็นเหมือนเปลือกที่ปกป้องความเจ็บข้างในนะ การที่คุณมองเห็นตรงนี้ได้ เก่งมากเลย ลองวางมือที่อก แล้วยอมรับเบา ๆ ว่า ฉันเสียใจนะ ความรู้สึกที่ได้รับการยอมรับมักจะเบาลง
+# en= Anger is often a shell protecting hurt underneath, and seeing that is really insightful. Rest a hand on your chest and gently admit: I'm hurt. Feelings that get acknowledged often soften.
+ru? я злюсь, но на самом деле мне обидно
+ru? под злостью скрывается обида
+ru? злюсь потому что меня подвели
+ru= Злость часто — это панцирь, который защищает боль под ним, и заметить это очень мудро. Положи руку на грудь и мягко признай: мне больно. Чувства, которые признали, часто смягчаются.
+
+@08
+# th? โกรธตัวเองมาก
+# th? โมโหตัวเองที่ทำแบบนั้น
+# th? หงุดหงิดตัวเองสุด ๆ
+# en? i'm so angry at myself
+# en? furious with myself
+# en? i'm mad at myself for what i did
+# th= โกรธตัวเองแปลว่าคุณมีมาตรฐานและอยากทำให้ดีนะ แต่ความโกรธที่หันเข้าหาตัวเองแรง ๆ มักทำให้เหนื่อยมากกว่าช่วยให้ดีขึ้น ลองถามตัวเองว่า ถ้าเพื่อนทำแบบเดียวกัน เราจะพูดกับเขาว่าอะไร แล้วพูดแบบนั้นกับตัวเองดูนะ
+# en= Being angry with yourself shows you have standards and want to do well. But harsh anger turned inward usually drains more than it helps. Ask yourself what you'd say to a friend who did the same thing, then say that to yourself.
+ru? я так злюсь на себя
+ru? в бешенстве на саму себя
+ru? злюсь на себя за то что сделал
+ru= Злость на себя показывает, что у тебя есть планка и ты хочешь поступать хорошо. Но жёсткая злость, направленная внутрь, обычно больше выматывает, чем помогает. Спроси себя, что бы ты сказал другу, который сделал то же самое, и скажи это себе.
+
+@09
+# th? เรื่องเล็กนิดเดียวก็โมโห
+# th? ช่วงนี้ฉุนง่ายมาก
+# th? อะไรนิดหน่อยก็หัวร้อน
+# en? little things make me furious
+# en? i get angry so easily lately
+# en? the smallest things set me off
+# th= ถ้าเรื่องเล็กก็จุดชนวนได้ แปลว่าถังความอดทนอาจเต็มจากเรื่องอื่นมาแล้วนะ ลองเช็กพื้นฐาน หิวไหม เหนื่อยไหม นอนพอไหม หรือมีเรื่องค้างใจอยู่ไหม การดูแลพื้นฐานบางทีช่วยลดความฉุนได้มากเลย
+# en= If small things set you off, your patience tank may already be full from other things. Check the basics: are you hungry, tired, short on sleep, or carrying something unresolved? Looking after the basics can reduce irritability a lot.
+ru? бесит любая мелочь
+ru? в последнее время очень легко злюсь
+ru? выхожу из себя из-за ерунды
+ru= Если мелочи выводят из себя, возможно, бак терпения уже полон из-за чего-то другого. Проверь базовое: ты голоден, устал, не выспался или несёшь что-то нерешённое? Забота о базовом может сильно уменьшить раздражительность.
+
+@10
+# th? จะควบคุมอารมณ์โกรธยังไง
+# th? มีวิธีจัดการความโกรธไหม
+# th? อยากเป็นคนใจเย็นกว่านี้
+# en? how do i control my anger
+# en? tips to manage anger
+# en? i want to be calmer when i get angry
+# th= ความโกรธไม่ใช่ศัตรูนะ มันคือสัญญาณ ลองฝึกสามขั้น หยุด หายใจออกยาว ๆ ก่อนพูด แล้วถามตัวเองว่า ตอนนี้ฉันต้องการอะไรจริง ๆ ทำบ่อย ๆ จะเห็นว่ามีช่องว่างระหว่างโกรธกับการกระทำมากขึ้น
+# en= Anger isn't the enemy, it's a signal. Practise three steps: pause, breathe out long before speaking, then ask yourself what you really need right now. With practice, you'll notice more space between feeling angry and acting on it.
+ru? как контролировать злость
+ru? советы как справляться с гневом
+ru? хочу быть спокойнее когда злюсь
+ru= Злость не враг, а сигнал. Тренируй три шага: пауза, долгий выдох перед тем, как говорить, и вопрос себе, что тебе сейчас на самом деле нужно. С практикой между чувством злости и действием появится больше пространства.

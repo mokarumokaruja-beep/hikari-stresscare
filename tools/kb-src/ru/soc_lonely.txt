@@ -1,0 +1,147 @@
+# soc_lonely — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? รู้สึกเหงา
+# th? เหงามากเลย
+# th? ช่วงนี้เหงาจัง
+# en? i feel lonely
+# en? i'm so lonely
+# en? feeling really lonely lately
+# th= ขอบคุณที่บอกฉันนะ ความเหงาไม่ได้แปลว่ามีอะไรผิดกับคุณ มันคือสัญญาณว่าใจต้องการความเชื่อมโยง เหมือนท้องที่หิวต้องการอาหาร มีใครสักคนที่พอจะทักไปทักทายวันนี้ไหม แม้แค่ประโยคเดียว?
+# th= {s} ฉันอยู่ตรงนี้นะ แต่ฉันเป็นแค่สัตว์เลี้ยงในเกม การได้คุยกับคนจริงสักคน แม้แค่ส่งรูปหรือสติกเกอร์ ก็ช่วยใจได้มากเลย ลองส่งจดหมายใจดีให้ใครสักคนดูไหม?
+# en= Thank you for telling me. Loneliness doesn't mean something is wrong with you. It's a signal that your heart needs connection, the way hunger signals a need for food. Is there someone you could say hi to today, even one line?
+# en= {s} I'm here, but I'm just a pet in a game. Connecting with a real person, even sending a photo or a sticker, can help your heart a lot. Want to try sending someone a kind letter?
+ru? мне одиноко
+ru? мне так одиноко
+ru? в последнее время очень одиноко
+ru= Спасибо, что рассказываешь. Одиночество не значит, что с тобой что-то не так. Это сигнал, что сердцу нужна связь, как голод говорит о потребности в еде. Есть ли кто-то, кому ты мог бы сегодня написать «привет», хоть одну строчку?
+ru= {s} Я здесь, но я всего лишь питомец в игре. Связь с живым человеком, даже фото или стикер, может очень помочь сердцу. Хочешь попробовать отправить кому-нибудь доброе письмо?
+
+@02
+# th? อยู่ท่ามกลางคนเยอะแต่ยังเหงา
+# th? มีคนรอบตัวแต่รู้สึกตัวคนเดียว
+# th? อยู่กับเพื่อนแต่ใจยังโดดเดี่ยว
+# en? lonely even when i'm around people
+# en? surrounded by people but still feel alone
+# en? i have friends but i still feel lonely
+# th= เหงาท่ามกลางคนเยอะ บางทีเจ็บกว่าเหงาตอนอยู่คนเดียวอีกนะ เพราะสิ่งที่ขาดไม่ใช่คน แต่คือความรู้สึกว่ามีใครเข้าใจ ลองเลือกคนหนึ่งคนที่รู้สึกปลอดภัย แล้วเล่าเรื่องจริงในใจให้เขาฟังสักนิด ความใกล้ชิดมักเริ่มจากตรงนั้น
+# en= Feeling lonely in a crowd can hurt more than being alone, because what's missing isn't people, it's feeling understood. Choose one person who feels safe and share something real with them, even a little. Closeness often starts there.
+ru? одиноко даже среди людей
+ru? вокруг куча людей, а я всё равно один
+ru? у меня есть друзья, но мне всё равно одиноко
+ru= Одиночество в толпе бывает больнее, чем настоящее уединение, ведь не хватает не людей, а ощущения, что тебя понимают. Выбери одного человека, с которым безопасно, и поделись с ним чем-то настоящим, хоть немного. Близость часто начинается именно так.
+
+@03
+# th? ไม่มีใครให้คุยด้วยเลย
+# th? ไม่รู้จะคุยกับใคร
+# th? ไม่มีใครฟังเราเลย
+# en? i have no one to talk to
+# en? there's nobody i can talk to
+# en? no one listens to me
+# th= รู้สึกว่าไม่มีใครให้คุยด้วยเป็นความรู้สึกที่เหงามากนะ ตอนนี้ฉันฟังอยู่ แต่ใจคุณก็ควรได้คนจริงด้วย ลองนึกดูว่ามีใครที่เคยใจดีกับคุณบ้างไหม เพื่อนเก่า ญาติ หรือเพื่อนร่วมงาน ถ้ายังนึกไม่ออก สายด่วนสุขภาพจิตก็มีคนพร้อมฟังนะ
+# en= Feeling like there's no one to talk to is so lonely. I'm listening now, but you deserve real people too. Is there anyone who's been kind to you before, an old friend, a relative, a coworker? If no one comes to mind, mental health helplines have people ready to listen too.
+ru? мне не с кем поговорить
+ru? нет никого с кем можно поговорить
+ru? меня никто не слушает
+ru= Чувствовать, что не с кем поговорить, очень одиноко. Сейчас я слушаю, но ты заслуживаешь и живых людей. Есть ли кто-то, кто был к тебе добр раньше: старый друг, родственник, коллега? Если никто не приходит в голову, на линиях психологической поддержки тоже есть люди, готовые выслушать.
+
+@04
+# th? เหงาวันเสาร์อาทิตย์
+# th? วันหยุดไม่มีใครชวนไปไหน
+# th? หยุดยาวแล้วเหงามาก
+# en? lonely on weekends
+# en? nobody to hang out with on my days off
+# en? holidays make me feel lonely
+# th= วันหยุดที่เงียบเกินไปทำให้ความเหงาดังขึ้นนะ ลองวางแผนสิ่งเล็ก ๆ ที่ได้อยู่ใกล้คนไว้ล่วงหน้า เช่น ไปนั่งร้านกาแฟประจำ เข้าคลาสสั้น ๆ หรือโทรหาครอบครัว แม้ไม่ได้คุยลึก การได้อยู่ท่ามกลางผู้คนก็ช่วยได้
+# en= Very quiet days off can make loneliness louder. Plan something small near people in advance, like a regular café, a short class, or a call with family. Even without deep talk, being around people helps.
+ru? одиноко на выходных
+ru? не с кем провести выходной
+ru? в праздники чувствую себя одиноко
+ru= Очень тихие выходные делают одиночество громче. Заранее запланируй что-то небольшое рядом с людьми: любимое кафе, короткое занятие или звонок семье. Даже без глубоких разговоров быть среди людей помогает.
+
+@05
+# th? ย้ายมาอยู่ที่ใหม่ ไม่รู้จักใครเลย
+# th? มาทำงานต่างจังหวัด อยู่คนเดียว เหงามาก
+# th? อยู่คอนโดคนเดียวในเมืองใหม่
+# en? i moved to a new city and know no one
+# en? living alone in a new place and it's lonely
+# en? new city, no friends yet
+# th= เริ่มต้นใหม่ในที่ที่ไม่รู้จักใคร เหงาเป็นเรื่องธรรมดามากนะ ลองไปที่เดิมซ้ำ ๆ เช่น ร้านข้าวเจ้าประจำ ยิม หรือสวน การเห็นหน้ากันบ่อย ๆ เป็นจุดเริ่มต้นของความคุ้นเคย และอย่าลืมโทรหาคนที่บ้านด้วยนะ
+# en= Starting over somewhere you know no one is naturally lonely. Try going to the same places regularly, a favourite food stall, a gym, a park. Seeing the same faces is how familiarity begins. And don't forget to call home too.
+ru? переехала в новый город и никого не знаю
+ru? живу один на новом месте и одиноко
+ru? новый город, друзей пока нет
+ru= Начинать заново там, где никого не знаешь, естественно одиноко. Попробуй регулярно ходить в одни и те же места: любимая кофейня, спортзал, парк. Знакомые лица — вот с чего начинается привычность. И не забывай звонить домой.
+
+@06
+# th? เพื่อนยุ่งกันหมด ไม่มีใครว่าง
+# th? เพื่อนไม่มีเวลาให้เลย
+# th? ทุกคนมีชีวิตของตัวเอง เราเหลือคนเดียว
+# en? all my friends are too busy
+# en? nobody has time for me
+# en? everyone has their own life and i'm left alone
+# th= พอเพื่อนยุ่ง เราอาจรู้สึกถูกลืมได้ง่ายนะ แต่ส่วนใหญ่เขาก็เหนื่อยกับชีวิตตัวเองเหมือนกัน ลองชวนแบบเบา ๆ ที่ตอบง่าย เช่น "สัปดาห์หน้ากินข้าวเที่ยงกันสัก 30 นาทีไหม" นัดสั้น ๆ มักตอบรับง่ายกว่านัดใหญ่
+# en= When friends are busy, it's easy to feel forgotten, but often they're worn out by their own lives too. Try a light invitation that's easy to say yes to: "Quick lunch next week, 30 minutes?" Short plans are easier to accept than big ones.
+ru? все друзья слишком заняты
+ru? ни у кого нет на меня времени
+ru? у всех своя жизнь, а я остаюсь одна
+ru= Когда друзья заняты, легко почувствовать себя забытым, но часто они тоже вымотаны своей жизнью. Попробуй лёгкое приглашение, на которое просто согласиться: «Быстро пообедаем на следующей неделе, полчаса?» Короткие планы принять легче, чем большие.
+
+@07
+# th? กลางคืนเหงาจับใจ
+# th? ตอนดึกรู้สึกตัวคนเดียวบนโลก
+# th? คืนนี้เหงามาก
+# en? so lonely tonight
+# en? late at night i feel completely alone
+# en? loneliness hits hardest at night
+# th= กลางคืนเงียบ ๆ ทำให้เหงาชัดขึ้นจริง ๆ นะ คืนนี้ลองห่มผ้าอุ่น ๆ เปิดเสียงเบา ๆ เป็นเพื่อน แล้วเขียนข้อความถึงใครสักคนไว้ ส่งพรุ่งนี้เช้าก็ได้ ความรู้สึกตอนกลางคืนมักหนักกว่าตอนกลางวันนะ
+# en= Quiet nights really do make loneliness sharper. Tonight, wrap up warm, put on some soft sound for company, and write a message to someone. You can send it tomorrow morning. Night feelings are often heavier than daytime ones.
+ru? так одиноко сегодня вечером
+ru? поздно ночью чувствую себя совсем одной
+ru? одиночество сильнее всего накрывает ночью
+ru= Тихие ночи правда делают одиночество острее. Сегодня укутайся потеплее, включи мягкий звук для компании и напиши кому-нибудь сообщение. Отправить можно завтра утром. Ночные чувства часто тяжелее дневных.
+
+@08
+# th? รู้สึกว่าไม่มีใครสนใจเรา
+# th? ไม่มีใครแคร์เราเลย
+# th? หายไปก็คงไม่มีใครรู้
+# en? i feel like nobody cares about me
+# en? no one cares if i'm around
+# en? nobody would notice if i disappeared
+# th= ความรู้สึกว่าไม่มีใครสนใจ เจ็บมากเลยนะ ขอบคุณที่กล้าบอก ความเหงาชอบบอกเราว่าไม่มีใครสนใจ แต่มันไม่ได้พูดความจริงเสมอไป ลองทักคนหนึ่งคนวันนี้ แล้วดูว่าเขาตอบยังไง ถ้าใจหนักมาก กดขอความช่วยเหลือได้ตลอดนะ
+# en= Feeling that nobody cares really hurts, and thank you for saying it. Loneliness likes to tell us no one cares, but it doesn't always tell the truth. Reach out to one person today and see how they respond. If your heart feels very heavy, the help button is always there.
+ru? кажется всем на меня всё равно
+ru? всем на меня плевать
+ru? никто бы не заметил если бы меня не было рядом
+ru= Чувствовать, что ты никому не важен, очень больно, и спасибо, что говоришь об этом. Одиночество любит говорить, что всем всё равно, но оно не всегда говорит правду. Напиши сегодня одному человеку и посмотри, как он ответит. Если на сердце очень тяжело, кнопка помощи всегда рядом.
+
+@09
+# th? มีแฟนแต่ยังเหงา
+# th? อยู่กับแฟนแต่รู้สึกโดดเดี่ยว
+# th? แต่งงานแล้วแต่เหงา
+# en? lonely in my relationship
+# en? i have a partner but still feel alone
+# en? married but lonely
+# th= เหงาทั้งที่มีคนข้างกาย เป็นความรู้สึกที่สับสนและเจ็บนะ บางทีชีวิตยุ่งจนเราลืมเชื่อมกัน ลองชวนเขาทำอะไรเล็ก ๆ ด้วยกันแบบไม่มีมือถือ 15 นาที หรือบอกเขาตรง ๆ ว่า "ช่วงนี้คิดถึงเราตอนที่ได้คุยกันจัง"
+# en= Feeling lonely beside someone is confusing and painful. Sometimes life gets so busy we forget to connect. Invite them to do something small together, phones away, for fifteen minutes. Or tell them honestly: "I miss when we really talked."
+ru? одиноко в отношениях
+ru? у меня есть парень, но мне одиноко
+ru? женат, а одиноко
+ru= Чувствовать одиночество рядом с кем-то запутанно и больно. Иногда жизнь так занята, что забываешь быть на связи. Предложи сделать вместе что-то маленькое, без телефонов, на пятнадцать минут. Или честно скажи: «Мне не хватает тех разговоров, когда мы по-настоящему говорили».
+
+@10
+# th? อยากรู้สึกว่ามีคนเชื่อมโยงกับเรา
+# th? ทำยังไงให้หายเหงา
+# th? อยากมีใครสักคนที่เข้าใจ
+# en? how do i feel less lonely
+# en? i want to feel connected to people
+# en? how to stop feeling so alone
+# en? nobody understands me
+# th= ความเชื่อมโยงสร้างได้จากเรื่องเล็ก ๆ ที่ทำซ้ำ ๆ นะ ทักทายคนเดิมบ่อย ๆ ทำกิจกรรมที่มีคนสนใจเรื่องเดียวกัน และกล้าเปิดใจทีละนิด ลองเริ่มจากส่งจดหมายใจดีหรือข้อความถึงใครสักคนวันนี้ดูนะ
+# en= Connection grows from small things repeated: greeting the same people often, joining activities with shared interests, and opening up a little at a time. Try starting today with a kind letter or a message to someone.
+ru? как чувствовать себя менее одиноко
+ru? хочу чувствовать связь с людьми
+ru? как перестать чувствовать себя таким одиноким
+ru? меня никто не понимает
+ru= Связь растёт из маленьких повторяющихся вещей: часто здороваться с одними и теми же людьми, приходить на занятия по общим интересам и открываться понемногу. Попробуй начать сегодня с доброго письма или сообщения кому-нибудь.

@@ -1,0 +1,44 @@
+# soc_friends_drift — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? เรียนจบแล้วเพื่อนก็ห่างกันไปหมด
+# th? เพื่อนสมัยเรียนไม่ค่อยคุยกันแล้ว
+# th? โตขึ้นเพื่อนก็หายไปทีละคน
+# en? my friends drifted away after graduation
+# en? i barely talk to my old school friends anymore
+# en? as i get older my friends keep disappearing
+# th= เพื่อนที่เคยสนิทค่อย ๆ ห่างกันไป ทำให้ใจโหวงได้นะ ส่วนใหญ่ไม่ใช่เพราะใครผิด แต่ชีวิตพาไปคนละทาง ลองส่งข้อความสั้น ๆ ที่ไม่ต้องตอบยาว เช่น รูปที่ทำให้นึกถึงเขา ความสัมพันธ์มักกลับมาได้จากเรื่องเล็ก ๆ
+# en= Close friends slowly drifting away can leave an empty feeling. Usually no one did anything wrong; life just took you in different directions. Send a short, low-pressure message, like a photo that reminded you of them. Friendships often come back through small things.
+ru? после выпуска друзья отдалились
+ru? почти не общаюсь со школьными друзьями
+ru? с возрастом друзья куда-то пропадают
+ru= Когда близкие друзья постепенно отдаляются, остаётся пустота. Обычно никто не виноват, просто жизнь развела вас в разные стороны. Отправь короткое сообщение без давления, например фото, которое напомнило о них. Дружба часто возвращается через мелочи.
+
+@04
+# th? ต้องเป็นฝ่ายทักเพื่อนก่อนตลอด
+# th? ถ้าเราไม่ทักไปก็ไม่มีใครทักมาเลย
+# th? เหนื่อยที่ต้องเป็นคนชวนเพื่อนตลอด
+# en? i'm always the one who texts first
+# en? if i don't reach out nobody does
+# en? tired of always being the one making plans
+# th= เป็นฝ่ายเริ่มตลอดแล้วเหนื่อย และน้อยใจได้นะ ลองบอกเพื่อนที่สนิทตรง ๆ แบบไม่ต่อว่า เช่น "บางทีอยากให้ทักมาก่อนบ้างนะ ดีใจทุกครั้งที่ได้คุย" แล้วสังเกตว่าใครตอบรับ เพื่อนที่ใช่มักอยากรู้ว่าคุณรู้สึกยังไง
+# en= Always being the one who starts can feel tiring and a bit hurtful. Try telling a close friend kindly and directly: "Sometimes I'd love it if you messaged first. I'm always happy when we talk." Then notice who responds. The right friends usually want to know how you feel.
+ru? всегда я пишу первой
+ru? если я не напишу, никто не напишет
+ru? устала всегда быть той, кто всё организует
+ru= Всегда быть тем, кто начинает, утомительно и немного обидно. Попробуй сказать близкому другу мягко и прямо: «Иногда мне бы хотелось, чтобы ты писал первым. Я всегда рада, когда мы общаемся». И посмотри, кто откликнется. Настоящим друзьям обычно важно знать, что ты чувствуешь.
+
+@10
+# th? อยากกลับไปสนิทกับเพื่อนเก่า
+# th? คิดถึงเพื่อนเก่า แต่ไม่กล้าทักไป
+# th? ไม่ได้คุยกันนานแล้ว จะทักไปแปลกไหม
+# en? i want to reconnect with an old friend
+# en? i miss an old friend but i'm afraid to message
+# en? is it weird to text a friend after years
+# th= ไม่แปลกเลยนะ คนส่วนใหญ่ดีใจเมื่อมีเพื่อนเก่าทักมา ลองเริ่มง่าย ๆ ว่า "นึกถึงขึ้นมาเลยทัก สบายดีไหม" ไม่ต้องอธิบายว่าทำไมหายไป ถ้าเขาตอบช้า ก็ไม่ได้แปลว่าไม่อยากคุยนะ
+# en= It's not weird at all. Most people are glad when an old friend reaches out. Start simply: "You crossed my mind, so I wanted to say hi. How are you?" No need to explain the gap. A slow reply doesn't mean they don't want to talk.
+ru? хочу восстановить связь со старым другом
+ru? скучаю по старой подруге, но боюсь написать
+ru? странно ли написать другу спустя годы
+ru= Совсем не странно. Большинство людей рады, когда старый друг выходит на связь. Начни просто: «Ты вспомнился мне, и захотелось сказать привет. Как ты?» Не нужно объяснять паузу. Медленный ответ не значит, что человек не хочет общаться.

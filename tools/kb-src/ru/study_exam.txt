@@ -1,0 +1,64 @@
+# study_exam — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? พรุ่งนี้สอบแล้ว ยังอ่านไม่จบเลย
+# th? พรุ่งนี้สอบ ตื่นเต้นมาก
+# th? สอบพรุ่งนี้ แพนิคสุดๆ
+# en? exam tomorrow and i'm panicking
+# en? i have a test tomorrow and i haven't finished studying
+# en? final exam tomorrow freaking out
+# en? big exam coming up and i'm terrified
+# th= คืนก่อนสอบใจเต้นแรงเป็นเรื่องปกติมากนะ ตอนนี้ไม่ต้องอ่านให้หมดทุกอย่าง ลองเลือกสามหัวข้อที่น่าจะออกมากที่สุด ทบทวนแค่นั้น แล้วเข้านอนให้ทันเวลา สมองที่ได้นอนจะดึงสิ่งที่อ่านมาใช้ได้ดีกว่านะ
+# en= A racing heart the night before an exam is very normal. You don't need to cover everything now. Pick the three topics most likely to come up, review only those, then go to bed on time. A rested brain recalls what you studied much better.
+ru? завтра экзамен и я в панике
+ru? завтра контрольная, а я не доучила
+ru? завтра сессия, я на нервах
+ru? скоро важный экзамен, мне страшно
+ru= Колотящееся сердце накануне экзамена — это очень нормально. Не нужно сейчас охватить всё. Выбери три темы, которые скорее всего попадутся, повтори только их и ложись спать вовремя. Отдохнувший мозг гораздо лучше вспоминает выученное.
+
+@02
+# th? เข้าห้องสอบแล้วสมองตื้อ ลืมหมด
+# th? อ่านมาแต่พอสอบจำอะไรไม่ได้เลย
+# th? ตอนสอบชอบลืมหมด หัวโล่ง
+# en? my mind goes blank in exams
+# en? i studied but forgot everything in the exam
+# en? i freeze up during tests
+# th= สมองว่างตอนสอบเกิดจากร่างกายตื่นตัวมากไป ไม่ได้แปลว่าคุณไม่รู้นะ ถ้าเกิดขึ้นอีก ลองวางปากกา หายใจเข้าสองจังหวะสั้น ๆ แล้วหายใจออกยาว ทำสองรอบ แล้วข้ามไปทำข้อที่ง่ายที่สุดก่อน ความจำมักกลับมาเอง
+# en= Blanking in an exam happens when your body is too revved up. It doesn't mean you don't know the material. Next time, put the pen down, take a double inhale and a long exhale twice, then jump to the easiest question first. Memory often comes back on its own.
+ru? на экзамене в голове пусто
+ru? учила, а на экзамене всё забыла
+ru? на контрольных я просто зависаю
+ru= Пустота в голове на экзамене бывает, когда тело слишком взвинчено. Это не значит, что ты не знаешь материал. В следующий раз отложи ручку, дважды сделай двойной вдох и долгий выдох и начни с самого лёгкого вопроса. Память часто возвращается сама.
+
+@04
+# th? กลัวสอบตก
+# th? กลัวสอบไม่ผ่านมาก
+# th? กลัวเกรดออกมาแย่
+# en? i'm scared of failing my exam
+# en? afraid i won't pass the test
+# en? worried i'm going to fail
+# th= ~c กลัวสอบตกแปลว่าเรื่องนี้สำคัญกับคุณนะ ลองถามตัวเองว่า ถ้าไม่ผ่านจริง จะมีทางไปต่อแบบไหนได้บ้าง เช่น สอบซ่อม ลงใหม่ หรือขอคำแนะนำอาจารย์ พอเห็นว่ามีทางเลือก ความกลัวมักเล็กลง
+# th= ~a ความกลัวว่าจะตกมักดังที่สุดตอนใกล้สอบนะ ลองบอกตัวเองว่า "ใจกำลังเล่าเรื่องสอบตกให้ฟังอีกแล้ว" แล้วพาความสนใจกลับมาที่หน้าหนังสือ อ่านแค่ยี่สิบห้านาที แล้วพักห้านาที
+# en= ~c Being scared of failing shows this matters to you. Ask yourself: if I really didn't pass, what paths would still be open? A resit, retaking the course, asking the teacher for advice. Seeing the options often shrinks the fear.
+# en= ~a The fear of failing is loudest right before an exam. Try telling yourself, "My mind is telling me the failing story again," then bring your attention back to the page. Study for just twenty-five minutes, then rest for five.
+ru? боюсь завалить экзамен
+ru? боюсь что не сдам
+ru? переживаю что провалюсь
+ru= ~c Страх провалиться показывает, что это для тебя важно. Спроси себя: если я правда не сдам, какие пути останутся? Пересдача, повторить курс, попросить совета у преподавателя. Когда видишь варианты, страх часто уменьшается.
+ru= ~a Страх провала громче всего прямо перед экзаменом. Скажи себе: «Мой ум снова рассказывает историю о провале» — и верни внимание к странице. Позанимайся всего двадцать пять минут, потом отдохни пять.
+
+@06
+# th? สอบวันนี้ทำไม่ได้เลย
+# th? เพิ่งสอบเสร็จ รู้สึกทำพังหมด
+# th? ข้อสอบยากมาก ทำได้ไม่ถึงครึ่ง
+# th? สอบเสร็จแล้ว รู้สึกทำได้ไม่ดีเลย
+# en? the exam went really badly
+# en? i just bombed my test
+# en? i couldn't answer half the exam questions
+# th= ออกจากห้องสอบแล้วรู้สึกว่าทำได้ไม่ดี ใจห่อเหี่ยวเลยนะ ตอนนี้ยังไม่รู้ผลจริง และเรามักประเมินตัวเองต่ำกว่าความจริงหลังสอบ ลองให้รางวัลเล็ก ๆ กับตัวเองที่สู้มาจนจบ เช่น ของกินที่ชอบ หรือเดินเล่นสักพักนะ
+# en= Walking out of an exam feeling it went badly is so deflating. You don't have the real result yet, and people often underrate themselves right after a test. Give yourself a small reward for sticking it out, like a favourite snack or a short walk.
+ru? экзамен прошёл ужасно
+ru? только что завалила контрольную
+ru? не смог ответить на половину вопросов
+ru= Выйти с экзамена с ощущением, что всё прошло плохо, очень обидно. Настоящего результата ещё нет, а сразу после экзамена люди часто себя недооценивают. Порадуй себя за то, что ты всё выдержал: любимый перекус или короткая прогулка.

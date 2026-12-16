@@ -1,0 +1,58 @@
+# sleep_wake_night — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? ตื่นตีสามแล้วนอนต่อไม่ได้
+# th? ตื่นกลางดึกทุกคืนแล้วหลับต่อไม่ลง
+# th? สะดุ้งตื่นตอนตีสองแล้วตาสว่างเลย
+# en? i wake up at 3am and can't get back to sleep
+# en? i keep waking up in the middle of the night
+# en? awake at 3am again
+# th= ตื่นกลางดึกแล้วหลับต่อไม่ได้ทำให้หงุดหงิดมากเลยนะ ลองไม่ดูนาฬิกา หายใจเข้านับสี่ ออกนับแปด ทำช้า ๆ สักหกรอบ ถ้าผ่านไปนานแล้วยังไม่หลับ ลุกไปนั่งในที่แสงสลัวทำอะไรเบา ๆ แล้วค่อยกลับมานอนตอนง่วงนะ
+# en= Waking in the night and not falling back asleep is so frustrating. Try not to check the clock. Breathe in for four and out for eight, slowly, about six rounds. If a long time passes and you're still awake, get up, sit somewhere dim and do something calm, then go back to bed when sleepy.
+ru? просыпаюсь в 3 ночи и не могу снова уснуть
+ru? постоянно просыпаюсь среди ночи
+ru? опять не сплю в 3 часа ночи
+ru= Проснуться ночью и не заснуть снова — это так досадно. Постарайся не смотреть на часы. Медленно вдыхай на четыре и выдыхай на восемь, примерно шесть раз. Если прошло много времени, а сна нет, встань, посиди где-нибудь в полумраке за спокойным делом и вернись в кровать, когда захочется спать.
+
+@02
+# th? ตื่นบ่อยมากทั้งคืน
+# th? นอนหลับๆตื่นๆ ไม่สนิทเลย
+# th? คืนนึงตื่นสี่ห้ารอบ
+# en? i wake up many times every night
+# en? my sleep is so broken
+# en? i keep waking up all night long
+# th= นอนหลับ ๆ ตื่น ๆ ทำให้ตื่นมาเหมือนไม่ได้นอนเลยนะ ลองดูสิ่งรอบตัวก่อน ห้องมืดพอไหม เย็นพอไหม ดื่มกาแฟหลังบ่ายหรือเปล่า และตอนตื่นกลางดึกลองเกร็งแล้วคลายกล้ามเนื้อทีละส่วนตั้งแต่เท้าขึ้นมานะ
+# en= Broken sleep can leave you feeling like you didn't sleep at all. Check the basics first: is the room dark and cool enough, any coffee after lunch? When you wake at night, try tensing and releasing your muscles one area at a time, starting from your feet.
+ru? просыпаюсь по много раз за ночь
+ru? сон рваный
+ru? всю ночь то и дело просыпаюсь
+ru= От рваного сна кажется, что ты вообще не спал. Сначала проверь базовое: в комнате достаточно темно и прохладно, был ли кофе после обеда? Когда просыпаешься ночью, напрягай и отпускай мышцы по очереди, начиная со стоп.
+
+@03
+# th? ตื่นเช้ามืดเกินไป ทั้งที่ยังง่วง
+# th? ตื่นตีสี่ทุกวันทั้งที่ไม่ได้ตั้งนาฬิกา
+# th? ตื่นเร็วกว่าที่ตั้งใจตลอด
+# en? i wake up way too early
+# en? i keep waking at 4am even though i'm tired
+# en? waking up before my alarm every day
+# th= ตื่นเร็วกว่าที่อยากทั้งที่ยังเหนื่อย ทำให้วันยาวและล้าได้นะ ลองให้แสงแดดตอนเช้าบ้าง และเข้านอนกับตื่นเวลาเดิมทุกวัน ถ้าตื่นเช้ามืดพร้อมใจหม่นติดกันเกินสองสัปดาห์ ลองทำแบบคัดกรองสั้น ๆ หรือคุยกับคนที่ไว้ใจดูนะ
+# en= Waking earlier than you want while still tired makes the day long and draining. Get some morning daylight and keep the same bed and wake times every day. If early waking comes with low mood for more than two weeks, a short self-check or a talk with someone you trust may help.
+ru? просыпаюсь слишком рано
+ru? просыпаюсь в 4 утра хотя устала
+ru? каждый день просыпаюсь раньше будильника
+ru= Просыпаться раньше, чем хочется, и всё ещё уставшим — это делает день длинным и изматывающим. Лови утренний свет и держи одно время отхода ко сну и подъёма каждый день. Если ранние пробуждения идут вместе с подавленным настроением больше двух недель, может помочь короткий самотест или разговор с тем, кому доверяешь.
+
+@09
+# th? ตื่นกลางดึกแล้วกังวลเรื่องพรุ่งนี้
+# th? สะดุ้งตื่นมาพร้อมความเครียด
+# th? ตื่นมาตอนดึกแล้วใจคิดเรื่องงานเลย
+# en? i wake up at night worrying
+# en? i wake up and immediately start stressing
+# en? i wake in the night with my mind racing about work
+# th= ตื่นมากลางดึกแล้วความกังวลรออยู่เลย ใจไม่ได้พักจริง ๆ นะ ลองวางกระดาษไว้ข้างเตียง เขียนเรื่องที่กังวลออกมาแค่บรรทัดเดียว แล้วบอกตัวเองว่า "พรุ่งนี้ค่อยดู" จากนั้นหายใจเข้านับสี่ ออกนับแปดนะ
+# en= Waking in the night to find worry already waiting means your mind never fully rests. Keep paper by the bed, write the worry down in one line, and tell yourself, "I'll look at it tomorrow." Then breathe in for four and out for eight.
+ru? просыпаюсь ночью от тревоги
+ru? просыпаюсь и сразу начинаю нервничать
+ru? просыпаюсь среди ночи и в голове одна работа
+ru= Когда просыпаешься ночью, а тревога уже ждёт, голова так и не отдыхает полностью. Держи бумагу у кровати, запиши тревогу одной строкой и скажи себе: «Посмотрю на это завтра». Потом вдох на четыре и выдох на восемь.

@@ -1,0 +1,44 @@
+# care_therapy_first — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? พรุ่งนี้จะไปหาจิตแพทย์ครั้งแรก ตื่นเต้นมาก
+# th? กลัวไปปรึกษานักจิตวิทยาครั้งแรก
+# th? นัดหมอใจครั้งแรก กังวลไปหมด
+# en? nervous about my first therapy appointment
+# en? i'm seeing a psychologist for the first time and i'm scared
+# en? first counselling session tomorrow and i'm anxious
+# th= ตื่นเต้นก่อนนัดครั้งแรกเป็นเรื่องปกติมากนะ และการตัดสินใจไปก็กล้ามากแล้ว ผู้เชี่ยวชาญเจอคนที่ประหม่าทุกวัน จะบอกเขาตรง ๆ ว่า "ตื่นเต้นมาก" ก็ได้ ก่อนเข้าห้อง ลองถอนหายใจยาว ๆ สองครั้งนะ
+# en= Nerves before a first appointment are very normal, and deciding to go is already brave. Professionals meet nervous people every day, so you can simply say, "I'm really nervous." Before you go in, take two long sighs.
+fr? stressée pour mon premier rendez-vous chez le psy
+fr? je vois un psychologue pour la première fois et j'ai peur
+fr? première séance demain et je suis anxieux
+fr= Le trac avant un premier rendez-vous, c'est très normal, et avoir décidé d'y aller est déjà courageux. Les professionnel·le·s voient des personnes nerveuses tous les jours, alors tu peux simplement dire : « Je suis très nerveux·se. » Avant d'entrer, fais deux longs soupirs.
+
+@02
+# th? ไปหาหมอแล้วไม่รู้จะพูดอะไร
+# th? กลัวเล่าไม่ถูก ไม่รู้จะเริ่มตรงไหน
+# th? เข้าไปแล้วต้องเล่าอะไรบ้าง
+# en? i don't know what to say to a therapist
+# en? what do i talk about in my first session
+# en? scared i won't explain myself properly
+# th= ไม่ต้องเล่าให้เป๊ะก็ได้นะ ลองจดสามข้อในมือถือ อะไรที่หนักใจที่สุด เป็นมานานแค่ไหน และกระทบชีวิตยังไง แล้วอ่านจากโน้ตได้เลย ผู้เชี่ยวชาญจะช่วยถามต่อเอง ไม่ต้องรู้คำตอบทุกอย่างก่อนไปนะ
+# en= You don't have to explain perfectly. Jot three things on your phone: what's weighing on you most, how long it's been going on, and how it affects your life. You can read from your notes. The professional will help with questions, so you don't need all the answers beforehand.
+fr? je sais pas quoi dire à un psy
+fr? de quoi on parle à la première séance
+fr? peur de pas réussir à bien m'expliquer
+fr= Tu n'as pas besoin d'expliquer parfaitement. Note trois choses sur ton téléphone : ce qui pèse le plus, depuis combien de temps ça dure, et comment ça touche ta vie. Tu peux lire tes notes. Le ou la professionnel·le t'aidera avec des questions, tu n'as pas besoin d'avoir toutes les réponses avant.
+
+@05
+# th? กลัวไปหาจิตแพทย์แล้วมีประวัติ
+# th? กลัวที่ทำงานรู้ว่าไปปรึกษาเรื่องใจ
+# th? ไปหาหมอใจแล้วข้อมูลจะเป็นความลับไหม
+# en? worried about privacy if i see a therapist
+# en? will my work find out if i see a psychologist
+# en? is what i tell a counsellor confidential
+# th= กังวลเรื่องความเป็นส่วนตัวเป็นเรื่องที่เข้าใจได้มากนะ ข้อมูลสุขภาพถือเป็นข้อมูลส่วนบุคคลที่อ่อนไหว ลองถามผู้ให้บริการตรง ๆ ตั้งแต่ครั้งแรกว่า ข้อมูลจะถูกเก็บและใช้อย่างไร ใครเห็นได้บ้าง การถามแบบนี้เป็นสิทธิ์ของคุณนะ
+# en= Worrying about privacy is very understandable. Health information is sensitive personal data. Ask the service directly at the start how your information is stored and used, and who can see it. Asking is your right.
+fr? j'ai peur pour la confidentialité si je vois un psy
+fr? mon boulot va savoir si je vois un psychologue
+fr? ce que je dis à un psy reste confidentiel
+fr= S'inquiéter pour la confidentialité est très compréhensible. Les informations de santé sont des données personnelles sensibles. Demande directement au service, dès le début, comment tes informations sont conservées et utilisées, et qui peut les voir. Demander, c'est ton droit.

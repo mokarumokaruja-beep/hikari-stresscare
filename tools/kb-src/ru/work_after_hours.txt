@@ -1,0 +1,59 @@
+# work_after_hours — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@02
+# th? กลุ่มไลน์งานเด้งไม่หยุดเลย
+# th? เลิกงานแล้วแต่ไลน์กลุ่มงานยังเด้งทั้งคืน
+# th? แชทงานดังทั้งวันทั้งคืน
+# th? อยากปิดเสียงไลน์กลุ่มงานแต่ไม่กล้า
+# en? the work group chat never stops
+# en? work chat keeps pinging after hours
+# en? my work line group is going off all night
+# th= กลุ่มงานที่เด้งไม่หยุด ทำให้ใจเหมือนยังไม่ได้เลิกงานเลยนะ ลองปิดเสียงแจ้งเตือนกลุ่มหลังเลิกงาน แล้วเลือกเวลาเช็กแค่ครั้งเดียว เช่น สามทุ่ม ถ้ามีเรื่องด่วนจริง คนมักโทรมามากกว่าพิมพ์ในกลุ่ม
+# en= A group chat that never stops makes it feel like work never ends. Try muting the group after hours and picking one time to check it, like 9 pm. Truly urgent things usually come as a call rather than a group message.
+ru? рабочий чат не замолкает
+ru? рабочий чат пиликает после работы
+ru? рабочая группа в телеге гудит всю ночь
+ru= Когда групповой чат не замолкает, кажется, что работа никогда не заканчивается. Попробуй отключить звук в группе после работы и выбрать одно время, чтобы её проверить, например 21:00. По-настоящему срочное обычно приходит звонком, а не сообщением в группе.
+
+@03
+# th? ต้องตอบไลน์งานทันทีไม่งั้นกลัวโดนว่า
+# th? เห็นข้อความงานแล้วต้องรีบตอบตลอด
+# th? ไม่กล้าอ่านแล้วไม่ตอบ เกรงใจหัวหน้า
+# en? i feel like i have to reply to work messages right away
+# en? scared not to answer work texts instantly
+# en? i always reply to work stuff immediately even at night
+# th= ความรู้สึกว่าต้องตอบทันทีมาจากความอยากทำดีและความเกรงใจนะ ไม่ใช่ความผิดอะไร ลองฝึกเล็ก ๆ ด้วยการรอสิบนาทีก่อนตอบข้อความที่ไม่ด่วน ระหว่างนั้นถอนหายใจยาว ๆ แล้วดูว่าโลกยังไม่ถล่ม ส่วนใหญ่ก็ไม่มีใครรู้สึกต่างเลย
+# en= Feeling you must reply instantly often comes from wanting to do well and not wanting to let people down. Try a small experiment: wait ten minutes before answering a non-urgent message. Take a long breath and notice that nothing falls apart. Most of the time nobody notices the difference.
+ru? кажется что надо отвечать на рабочие сообщения сразу
+ru? страшно не ответить по работе мгновенно
+ru? всегда сразу отвечаю по работе даже ночью
+ru= Ощущение, что нужно отвечать мгновенно, часто идёт от желания хорошо работать и никого не подвести. Попробуй маленький эксперимент: подожди десять минут, прежде чем ответить на несрочное сообщение. Сделай долгий вдох и заметь, что ничего не рушится. Чаще всего разницы никто не замечает.
+
+@05
+# th? ลาพักร้อนแต่ยังต้องตอบงาน
+# th? ไปเที่ยวแต่ไลน์งานตามมาตลอด
+# th? วันหยุดก็ยังโดนโทรเรื่องงาน
+# en? on vacation but still answering work messages
+# en? my boss calls me on my day off
+# en? work texts ruin my holiday
+# th= วันพักที่งานตามมาด้วย ใจไม่ได้พักจริง ๆ เลยนะ ลองบอกทีมก่อนหยุดว่าจะเช็กข้อความวันละครั้งตอนเช้า และฝากใครสักคนดูเรื่องด่วนแทน หลังเช็กเสร็จ วางมือถือไว้ในกระเป๋า แล้วให้วันที่เหลือเป็นของคุณนะ
+# en= A day off that work keeps following isn't really rest. Before your break, try telling the team you'll check messages once each morning, and ask someone to cover urgent things. After that one check, put the phone in your bag and let the rest of the day be yours.
+ru? в отпуске, а всё равно отвечаю по работе
+ru? начальник звонит мне в выходной
+ru? рабочие сообщения портят мне отпуск
+ru= Выходной, за которым по пятам ходит работа, — это не совсем отдых. Перед отпуском скажи команде, что будешь проверять сообщения раз в день утром, и попроси кого-то прикрыть срочное. После этой проверки убери телефон в сумку, и пусть остаток дня будет твоим.
+
+@10
+# th? อยากตั้งเวลาไม่ตอบงานหลังเลิกงาน
+# th? จะบอกหัวหน้ายังไงว่าหลังหกโมงไม่ตอบ
+# th? อยากมีขอบเขตเรื่องไลน์งาน
+# en? i want to set reply hours for work
+# en? how do i tell my boss i won't answer after 6
+# en? how to set boundaries with work messages
+# th= ดีมากที่อยากดูแลเวลาของตัวเองนะ ลองพูดแบบนุ่มแต่ชัด เช่น "หลังหกโมงอาจตอบช้าหน่อยนะ ถ้าด่วนโทรมาได้เลย" แล้วทำให้สม่ำเสมอ คนรอบตัวมักปรับตามได้เร็วกว่าที่คิด
+# en= It's good that you want to protect your time. Try saying it softly but clearly: "After 6 I may reply slowly. If it's urgent, please call." Then keep to it consistently. People around you often adjust faster than you expect.
+ru? хочу установить часы для ответов по работе
+ru? как сказать начальнику что после 18 я не отвечаю
+ru? как выставить границы с рабочими сообщениями
+ru= Хорошо, что ты хочешь защитить своё время. Попробуй сказать мягко, но ясно: «После 18:00 я могу отвечать с задержкой. Если срочно, позвоните». А потом придерживайся этого постоянно. Окружающие часто привыкают быстрее, чем кажется.

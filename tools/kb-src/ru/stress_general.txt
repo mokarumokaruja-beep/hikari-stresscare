@@ -1,0 +1,145 @@
+# stress_general — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? เครียดมาก
+# th? ตอนนี้เครียดสุด ๆ เลย
+# th? ช่วงนี้เครียดจัง
+# en? i'm so stressed
+# en? feeling really stressed right now
+# en? stressed out today
+# th= เครียดแบบนี้ร่างกายคงตึงอยู่ด้วยแน่ ๆ ขอบคุณที่บอกฉันนะ ลองหายใจเข้าทางจมูก สูดต่ออีกนิด แล้วผ่อนออกทางปากยาว ๆ สัก 2 รอบ ตอนนี้อะไรหนักใจที่สุด?
+# th= ฟังดูหนักอยู่นะ {s} ไม่ต้องแก้ทุกอย่างตอนนี้ก็ได้ ขอแค่ 1 นาทีให้ร่างกายได้พักก่อน ลุกขยับตัวหรือหายใจออกยาว ๆ ก็ช่วยบอกร่างกายว่าปลอดภัยแล้ว
+# en= That sounds like a lot to carry, and thank you for telling me. Try one long sigh with me: breathe in through your nose, sip in a little more, then let it all out slowly through your mouth. What's weighing on you most right now?
+# en= Stress lives in the body too, {s}. You don't have to fix everything right now. Give your body one minute first: a stretch, a short walk, or a slow breath out tells it the danger has passed.
+ru? я так напряжена
+ru? у меня стресс жуткий
+ru? сегодня сплошной стресс
+ru= Похоже, на тебе сейчас много всего, и спасибо, что рассказываешь. Сделай со мной долгий вздох: вдох носом, добавь ещё чуть-чуть воздуха, потом медленный выдох ртом. Что сейчас давит сильнее всего?
+ru= Стресс живёт и в теле, {s}. Не нужно решать всё прямо сейчас. Сначала дай телу минуту: потянись, пройдись или медленно выдохни, так оно поймёт, что опасность позади.
+
+@02
+# th? เครียดแต่ไม่รู้ว่าเครียดเรื่องอะไร
+# th? รู้สึกเครียดโดยไม่มีสาเหตุ
+# th? ไม่รู้ทำไมถึงเครียด
+# en? stressed but i don't know why
+# en? i feel stressed for no reason
+# en? can't figure out what's stressing me
+# th= บางทีความเครียดก็มาจากเรื่องเล็ก ๆ หลายเรื่องรวมกันจนมองไม่ออกว่ามาจากไหน ไม่แปลกเลยนะ ลองเขียนทุกอย่างที่วนในหัวออกมาสัก 2 นาที ไม่ต้องเรียง แล้วดูว่ามีเรื่องไหนโผล่มาบ่อยที่สุด
+# en= Sometimes stress comes from lots of small things piling up, so no single cause stands out. That's really common. Try a two-minute brain dump: write everything in your head, no order needed, then see which thing shows up the most.
+ru? стресс, а почему не понимаю
+ru? нервничаю без причины
+ru? не могу понять что меня так напрягает
+ru= Иногда стресс складывается из множества мелочей, и никакой одной причины не видно. Так бывает очень часто. Попробуй за две минуты выгрузить всё из головы на бумагу, без порядка, а потом посмотри, что повторяется чаще всего.
+
+@03
+# th? เครียดสะสมมาหลายอาทิตย์แล้ว
+# th? เครียดมานานมาก ไม่หายสักที
+# th? ความเครียดสะสมเยอะจนเหนื่อย
+# en? i've been stressed for weeks
+# en? the stress just keeps building up
+# en? stressed for a long time and it won't go away
+# th= เครียดสะสมนานแบบนี้ ไม่แปลกเลยที่จะรู้สึกล้า ร่างกายไม่ได้ปลดความตึงออกมานานแล้ว ลองให้มันได้ปล่อยวันละนิด เช่น เกร็งแล้วคลายกล้ามเนื้อ 3 นาที หรือเดินเร็ว ๆ สักพัก ถ้าอยากรู้ระดับความเครียด ลองทำแบบประเมินด้านล่างได้นะ
+# en= Weeks of stress without a real release would wear anyone down. Stress needs a way out of the body, not only a fix for the problem. A few minutes of tensing and releasing your muscles, or a brisk walk, each day can help. If you'd like a sense of your stress level, the check below takes a few minutes.
+ru? уже несколько недель в стрессе
+ru? напряжение всё копится и копится
+ru? стресс давно и не проходит
+ru= Недели стресса без настоящей разрядки вымотают кого угодно. Стрессу нужно выйти из тела, а не только решить проблему. Несколько минут в день напрягать и отпускать мышцы или быстро пройтись может помочь. Если хочешь понять свой уровень стресса, тест ниже займёт пару минут.
+
+@04
+# th? เรื่องเล็ก ๆ หลายเรื่องรวมกันจนเครียด
+# th? มีเรื่องจุกจิกเต็มไปหมด
+# th? เรื่องเยอะไปหมดทุกทาง ทั้งงานทั้งบ้าน
+# en? lots of little things are stressing me
+# en? so many small things piling up
+# en? stressed about everything at once, work and home
+# th= เรื่องเล็กหลายเรื่องรวมกันก็หนักพอ ๆ กับเรื่องใหญ่เรื่องเดียวนะ ลองแยกเป็นสองกอง กองที่ทำได้ภายในวันนี้ กับกองที่รอได้ แล้วเลือกจากกองแรกแค่เรื่องเดียวที่เล็กที่สุดก่อน
+# en= Lots of small things can weigh as much as one big thing. Try sorting them into two piles: things you can do today, and things that can wait. Then pick just the smallest one from the first pile.
+ru? куча мелочей напрягает
+ru? столько мелких дел навалилось
+ru? стресс от всего сразу, и работа и дом
+ru= Много мелочей могут весить столько же, сколько одна большая проблема. Попробуй разложить их на две кучки: что можно сделать сегодня и что может подождать. А потом выбери самое маленькое дело из первой.
+
+@05
+# th? เครียดจนแน่นหน้าอก ไหล่ตึงไปหมด
+# th? เครียดจนปวดคอปวดบ่า
+# th? ร่างกายตึงเพราะเครียด
+# en? so stressed my shoulders are tight
+# en? my chest feels tight from stress
+# en? stress is making my whole body tense
+# th= ร่างกายเก็บความเครียดไว้จริง ๆ นะ ลองยกไหล่ขึ้นไปใกล้หูค้างไว้ 5 วินาที แล้วปล่อยลงพร้อมหายใจออก ทำ 3 ครั้ง ถ้าแน่นหน้าอกมากหรือเจ็บผิดปกติ ไปหาหมอให้สบายใจด้วยนะ
+# en= Your body really does hold on to stress. Try lifting your shoulders up toward your ears, hold for five seconds, then drop them as you breathe out. Do it three times. If the tightness is strong or feels like pain, please get it checked by a doctor so you can feel at ease.
+ru? от стресса плечи каменные
+ru? в груди всё сжимается от нервов
+ru? стресс, всё тело зажато
+ru= Тело правда держит стресс в себе. Подними плечи к ушам, задержи на пять секунд и отпусти на выдохе. Повтори три раза. Если напряжение сильное или похоже на боль, лучше показаться врачу, чтобы быть спокойнее.
+
+@06
+# th? เครียดจนหงุดหงิดใส่คนอื่น
+# th? เครียดแล้วเผลอวีนใส่คนที่บ้าน
+# th? เครียดจนพูดแรงกับเพื่อน
+# en? i'm so stressed i keep snapping at people
+# en? stress makes me snap at my family
+# en? i was rude to someone because i'm stressed
+# th= พอเครียดเต็มแก้ว อะไรนิดเดียวก็ล้นออกมาได้ ไม่ได้แปลว่าคุณเป็นคนไม่ดีนะ ลองหาจังหวะพักสั้น ๆ ก่อนตอบคน เช่น หายใจออกยาว ๆ สองครั้ง แล้วถ้าพร้อม ค่อยบอกเขาว่า ขอโทษนะ ช่วงนี้เครียดมาก
+# en= When your stress cup is full, even small things spill over. It doesn't make you a bad person. Try a tiny pause before you respond, like two long breaths out. When you're ready, a simple "sorry, I've been really stressed" goes a long way.
+ru? от стресса срываюсь на всех
+ru? нервы, ору на родных
+ru? нагрубила человеку из-за стресса
+ru= Когда чаша стресса полна, даже мелочь переливается через край. Это не делает тебя плохим человеком. Попробуй маленькую паузу перед ответом, например два долгих выдоха. А когда будешь готов, простое «прости, у меня сейчас сильный стресс» очень помогает.
+
+@07
+# th? เครียดแต่ไม่มีเวลาพักเลย
+# th? ไม่มีเวลาแม้แต่จะหายใจ
+# th? ยุ่งจนไม่ได้พักสักนาที
+# en? stressed and no time to rest
+# en? i don't even have time to breathe
+# en? too busy to take any break
+# th= ยุ่งจนไม่มีช่องว่างเลยนี่เหนื่อยจริง ๆ นะ พักไม่ต้องยาวก็ได้ แค่ 60 วินาทีระหว่างงาน ลุกยืน ยืดแขน หายใจออกยาว ๆ ก็นับเป็นการพักแล้ว ลองแทรกสักครั้งก่อนเริ่มงานถัดไปนะ
+# en= Having no gap at all is exhausting. A break doesn't need to be long. Sixty seconds between tasks to stand, stretch your arms and breathe out slowly still counts. Try slipping one in before your next task.
+ru? стресс и нет времени отдохнуть
+ru? даже выдохнуть некогда
+ru? столько дел что не до перерыва
+ru= Когда нет ни одного просвета, это изматывает. Перерыв не обязан быть длинным. Шестьдесят секунд между задачами, чтобы встать, потянуть руки и медленно выдохнуть, тоже считаются. Попробуй вставить такую паузу перед следующим делом.
+
+@08
+# th? ทำไมเราเครียดง่ายจัง
+# th? เป็นคนเครียดง่าย ทำไงดี
+# th? ทำไมแค่นิดเดียวก็เครียดแล้ว
+# en? why do i get stressed so easily
+# en? i stress out over everything, why
+# en? how do i stop getting stressed so easily
+# th= บางช่วงที่เราพักน้อย นอนน้อย หรือแบกหลายเรื่อง ร่างกายจะไวต่อความเครียดกว่าปกติ ไม่ใช่ว่าคุณอ่อนแอนะ ลองดูพื้นฐานก่อน วันนี้ได้กินข้าว ดื่มน้ำ และพักสายตาบ้างหรือยัง?
+# en= When we're short on rest or carrying a lot, the body gets more sensitive to stress. It's not a weakness. Start with the basics: have you eaten, had water and given your eyes a rest today?
+ru? почему я так легко напрягаюсь
+ru? нервничаю из-за любой ерунды почему так
+ru? как перестать так легко психовать
+ru= Когда не хватает отдыха или на тебе слишком много, тело становится чувствительнее к стрессу. Это не слабость. Начни с простого: ты сегодня ел, пил воду и давал глазам отдохнуть?
+
+@09
+# th? วันนี้แย่มาก เครียดสุด ๆ ขอระบายหน่อย
+# th? เจอวันหนัก ๆ มา เครียดมาก
+# th? เพิ่งเจอเรื่องเครียดมาทั้งวัน
+# en? had a really stressful day
+# en? today was so stressful i need to let it out
+# en? stressful day, just need to unload
+# th= เล่ามาได้เลยนะ ฉันฟังอยู่ วันที่หนักแบบนี้ บางทีแค่ได้พูดออกมาก็เบาลงนิดนึง พอเล่าเสร็จแล้ว ลองให้ร่างกายปิดวันด้วยการเดินช้า ๆ หรืออาบน้ำอุ่นนะ
+# en= Tell me about it, I'm listening. On days this heavy, just saying it out loud can lighten things a little. After you've let it out, help your body close the day too, with a slow walk or a warm shower.
+ru? был очень тяжёлый день
+ru? сегодня сплошной стресс, надо выговориться
+ru? нервный день, хочу просто выплеснуть
+ru= Расскажи, я слушаю. В такие тяжёлые дни иногда легче, просто когда скажешь всё вслух. А когда выговоришься, помоги и телу закрыть день: спокойная прогулка или тёплый душ.
+
+@10
+# th? เครียดแล้วกินไม่หยุด
+# th? เครียดทีไรไถมือถือทั้งคืน
+# th? เครียดจนหาอะไรกินตลอด
+# en? i stress eat
+# en? when i'm stressed i just scroll for hours
+# en? i eat junk food every time i'm stressed
+# th= หลายคนก็หาที่พักใจแบบนี้ ไม่ต้องดุตัวเองนะ มันคือความพยายามดูแลตัวเองแบบหนึ่ง ลองเพิ่มทางเลือกอีกทางไว้ข้าง ๆ เช่น ก่อนหยิบขนมหรือมือถือ ลองเดินหรือหายใจยาว ๆ 2 นาทีก่อน แล้วค่อยตัดสินใจ
+# en= Lots of people reach for food or their phone when stressed. No need to scold yourself, it's your mind trying to find comfort. Try adding one more option: before you reach for a snack or your phone, take a two-minute walk or a few slow breaths, then decide.
+ru? заедаю стресс
+ru? когда нервничаю, часами листаю ленту
+ru? на нервах ем всякую вредную еду
+ru= Многие тянутся к еде или телефону, когда нервничают. Не ругай себя, это твой ум ищет утешения. Попробуй добавить ещё один вариант: прежде чем взять перекус или телефон, пройдись две минуты или сделай несколько медленных выдохов, а потом решай.

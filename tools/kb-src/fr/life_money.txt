@@ -1,0 +1,145 @@
+# life_money — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? เครียดเรื่องเงิน
+# th? เงินไม่พอใช้ เครียดมาก
+# th? ปัญหาการเงินทำให้เครียด
+# en? i'm stressed about money
+# en? money worries are stressing me out
+# en? financial stress is getting to me
+# th= เครียดเรื่องเงินเป็นความเครียดที่หนักมาก เพราะมันกระทบความรู้สึกปลอดภัยของเรา คุณไม่ได้อยู่คนเดียวนะ หลายคนก็เจอแบบนี้ ลองเริ่มจากก้าวเล็กที่สุด เช่น เขียนรายจ่ายที่ต้องจ่ายเดือนนี้ออกมาดูก่อน เห็นชัดแล้วใจมักสงบขึ้น
+# th= {s} เรื่องเงินทำให้นอนไม่หลับได้เลยนะ ลองแยกว่าอะไรที่ทำได้วันนี้ กับอะไรที่ต้องรอ แล้วทำแค่ข้อเดียวจากกองแรก ส่วนที่เหลือ หายใจออกยาว ๆ แล้วบอกตัวเองว่าจะจัดการทีละอย่าง
+# en= Money stress is especially heavy because it touches our sense of safety. You're not alone, so many people face this. Start with the smallest step, like writing down this month's must-pay expenses. Seeing it clearly often calms the mind.
+# en= {s} Money worries can keep you up at night. Separate what you can do today from what has to wait, and do just one thing from the first pile. For the rest, breathe out slowly and remind yourself you'll handle it one step at a time.
+fr? je stresse pour l'argent
+fr? les soucis d'argent me stressent à mort
+fr? le stress financier me bouffe
+fr= Le stress d'argent est particulièrement lourd parce qu'il touche à notre sentiment de sécurité. Tu n'es pas seul·e, tant de gens vivent ça. Commence par le plus petit pas, comme noter les dépenses obligatoires de ce mois. Y voir clair calme souvent l'esprit.
+fr= {s} Les soucis d'argent peuvent empêcher de dormir. Sépare ce que tu peux faire aujourd'hui de ce qui doit attendre, et fais juste une chose du premier tas. Pour le reste, souffle lentement et rappelle-toi que tu vas gérer pas à pas.
+
+@02
+# th? เงินเดือนหมดก่อนสิ้นเดือน
+# th? ยังไม่ถึงสิ้นเดือนเงินหมดแล้ว
+# th? เงินไม่พอถึงเงินเดือนออก
+# en? my salary runs out before the end of the month
+# en? i'm broke before payday every month
+# en? money never lasts until the next paycheck
+# th= เงินหมดก่อนสิ้นเดือนทำให้กังวลวนไปทุกเดือนเลยนะ ลองดูว่าเงินไหลออกไปทางไหนบ้าง จดรายจ่ายสักหนึ่งอาทิตย์โดยไม่ต้องตัดสินตัวเอง แค่ให้เห็นภาพก่อน แล้วค่อยเลือกปรับแค่เรื่องเดียวที่ง่ายที่สุด
+# en= Running out before payday brings the same worry every month. Try seeing where the money goes: track spending for one week without judging yourself, just to get the picture. Then choose one easy thing to adjust.
+fr? mon salaire est fini avant la fin du mois
+fr? je suis à sec avant la paie tous les mois
+fr? l'argent tient jamais jusqu'au prochain salaire
+fr= Être à sec avant la paie ramène la même inquiétude chaque mois. Essaie de voir où va l'argent : note tes dépenses pendant une semaine sans te juger, juste pour avoir le tableau. Puis choisis une chose facile à ajuster.
+
+@03
+# th? ไม่มีเงินเก็บเลย
+# th? ไม่มีเงินสำรองฉุกเฉิน กลัวมาก
+# th? ถ้าตกงานคงอยู่ได้ไม่ถึงเดือน
+# en? i have no savings
+# en? no emergency fund and it scares me
+# en? if i lost my job i couldn't last a month
+# th= ไม่มีเงินสำรองทำให้รู้สึกไม่มั่นคงได้มากเลยนะ และไม่ใช่เรื่องที่คุณต้องอาย คนไทยจำนวนมากก็อยู่ในสถานการณ์เดียวกัน ลองเริ่มเก็บแบบเล็กมาก ๆ เช่น วันละเหรียญหรือแบ่งไว้นิดหน่อยทุกครั้งที่เงินเข้า เริ่มเล็กแต่สม่ำเสมอช่วยให้ใจมั่นคงขึ้น
+# en= Having no safety net can make you feel very insecure, and it's nothing to be ashamed of. Many people are in the same situation. Start saving in a really small way, a coin a day or a small slice each time money comes in. Small but steady can help you feel steadier.
+fr? j'ai aucune épargne
+fr? pas d'argent de côté et ça me fait peur
+fr? si je perdais mon taf je tiendrais pas un mois
+fr= Ne pas avoir de filet de sécurité peut rendre très insécure, et il n'y a pas de honte à ça. Beaucoup de gens sont dans la même situation. Commence à épargner de façon vraiment petite, une pièce par jour ou une petite part chaque fois que l'argent rentre. Petit mais régulier peut t'aider à te sentir plus stable.
+
+@04
+# th? มีค่าใช้จ่ายก้อนใหญ่ไม่คาดคิด
+# th? รถเสีย ต้องจ่ายเงินเยอะ เครียด
+# th? เจอค่าใช้จ่ายฉุกเฉิน ไม่รู้จะหาเงินจากไหน
+# en? an unexpected big expense came up
+# en? my car broke down and i can't afford it
+# en? emergency bill and i don't know how to pay
+# th= เจอค่าใช้จ่ายก้อนใหญ่แบบไม่ทันตั้งตัว ตกใจและเครียดเป็นธรรมดานะ ลองหายใจออกยาว ๆ ก่อน แล้วค่อยดูทางเลือกทีละข้อ เช่น ขอผ่อนจ่าย ถามราคาหลายที่ หรือขอความช่วยเหลือจากคนที่ไว้ใจ ไม่ต้องตัดสินใจทั้งหมดในวันนี้
+# en= A big surprise expense is a shock, and stress is natural. Breathe out slowly first, then look at options one by one: asking about instalments, comparing prices, or asking someone you trust for support. You don't have to decide everything today.
+fr? une grosse dépense imprévue est tombée
+fr? ma voiture est en panne et j'ai pas les moyens
+fr? facture urgente et je sais pas comment payer
+fr= Une grosse dépense surprise, c'est un choc, et le stress est naturel. Souffle d'abord lentement, puis regarde les options une par une : demander un paiement en plusieurs fois, comparer les prix, ou demander du soutien à quelqu'un de confiance. Tu n'as pas à tout décider aujourd'hui.
+
+@05
+# th? ไม่กล้าดูยอดเงินในบัญชี
+# th? กลัวเปิดแอปธนาคาร
+# th? หลีกเลี่ยงการดูเรื่องเงินตลอด
+# en? i'm afraid to look at my bank account
+# en? i avoid checking my balance
+# en? i can't face looking at my finances
+# th= หลบไม่ดูเพราะกลัวเป็นเรื่องที่คนเราทำบ่อยมากนะ แต่การไม่รู้มักทำให้กังวลมากกว่าความจริง ลองนั่งพร้อมเครื่องดื่มอุ่น ๆ หายใจยาว ๆ แล้วเปิดดูแค่ 5 นาที ไม่ต้องแก้อะไร แค่รู้ตัวเลขก่อน ก็เป็นก้าวที่กล้ามากแล้ว
+# en= Avoiding it out of fear is really common, but not knowing often makes the worry bigger than reality. Sit down with a warm drink, breathe slowly, and look for just five minutes. No fixing needed, just knowing the numbers is already a brave step.
+fr? j'ai peur de regarder mon compte en banque
+fr? j'évite de vérifier mon solde
+fr? j'arrive pas à regarder mes finances en face
+fr= Éviter par peur, c'est très courant, mais ne pas savoir rend souvent l'inquiétude plus grande que la réalité. Installe-toi avec une boisson chaude, respire lentement, et regarde juste cinq minutes. Pas besoin de réparer quoi que ce soit, juste connaître les chiffres, c'est déjà un pas courageux.
+
+@06
+# th? ทะเลาะกับแฟนเรื่องค่าใช้จ่าย
+# th? ที่บ้านทะเลาะกันเรื่องเงิน
+# th? เงินทำให้ครอบครัวมีปัญหา
+# en? money is causing fights at home
+# en? my family argues about money
+# en? money problems are hurting my relationship
+# th= เรื่องเงินทำให้คนที่รักกันทะเลาะกันได้ง่าย เพราะทุกคนต่างก็กังวลนะ ลองหาเวลาที่ทุกคนใจเย็น แล้วเริ่มด้วยประโยคว่า "เราอยู่ทีมเดียวกันนะ" ก่อนจะคุยตัวเลข การรู้สึกเป็นทีมช่วยให้คุยกันได้นุ่มนวลขึ้น
+# en= Money makes people who love each other argue easily, because everyone is worried. Find a time when everyone's calm and start with "We're on the same team" before getting into numbers. Feeling like a team makes the talk gentler.
+fr? l'argent crée des disputes à la maison
+fr? ma famille se dispute pour l'argent
+fr? les problèmes d'argent abîment ma relation
+fr= L'argent fait facilement se disputer des gens qui s'aiment, parce que tout le monde s'inquiète. Trouvez un moment où tout le monde est calme et commencez par « On est dans la même équipe » avant de parler chiffres. Se sentir une équipe rend la discussion plus douce.
+
+@07
+# th? เห็นเพื่อนใช้ชีวิตหรูแล้วรู้สึกจน
+# th? ใช้เงินตามเพื่อนจนหมดตัว
+# th? เปรียบเทียบไลฟ์สไตล์กับคนอื่นแล้วเครียด
+# en? seeing friends' lifestyles makes me feel poor
+# en? i overspend to keep up with friends
+# en? comparing my lifestyle with others stresses me out
+# th= เห็นชีวิตคนอื่นในโซเชียล มักเห็นแต่ด้านที่สวยที่สุดนะ ไม่ได้เห็นหนี้หรือความเครียดเบื้องหลัง ลองถามตัวเองว่า ฉันอยากใช้เงินกับอะไรที่สำคัญกับตัวเองจริง ๆ การใช้ตามคุณค่าของเราเองช่วยให้ใจเบากว่าใช้ตามคนอื่น
+# en= On social media we usually see only the prettiest side of other people's lives, not the debt or stress behind it. Ask yourself what you really want to spend on that matters to you. Spending by your own values feels lighter than spending to keep up.
+fr? voir le train de vie de mes potes me fait me sentir pauvre
+fr? je dépense trop pour suivre mes amis
+fr? comparer mon mode de vie aux autres me stresse
+fr= Sur les réseaux, on voit en général seulement le plus joli côté de la vie des autres, pas les dettes ou le stress derrière. Demande-toi pour quoi tu as vraiment envie de dépenser, ce qui compte pour toi. Dépenser selon tes propres valeurs est plus léger que dépenser pour suivre.
+
+@08
+# th? เครียดแล้วช้อปปิ้ง แล้วก็เสียดาย
+# th? ซื้อของเพื่อคลายเครียด แล้วมานั่งเครียดเรื่องเงิน
+# th? ช้อปออนไลน์ตอนเครียดจนเงินหมด
+# en? i shop when stressed and then regret it
+# en? i buy things to feel better then stress about money
+# en? stress shopping is draining my bank account
+# th= ช้อปปิ้งตอนเครียดเป็นวิธีที่ใจพยายามหาความสบายนะ ไม่ต้องดุตัวเอง ลองตั้งกติกาเล็ก ๆ ว่า ก่อนกดซื้อ ใส่ตะกร้าไว้ 24 ชั่วโมงก่อน ระหว่างนั้นลองหาวิธีคลายเครียดอื่น เช่น เดินเล่นหรือหายใจยาว ๆ
+# en= Stress shopping is your mind looking for comfort, so no need to scold yourself. Try a small rule: before buying, leave it in the cart for 24 hours. Meanwhile, try another way to unwind, like a walk or some slow breaths.
+fr? je fais du shopping quand je stresse et après je regrette
+fr? j'achète des trucs pour aller mieux puis je stresse pour l'argent
+fr? les achats compulsifs de stress vident mon compte
+fr= Les achats de stress, c'est ton esprit qui cherche du réconfort, alors pas besoin de te gronder. Essaie une petite règle : avant d'acheter, laisse l'article dans le panier 24 heures. En attendant, essaie une autre façon de décompresser, comme une marche ou quelques respirations lentes.
+
+@09
+# th? กังวลเรื่องบิลที่ต้องจ่ายเดือนนี้
+# th? ค่าบ้านค่ารถค่าบัตรมาพร้อมกัน
+# th? บิลเยอะจนกลัวจ่ายไม่ไหว
+# en? worried about paying the bills this month
+# en? rent, car and credit card all due at once
+# en? so many bills i'm scared i can't pay
+# th= บิลมาพร้อมกันทำให้ใจหนักมากเลยนะ ลองเขียนบิลทั้งหมดพร้อมวันครบกำหนด แล้วเรียงตามความจำเป็น ถ้ามีบิลไหนที่น่าจะจ่ายไม่ทัน ลองติดต่อขอผ่อนผันก่อนครบกำหนด การติดต่อก่อนมักมีทางเลือกมากกว่านะ
+# en= Bills arriving together weigh heavily. Write them all down with their due dates and sort them by necessity. If one looks likely to be late, contact them before the due date to ask about options. Reaching out early usually gives you more choices.
+fr? je m'inquiète pour payer les factures ce mois-ci
+fr? loyer, voiture et carte de crédit tout en même temps
+fr? tellement de factures que j'ai peur de pas pouvoir payer
+fr= Des factures qui arrivent ensemble pèsent lourd. Note-les toutes avec leurs dates limites et trie-les par nécessité. Si l'une risque d'être en retard, contacte l'organisme avant l'échéance pour demander les options. Prendre contact tôt donne en général plus de choix.
+
+@10
+# th? ทำยังไงให้เลิกกังวลเรื่องเงิน
+# th? อยากสบายใจเรื่องเงินมากขึ้น
+# th? มีวิธีจัดการความเครียดเรื่องเงินไหม
+# en? how do i stop worrying about money
+# en? how to cope with money anxiety
+# en? i want to feel calmer about my finances
+# th= ความกังวลเรื่องเงินลดลงได้เมื่อเรา "เข้าหา" มันทีละนิดแทนการหลบนะ ลองนัดกับตัวเองสัปดาห์ละครั้ง 15 นาทีดูเรื่องเงิน แล้วทำหนึ่งก้าวเล็ก ๆ ถ้ามีหนี้ที่หนักใจ มีหน่วยงานที่ให้คำปรึกษาเรื่องหนี้ฟรี ลองหาข้อมูลดูนะ
+# en= Money worry eases when we approach it a little at a time instead of avoiding it. Set a weekly fifteen-minute money date with yourself and take one small step each time. If debt is weighing on you, there are free official debt advice services worth looking into.
+fr? comment arrêter de m'inquiéter pour l'argent
+fr? comment gérer l'anxiété liée à l'argent
+fr? je veux être plus sereine avec mes finances
+fr= L'inquiétude d'argent s'allège quand on s'en approche un peu à la fois au lieu de l'éviter. Fixe un rendez-vous argent de quinze minutes par semaine avec toi-même et fais un petit pas à chaque fois. Si les dettes te pèsent, il existe des services officiels gratuits de conseil sur l'endettement qui valent le coup d'œil.

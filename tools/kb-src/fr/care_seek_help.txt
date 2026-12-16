@@ -1,0 +1,46 @@
+# care_seek_help — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? อยากปรึกษานักจิตวิทยา
+# th? อยากคุยกับจิตแพทย์ ต้องทำยังไง
+# th? อยากไปหาหมอเรื่องสุขภาพใจ
+# en? i want to talk to a professional
+# en? how do i see a psychologist
+# en? i think i want to see someone about my mental health
+# en? where do i find a psychologist
+# th= ดีใจที่คุณอยากหาคนช่วยนะ นั่นคือการดูแลตัวเองที่กล้ามาก ลองเริ่มจากโรงพยาบาลใกล้บ้าน ศูนย์ให้คำปรึกษาที่ทำงานหรือมหาวิทยาลัย หรือสายด่วนสุขภาพจิตในปุ่มช่วยเหลือ จะทำแบบคัดกรองไว้ก่อนเพื่อเล่าได้ง่ายขึ้นก็ได้นะ
+# en= I'm glad you want to reach out. That's a brave way of caring for yourself. You could start with a nearby hospital, a counselling service at work or university, or the mental health line on the help button. Doing the short screening first can make it easier to explain.
+fr? je veux parler à un professionnel
+fr? comment on fait pour voir un psy
+fr? je crois que je veux consulter pour ma santé mentale
+fr? où trouver un psychologue
+fr= Je suis contente que tu veuilles demander de l'aide. C'est une façon courageuse de prendre soin de toi. Tu peux commencer par un hôpital proche, un service d'écoute au travail ou à la fac, ou la ligne de santé mentale du bouton d'aide. Faire d'abord le court questionnaire peut rendre les choses plus faciles à expliquer.
+
+@04
+# th? อยากไปหาจิตแพทย์แต่ไม่มีเงิน
+# th? ปรึกษานักจิตวิทยาแพงไป จ่ายไม่ไหว
+# th? มีที่ปรึกษาฟรีไหม
+# en? i can't afford therapy
+# en? seeing a psychologist is too expensive
+# en? is there free counselling
+# th= ค่าใช้จ่ายไม่ควรเป็นเหตุให้ต้องแบกเรื่องหนักคนเดียวนะ ในไทยมีสายด่วนสุขภาพจิตที่โทรได้ฟรี อยู่ในปุ่มช่วยเหลือ โรงพยาบาลรัฐหลายแห่งใช้สิทธิบัตรทองได้ และบางมหาวิทยาลัยหรือที่ทำงานมีบริการปรึกษาฟรี ลองถามดูนะ
+# en= Cost shouldn't mean carrying something heavy alone. Many places have free mental health lines, and the one for your area is on the help button. Public hospitals and many universities or workplaces also offer low-cost or free counselling, so it's worth asking.
+fr? j'ai pas les moyens de voir un psy
+fr? un psychologue c'est trop cher
+fr? il existe des consultations gratuites
+fr= Le coût ne devrait pas t'obliger à porter quelque chose de lourd seul·e. Beaucoup d'endroits ont des lignes d'écoute gratuites, et celle de ta région est sur le bouton d'aide. Les hôpitaux publics et beaucoup d'universités ou d'entreprises proposent aussi des consultations gratuites ou peu chères, ça vaut le coup de demander.
+
+@05
+# th? เรื่องเราไม่ได้หนักพอจะไปหาหมอมั้ง
+# th? แค่เครียดนิดหน่อย ไปปรึกษาได้ไหม
+# th? กลัวว่าปัญหาเราเล็กเกินไป
+# en? my problems aren't serious enough for therapy
+# en? is it okay to see someone just for stress
+# en? i feel like my issues are too small to get help
+# th= ไม่ต้องรอให้หนักก่อนนะ การไปคุยกับผู้เชี่ยวชาญตอนเรื่องยังเล็ก ก็เหมือนไปหาหมอฟันก่อนฟันปวด ถ้ามันรบกวนใจหรือชีวิตคุณ แค่นั้นก็เป็นเหตุผลที่ดีพอแล้ว ลองทำแบบคัดกรองสั้น ๆ ดูเป็นจุดเริ่มก็ได้นะ
+# en= You don't have to wait until things are bad. Talking to a professional while it's still small is like seeing a dentist before the toothache. If it's bothering your heart or your life, that's reason enough. The short screening can be a first step.
+fr? mes problèmes sont pas assez graves pour consulter
+fr? c'est ok de voir quelqu'un juste pour du stress
+fr? j'ai l'impression que mes soucis sont trop petits pour demander de l'aide
+fr= Pas besoin d'attendre que ça aille mal. Parler à un·e professionnel·le quand c'est encore petit, c'est comme voir le dentiste avant la rage de dents. Si ça pèse sur ton cœur ou ta vie, c'est une raison suffisante. Le court questionnaire peut être un premier pas.

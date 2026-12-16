@@ -1,0 +1,146 @@
+# love_breakup — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? เพิ่งเลิกกับแฟน
+# th? เลิกกันแล้ว
+# th? อกหัก
+# en? i just broke up
+# en? we broke up
+# en? i'm heartbroken after a breakup
+# th= เสียใจด้วยนะ อกหักเจ็บจริง ๆ ทั้งใจและบางทีก็ทั้งร่างกาย ช่วงนี้ไม่ต้องเข้มแข็งก็ได้ ร้องไห้ได้ คิดถึงได้ ขอแค่ดูแลพื้นฐาน กินข้าว นอน และมีคนที่ไว้ใจอยู่ใกล้ ๆ อยากเล่าให้ฉันฟังไหม?
+# th= {s} การเลิกกันคือการสูญเสียอย่างหนึ่งนะ ใจต้องใช้เวลาเหมือนตอนเสียอะไรสำคัญไป ไม่มีกำหนดว่าต้องหายภายในกี่วัน วันนี้ขอแค่ผ่านไปทีละชั่วโมงก็พอ
+# en= I'm so sorry. Heartbreak really hurts, in the heart and sometimes in the body too. You don't have to be strong right now. You can cry, you can miss them. Just look after the basics: eat, sleep, and keep someone you trust close. Would you like to tell me about it?
+# en= {s} A breakup is a real loss, and the heart needs time just like after losing anything important. There's no deadline for feeling better. Today, getting through one hour at a time is enough.
+fr? je viens de me séparer
+fr? on a rompu
+fr? j'ai le cœur brisé après une rupture
+fr= Je suis vraiment désolée. Un cœur brisé fait vraiment mal, dans le cœur et parfois aussi dans le corps. Tu n'as pas besoin d'être fort·e maintenant. Tu peux pleurer, l'autre peut te manquer. Prends juste soin de la base : manger, dormir, et garder quelqu'un de confiance près de toi. Tu veux m'en parler ?
+fr= {s} Une rupture est une vraie perte, et le cœur a besoin de temps comme après la perte de n'importe quoi d'important. Il n'y a pas de date limite pour aller mieux. Aujourd'hui, passer une heure après l'autre, c'est suffisant.
+
+@02
+# th? โดนบอกเลิก
+# th? แฟนขอเลิก
+# th? เขาทิ้งเราไป
+# th? โดนเทแล้ว
+# en? i got dumped
+# en? my partner broke up with me
+# en? he left me
+# th= ถูกบอกเลิกทำให้ใจทั้งเจ็บและสับสนได้มากนะ การที่ความสัมพันธ์นี้จบลงไม่ได้ลดคุณค่าของคุณเลย ลองวางมือที่อก แล้วบอกตัวเองเบา ๆ ว่า ตอนนี้มันเจ็บจริง ๆ และฉันจะค่อย ๆ ดูแลตัวเอง
+# en= Being broken up with can leave you hurt and confused. You aren't worthless because this relationship ended. Rest a hand on your chest and gently tell yourself: this really hurts right now, and I'll take care of myself bit by bit.
+fr? je me suis fait larguer
+fr? mon copain m'a quittée
+fr? il m'a quittée
+fr= Être quitté·e peut laisser blessé·e et perdu·e. Tu ne vaux pas moins parce que cette relation s'est terminée. Pose une main sur ta poitrine et dis-toi doucement : ça fait vraiment mal en ce moment, et je vais prendre soin de moi petit à petit.
+
+@03
+# th? เราเป็นคนบอกเลิกเอง แต่รู้สึกผิด
+# th? ขอเลิกเขาเองแต่ก็เศร้า
+# th? บอกเลิกแฟนแล้วรู้สึกแย่
+# en? i ended it but i feel guilty
+# en? i broke up with him and i'm still sad
+# en? i was the one who left and i feel awful
+# th= แม้คุณจะเป็นคนตัดสินใจ ก็ยังเศร้าและรู้สึกผิดได้นะ การจบความสัมพันธ์ที่ไม่ใช่ไม่ได้แปลว่าคุณใจร้าย ลองบอกตัวเองว่า ฉันตัดสินใจจากสิ่งที่รู้สึกจริง และฉันก็มีสิทธิ์เสียใจด้วย
+# en= Even when you made the decision, you can still feel sad and guilty. Ending something that wasn't right doesn't make you cruel. Tell yourself: I decided based on what I truly felt, and I'm allowed to grieve too.
+fr? c'est moi qui ai rompu mais je culpabilise
+fr? je l'ai quitté et je suis encore triste
+fr? c'est moi qui suis partie et je me sens horrible
+fr= Même quand c'est toi qui as décidé, tu peux te sentir triste et coupable. Mettre fin à quelque chose qui n'allait pas ne fait pas de toi quelqu'un de cruel. Dis-toi : j'ai décidé selon ce que je ressentais vraiment, et j'ai le droit d'avoir du chagrin aussi.
+
+@04
+# th? อกหักจนร้องไห้ไม่หยุด
+# th? เลิกกันแล้วร้องไห้ทุกวัน
+# th? น้ำตาไหลตลอดตั้งแต่เลิกกัน
+# en? i can't stop crying since the breakup
+# en? i cry every day after we broke up
+# en? heartbroken and crying all the time
+# th= ร้องไห้หลังเลิกกันเป็นวิธีที่ใจค่อย ๆ ปล่อยความเจ็บออกมานะ ไม่ต้องห้ามตัวเอง หลังร้องไห้ลองล้างหน้าด้วยน้ำเย็น ดื่มน้ำอุ่น แล้วห่มผ้านุ่ม ๆ ให้ร่างกายรู้สึกได้รับการปลอบ ถ้ามีเพื่อนที่ไว้ใจ ชวนเขามาอยู่ด้วยนะ
+# en= Crying after a breakup is how the heart slowly lets the pain out. You don't have to stop yourself. Afterwards, splash cool water on your face, have a warm drink and wrap up in something soft so your body feels comforted. If there's a friend you trust, ask them to be with you.
+fr? j'arrête pas de pleurer depuis la rupture
+fr? je pleure tous les jours depuis qu'on s'est séparés
+fr? cœur brisé et je pleure tout le temps
+fr= Pleurer après une rupture, c'est la façon dont le cœur laisse sortir la douleur petit à petit. Pas besoin de te retenir. Après, passe-toi de l'eau fraîche sur le visage, prends une boisson chaude et enroule-toi dans quelque chose de doux pour réconforter ton corps. Si tu as un·e ami·e de confiance, demande-lui de rester avec toi.
+
+@05
+# th? คิดถึงแฟนเก่ามาก
+# th? ยังคิดถึงเขาอยู่ทุกวัน
+# th? อยากกลับไปหาเขา
+# en? i miss my ex so much
+# en? i still miss them every day
+# en? i want to go back to my ex
+# th= คิดถึงคนที่เคยสำคัญเป็นเรื่องธรรมดามากนะ ไม่ได้แปลว่าคุณต้องกลับไป ลองให้ความคิดถึงอยู่ได้สักพัก แล้วถามตัวเองว่า สิ่งที่คิดถึงคือตัวเขา หรือความรู้สึกที่มีคนอยู่ข้าง ๆ บางทีสิ่งที่ใจต้องการ หาได้จากคนรอบตัวด้วยนะ
+# en= Missing someone who mattered is so normal. It doesn't mean you have to go back. Let the missing be there for a while, then ask yourself: do I miss them, or the feeling of having someone beside me? Sometimes what the heart needs can come from others around you too.
+fr? mon ex me manque trop
+fr? il me manque encore tous les jours
+fr? j'ai envie de retourner avec mon ex
+fr= Manquer quelqu'un qui a compté, c'est tellement normal. Ça ne veut pas dire que tu dois revenir. Laisse le manque être là un moment, puis demande-toi : c'est cette personne qui me manque, ou le sentiment d'avoir quelqu'un à côté de moi ? Parfois, ce dont le cœur a besoin peut aussi venir des autres autour de toi.
+
+@06
+# th? แฟนเก่ามีคนใหม่แล้ว
+# th? เขามีแฟนใหม่เร็วมาก
+# th? เห็นแฟนเก่าโพสต์กับคนใหม่
+# en? my ex already has someone new
+# en? he moved on so fast
+# en? saw my ex posting with their new partner
+# th= เห็นเขามีคนใหม่ เหมือนโดนกดแผลซ้ำเลยนะ ความเจ็บนี้เข้าใจได้ ลองพักจากการดูโซเชียลของเขาสักพัก กดซ่อนหรือเลิกติดตามก็ได้ ไม่ใช่เพราะแพ้ แต่เพราะใจคุณควรได้มีที่พักฟื้นนะ
+# en= Seeing them with someone new feels like the wound being pressed again. That pain makes sense. Consider taking a break from their social media, mute or unfollow. Not because you lost, but because your heart deserves space to recover.
+fr? mon ex a déjà quelqu'un d'autre
+fr? il est passé à autre chose super vite
+fr? j'ai vu mon ex poster avec sa nouvelle copine
+fr= Le ou la voir avec quelqu'un de nouveau, c'est comme si on appuyait encore sur la plaie. Cette douleur a du sens. Pense à faire une pause de ses réseaux, en sourdine ou en te désabonnant. Pas parce que tu as perdu, mais parce que ton cœur mérite de l'espace pour se remettre.
+
+@07
+# th? เลิกกันหลังคบกันมาหลายปี
+# th? คบกันมาห้าปีแล้วเลิก
+# th? เลิกกับคนที่คบมานาน ชีวิตเปลี่ยนหมด
+# en? we broke up after years together
+# en? a long relationship just ended
+# en? five years together and now it's over
+# th= เลิกหลังจากอยู่ด้วยกันมานาน เหมือนชีวิตทั้งชีวิตต้องจัดใหม่เลยนะ ทั้งกิจวัตร เพื่อน และภาพอนาคต ใจจะสับสนเป็นธรรมดา ลองค่อย ๆ สร้างกิจวัตรเล็ก ๆ ของตัวเองขึ้นมาใหม่ทีละอย่าง และให้คนที่ห่วงใยได้อยู่ใกล้ ๆ
+# en= Ending something after many years can feel like rebuilding your whole life, routines, friends, the future you pictured. Confusion is natural. Slowly create small routines of your own, one at a time, and let the people who care about you stay close.
+fr? on s'est séparés après des années ensemble
+fr? une longue relation vient de se terminer
+fr? cinq ans ensemble et maintenant c'est fini
+fr= Mettre fin à quelque chose après tant d'années, c'est comme reconstruire toute sa vie : les habitudes, les amis, l'avenir qu'on imaginait. Être perdu·e, c'est naturel. Crée doucement de petites routines à toi, une à la fois, et laisse les gens qui tiennent à toi rester proches.
+
+@08
+# th? เลิกกันแล้วกินไม่ได้นอนไม่หลับ
+# th? อกหักจนไม่อยากกินข้าว
+# th? ตั้งแต่เลิกกันนอนไม่ได้เลย
+# en? i can't eat or sleep since the breakup
+# en? heartbreak has killed my appetite
+# en? since we split i can barely sleep
+# th= อกหักกระทบร่างกายได้จริง ๆ นะ ทั้งการกินและการนอน ลองกินทีละน้อยแต่บ่อยขึ้น เช่น โจ๊กหรือผลไม้ และก่อนนอนลองหายใจเข้า 4 ออก 8 ถ้าผ่านไปหลายสัปดาห์แล้วยังกินนอนไม่ได้ ลองคุยกับหมอหรือผู้เชี่ยวชาญนะ
+# en= Heartbreak really can affect the body, eating and sleeping included. Try small, frequent bites, like soup or fruit, and before bed breathe in for four and out for eight. If weeks pass and you still can't eat or sleep, please talk to a doctor or a professional.
+fr? j'arrive plus à manger ni dormir depuis la rupture
+fr? le chagrin d'amour m'a coupé l'appétit
+fr? depuis qu'on s'est séparés je dors presque plus
+fr= Un chagrin d'amour peut vraiment toucher le corps, y compris l'appétit et le sommeil. Essaie de petites bouchées fréquentes, comme une soupe ou un fruit, et avant de dormir, inspire sur quatre et expire sur huit. Si des semaines passent et que tu n'arrives toujours pas à manger ni dormir, parles-en à un médecin ou à un·e professionnel·le.
+
+@09
+# th? กลัวจะไม่เจอใครอีกแล้ว
+# th? คงไม่มีใครรักเราอีก
+# th? กลัวต้องอยู่คนเดียวไปตลอด
+# en? i'm scared i'll never find love again
+# en? no one will ever love me again
+# en? afraid i'll be alone forever
+# th= หลังเลิกกัน ใจมักบอกว่าจะไม่มีใครอีกแล้ว เพราะมันยังเจ็บอยู่ แต่ความรู้สึกตอนนี้ไม่ใช่คำทำนายอนาคตนะ ลองนึกถึงคนที่รักคุณอยู่ตอนนี้ เพื่อน ครอบครัว ความรักมีหลายแบบ และคุณยังมีที่ให้ได้รับมันเสมอ
+# en= After a breakup, the heart often says there will never be anyone again, because it still hurts. But a feeling now isn't a prediction about the future. Think of the people who love you right now, friends, family. Love comes in many forms, and there's still room for it in your life.
+fr? j'ai peur de plus jamais retrouver l'amour
+fr? personne m'aimera plus jamais
+fr? peur de rester seule pour toujours
+fr= Après une rupture, le cœur dit souvent qu'il n'y aura plus jamais personne, parce qu'il a encore mal. Mais un sentiment d'aujourd'hui n'est pas une prédiction de l'avenir. Pense aux gens qui t'aiment maintenant, ami·e·s, famille. L'amour a plein de formes, et il y a encore de la place pour lui dans ta vie.
+
+@10
+# th? อยากมูฟออนจากแฟนเก่า
+# th? ทำยังไงให้ลืมเขา
+# th? อยากเริ่มชีวิตใหม่หลังเลิกกัน
+# en? how do i move on from my ex
+# en? how do i get over a breakup
+# en? i want to start fresh after the breakup
+# th= มูฟออนไม่ได้แปลว่าต้องลืม แต่คือค่อย ๆ ให้ชีวิตมีที่ว่างสำหรับเรื่องใหม่นะ ลองทำทีละนิด เว้นระยะการติดต่อ เติมวันด้วยคนและกิจกรรมที่ชอบ และถามตัวเองว่า ชีวิตบทต่อไปอยากให้เป็นแบบไหน
+# en= Moving on doesn't mean forgetting. It means slowly making room for new things in your life. Take it step by step: keep some distance from contact, fill your days with people and things you enjoy, and ask yourself what you want your next chapter to look like.
+fr? comment passer à autre chose après mon ex
+fr? comment se remettre d'une rupture
+fr? je veux repartir à zéro après la rupture
+fr= Passer à autre chose ne veut pas dire oublier. Ça veut dire faire doucement de la place à du nouveau dans ta vie. Vas-y pas à pas : garde un peu de distance dans les contacts, remplis tes journées de gens et de choses que tu aimes, et demande-toi à quoi tu veux que ton prochain chapitre ressemble.

@@ -1,0 +1,145 @@
+# work_overload — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? งานเยอะมาก ทำไม่ทันแล้ว
+# th? งานล้นมือ ทำยังไงก็ไม่หมด
+# th? งานเยอะจนทำไม่ไหว
+# en? too much work, i can't finish it all
+# en? my workload is impossible
+# en? i have way more work than i can handle
+# th= งานล้นจนมองไม่เห็นปลายทางแบบนี้เหนื่อยจริง ๆ นะ และไม่ได้แปลว่าคุณทำงานไม่เก่ง ลองเขียนงานทั้งหมดออกมา แล้วเลือกแค่ 1 เรื่องที่สำคัญที่สุดของวันนี้ ทำเรื่องนั้นให้เสร็จก่อน ที่เหลือค่อยว่ากันทีละอย่าง
+# th= ฟังดูปริมาณงานเกินกว่าคนหนึ่งคนจะทำได้ในเวลาปกติแล้วนะ บางเรื่องต้องแก้ที่ระบบ ไม่ใช่ที่ตัวคุณ ถ้าทำได้ ลองเอารายการงานไปคุยกับหัวหน้าว่าอันไหนควรมาก่อน
+# en= Work with no end in sight is exhausting, and it doesn't mean you're bad at your job. Write every task down, then pick the one that matters most today. Finish that first, and take the rest one at a time.
+# en= It sounds like more work than one person can do in normal hours. Some of this needs fixing at the system level, not in you. If you can, take your task list to your manager and ask which items should come first.
+ru? слишком много работы, не успеваю всё
+ru? нагрузка просто нереальная
+ru? работы гораздо больше чем я могу вывезти
+ru= Работа без конца и края выматывает, и это не значит, что ты плохой специалист. Запиши все задачи и выбери одну, самую важную на сегодня. Сделай её первой, а остальное бери по одному.
+ru= Похоже, работы больше, чем один человек может сделать за обычный день. Часть этого нужно решать на уровне системы, а не в тебе. Если можешь, покажи список задач руководителю и спроси, что делать в первую очередь.
+
+@02
+# th? เดดไลน์ชนกันหลายงาน
+# th? มีงานต้องส่งพร้อมกันสามงาน
+# th? เดดไลน์รุมเต็มไปหมด
+# en? multiple deadlines at the same time
+# en? three deadlines this week and i'm panicking
+# en? all my deadlines are colliding
+# th= เดดไลน์ชนกันนี่กดดันมากเลยนะ ลองเรียงตามว่าอันไหนส่งก่อน และอันไหนถ้าช้าจะกระทบมากที่สุด แล้วถามตัวเองว่ามีงานไหนที่ขอเลื่อนหรือขอให้คนช่วยได้บ้าง การถามก่อนดีกว่าส่งช้าโดยไม่บอกนะ
+# en= Colliding deadlines put a lot of pressure on you. Sort them by due date and by which one would hurt most if it slipped. Then ask: could any of them be moved, or shared with someone? Asking early is better than missing one quietly.
+ru? несколько дедлайнов одновременно
+ru? три дедлайна на этой неделе, паникую
+ru? все сроки горят разом
+ru= Дедлайны, которые сталкиваются, сильно давят. Расставь их по срокам и по тому, какой сильнее всего ударит, если сорвётся. Потом спроси себя: можно ли какой-то перенести или с кем-то разделить? Спросить заранее лучше, чем тихо пропустить срок.
+
+@03
+# th? หัวหน้าโยนงานมาเพิ่มเรื่อย ๆ
+# th? งานใหม่เข้ามาตลอดทั้งที่งานเก่ายังไม่เสร็จ
+# th? โดนสั่งงานเพิ่มทุกวัน
+# en? my boss keeps giving me more work
+# en? new tasks keep coming before i finish the old ones
+# en? they keep piling more work on me
+# th= งานเก่ายังไม่ทันเสร็จ งานใหม่ก็มาอีก ใครเจอก็เหนื่อยนะ ลองตอบรับแบบนี้ดู "ได้ค่ะ/ได้ครับ ตอนนี้มีงาน A กับ B อยู่ อยากให้ทำอันไหนก่อน" จะช่วยให้หัวหน้าเห็นภาพ และคุณไม่ต้องแบกทุกอย่างพร้อมกัน
+# en= New tasks arriving before the old ones are done would tire anyone. Try answering with: "Sure. I'm working on A and B right now, which should come first?" It helps your manager see the full picture, so you don't carry everything at once.
+ru? начальник всё подкидывает и подкидывает работу
+ru? новые задачи прилетают раньше чем я закончу старые
+ru? на меня вечно вешают ещё больше работы
+ru= Когда новые задачи приходят раньше, чем закончены старые, устанет любой. Попробуй ответить так: «Хорошо. Сейчас я делаю А и Б, что из этого первым?» Это помогает руководителю увидеть всю картину, чтобы ты не тащил всё одновременно.
+
+@04
+# th? ทำงานแทนสองคน
+# th? คนลาออกแล้วงานตกมาที่เราหมด
+# th? ต้องทำงานของคนอื่นด้วย
+# en? i'm doing the work of two people
+# en? someone quit and now i have all their work
+# en? i'm covering for a colleague and drowning
+# th= ทำงานเท่าสองคนแบบนี้ ไม่แปลกเลยที่จะล้า คุณไม่ได้อ่อนแอ แต่งานมันเกินจริง ๆ ลองจดว่างานส่วนไหนเพิ่มขึ้นมาบ้าง แล้วหาจังหวะคุยกับหัวหน้าว่าอะไรต้องพักไว้ก่อนได้บ้าง
+# en= Doing two people's work would wear anyone out. You're not weak, the load really is too much. Note down which tasks were added to your plate, then find a moment to ask your manager what can be paused for now.
+ru? я работаю за двоих
+ru? коллега уволилась и всю её работу скинули на меня
+ru? подменяю коллегу и тону
+ru= Работать за двоих вымотает любого. Ты не слабый, нагрузка правда слишком большая. Запиши, какие задачи на тебя добавили, и найди момент спросить руководителя, что можно пока поставить на паузу.
+
+@05
+# th? ทำโอทีทุกวันเลย
+# th? กลับบ้านดึกทุกคืนเพราะงาน
+# th? ทำงานถึงสามทุ่มทุกวัน
+# en? i work overtime every day
+# en? i get home late every night because of work
+# en? working late every single night
+# th= ทำงานเกินเวลาทุกวัน ร่างกายแทบไม่ได้พักเลยนะ คืนนี้ลองให้ตัวเองมีช่วงพักจริง ๆ สัก 15 นาทีก่อนนอน ไม่ต้องเช็กงาน แค่อาบน้ำอุ่นหรือเกร็งแล้วคลายกล้ามเนื้อ ถ้ารู้สึกหมดแรงบ่อย ลองเช็กภาวะหมดไฟด้านล่างดูได้นะ
+# en= Overtime every day leaves your body almost no time to recover. Tonight, give yourself fifteen real minutes before bed with no work checks, just a warm shower or some tense-and-release. If you often feel drained, the burnout check below might be useful.
+ru? каждый день перерабатываю
+ru? каждый вечер прихожу поздно из-за работы
+ru? сижу на работе допоздна каждый день
+ru= Переработки каждый день почти не оставляют телу времени восстановиться. Сегодня подари себе пятнадцать настоящих минут перед сном без рабочих чатов: тёплый душ или немного напрячь и отпустить мышцы. Если часто чувствуешь себя опустошённым, тест на выгорание ниже может пригодиться.
+
+@06
+# th? กลับจากลาพักร้อน งานกองเป็นภูเขา
+# th? ลางานไปไม่กี่วัน งานค้างเต็มเลย
+# th? หยุดยาวกลับมา เมลเป็นร้อย
+# en? came back from leave and work piled up
+# en? hundreds of emails after my holiday
+# en? i took a few days off and now i'm buried
+# th= กลับมาเจองานกองแบบนี้ เสียดายความสดชื่นจากวันพักเลยนะ ลองใช้ชั่วโมงแรกแค่ไล่ดูภาพรวม แยกเรื่องด่วนจริงออกมาไม่กี่เรื่อง แล้วค่อย ๆ เคลียร์ทีละก้อน ไม่ต้องเคลียร์หมดภายในวันแรกก็ได้
+# en= Coming back to a pile like that can wipe out the holiday glow. Spend the first hour just scanning, pull out the few truly urgent things, then clear the rest in small chunks. It doesn't all have to be done on day one.
+ru? вернулась из отпуска а там завал
+ru? сотни писем после отпуска
+ru? взял пару выходных и теперь меня завалило
+ru= Вернуться к такой куче — и весь отпуск как будто стёрся. Первый час просто просмотри всё, вытащи несколько по-настоящему срочных дел, а остальное разбирай маленькими кусками. Не обязательно всё сделать в первый день.
+
+@07
+# th? โดนขัดจังหวะตลอด ทำงานไม่ได้เลย
+# th? งานด่วนแทรกเข้ามาตลอดเวลา
+# th? ทั้งวันมีแต่เรื่องด่วน งานหลักไม่ได้ทำ
+# en? constant interruptions, i can't get anything done
+# en? urgent stuff keeps interrupting my real work
+# en? i spend all day firefighting
+# th= โดนขัดจังหวะทั้งวันนี่ทำให้สมองเหนื่อยกว่าทำงานเยอะ ๆ อีกนะ ลองกันเวลาสั้น ๆ 25 นาทีที่ปิดแจ้งเตือนเพื่อทำงานหลักอย่างเดียว แล้วค่อยกลับไปตอบเรื่องอื่น ถ้าทำได้ บอกทีมไว้ด้วยว่าช่วงนี้จะตอบช้าหน่อย
+# en= Being interrupted all day tires the brain even more than heavy work. Try blocking 25 minutes with notifications off for your main task only, then go back to messages. If possible, let your team know you'll reply a bit later during that time.
+ru? постоянно отвлекают, ничего не успеваю
+ru? срочные дела всё время перебивают основную работу
+ru? весь день тушу пожары
+ru= Когда тебя весь день перебивают, мозг устаёт даже сильнее, чем от тяжёлой работы. Попробуй выделить 25 минут без уведомлений только на главную задачу, а потом вернуться к сообщениям. Если можно, предупреди команду, что в это время ответишь чуть позже.
+
+@08
+# th? ไม่รู้จะทำงานไหนก่อน
+# th? งานเยอะจนจัดลำดับไม่ถูก
+# th? ทุกงานดูด่วนหมดเลย
+# en? i don't know which task to do first
+# en? how do i prioritise when everything is urgent
+# en? everything feels like top priority
+# th= พอทุกอย่างดูด่วน สมองจะเลือกไม่ถูก ลองถามสองข้อกับแต่ละงาน ข้อแรก ถ้าไม่ทำวันนี้จะเกิดอะไรขึ้น ข้อสอง ใครรออยู่ งานที่ตอบว่า "มีคนรอและกระทบมาก" ทำก่อน ที่เหลือรอได้นะ
+# en= When everything looks urgent, the brain can't choose. Ask two questions of each task: what happens if it isn't done today, and who is waiting on it? Do the ones where someone is waiting and the impact is big. The rest can wait.
+ru? не знаю за какую задачу браться первой
+ru? как расставить приоритеты если всё срочно
+ru? всё кажется самым важным
+ru= Когда всё выглядит срочным, мозг не может выбрать. Задай каждой задаче два вопроса: что будет, если не сделать её сегодня, и кто её ждёт? Начни с тех, где кто-то ждёт и последствия большие. Остальное подождёт.
+
+@09
+# th? ยุ่งจนไม่ได้กินข้าวเที่ยง
+# th? กินข้าวหน้าคอมทุกวัน
+# th? งานเยอะจนลืมกินข้าว
+# en? too busy to eat lunch
+# en? i eat at my desk every day
+# en? i keep forgetting to eat because of work
+# th= ยุ่งจนลืมดูแลตัวเองนี่บ่อยมากเลยนะ แต่ร่างกายที่หิวจะเครียดง่ายขึ้นและคิดงานช้าลงด้วย วันนี้ลองลุกออกจากโต๊ะไปกินข้าวสัก 15 นาที ถือว่าเป็นการเติมพลังให้ตัวเองนะ
+# en= Getting so busy you forget yourself happens a lot. But a hungry body stresses more easily and thinks more slowly. Today, try stepping away from your desk to eat for fifteen minutes. Think of it as refuelling, not slacking.
+ru? некогда даже пообедать
+ru? каждый день ем за рабочим столом
+ru? забываю поесть из-за работы
+ru= Так закрутиться, что забываешь о себе, бывает часто. Но голодное тело легче напрягается и медленнее думает. Сегодня попробуй на пятнадцать минут уйти из-за стола, чтобы поесть. Это заправка, а не безделье.
+
+@10
+# th? รู้สึกตามงานไม่ทันตลอดเวลา
+# th? เหมือนวิ่งไล่งานทุกวัน
+# th? ทำเท่าไหร่ก็รู้สึกช้ากว่าคนอื่น
+# en? i always feel behind at work
+# en? i'm constantly playing catch up
+# en? no matter what i do i feel behind
+# th= ความรู้สึกว่าตามไม่ทันตลอด เหนื่อยกว่างานจริงอีกนะ ลองปิดวันด้วยการจดสามเรื่องที่ทำเสร็จวันนี้ แม้เรื่องเล็ก ๆ ก็นับ สมองจะได้เห็นว่าคุณเดินหน้าอยู่ ไม่ได้ตามหลังอย่างเดียว
+# en= Feeling behind all the time can be heavier than the work itself. Try ending each day by writing three things you finished, even small ones. It lets your brain see that you're moving forward, not only falling behind.
+ru? постоянно чувствую что отстаю на работе
+ru? вечно догоняю
+ru? что бы ни делала, всё равно не успеваю
+ru= Постоянное чувство отставания бывает тяжелее самой работы. Попробуй заканчивать каждый день тремя записанными делами, которые ты завершил, даже маленькими. Так мозг видит, что ты движешься вперёд, а не только отстаёшь.

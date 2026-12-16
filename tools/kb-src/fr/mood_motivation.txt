@@ -1,0 +1,148 @@
+# mood_motivation — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? ไม่มีแรงจูงใจทำอะไรเลย
+# th? ไม่มีไฟจะทำอะไร
+# th? หมดแรงบันดาลใจ
+# en? i have no motivation to do anything
+# en? zero motivation lately
+# en? i can't find any motivation
+# th= ช่วงที่ไม่มีแรงจูงใจเป็นเรื่องที่ทุกคนเจอได้นะ ไม่ใช่ความผิดของคุณ ความจริงแล้วแรงจูงใจมักมาหลังจากเริ่มลงมือ ไม่ใช่ก่อน ลองเลือกสิ่งที่เล็กมาก ๆ ทำได้ใน 2 นาที แล้วทำแค่นั้นพอ
+# th= {s} บางทีแรงจูงใจหายเพราะเราเหนื่อยเกินไป ไม่ใช่เพราะขี้เกียจนะ ลองถามร่างกายว่าตอนนี้ต้องการพักก่อนไหม ถ้าใช่ พักให้เต็มที่ แล้วค่อยเริ่มเล็ก ๆ ทีหลัง
+# en= Losing motivation happens to everyone, it isn't your fault. In fact, motivation usually comes after we start, not before. Pick something really tiny that takes two minutes, and do only that.
+# en= {s} Sometimes motivation disappears because we're too tired, not because we're lazy. Ask your body if it needs rest first. If so, rest properly, and start small later.
+fr? j'ai aucune motivation pour rien
+fr? zéro motivation en ce moment
+fr? je trouve aucune motivation
+fr= Perdre la motivation, ça arrive à tout le monde, ce n'est pas ta faute. En fait, la motivation vient souvent après avoir commencé, pas avant. Choisis un tout petit truc qui prend deux minutes, et fais seulement ça.
+fr= {s} Parfois la motivation disparaît parce qu'on est trop fatigué·e, pas parce qu'on est paresseux·se. Demande à ton corps s'il a besoin de repos d'abord. Si oui, repose-toi vraiment, et commence petit plus tard.
+
+@02
+# th? ไม่อยากลุกจากเตียง
+# th? ตื่นมาแล้วไม่อยากลุก
+# th? นอนอยู่บนเตียงทั้งเช้า
+# en? i don't want to get out of bed
+# en? i can't make myself get up
+# en? stuck in bed all morning
+# th= เช้าที่ลุกไม่ไหว ร่างกายกับใจคงหนักมากนะ ลองแบ่งให้เล็กที่สุด แค่นั่งขึ้นบนเตียง แล้ววางเท้าลงพื้น แล้วเดินไปดื่มน้ำ ทีละขั้น ไม่ต้องคิดถึงทั้งวัน ขอแค่ขั้นถัดไปก็พอ
+# en= Mornings when you can't get up mean body and mind feel heavy. Break it into the tiniest steps: sit up in bed, put your feet on the floor, walk to get some water. One step at a time. Don't think about the whole day, only the next step.
+fr? j'ai pas envie de sortir du lit
+fr? j'arrive pas à me lever
+fr? bloquée au lit toute la matinée
+fr= Les matins où tu n'arrives pas à te lever, c'est que le corps et l'esprit sont lourds. Découpe en tout petits pas : t'asseoir dans le lit, poser les pieds par terre, aller chercher de l'eau. Un pas à la fois. Ne pense pas à toute la journée, seulement au prochain pas.
+
+@03
+# th? ไม่อยากทำงานอดิเรกที่เคยชอบแล้ว
+# th? เลิกสนใจสิ่งที่เคยชอบ
+# th? ไม่มีอารมณ์ทำสิ่งที่ชอบ
+# en? i've lost interest in my hobbies
+# en? i don't feel like doing things i used to love
+# en? my hobbies don't excite me anymore
+# th= ตอนที่ใจเหนื่อย สิ่งที่เคยชอบก็อาจดูไม่น่าสนใจไปชั่วคราวนะ ลองทำแบบย่อส่วน เช่น ถ้าเคยชอบวาดรูป ลองขีดเส้นแค่ 3 นาที โดยไม่ต้องหวังผล ถ้าหมดความสนใจเกือบทุกอย่างนานเกินสองสัปดาห์ ลองคุยกับผู้เชี่ยวชาญด้วยนะ
+# en= When the heart is tired, things you loved can lose their pull for a while. Try a mini version: if you used to draw, doodle for three minutes with no goal. If you've lost interest in almost everything for more than two weeks, please consider talking to a professional.
+fr? j'ai perdu l'intérêt pour mes passions
+fr? j'ai plus envie de faire les trucs que j'adorais
+fr? mes hobbies me font plus kiffer
+fr= Quand le cœur est fatigué, ce que tu aimais peut perdre son attrait un moment. Essaie une mini-version : si tu dessinais, gribouille trois minutes sans but. Si tu as perdu l'intérêt pour presque tout depuis plus de deux semaines, pense à en parler à un·e professionnel·le.
+
+@04
+# th? บอกตัวเองว่าจะออกกำลังกายแต่ไม่เคยทำ
+# th? ไม่มีแรงจูงใจออกกำลังกาย
+# th? ตั้งใจจะวิ่งแต่ไม่เคยได้ไป
+# en? i can't make myself exercise
+# en? no motivation to work out
+# en? i keep planning to exercise but never do
+# th= เป้าหมายออกกำลังกายที่ใหญ่เกินไป บางทีทำให้เริ่มยากนะ ลองลดเหลือเล็กจนไม่มีข้ออ้าง เช่น ใส่รองเท้าผ้าใบแล้วเดิน 5 นาที ถ้าอยากเดินต่อค่อยไปต่อ ถ้าไม่อยากก็ถือว่าสำเร็จแล้ว
+# en= An exercise goal that's too big can make starting hard. Shrink it until there's no excuse left: put on your sneakers and walk for five minutes. If you want to keep going, great. If not, it still counts as a win.
+fr? j'arrive pas à me motiver pour faire du sport
+fr? aucune motivation pour m'entraîner
+fr? je prévois toujours de faire du sport mais je le fais jamais
+fr= Un objectif sportif trop grand peut rendre le début difficile. Réduis-le jusqu'à ce qu'il ne reste plus d'excuse : mets tes baskets et marche cinq minutes. Si tu as envie de continuer, super. Sinon, ça compte quand même comme une victoire.
+
+@05
+# th? รู้ว่าต้องทำอะไรแต่ทำไม่ได้
+# th? รู้ทุกอย่างแต่ไม่ยอมลงมือ
+# th? ใจอยากทำแต่ตัวไม่ขยับ
+# en? i know what to do but i can't make myself do it
+# en? i know i should but i just don't
+# en? my mind wants to but my body won't move
+# th= ช่องว่างระหว่างรู้กับทำ เป็นเรื่องที่ทุกคนเจอนะ ไม่ใช่ว่าคุณอ่อนแอ ลองทำให้ก้าวแรกง่ายขึ้นอีก เช่น เตรียมของไว้ล่วงหน้า หรือบอกตัวเองว่า แค่เริ่มเฉย ๆ ไม่ต้องเสร็จ เมื่อแรงต้านน้อยลง ตัวจะขยับได้ง่ายขึ้น
+# en= The gap between knowing and doing is something everyone struggles with, it's not weakness. Make the first step even easier: set things up in advance, or tell yourself you're only starting, not finishing. With less resistance, your body moves more easily.
+fr? je sais quoi faire mais j'arrive pas à m'y mettre
+fr? je sais que je devrais mais je le fais pas
+fr? ma tête veut mais mon corps bouge pas
+fr= L'écart entre savoir et faire, tout le monde le vit, ce n'est pas de la faiblesse. Rends le premier pas encore plus facile : prépare les choses à l'avance, ou dis-toi que tu commences seulement, pas que tu finis. Avec moins de résistance, ton corps bouge plus facilement.
+
+@06
+# th? แรงจูงใจมาแป๊บเดียวแล้วก็หายไป
+# th? ไฟมาเป็นพัก ๆ
+# th? เริ่มได้ไม่กี่วันก็เลิก
+# en? my motivation comes and goes
+# en? i start strong then give up after a few days
+# en? i lose steam so quickly
+# th= แรงจูงใจขึ้นลงเป็นเรื่องธรรมดามากนะ คนที่ทำอะไรได้ต่อเนื่องไม่ได้มีไฟตลอด แต่มีนิสัยเล็ก ๆ ที่ทำได้แม้วันที่ไม่มีไฟ ลองตั้ง "เวอร์ชันวันแย่" ของเป้าหมายไว้ เช่น วันไหนเหนื่อย ทำแค่ 2 นาทีก็นับ
+# en= Motivation rising and falling is completely normal. People who keep going don't always feel fired up, they have tiny habits they can do even on flat days. Set a "bad day version" of your goal: on tired days, two minutes still counts.
+fr? ma motivation va et vient
+fr? je commence à fond puis je lâche au bout de quelques jours
+fr? je m'essouffle super vite
+fr= Que la motivation monte et descende, c'est complètement normal. Les gens qui tiennent ne sont pas toujours à fond, ils ont de toutes petites habitudes faisables même les jours sans. Fixe une « version jour sans » de ton objectif : les jours de fatigue, deux minutes, ça compte.
+
+@07
+# th? รู้สึกตัวเองขี้เกียจ แล้วก็ละอายใจ
+# th? โกรธตัวเองที่ขี้เกียจ
+# th? เป็นคนขี้เกียจ ไม่ได้เรื่อง
+# en? i feel lazy and ashamed
+# en? i hate how lazy i am
+# en? i'm so lazy, what's wrong with me
+# th= คำว่าขี้เกียจมักไม่ใช่เรื่องจริงทั้งหมดนะ บ่อยครั้งมันคือความเหนื่อย ความกลัว หรืองานที่ใหญ่เกินไป การดุตัวเองยิ่งทำให้เริ่มยากขึ้น ลองพูดกับตัวเองเหมือนพูดกับเพื่อนว่า วันนี้ทำแค่นิดเดียวก็ได้ แล้วเริ่มจากนิดเดียวนั้น
+# en= "Lazy" is rarely the whole truth. More often it's tiredness, fear, or a task that feels too big. Scolding yourself only makes starting harder. Talk to yourself like a friend: just a little today is fine. Then start with that little bit.
+fr? je me sens feignante et j'ai honte
+fr? je déteste à quel point je suis flemmard
+fr? je suis trop paresseuse, qu'est-ce qui cloche chez moi
+fr= « Paresseux·se », c'est rarement toute la vérité. Le plus souvent, c'est de la fatigue, de la peur, ou une tâche qui paraît trop grosse. Te gronder rend juste le début plus dur. Parle-toi comme à un·e ami·e : juste un peu aujourd'hui, c'est bien. Puis commence par ce petit peu.
+
+@08
+# th? วันนี้ทุกอย่างดูไร้ความหมาย
+# th? ทำไปก็ไม่มีประโยชน์
+# th? ไม่เห็นว่าจะทำไปทำไม
+# th? ท้อแท้ไปหมด
+# en? everything feels pointless today
+# en? what's the point of doing anything
+# en? i don't see why i should bother
+# en? i give up
+# th= วันที่ทุกอย่างดูไร้ความหมาย ใจคงเหนื่อยมากเลยนะ ขอบคุณที่บอกฉัน ลองนึกถึงสิ่งเล็ก ๆ ที่สำคัญกับคุณ เช่น คนที่รัก สัตว์เลี้ยง หรือต้นไม้ที่ปลูก ทำอะไรเล็ก ๆ เพื่อสิ่งนั้นสักอย่าง ถ้าความรู้สึกนี้หนักขึ้น กดขอความช่วยเหลือได้เสมอนะ
+# en= Days when everything feels pointless are really tiring. Thank you for telling me. Think of something small that matters to you, a person you love, a pet, a plant you're growing, and do one little thing for it. If this feeling gets heavier, the help button is always there.
+fr? tout me paraît inutile aujourd'hui
+fr? à quoi bon faire quoi que ce soit
+fr? je vois pas pourquoi je me fatiguerais
+fr? j'abandonne
+fr= Les jours où tout paraît inutile sont vraiment fatigants. Merci de me le dire. Pense à une petite chose qui compte pour toi, une personne que tu aimes, un animal, une plante que tu fais pousser, et fais un petit geste pour elle. Si ce sentiment devient plus lourd, le bouton d'aide est toujours là.
+
+@09
+# th? ไม่มีแรงทำงานบ้าน
+# th? ห้องรกมากแต่ไม่มีแรงเก็บ
+# th? จานกองเต็มซิงก์ ไม่มีแรงล้าง
+# en? no energy for chores
+# en? my room is a mess and i can't face cleaning it
+# en? dishes piling up and i have no energy
+# th= ตอนที่พลังน้อย งานบ้านก็ดูเหมือนภูเขาได้นะ ลองตั้งเวลา 5 นาที แล้วเก็บแค่จุดเดียว เช่น โต๊ะข้างเตียง หรือล้างจานแค่ 5 ใบ พอหมดเวลาจะหยุดก็ได้ จุดเล็ก ๆ ที่สะอาดช่วยให้ใจโล่งขึ้นนิดนึง
+# en= When energy is low, chores can look like a mountain. Set a five-minute timer and tackle one spot only, like the bedside table or five dishes. When the timer ends, you're allowed to stop. One small clean spot can make your mind feel a bit lighter.
+fr? aucune énergie pour le ménage
+fr? ma chambre est un bazar et j'ai pas la force de ranger
+fr? la vaisselle s'empile et j'ai zéro énergie
+fr= Quand l'énergie est basse, les tâches ménagères ressemblent à une montagne. Mets un minuteur de cinq minutes et attaque un seul coin, comme la table de nuit ou cinq assiettes. Quand le minuteur sonne, tu as le droit d'arrêter. Un petit coin propre peut alléger un peu l'esprit.
+
+@10
+# th? ทำยังไงให้มีแรงจูงใจ
+# th? อยากมีไฟกลับมา
+# th? มีวิธีสร้างแรงจูงใจไหม
+# en? how do i get motivated
+# en? how to get my motivation back
+# en? tips to feel motivated again
+# th= แรงจูงใจสร้างได้จากสามอย่างนะ เริ่มให้เล็กมาก ๆ เชื่อมกับสิ่งที่สำคัญกับใจ และให้รางวัลตัวเองเมื่อทำได้ ลองถามตัวเองว่า ทำเรื่องนี้ไปเพื่อใคร หรือเพื่ออะไรที่คุณใส่ใจ แล้วเริ่มก้าวเล็กที่สุดวันนี้
+# en= Motivation grows from three things: starting really small, connecting to what matters to you, and rewarding yourself when you do it. Ask yourself who or what this is for, something you care about, then take the tiniest step today.
+fr? comment me motiver
+fr? comment retrouver ma motivation
+fr? des conseils pour être motivée à nouveau
+fr= La motivation pousse grâce à trois choses : commencer vraiment petit, te relier à ce qui compte pour toi, et te récompenser quand tu le fais. Demande-toi pour qui ou pour quoi tu fais ça, quelque chose qui te tient à cœur, puis fais le plus petit pas aujourd'hui.

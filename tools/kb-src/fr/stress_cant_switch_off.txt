@@ -1,0 +1,33 @@
+# stress_cant_switch_off — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? อยู่บ้านแล้วหัวยังทำงานอยู่เลย
+# th? ปิดสวิตช์ตัวเองไม่ได้
+# th? กลับบ้านแล้วก็ยังไม่หลุดจากโหมดงาน
+# th? เลิกงานแล้วแต่สมองยังไม่เลิก
+# en? i can't switch off even at home
+# en? my brain is always in work mode
+# en? off work but my head never clocks out
+# en? i never feel off duty
+# th= เหมือนสวิตช์ค้างอยู่ที่โหมดทำงานตลอดเลยนะ ใจต้องการสัญญาณว่า "หมดเวลางานแล้ว" ลองทำพิธีเล็ก ๆ ตอนกลับถึงบ้าน เช่น เปลี่ยนเสื้อ ล้างหน้า หรือเดินกับฉันห้านาที ทำซ้ำทุกวันให้ร่างกายจำได้
+# en= It's like the switch is stuck on work mode. Your mind needs a signal that work is over. Try a small ritual when you get home, like changing clothes, washing your face, or a five-minute walk with me. Repeat it daily so your body learns it.
+fr? j'arrive pas à décrocher même chez moi
+fr? mon cerveau est toujours en mode boulot
+fr? je finis le taf mais ma tête bosse encore
+fr? je me sens jamais en repos
+fr= C'est comme si l'interrupteur restait bloqué sur « travail ». Ton esprit a besoin d'un signal que c'est fini. Essaie un petit rituel en rentrant, comme te changer, te passer de l'eau sur le visage ou cinq minutes de marche avec moi. Répète-le chaque jour pour que ton corps l'apprenne.
+
+@10
+# th? พักไม่เป็นแล้ว
+# th? ลืมไปแล้วว่าพักผ่อนจริงๆต้องทำยังไง
+# th? วันหยุดก็ไม่รู้จะพักยังไง
+# en? i don't know how to rest anymore
+# en? i forgot how to actually relax
+# en? i've forgotten what real rest feels like
+# th= การพักเป็นทักษะที่ลืมได้ถ้าไม่ได้ใช้นานนะ ไม่ใช่ความผิดคุณ ลองถามตัวเองว่า ตอนเด็ก ๆ ชอบทำอะไรที่ไม่มีประโยชน์แต่สนุก แล้วลองทำสักสิบนาทีวันนี้ พักแบบนั้นแหละที่ใจคิดถึง
+# en= Resting is a skill that fades when it isn't used for a while. That's not your fault. Ask yourself what you loved doing as a kid that was useless but fun, and try it for ten minutes today. That's the kind of rest your mind has been missing.
+fr? je sais plus comment me reposer
+fr? j'ai oublié comment on se détend vraiment
+fr? je me souviens même plus ce que c'est un vrai repos
+fr= Se reposer, c'est une compétence qui s'efface quand on ne s'en sert plus. Ce n'est pas ta faute. Demande-toi ce que tu adorais faire enfant, d'inutile mais amusant, et essaie dix minutes aujourd'hui. C'est ce genre de repos qui manque à ton esprit.

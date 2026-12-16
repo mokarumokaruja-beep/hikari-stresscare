@@ -1,0 +1,151 @@
+# mood_low — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? วันนี้รู้สึกดาวน์
+# th? วันนี้ใจหดหู่
+# th? รู้สึกแย่ ๆ ทั้งวัน
+# th? ท้อจัง ไม่โอเคเลย
+# en? feeling down today
+# en? i feel low today
+# en? i've felt bad all day
+# en? not okay today
+# th= ขอบคุณที่บอกฉันนะ วันที่ใจหม่น ๆ แบบนี้ไม่ต้องรีบทำให้มันหายก็ได้ ลองทำเรื่องเล็ก ๆ ที่ใจดีกับตัวเองสักอย่าง เช่น ดื่มน้ำอุ่น ออกไปรับแดดสักนิด หรือเดินช้า ๆ กับฉัน อยากเล่าไหมว่าเกิดอะไรขึ้น?
+# th= {s} ฉันอยู่ตรงนี้นะ ความรู้สึกดาวน์เป็นส่วนหนึ่งของการเป็นคน ไม่ได้แปลว่าคุณทำอะไรผิด วันนี้ทำแค่เท่าที่ไหวก็พอแล้ว
+# en= Thank you for telling me. On low days, you don't have to rush the feeling away. Try one small kind thing for yourself: a warm drink, a bit of daylight, or a slow walk with me. Do you want to tell me what happened?
+# en= {s} I'm here. Feeling down is part of being human, it doesn't mean you did anything wrong. Today, doing only what you can manage is enough.
+ru? сегодня на душе плохо
+ru? мне сегодня грустно
+ru? весь день хреново
+ru? сегодня я не в порядке
+ru= Спасибо, что рассказываешь. В грустные дни не нужно торопить это чувство. Сделай для себя одну маленькую добрую вещь: тёплый напиток, немного дневного света или спокойная прогулка со мной. Хочешь рассказать, что случилось?
+ru= {s} Я здесь. Грустить — это часть жизни, это не значит, что ты сделал что-то не так. Сегодня достаточно делать только то, что по силам.
+
+@02
+# th? เศร้าโดยไม่มีสาเหตุ
+# th? ไม่รู้ทำไมถึงเศร้า
+# th? อยู่ดี ๆ ก็เศร้าขึ้นมา
+# en? sad for no reason
+# en? i don't know why i feel sad
+# en? suddenly feeling sad out of nowhere
+# th= ความเศร้าไม่จำเป็นต้องมีเหตุผลชัดเจนเสมอไปนะ บางทีร่างกายเหนื่อย นอนน้อย หรือมีเรื่องสะสมที่เรายังไม่ทันสังเกต ลองให้ความเศร้าอยู่ได้สักพัก วางมือที่อก แล้วบอกตัวเองเบา ๆ ว่า วันนี้ใจหม่น ไม่เป็นไรนะ
+# en= Sadness doesn't always need a clear reason. Sometimes the body is tired, sleep was short, or things have piled up without us noticing. Let the sadness stay for a moment, rest a hand on your chest, and gently tell yourself: my heart feels heavy today, and that's okay.
+ru? грустно без причины
+ru? не знаю почему мне грустно
+ru? вдруг накатила грусть на ровном месте
+ru= Грусти не всегда нужна понятная причина. Иногда тело устало, сна было мало или что-то незаметно накопилось. Позволь грусти немного побыть, положи руку на грудь и мягко скажи себе: сегодня на сердце тяжело, и это нормально.
+
+@03
+# th? เศร้ามาหลายวันแล้ว
+# th? หดหู่ติดต่อกันเป็นอาทิตย์
+# th? ช่วงนี้ซึม ๆ มานานแล้ว
+# en? i've been sad for days
+# en? low mood for weeks now
+# en? i've felt down for a long time
+# th= เศร้าติดต่อกันนานแบบนี้หนักมากเลยนะ ขอบคุณที่ยังบอกฉัน ถ้ารู้สึกหม่นเกือบทุกวันนานเกินสองสัปดาห์ ลองทำแบบคัดกรองสั้น ๆ ด้านล่าง เป็นการเช็กเบื้องต้น ไม่ใช่การวินิจฉัย และลองเล่าให้คนที่ไว้ใจฟังด้วยนะ
+# en= Feeling sad for so long is really heavy, and thank you for still telling me. If you've felt low most days for more than two weeks, the short screening below might help. It's a first check, not a diagnosis. And please share how you feel with someone you trust.
+ru? мне грустно уже несколько дней
+ru? уже несколько недель подавленное настроение
+ru? давно чувствую себя плохо
+ru= Так долго грустить очень тяжело, и спасибо, что всё равно рассказываешь. Если почти каждый день больше двух недель тебе плохо, может помочь короткий опросник ниже. Это первая проверка, а не диагноз. И поделись своими чувствами с тем, кому доверяешь.
+
+@04
+# th? ไม่มีอะไรสนุกเลย
+# th? ทำอะไรก็ไม่สนุกเหมือนเดิม
+# th? สิ่งที่เคยชอบก็ไม่อยากทำแล้ว
+# en? nothing feels fun anymore
+# en? i don't enjoy things like i used to
+# en? things i used to love feel empty
+# th= เวลาที่ความสุขหายไปจากสิ่งที่เคยชอบ ใจคงเหงาและสับสนนะ ลองทำสิ่งที่เคยชอบสักนิด แบบไม่ต้องหวังว่าจะสนุก แค่ 5 นาทีก็พอ บางทีความรู้สึกดีจะตามมาทีหลังการลงมือ ถ้าเป็นแบบนี้นานกว่าสองสัปดาห์ ลองคุยกับผู้เชี่ยวชาญด้วยนะ
+# en= When joy drains out of things you used to love, it can feel lonely and confusing. Try a small piece of something you once enjoyed, without expecting fun, just five minutes. Sometimes good feelings follow action rather than come first. If this lasts more than two weeks, please consider talking to a professional.
+ru? ничего больше не радует
+ru? не получаю удовольствия как раньше
+ru? то что любила теперь кажется пустым
+ru= Когда из любимых вещей уходит радость, это может быть одиноко и непонятно. Попробуй немного того, что когда-то нравилось, не ожидая удовольствия, всего пять минут. Иногда хорошие чувства приходят после действия, а не до него. Если это длится больше двух недель, подумай о разговоре со специалистом.
+
+@05
+# th? ใจหนัก ๆ เทา ๆ
+# th? รู้สึกหม่น ๆ ทั้งตัว
+# th? เหมือนมีเมฆดำอยู่เหนือหัว
+# th? เหนื่อยใจจัง
+# en? everything feels grey
+# en? i feel heavy inside
+# en? like there's a dark cloud over me
+# en? my heart feels so tired
+# th= ฟังดูใจหนักอึ้งเหมือนอยู่ใต้เมฆเลยนะ ลองให้ร่างกายได้เจอแสงสักหน่อย เปิดม่าน หรือออกไปยืนรับแดดสัก 5 นาที แสงกับการขยับตัวเล็ก ๆ บางทีช่วยให้ใจเบาลงได้นิดนึง ไม่ต้องหวังให้หายทันทีนะ
+# en= It sounds like you're living under a heavy grey cloud. Try giving your body some light: open the curtains, or stand in the sun for five minutes. Light and small movements can sometimes lift the heaviness a little. No need to expect it to vanish right away.
+ru? всё кажется серым
+ru? внутри какая-то тяжесть
+ru? будто надо мной тёмная туча
+ru? сердце так устало
+ru= Похоже, ты живёшь под тяжёлой серой тучей. Дай телу немного света: открой шторы или постой на солнце пять минут. Свет и небольшие движения иногда чуть-чуть облегчают тяжесть. Не нужно ждать, что она сразу исчезнет.
+
+@06
+# th? ได้ข่าวร้ายมา เศร้ามาก
+# th? เพิ่งรู้เรื่องไม่ดี ใจหาย
+# th? มีเรื่องเสียใจเกิดขึ้นวันนี้
+# en? i got bad news and i'm really sad
+# en? something sad happened today
+# en? just heard some bad news, feeling awful
+# th= เสียใจด้วยนะ ข่าวร้ายทำให้ใจหายวาบได้เลย ตอนนี้ไม่ต้องรีบคิดว่าจะทำอะไรต่อ ให้ตัวเองได้รู้สึกก่อน ถ้ามีคนที่ไว้ใจ ลองบอกเขาว่าวันนี้คุณเจอเรื่องหนัก การมีใครสักคนอยู่ข้าง ๆ ช่วยได้มากนะ
+# en= I'm so sorry. Bad news can knock the breath out of you. There's no need to decide what to do next yet, let yourself feel it first. If there's someone you trust, tell them you've had a hard day. Having someone beside you helps a lot.
+ru? узнала плохую новость и мне очень грустно
+ru? сегодня случилось что-то грустное
+ru? только что узнал плохую новость, ужасно себя чувствую
+ru= Мне так жаль. Плохие новости могут выбить из груди весь воздух. Пока не нужно решать, что делать дальше, сначала позволь себе это почувствовать. Если есть человек, которому доверяешь, скажи ему, что у тебя тяжёлый день. Когда кто-то рядом, это очень помогает.
+
+@07
+# th? ตกเย็นทีไรใจห่อเหี่ยว
+# th? พอเลิกงานกลับห้องก็เศร้า
+# th? ช่วงเย็น ๆ รู้สึกเหงาเศร้า
+# en? i feel low every evening
+# en? when i get home after work i feel sad
+# en? evenings make me feel down
+# th= ช่วงเย็นเป็นเวลาที่พลังเราหมด และความเงียบทำให้ความรู้สึกชัดขึ้นนะ ลองวางแผนสิ่งเล็ก ๆ ที่รอคอยได้ไว้ช่วงเย็น เช่น อาหารที่ชอบ เดินเล่นสั้น ๆ หรือโทรคุยกับใครสักคน ให้ช่วงเย็นมีจุดอุ่น ๆ สักจุด
+# en= Evenings are when our energy runs out and the quiet makes feelings louder. Plan one small thing to look forward to in the evening, like a favourite meal, a short walk or a call with someone. Give your evening one warm spot.
+ru? каждый вечер становится грустно
+ru? прихожу домой после работы и грущу
+ru? по вечерам настроение на нуле
+ru= Вечером силы заканчиваются, а тишина делает чувства громче. Запланируй на вечер одну маленькую радость: любимую еду, короткую прогулку или звонок кому-то. Пусть в твоём вечере будет одно тёплое местечко.
+
+@08
+# th? ไม่อยากเจอใครเลย
+# th? อยากอยู่คนเดียว ไม่อยากคุยกับใคร
+# th? เก็บตัวอยู่ในห้องทั้งวัน
+# en? i don't want to see anyone
+# en? i just want to be alone and not talk
+# en? i've been hiding in my room all day
+# th= บางวันใจก็อยากหลบมุมพัก เป็นเรื่องเข้าใจได้นะ แต่ถ้าเก็บตัวนาน ๆ ใจอาจยิ่งหนักขึ้น ลองติดต่อใครสักคนแบบเบา ๆ ไม่ต้องคุยยาว เช่น ส่งสติกเกอร์หรือรูปเดียวก็ได้ แค่ให้สายใยเล็ก ๆ ยังอยู่
+# en= Some days the heart wants to hide away and rest, that's understandable. But withdrawing for a long time can make things heavier. Try a light touch with someone, no long talk needed, even one sticker or photo. Just keep a small thread of connection.
+ru? никого не хочу видеть
+ru? хочу просто быть одна и ни с кем не говорить
+ru? весь день прячусь в своей комнате
+ru= Бывают дни, когда сердце хочет спрятаться и отдохнуть, это понятно. Но долгое уединение может сделать тяжелее. Попробуй лёгкий контакт с кем-нибудь, без долгих разговоров, даже один стикер или фото. Просто сохрани тонкую ниточку связи.
+
+@09
+# th? รู้สึกเหมือนมีอะไรกดทับอยู่ที่อก
+# th? จุกอกไปหมด หนักใจมาก
+# th? แน่นในใจ เหมือนจะร้องไห้
+# en? it feels like a weight on my chest
+# en? my heart feels so heavy
+# en? there's a heaviness inside me
+# th= ความรู้สึกหนักที่อกแบบนี้ บอกว่าใจแบกอะไรไว้เยอะนะ ลองวางมือทั้งสองข้างไว้ที่อก หายใจช้า ๆ ให้มือขยับขึ้นลงตาม แล้วถามใจเบา ๆ ว่ากำลังแบกเรื่องอะไรอยู่ ถ้าแน่นจนเจ็บหรือหายใจลำบาก ไปพบหมอด้วยนะ
+# en= That heaviness in your chest says your heart is carrying a lot. Place both hands on your chest and breathe slowly, feeling them rise and fall. Gently ask yourself what you're carrying. If the tightness turns into pain or trouble breathing, please see a doctor.
+ru? как будто камень на груди
+ru? на сердце очень тяжело
+ru? внутри какая-то тяжесть, давит
+ru= Эта тяжесть в груди говорит, что сердце несёт много. Положи обе руки на грудь и медленно дыши, чувствуя, как они поднимаются и опускаются. Мягко спроси себя, что ты сейчас несёшь. Если сжатие превращается в боль или трудно дышать, пожалуйста, обратись к врачу.
+
+@10
+# th? ทำยังไงให้หายเศร้า
+# th? อยากรู้สึกดีขึ้น ทำไงดี
+# th? มีวิธีให้ใจดีขึ้นไหม
+# en? how do i stop feeling sad
+# en? how can i feel better
+# en? what helps when you're feeling down
+# th= ไม่ต้องรีบหายเศร้าก็ได้นะ แต่มีสามอย่างเล็ก ๆ ที่มักช่วยได้ ขยับตัวหรือออกไปรับแสง ทำสิ่งเล็ก ๆ ที่มีความหมาย และติดต่อคนที่ไว้ใจ ลองเลือกแค่อย่างเดียวสำหรับวันนี้ ถ้าหม่นเกือบทุกวันนานกว่าสองสัปดาห์ ลองคุยกับผู้เชี่ยวชาญด้วยนะ
+# en= You don't have to rush out of sadness, but three small things often help: moving or getting daylight, doing one small meaningful thing, and reaching out to someone you trust. Pick just one for today. If you've felt low most days for over two weeks, please consider talking to a professional.
+ru? как перестать грустить
+ru? как мне стать лучше
+ru? что помогает когда на душе плохо
+ru= Не нужно торопиться выбраться из грусти, но часто помогают три маленькие вещи: подвигаться или выйти на дневной свет, сделать одно небольшое значимое дело и написать тому, кому доверяешь. Выбери на сегодня что-то одно. Если почти каждый день больше двух недель тебе плохо, подумай о разговоре со специалистом.

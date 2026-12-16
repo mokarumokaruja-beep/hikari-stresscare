@@ -1,0 +1,33 @@
+# stress_cant_switch_off — ru translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,ru --partial
+
+@01
+# th? อยู่บ้านแล้วหัวยังทำงานอยู่เลย
+# th? ปิดสวิตช์ตัวเองไม่ได้
+# th? กลับบ้านแล้วก็ยังไม่หลุดจากโหมดงาน
+# th? เลิกงานแล้วแต่สมองยังไม่เลิก
+# en? i can't switch off even at home
+# en? my brain is always in work mode
+# en? off work but my head never clocks out
+# en? i never feel off duty
+# th= เหมือนสวิตช์ค้างอยู่ที่โหมดทำงานตลอดเลยนะ ใจต้องการสัญญาณว่า "หมดเวลางานแล้ว" ลองทำพิธีเล็ก ๆ ตอนกลับถึงบ้าน เช่น เปลี่ยนเสื้อ ล้างหน้า หรือเดินกับฉันห้านาที ทำซ้ำทุกวันให้ร่างกายจำได้
+# en= It's like the switch is stuck on work mode. Your mind needs a signal that work is over. Try a small ritual when you get home, like changing clothes, washing your face, or a five-minute walk with me. Repeat it daily so your body learns it.
+ru? не могу переключиться даже дома
+ru? мозг всегда в рабочем режиме
+ru? с работы ушла, а голова всё работает
+ru? никогда не чувствую что я не на работе
+ru= Как будто переключатель застрял в режиме работы. Уму нужен сигнал, что работа закончена. Попробуй маленький ритуал, когда приходишь домой: переодеться, умыться или пять минут пройтись со мной. Повторяй каждый день, чтобы тело к нему привыкло.
+
+@10
+# th? พักไม่เป็นแล้ว
+# th? ลืมไปแล้วว่าพักผ่อนจริงๆต้องทำยังไง
+# th? วันหยุดก็ไม่รู้จะพักยังไง
+# en? i don't know how to rest anymore
+# en? i forgot how to actually relax
+# en? i've forgotten what real rest feels like
+# th= การพักเป็นทักษะที่ลืมได้ถ้าไม่ได้ใช้นานนะ ไม่ใช่ความผิดคุณ ลองถามตัวเองว่า ตอนเด็ก ๆ ชอบทำอะไรที่ไม่มีประโยชน์แต่สนุก แล้วลองทำสักสิบนาทีวันนี้ พักแบบนั้นแหละที่ใจคิดถึง
+# en= Resting is a skill that fades when it isn't used for a while. That's not your fault. Ask yourself what you loved doing as a kid that was useless but fun, and try it for ten minutes today. That's the kind of rest your mind has been missing.
+ru? я разучилась отдыхать
+ru? забыла как это по-настоящему расслабляться
+ru? уже не помню что такое нормальный отдых
+ru= Отдыхать — это навык, который тускнеет, если им долго не пользоваться. Это не твоя вина. Вспомни, что ты обожал делать в детстве, бесполезное, но весёлое, и попробуй сегодня десять минут. Именно такого отдыха не хватает твоей голове.

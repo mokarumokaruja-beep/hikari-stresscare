@@ -1,0 +1,66 @@
+# work_mistake — fr translation. Keep the @NN headers. Lines starting with # are notes (ignored by the build).
+# Brief: docs/CHAT-KB.md section 9. Then run: node tools/kb-build.js && node tools/kb-validate.js --lang th,en,fr --partial
+
+@01
+# th? ทำงานพลาด
+# th? วันนี้ทำงานผิดพลาดใหญ่เลย
+# th? ทำงานเสีย รู้สึกแย่มาก
+# en? i made a mistake at work
+# en? i messed up big at work today
+# en? i screwed up a task at work
+# th= พลาดแล้วใจหล่นวูบเลยใช่ไหม ความรู้สึกแย่นี้บอกว่าคุณใส่ใจงานนะ ลองหายใจออกยาว ๆ ก่อน แล้วเขียนสามบรรทัด เกิดอะไรขึ้น กระทบอะไร และก้าวแรกที่ทำได้เพื่อแก้ ค่อย ๆ ทีละข้อพอ
+# th= {s} ทุกคนที่ทำงานเคยพลาดนะ ไม่ได้แปลว่าคุณแย่ ตอนนี้ใจดีกับตัวเองหน่อย เหมือนที่จะพูดกับเพื่อนที่พลาดมา แล้วโฟกัสแค่สิ่งเดียวที่ทำได้ต่อจากนี้
+# en= That sinking feeling after a mistake is awful, and it shows you care about your work. Take a long breath out first. Then write three lines: what happened, what it affected, and one first step to fix it. One at a time is enough.
+# en= {s} Everyone who works makes mistakes. It doesn't make you bad at what you do. Be as kind to yourself right now as you'd be to a friend who slipped up, then focus on just one thing you can do next.
+fr? j'ai fait une erreur au boulot
+fr? j'ai fait une grosse boulette au taf aujourd'hui
+fr? j'ai foiré une tâche au travail
+fr= Cette sensation de chute après une erreur est horrible, et elle montre que ton travail compte pour toi. Commence par une longue expiration. Puis écris trois lignes : ce qui s'est passé, ce que ça a touché, et une première étape pour réparer. Une chose à la fois suffit.
+fr= {s} Tout le monde fait des erreurs au travail. Ça ne fait pas de toi quelqu'un de mauvais dans son job. Sois aussi gentil·le avec toi qu'avec un·e ami·e qui se serait trompé·e, puis concentre-toi sur une seule chose à faire ensuite.
+
+@02
+# th? ทำพลาด กลัวโดนไล่ออก
+# th? กลัวโดนเชิญออกเพราะงานผิด
+# th? กลัวหัวหน้าจะให้ออกเพราะเรื่องนี้
+# en? i made a mistake and i'm scared of getting fired
+# en? worried i'll lose my job over this error
+# en? terrified my boss will let me go after this
+# th= กลัวผลที่จะตามมาแบบนี้ ใจเต้นแรงได้เลยนะ ส่วนใหญ่แล้วคนไม่ได้ถูกให้ออกเพราะพลาดครั้งเดียว โดยเฉพาะถ้ารีบบอกและเสนอทางแก้ ลองหายใจออกยาว ๆ แล้วเตรียมสองประโยค บอกสิ่งที่เกิด และบอกว่าจะแก้อย่างไร
+# en= Fear about what comes next can make your heart race. Most people aren't let go over a single mistake, especially when they speak up early and offer a fix. Breathe out slowly, then prepare two sentences: what happened, and how you'll fix it.
+fr? j'ai fait une erreur et j'ai peur de me faire virer
+fr? peur de perdre mon taf à cause de cette erreur
+fr? je flippe que mon chef me vire après ça
+fr= La peur de la suite peut faire battre ton cœur très fort. La plupart des gens ne sont pas renvoyés pour une seule erreur, surtout quand ils le disent tôt et proposent une solution. Souffle lentement, puis prépare deux phrases : ce qui s'est passé, et comment tu vas réparer.
+
+@04
+# th? คิดวนเรื่องที่ทำพลาดไม่หยุด
+# th? ผ่านมาหลายวันแล้วยังคิดถึงงานที่ทำพลาด
+# th? เอาแต่นึกถึงความผิดพลาดซ้ำๆ
+# en? i keep replaying my mistake at work
+# en? i can't stop thinking about the error i made
+# en? days later and i'm still stuck on my mistake
+# en? i keep reliving my mistake at work
+# th= ~a ใจชอบฉายภาพเหตุการณ์ซ้ำเพื่อพยายามปกป้องเรานะ ลองพูดกับตัวเองว่า "ฉันกำลังมีความคิดว่าฉันพลาดอีกแล้ว" แล้วปล่อยให้มันลอยผ่านไปเหมือนเมฆ ไม่ต้องไล่ ไม่ต้องตาม
+# th= ~c ลองถามตัวเองว่า ถ้าเพื่อนทำพลาดแบบเดียวกัน เราจะมองเขาแย่ขนาดนี้ไหม ส่วนใหญ่คำตอบคือไม่ ลองเขียนดูว่าเรื่องนี้กระทบจริงแค่ไหน และมีอะไรที่ยังไปได้ดีอยู่บ้าง
+# en= ~a The mind replays things to try to protect us. Try saying to yourself, "I'm having the thought that I messed up again," and let it drift past like a cloud. No need to chase it away or follow it.
+# en= ~c Ask yourself: if a friend made the same mistake, would you judge them this harshly? Usually the answer is no. Write down how big the impact really is, and what is still going fine.
+fr? je rumine mon erreur au boulot
+fr? j'arrive pas à arrêter de penser à mon erreur
+fr? des jours après je bloque encore sur ma bourde
+fr? je repasse mon erreur en boucle
+fr= ~a L'esprit rejoue les choses pour essayer de nous protéger. Dis-toi : « J'ai la pensée que j'ai encore tout raté », et laisse-la passer comme un nuage. Pas besoin de la chasser ni de la suivre.
+fr= ~c Demande-toi : si un·e ami·e faisait la même erreur, est-ce que je le jugerais aussi durement ? En général, non. Note l'impact réel, et ce qui va encore bien.
+
+@06
+# th? ทำงานพลาดแต่ไม่กล้าบอกใคร
+# th? กลัวยอมรับว่าเป็นคนทำผิด
+# th? ปิดเรื่องที่พลาดไว้ ใจไม่สงบเลย
+# en? i made a mistake and i'm afraid to admit it
+# en? scared to tell my boss i messed up
+# en? hiding my mistake and it's eating me up
+# th= กลัวบอกเป็นเรื่องธรรมดามากนะ แต่การเก็บไว้มักหนักใจกว่าการพูดออกไป ลองเริ่มด้วยประโยคสั้น ๆ ว่า "ขอแจ้งเรื่องหนึ่งที่พลาดไป และนี่คือที่จะแก้" บอกเร็วมักทำให้แก้ได้ง่ายกว่า และคนส่วนใหญ่เคารพความกล้าแบบนี้
+# en= Being scared to speak up is very normal, but keeping it inside often weighs more than saying it. Start with a short line: "I need to flag something I got wrong, and here's how I'll fix it." Telling early usually makes it easier to fix, and most people respect that courage.
+fr? j'ai fait une erreur et j'ose pas l'avouer
+fr? peur de dire à ma cheffe que j'ai merdé
+fr? je cache mon erreur et ça me ronge
+fr= Avoir peur d'en parler est très normal, mais garder ça pour soi pèse souvent plus lourd que de le dire. Commence par une phrase courte : « Je dois signaler une erreur de ma part, et voici comment je vais la corriger. » Le dire tôt rend souvent la correction plus facile, et la plupart des gens respectent ce courage.
