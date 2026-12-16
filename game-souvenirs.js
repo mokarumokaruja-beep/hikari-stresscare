@@ -876,7 +876,7 @@ var HikariSouvenirs = (function () {
         opts = opts || {};
         if (PLACE_IDS.indexOf(pid) < 0) return;
         const fresh = visit(pid, S.sv);
-        if (fresh) { save(); refreshCard(); setTimeout(function () { toast(T("gotCard", { place: pname(pid) })); }, opts.quiet ? 0 : 1800); }
+        if (fresh) { save(); refreshCard(); setTimeout(function () { toast(T("gotCard", { place: pname(pid) })); }, opts.quiet ? 0 : (opts.regionKey ? 4000 : 1800)); }
         if (opts.quiet && !fresh) return;
         here = pid;
         hereKey = stageKey();
@@ -950,7 +950,7 @@ var HikariSouvenirs = (function () {
             if (PLACE_IDS.indexOf(d.id) < 0) setTimeout(function () { toast(T("gotCard", { place: pname(card) })); }, 2200);
         }
         if (PLACE_IDS.indexOf(d.id) < 0) return;
-        arrive(d.id, {});
+        arrive(d.id, { regionKey: d.regionKey });
     });
 
     // ---------- แผ่นหน้าต่าง (ร้าน + สมุดเดินทาง) ----------

@@ -427,7 +427,7 @@ var HikariMap = (function () {
         ui.msg.hidden = true;
         renderCard();
         ui.card.hidden = false;
-        ui.bGo.focus();
+        ui.bGo.focus({ preventScroll: true }); ui.card.scrollTop = 0;
     }
     function renderCard() {
         const p = sel;
@@ -461,7 +461,8 @@ var HikariMap = (function () {
             view.setPet(p.route[0][0], p.route[0][1]);
             view.fitRoute(p.route);
         }
-        ui.bWalk.focus();
+        if (p.dyn) { ui.cardX.focus({ preventScroll: true }); ui.card.scrollTop = 0; }
+        else ui.bWalk.focus();
     }
     function enterScene() {
         const p = sel, i = p ? tripIdx(p.id) : -1;
@@ -983,20 +984,6 @@ var HikariMap = (function () {
         "cape-town-table-mountain": "mountain",
         "marrakech": "market"
     };
-    const motifs = {
-        temple: "🛕", market: "🧺", museum: "🏛️", park: "🌳", island: "🏝️",
-        historic: "🏯", lake: "🪷", landmark: "🗼", oldtown: "🏘️", waterfall: "💦",
-        viewpoint: "🔭", river: "🛶", cave: "🪨", mountain: "⛰️", garden: "🌷",
-        bridge: "🌉", beach: "🏖️", worship: "🕊️", nature: "🌿", curated: "⭐"
-    };
-    const scenes = {
-        temple: "chiang-mai-yi-peng", market: "floating-market", museum: "ayutthaya",
-        park: "khao-yai", island: "phang-nga", historic: "ayutthaya", lake: "phang-nga",
-        landmark: "mountain-lookout", oldtown: "floating-market", waterfall: "erawan-waterfall",
-        viewpoint: "phu-chi-fa", river: "floating-market", cave: "phang-nga",
-        mountain: "doi-inthanon", garden: "lopburi-sunflower", bridge: "mountain-lookout",
-        beach: "krabi", worship: "chiang-mai-yi-peng", nature: "khao-yai", curated: "mountain-lookout"
-    };
     function kind(a) { return sceneTypes[a[0]] || a[3]; }
     function artFor(p) {
         const id = p.dyn ? p.dyn.aid : p.id;
@@ -1011,8 +998,7 @@ var HikariMap = (function () {
         return im;
     }
     function sceneFor(a) {
-        const p = a && a[8] && byId(a[0]);
-        return img((p && p.bg) || "bg_trip_" + scenes[a ? kind(a) : "nature"]);
+        return img("bg_type_" + (a ? kind(a) : "nature"));
     }
     function drawCover(box, a) {
         if (!a) return;
@@ -1020,7 +1006,8 @@ var HikariMap = (function () {
         box.prepend(cover);
     }
     function pinArt(type) {
-        const icon = el("span", "hm-pin-art", motifs[type] || motifs.curated);
+        const icon = el("span", "hm-pin-art");
+        icon.appendChild(illustration(img("attr/type_" + type), "hm-symbol"));
         icon.setAttribute("aria-hidden", "true");
         return icon;
     }
@@ -1072,8 +1059,8 @@ var HikariMap = (function () {
         });
     }
     function loadCountries() { return getJSON("world/countries.json").then(function (d) { if (!G.countries) { G.countries = d.c; d.c.forEach(function (r) { G.cById[r[0]] = r; }); } return G.countries; }); }
-    function loadAttr() {
-        return Promise.all([getJSON("attractions.json"), getJSON("attractions-i18n.json").catch(() => ({}))])
+    function loadAttr(searching) {
+        return Promise.all([getJSON("attractions.json"), searching || (lang !== "th" && lang !== "en") ? getJSON("attractions-i18n.json").catch(() => ({})) : G.names])
             .then(function ([d, names]) {
                 if (!G.attr) G.attr = d.a;
                 G.names = names;
@@ -1088,7 +1075,7 @@ var HikariMap = (function () {
         });
     }
     function loadSearch() {
-        return Promise.all([loadProv(), loadCountries(), loadAttr(), getJSON("th/search.json"), getJSON("world/search.json")]).then(function (r) {
+        return Promise.all([loadProv(), loadCountries(), loadAttr(true), getJSON("th/search.json"), getJSON("world/search.json")]).then(function (r) {
             if (!G.thIdx) buildIndex(r[3], r[4]);
             return true;
         });
@@ -1274,7 +1261,9 @@ var HikariMap = (function () {
         const head = el("div", "hm-dest-head");
         ui.q = el("input", "hm-q"); ui.q.type = "search"; ui.q.placeholder = rt("searchPh"); ui.q.setAttribute("aria-label", rt("searchPh"));
         ui.q.autocomplete = "off"; ui.q.spellcheck = false; ui.q.setAttribute("enterkeyhint", "search");
-        ui.q.addEventListener("input", function () { clearTimeout(qTimer); qTimer = setTimeout(renderDest, 160); });
+        ui.q.addEventListener("input", function () { clearTimeout(qTimer);
+            ui.destBody.replaceChildren(el("p", "hm-dload", rt("loadingData")));
+            qTimer = setTimeout(renderDest, 160); });
         ui.q.addEventListener("keydown", function (e) { if (e.key === "Escape") { e.stopPropagation(); if (ui.q.value) { ui.q.value = ""; renderDest(); } else closeDest(); } });
         ui.destX = el("button", "hm-dest-x", "×"); ui.destX.type = "button"; ui.destX.setAttribute("aria-label", mt("back"));
         ui.destX.addEventListener("click", closeDest);
@@ -1376,13 +1365,7 @@ var HikariMap = (function () {
                     b.type = "button";
                     b.setAttribute("aria-label", thN(p[1], p[2]) + " · " + mt(got ? "visited" : "notYet"));
                     b.addEventListener("click", function () { go({ lv: "thd", pid: p[0] }); });
-                    const seal = el("span", "hm-seal");
-                    seal.setAttribute("aria-hidden", "true");
-                    if (got) {
-                        drawCover(seal, recsFor("th-p" + p[0])[0]);
-                        seal.appendChild(el("span", "hm-ribbon", p[1]));
-                    }
-                    b.prepend(seal);
+                    b.prepend(illustration(img("stamp/" + (got ? "p" + p[0] : "empty")), "hm-seal"));
                     page.appendChild(b);
                 });
                 body.appendChild(grid);
