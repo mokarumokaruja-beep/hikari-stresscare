@@ -1,0 +1,63 @@
+# love_breakup — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? acabo de terminar con mi pareja
+es? cortamos
+es? tengo el corazón roto después de la ruptura
+es= Lo siento mucho. Un corazón roto duele de verdad, en el pecho y a veces también en el cuerpo. No tienes que ser fuerte ahora. Puedes llorar, puedes extrañar. Solo cuida lo básico: comer, dormir y tener cerca a alguien de confianza. ¿Quieres contarme?
+es= {s} Una ruptura es una pérdida real, y el corazón necesita tiempo, igual que después de perder algo importante. No hay fecha límite para sentirse mejor. Hoy, pasar una hora a la vez es suficiente.
+
+@02
+es? me dejaron
+es? mi pareja me dejó
+es? él me dejó
+es? me botó mi novia
+es= Que te dejen puede dejarte con dolor y confusión. No vales menos porque esta relación terminó. Pon una mano en el pecho y dite con suavidad: esto duele mucho ahora, y me voy a cuidar poco a poco.
+
+@03
+es? yo terminé pero me siento culpable
+es? corté con él y sigo triste
+es? fui yo quien se fue y me siento fatal
+es= Aunque la decisión fuera tuya, puedes sentir tristeza y culpa. Terminar algo que no estaba bien no te hace cruel. Dite: decidí según lo que sentía de verdad, y también tengo derecho a vivir el duelo.
+
+@04
+es? no paro de llorar desde la ruptura
+es? lloro todos los días desde que cortamos
+es? con el corazón roto y llorando todo el tiempo
+es= Llorar después de una ruptura es la forma en que el corazón va soltando el dolor. No tienes que frenarte. Después, échate agua fresca en la cara, toma algo caliente y envuélvete en algo suave para que tu cuerpo sienta consuelo. Si hay una amistad de confianza, pídele que te acompañe.
+
+@05
+es? extraño muchísimo a mi ex
+es? lo sigo extrañando todos los días
+es? quiero volver con mi ex
+es= Extrañar a alguien que importó es muy normal. No significa que tengas que volver. Deja que la nostalgia esté un rato y luego pregúntate: ¿extraño a esa persona, o la sensación de tener a alguien al lado? A veces lo que el corazón necesita también puede venir de otras personas cerca de ti.
+
+@06
+es? mi ex ya tiene a alguien nuevo
+es? él pasó página rapidísimo
+es? vi a mi ex subiendo fotos con su nueva pareja
+es? mi ex ya está con otra persona
+es= Verle con alguien nuevo se siente como si apretaran otra vez la herida. Ese dolor tiene sentido. Piensa en tomarte un descanso de sus redes: silenciar o dejar de seguir. No porque hayas perdido, sino porque tu corazón merece espacio para recuperarse.
+
+@07
+es? terminamos después de años juntos
+es? se acabó una relación larga
+es? cinco años juntos y ahora se terminó
+es= Terminar algo después de muchos años puede sentirse como reconstruir toda tu vida: rutinas, amistades, el futuro que imaginabas. La confusión es natural. Ve creando pequeñas rutinas propias, una a una, y deja que las personas que te quieren estén cerca.
+
+@08
+es? no puedo comer ni dormir desde la ruptura
+es? el desamor me quitó el apetito
+es? desde que cortamos casi no duermo
+es= El desamor de verdad puede afectar al cuerpo, también a comer y dormir. Prueba bocados pequeños y frecuentes, como sopa o fruta, y antes de dormir inhala contando cuatro y exhala contando ocho. Si pasan semanas y sigues sin poder comer ni dormir, habla con un médico o un profesional, por favor.
+
+@09
+es? me da miedo no volver a encontrar el amor
+es? nadie me va a volver a querer
+es? tengo miedo de quedarme sola para siempre
+es= Después de una ruptura, el corazón suele decir que nunca habrá nadie más, porque todavía duele. Pero un sentimiento de ahora no es una predicción del futuro. Piensa en las personas que te quieren ahora mismo, amistades, familia. El amor tiene muchas formas, y todavía hay sitio para él en tu vida.
+
+@10
+es? cómo supero a mi ex
+es? cómo supero una ruptura
+es? quiero empezar de cero después de terminar
+es= Superarlo no significa olvidar. Significa ir haciendo sitio a cosas nuevas en tu vida. Ve paso a paso: toma distancia del contacto, llena tus días de gente y cosas que disfrutes, y pregúntate cómo quieres que sea tu próximo capítulo.

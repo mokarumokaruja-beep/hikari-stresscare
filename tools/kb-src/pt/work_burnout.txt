@@ -1,0 +1,62 @@
+# work_burnout — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? acho que tô com burnout
+pt? tô muito esgotado do trabalho
+pt? burnout total
+pt? tô à beira de um burnout
+pt= Burnout não quer dizer que você não é capaz ou não está se esforçando. É um sinal de que você está dando demais há tempo demais. Hoje, veja se tem uma coisa que você pode largar, ou fazer só pela metade, e deixe o corpo descansar de verdade por um tempo.
+pt= {s} Dá para ver que você está se esforçando muito há muito tempo. Burnout é algo que muita gente que trabalha atravessa. Se quiser ter uma ideia de onde você está, o teste de burnout aqui embaixo pode ajudar. É uma autoavaliação, não é um diagnóstico.
+
+@02
+pt? exausta mesmo depois de dormir
+pt? acordo já cansado
+pt? por mais que eu descanse não adianta
+pt= Cansaço que o sono não resolve muitas vezes foi se acumulando por muito tempo. Seu corpo talvez precise de outros tipos de descanso: descanso de responsabilidades, de telas, ou tempo fazendo algo de que você gosta. Se durar semanas, uma consulta com um médico também é uma boa ideia.
+
+@03
+pt? não ligo mais pro meu trabalho
+pt? no trabalho tô só no automático
+pt? não sinto mais nada pelo meu trabalho
+pt= Passar de se importar muito para não sentir nada costuma acontecer quando o cansaço dura tanto que a mente desliga para se proteger. Pense em alguma parte pequena do trabalho que já foi boa um dia. Talvez seja por aí que a faísca volte aos poucos.
+
+@04
+pt? tenho pavor de ir trabalhar
+pt? toda manhã não quero ir pro trabalho
+pt? odeio acordar pra trabalhar
+pt= Se arrastar porta afora toda manhã quer dizer que o cansaço chega antes do trabalho começar. Tente achar uma coisinha boa para esperar no dia, como seu café favorito ou uma música no caminho. E repare de qual parte do trabalho o pavor vem mais.
+
+@05
+pt? ultimamente me sinto inútil no trabalho
+pt? não sou mais tão boa no meu trabalho como antes
+pt? sinto que tô falhando no trabalho
+pt= Quando a exaustão se acumula, o cérebro fica mais lento e te julga com mais dureza do que é verdade. Você não ficou menos capaz. Lembre de um trabalho que você fez bem, e diga para você: estou com cansaço agora, isso não quer dizer que eu não tenha valor.
+
+@06
+pt? quero pedir demissão mas não posso
+pt? preciso do dinheiro então não posso sair do emprego
+pt? quero sair mas não tenho nada em vista
+pt= Ficar entre querer sair e precisar ficar é muito desconfortável. Enquanto isso, tente dois caminhos ao mesmo tempo: deixe o trabalho atual um pouco mais leve onde der, e construa sua saída passo a passo, como atualizar o currículo quinze minutos por dia.
+
+@07
+pt? o burnout me deixou muito cínica
+pt? agora tudo no trabalho me irrita
+pt? fiquei muito negativo com meu trabalho
+pt= O cinismo costuma vir junto com a exaustão prolongada. É a sua mente tentando se proteger. Dê a você tempo com coisas que não têm nada a ver com o trabalho, como uma caminhada ou um papo com uma amizade que te faça rir.
+
+@08
+pt? sou enfermeira e tô emocionalmente esgotada
+pt? cuidar dos outros o dia todo me deixou vazio
+pt? atendimento ao cliente tá sugando minha alma
+pt= Trabalhos em que você cuida de pessoas ou absorve as emoções delas o dia todo gastam muito coração. Você tem dado aos outros sem parar, então dê um pouco a você agora. Depois do expediente, tente um pequeno ritual para deixar o trabalho de lado: lave o rosto, troque de roupa e diga para você: hoje eu já fiz o suficiente.
+
+@09
+pt? o fim de semana não é suficiente pra me recuperar
+pt? descanso o fim de semana todo e na segunda continuo exausta
+pt? dois dias de folga e continuo sem energia
+pt= Se dois dias de folga não te recuperam, o cansaço se acumulou além do que um fim de semana consegue repor. Tente colocar pequenos descansos também nos dias de trabalho, como cinco minutos a cada duas horas, em vez de esperar para recarregar tudo de uma vez no fim de semana.
+
+@10
+pt? isso é burnout
+pt? como saber se tô com burnout
+pt? é burnout ou só cansaço
+pt= Não consigo dizer isso por você, mas pessoas com burnout costumam descrever três coisas: exaustão do corpo e da mente, se sentir distante do trabalho e sentir que rendem menos. O teste de burnout aqui embaixo pode dar uma ideia mais clara. É uma primeira autoavaliação, não é um diagnóstico.

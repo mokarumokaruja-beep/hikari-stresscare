@@ -1,0 +1,24 @@
+# life_debt — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? mi deuda de la tarjeta de crédito no para de crecer
+es? me estoy ahogando en deudas de la tarjeta
+es? no llego a pagar las cuotas de la tarjeta
+es= Una deuda de tarjeta que crece cada mes pesa muchísimo en la mente. Escribe todas tus deudas con su saldo y su interés en una sola hoja. Ver el panorama completo muchas veces lo hace menos aterrador. Si es demasiado, hay servicios gratuitos de asesoría de deudas que puedes consultar.
+
+@02
+es? los cobradores no paran de llamarme
+es? me da miedo contestar el teléfono por los cobradores
+es? llamadas de cobranza todos los días y estoy estresada
+es= Se te encoge el corazón cada vez que suena el teléfono por las deudas. Eso estresa muchísimo. Primero suelta el aire largo, luego elige un momento en que te sientas con fuerzas para llamar tú y hablar de un plan de pago que de verdad puedas cumplir. Si te amenazan o te acosan, no tienes que enfrentarlo sin apoyo. Puedes pedir ayuda.
+
+@06
+es? me da vergüenza mi deuda
+es? no le puedo contar a nadie que tengo deudas
+es? estar endeudado me hace sentir un fracasado
+es= La vergüenza hace que escondamos las deudas, y eso las vuelve más pesadas. Una deuda es una situación, no quién eres, y mucha gente está pasando por lo mismo. Háblate como le hablarías a un amigo con deudas, y elige a una persona de confianza a quien podrías contárselo.
+
+@10
+es? quiero salir de las deudas
+es? cómo empiezo a pagar mis deudas
+es? quiero un plan para quedar libre de deudas
+es= Querer enfrentar tus deudas es un paso valiente. Empieza por una cosa, como pagar todos los mínimos a tiempo, y apunta a saldar primero la deuda más pequeña para sentir impulso. Para un plan más claro, los servicios gratuitos de asesoría de deudas pueden ayudarte.

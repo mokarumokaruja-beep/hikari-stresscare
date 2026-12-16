@@ -1,0 +1,27 @@
+# work_mistake — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? cometí un error en el trabajo
+es? hoy la cagué en grande en el trabajo
+es? metí la pata con una tarea del trabajo
+es= Esa sensación de vacío después de un error es horrible, y muestra que te importa tu trabajo. Primero suelta el aire largo. Luego escribe tres líneas: qué pasó, a qué afectó y un primer paso para arreglarlo. Una cosa a la vez es suficiente.
+es= {s} Todo el que trabaja comete errores. No significa que no sirvas para lo que haces. Sé contigo ahora tan amable como lo serías con una amistad que se equivocó, y luego céntrate solo en una cosa que puedas hacer a continuación.
+
+@02
+es? cometí un error y me da miedo que me despidan
+es? me preocupa perder el trabajo por este error
+es? me aterra que mi jefe me eche después de esto
+es= El miedo a lo que viene puede acelerarte el corazón. A la mayoría de la gente no la despiden por un solo error, sobre todo si avisa pronto y propone una solución. Suelta el aire despacio y prepara dos frases: qué pasó y cómo lo vas a arreglar.
+
+@04
+es? no paro de repasar mi error en el trabajo
+es? no puedo dejar de pensar en el error que cometí
+es? han pasado días y sigo atascada en mi error
+es? revivo una y otra vez mi error del trabajo
+es= ~a La mente repite las cosas para intentar protegernos. Prueba a decirte: "Estoy teniendo el pensamiento de que otra vez la fastidié", y deja que pase como una nube. No hace falta echarlo ni seguirlo.
+es= ~c Pregúntate: si una amistad cometiera el mismo error, ¿la juzgarías con tanta dureza? Normalmente la respuesta es no. Escribe qué tan grande es de verdad el impacto, y qué sigue yendo bien.
+
+@06
+es? cometí un error y me da miedo admitirlo
+es? me da miedo decirle a mi jefe que me equivoqué
+es? estoy escondiendo mi error y me está carcomiendo
+es= Tener miedo de decirlo es muy normal, pero guardarlo muchas veces pesa más que contarlo. Empieza con una frase corta: "Tengo que avisar de algo que hice mal, y así es como lo voy a arreglar". Avisar pronto suele hacer más fácil arreglarlo, y la mayoría respeta ese valor.

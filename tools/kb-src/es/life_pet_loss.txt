@@ -1,0 +1,18 @@
+# life_pet_loss — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? se murió mi gato
+es? mi perro falleció
+es? perdí a mi mascota y tengo el corazón roto
+es= Lo siento muchísimo. Era familia, compañía a tu lado cada día. Esta tristeza es tan grande como el amor que le diste. Cuando te sientas con fuerzas, prueba a escribir tres recuerdos felices que compartiste con tu mascota.
+
+@04
+es? me siento culpable por la muerte de mi mascota
+es? me culpo por no haberla llevado antes al veterinario
+es? si me hubiera dado cuenta antes, mi perrito seguiría aquí
+es= La culpa después de una pérdida es muy común, porque le querías muchísimo. Hiciste lo que sabías y podías en ese momento. Pon una mano en el pecho, respira despacio y recuerda los días buenos que tuvo contigo. Recibió muchísimo amor.
+
+@05
+es? la gente dice que solo era un animal
+es? nadie entiende cuánto me duele haber perdido a mi perro
+es? me dicen que exagero por mi gata
+es= El amor no se mide según si era una persona o un animal. Tu duelo es real y merece respeto. Busca a alguien que haya querido a una mascota y entienda ese vínculo, y háblale de la tuya. Yo también te escucho.

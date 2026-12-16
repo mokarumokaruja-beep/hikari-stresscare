@@ -1,0 +1,18 @@
+# care_support_friend — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? mi amiga tiene depresión, cómo la ayudo
+es? quiero ayudar a un amigo que está muy bajoneado
+es? mi pareja lleva semanas decaída y me preocupa
+es= Qué bonito que te importe tanto. Escuchar sin correr a arreglar las cosas ayuda mucho. Prueba a preguntar "¿Cómo estás de verdad? Aquí estoy" y solo escucha. Si lleva mucho tiempo así, sugiérele con suavidad hablar con un profesional, u ofrécete a acompañarle.
+
+@03
+es? cómo consuelo a alguien que está llorando
+es? soy malísima consolando a la gente
+es? mi amigo está llorando y no sé qué decirle
+es= No necesitas palabras perfectas. Solo estar ahí ayuda mucho. Prueba a decir "Está bien llorar. Aquí estoy", ofrece un pañuelo o un poco de agua, y evita "no llores" o "no es nada". Deja que sienta sin prisas.
+
+@06
+es? apoyar a alguien me está dejando sin energía
+es? estoy agotada de escuchar siempre los problemas de mi amiga
+es? todos se apoyan en mí pero nadie me pregunta cómo estoy
+es= Quien cuida de otros también necesita cuidado. Quedarte sin energía no te hace menos buena persona. Dile con suavidad "hoy no tengo energía y necesito un descanso", y busca a alguien con quien compartir tus propios sentimientos.

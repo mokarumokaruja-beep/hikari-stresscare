@@ -1,0 +1,61 @@
+# work_burnout — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? siento que estoy quemada
+es? estoy súper quemado por el trabajo
+es? burnout total
+es= El burnout no significa que no seas capaz o que no te esfuerces. Es una señal de que llevas demasiado tiempo dando demasiado. Hoy, mira si hay una cosa que puedas soltar, o hacer solo a medias, y deja que tu cuerpo descanse de verdad un rato.
+es= {s} Veo que llevas mucho tiempo esforzándote muchísimo. El burnout es algo por lo que pasa muchísima gente que trabaja. Si quieres hacerte una idea de dónde estás, el test de burnout de abajo puede ayudar. Es una autoevaluación, no es un diagnóstico.
+
+@02
+es? agotada incluso después de dormir
+es? me despierto ya cansado
+es? por más que descanse no me recupero
+es= El cansancio que el sueño no arregla muchas veces se acumuló durante mucho tiempo. Tu cuerpo quizá necesita otros tipos de descanso: descanso de responsabilidades, de pantallas, o tiempo haciendo algo que disfrutes. Si dura semanas, también es buena idea que te revise un médico.
+
+@03
+es? ya no me importa mi trabajo
+es? en el trabajo voy en piloto automático
+es? ya no siento nada por mi trabajo
+es= Pasar de importarte mucho a no sentir nada suele ocurrir cuando llevas tanto tiempo con cansancio que la mente se apaga para protegerse. Piensa en alguna parte pequeña del trabajo que alguna vez se sintió bien. Quizá por ahí vuelva poco a poco la chispa.
+
+@04
+es? me angustia ir a trabajar
+es? cada mañana no quiero ir al trabajo
+es? odio levantarme para ir a trabajar
+es= Obligarte a salir por la puerta cada mañana significa que el cansancio llega antes de que empiece el trabajo. Prueba a buscar una cosa pequeña que te ilusione en la jornada, como tu café favorito o una canción de camino. Y fíjate de qué parte del trabajo viene más esa angustia.
+
+@05
+es? últimamente me siento inútil en el trabajo
+es? ya no soy tan buena en mi trabajo como antes
+es? siento que estoy fallando en el trabajo
+es= Cuando el agotamiento se acumula, el cerebro se ralentiza y te juzga con más dureza de lo que es verdad. No te has vuelto menos capaz. Recuerda un trabajo que hiciste bien, y dite: ahora tengo cansancio, eso no significa que no valga.
+
+@06
+es? quiero renunciar pero no puedo
+es? necesito el dinero así que no puedo dejar el trabajo
+es? quiero renunciar pero no tengo nada asegurado
+es= Estar entre querer irte y necesitar quedarte es muy incómodo. Mientras tanto, prueba dos caminos a la vez: haz el trabajo actual un poco más ligero donde puedas, y construye tu salida paso a paso, como actualizar tu CV quince minutos al día.
+
+@07
+es? el burnout me volvió súper cínica
+es? ahora todo en el trabajo me molesta
+es? me he vuelto muy negativo con mi trabajo
+es= El cinismo suele llegar junto con el agotamiento prolongado. Es tu mente intentando protegerse. Date tiempo con cosas que no tengan nada que ver con el trabajo, como un paseo o una charla con una amistad que te haga reír.
+
+@08
+es? soy enfermera y estoy emocionalmente agotada
+es? cuidar de otros todo el día me dejó vacío
+es? la atención al cliente me está chupando el alma
+es= Los trabajos en los que cuidas a personas o absorbes sus emociones todo el día gastan muchísimo corazón. Has estado dando a otros sin parar, así que date ahora un poco a ti. Después del trabajo, prueba un pequeño ritual para dejar el trabajo: lávate la cara, cámbiate de ropa y dite: hoy ya hice suficiente.
+
+@09
+es? el fin de semana no me alcanza para recuperarme
+es? descanso todo el finde y el lunes sigo agotada
+es? dos días libres y sigo sin energía
+es= Si dos días libres no te recuperan, el cansancio se acumuló más allá de lo que un fin de semana puede llenar. Prueba a añadir pequeños descansos también en los días de trabajo, como cinco minutos cada dos horas, en lugar de esperar a recargar todo de golpe el fin de semana.
+
+@10
+es? esto es burnout
+es? cómo sé si estoy quemado
+es? tengo burnout o solo estoy cansada
+es= No puedo decírtelo yo, pero las personas con burnout suelen describir tres cosas: agotamiento del cuerpo y la mente, sentirse lejos de su trabajo y sentir que rinden menos. El test de burnout de abajo puede darte una idea más clara. Es una primera autoevaluación, no es un diagnóstico.

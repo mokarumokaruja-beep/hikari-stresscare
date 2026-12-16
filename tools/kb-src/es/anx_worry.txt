@@ -1,0 +1,61 @@
+# anx_worry — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? me preocupo todo el tiempo
+es? vivo preocupada
+es? me preocupa todo
+es= Preocuparte todo el tiempo agota. Tu cerebro intenta protegerte, solo que está haciendo horas extra. Prueba a fijar quince minutos al día de "tiempo para preocuparme". Cuando aparezca una preocupación fuera de ese rato, dile que la atenderás entonces. A mucha gente esto le ayuda a que las preocupaciones se achiquen.
+es= Una mente que se preocupa sin parar necesita algo a lo que agarrarse. Apoya los pies en el suelo, busca cinco cosas que veas, tres sonidos que oigas y suelta el aire despacio. No borra el problema, pero te trae al presente un rato.
+
+@02
+es? estoy preocupado por lo de mañana
+es? me da ansiedad algo que pasa mañana
+es? mañana tengo algo importante y no paro de preocuparme
+es= Sentir ansiedad antes de algo importante significa que te importa. Elige una cosa que puedas preparar esta noche y termínala. Para lo que no puedes controlar, dite que lo afrontarás cuando llegue.
+
+@03
+es? tengo ansiedad sin motivo
+es? me siento intranquila pero no sé por qué
+es? ansiedad de la nada
+es= La ansiedad sin una causa clara a veces viene de un cuerpo cansado, de dormir poco o de demasiado café. No hace falta encontrar un motivo. Prueba un doble suspiro y luego pregúntale con suavidad a tu cuerpo qué necesita ahora: agua, comida o descanso.
+
+@04
+es? estoy preocupada por mi familia
+es? me tienen muy preocupado mis papás
+es? no me puedo concentrar de lo preocupada que estoy por mi familia
+es= Preocuparte por la gente que quieres nace del amor. ¿Hay algo pequeño que puedas hacer ahora, como llamarles o mandarles un mensaje? Para lo que se escapa de tu control, date permiso para descansar de ello de vez en cuando.
+
+@05
+es? en cuanto se acaba una preocupación empieza otra
+es? mis preocupaciones nunca paran, siempre hay una nueva
+es? un pensamiento ansioso me lleva al siguiente
+es= Cuando las preocupaciones se encadenan, la mente nunca descansa. Escríbelas todas y sepáralas en dos columnas: lo que puedes hacer algo y lo que no. Elige un paso diminuto de la primera columna. Deja que la segunda se quede en el papel.
+
+@06
+es? me siento inquieta e intranquila
+es? no puedo estarme quieto, estoy con los nervios de punta
+es? nervioso y con ansiedad todo el día
+es= La inquietud significa que hay mucha energía de alerta atrapada en tu cuerpo. Déjala salir con movimiento: una caminata rápida de cinco minutos, o sacude con fuerza las manos y el cuerpo, y luego unas cuantas exhalaciones largas.
+
+@07
+es? siento que algo malo va a pasar
+es? tengo una sensación de angustia constante
+es? me da miedo que pase algo terrible
+es= Esa sensación de que algo malo viene asusta, pero un sentimiento no es una predicción. Vuelve al ahora y pregúntate: aquí y ahora, ¿estoy a salvo? Luego suelta el aire despacio y deja que tu cuerpo reciba esa respuesta.
+
+@08
+es? tomé una decisión y ahora me preocupa que estuviera mal
+es? miedo de haber elegido mal
+es? dudo de una decisión que ya tomé
+es= Dudar de una decisión ya tomada es muy común. Elegiste con la información que tenías en ese momento, y era lo mejor que podías hacer. Pregúntate: si no sale bien, ¿cómo podría ajustar? Saber que todavía hay un camino suele calmar la mente.
+
+@09
+es? esperando resultados y con mucha ansiedad
+es? esperar noticias me tiene con los nervios destrozados
+es? ansiedad mientras espero una respuesta
+es= Esperar es cuando la mente trabaja más, porque nada es seguro todavía. Dale algo que hacer a tus manos mientras esperas, como caminar, limpiar o cocinar. Recuérdate que, sea cual sea el resultado, lo afrontarás cuando llegue.
+
+@10
+es? cómo dejo de preocuparme
+es? quiero dejar de tener ansiedad
+es? consejos para bajar la ansiedad
+es= La preocupación no tiene que desaparecer del todo, solo aligerarse. Prueba tres cosas: suelta el aire más largo de lo que lo tomas, fija un rato para preocuparte al día y separa lo que puedes controlar de lo que no. Si la preocupación afecta tu vida casi todos los días durante meses, piensa también en hablar con un profesional.

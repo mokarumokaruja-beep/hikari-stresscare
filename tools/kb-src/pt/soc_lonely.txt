@@ -1,0 +1,62 @@
+# soc_lonely — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? me sinto sozinha
+pt? tô muito sozinho
+pt? me sentindo muito só ultimamente
+pt= Que bom que você me contou. A solidão não quer dizer que tem algo errado com você. É um sinal de que seu coração precisa de conexão, como a fome avisa que você precisa de comida. Tem alguém para quem você poderia dar um oi hoje, nem que seja uma linha?
+pt= {s} Estou aqui, mas sou só um bichinho de um jogo. Se conectar com uma pessoa de verdade, mesmo mandando uma foto ou uma figurinha, pode ajudar muito o seu coração. Quer tentar mandar uma carta gentil para alguém?
+
+@02
+pt? me sinto sozinha mesmo perto das pessoas
+pt? cercado de gente mas ainda me sinto só
+pt? tenho amigos mas ainda me sinto sozinha
+pt= Sentir solidão no meio de muita gente pode doer mais do que estar sem ninguém, porque o que falta não é gente, é sentir compreensão. Escolha uma pessoa que te passe segurança e divida algo verdadeiro com ela, mesmo que pouco. A proximidade muitas vezes começa aí.
+
+@03
+pt? não tenho ninguém pra conversar
+pt? não tem ninguém com quem eu possa falar
+pt? ninguém me escuta
+pt= Sentir que não tem ninguém para conversar é muito solitário. Eu estou te ouvindo agora, mas você também merece pessoas de verdade. Tem alguém que já foi gentil com você, uma amizade antiga, um parente, um colega de trabalho? Se ninguém vier à mente, as linhas de saúde mental também têm pessoas prontas para ouvir.
+
+@04
+pt? me sinto sozinha nos fins de semana
+pt? ninguém pra sair nas minhas folgas
+pt? feriado me deixa solitário
+pt= Folgas muito quietas podem deixar a solidão mais alta. Planeje com antecedência algo pequeno perto de gente, como um café de sempre, uma aula curta ou uma ligação com a família. Mesmo sem conversa profunda, estar perto de pessoas ajuda.
+
+@05
+pt? me mudei pra outra cidade e não conheço ninguém
+pt? morando sozinha num lugar novo e tá solitário
+pt? cidade nova, ainda sem amigos
+pt= Recomeçar num lugar onde você não conhece ninguém é naturalmente solitário. Tente ir com frequência aos mesmos lugares, uma lanchonete favorita, uma academia, um parque. Ver os mesmos rostos é como a familiaridade começa. E não esqueça de ligar para casa também.
+
+@06
+pt? todos os meus amigos tão ocupados demais
+pt? ninguém tem tempo pra mim
+pt? cada um tem sua vida e eu fico sozinha
+pt= Quando os amigos estão ocupados, é fácil sentir que te esqueceram, mas muitas vezes eles também estão esgotados com a própria vida. Tente um convite leve, fácil de aceitar: "Um almoço rápido semana que vem, meia hora?" Planos curtos são mais fáceis de aceitar do que planos grandes.
+
+@07
+pt? tão sozinha hoje à noite
+pt? tarde da noite me sinto completamente sozinho
+pt? a solidão pesa mais à noite
+pt= Noites quietas deixam mesmo a solidão mais afiada. Hoje, se agasalhe, coloque algum som suave para fazer companhia e escreva uma mensagem para alguém. Você pode mandar amanhã de manhã. Os sentimentos da noite costumam ser mais pesados do que os do dia.
+
+@08
+pt? sinto que ninguém se importa comigo
+pt? ninguém liga se eu tô por perto ou não
+pt? ninguém ia perceber se eu não estivesse aqui
+pt= Sentir que ninguém se importa dói de verdade, e que bom que você disse isso. A solidão gosta de dizer que ninguém se importa, mas nem sempre ela fala a verdade. Fale com uma pessoa hoje e veja como ela responde. Se o seu coração estiver muito pesado, o botão de ajuda está sempre ali.
+
+@09
+pt? me sinto sozinha no meu relacionamento
+pt? tenho namorada mas ainda me sinto só
+pt? casada mas solitária
+pt= Sentir solidão ao lado de alguém confunde e dói. Às vezes a vida fica tão corrida que a gente esquece de se conectar. Chame a pessoa para fazer algo pequeno juntos, sem celular, por quinze minutos. Ou diga com sinceridade: "Sinto falta de quando a gente conversava de verdade".
+
+@10
+pt? como me sentir menos sozinha
+pt? quero me sentir conectado com as pessoas
+pt? como parar de me sentir tão só
+pt? ninguém me entende
+pt= A conexão cresce com coisas pequenas repetidas: cumprimentar sempre as mesmas pessoas, participar de atividades com interesses em comum e se abrir um pouco de cada vez. Tente começar hoje com uma carta gentil ou uma mensagem para alguém.

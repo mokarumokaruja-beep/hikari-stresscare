@@ -1,0 +1,65 @@
+# self_critic — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? me sinto tão burra
+pt? sou um idiota
+pt? por que eu sou tão burro
+pt= ~a Parece que a voz na sua cabeça está sendo muito dura. Tente perceber: "ah, o crítico de novo", e agradeça baixinho por ele tentar te proteger. A voz pode ser alta sem ser verdade.
+pt= ~c Parece que a voz na sua cabeça está sendo muito dura. "Burro" coloca um rótulo na sua pessoa inteira por causa de uma coisa só. Tente uma frase mais precisa, tipo "desta vez errei uma coisa", e veja se parece diferente.
+
+@02
+pt? sinto que não sou boa o suficiente
+pt? não importa o que eu faça, nunca é suficiente
+pt? nunca vou ser bom o bastante
+pt= Sentir que não é suficiente é algo que muita gente carrega em silêncio. Você não está só nisso. Coloque a mão no peito e diga devagar para você: isso está difícil agora, muita gente se sente assim, que eu possa ser um pouco gentil comigo.
+
+@03
+pt? minha voz interior é muito cruel
+pt? faço bullying comigo mesma o dia todo na cabeça
+pt? sou muito mau comigo mesmo
+pt= ~a O crítico interno é como um rádio ligado. Talvez você não consiga desligar, mas pode diminuir a importância dele. Dê um apelido, tipo "a professora chata", e quando ela falar, diga "ah, a professora voltou", e volte para o que importa.
+pt= ~c O crítico interno é como um rádio ligado. Escreva a frase que ele mais repete e se pergunte: se minha melhor amiga dissesse isso dela mesma, eu concordaria? Escreva ao lado uma frase mais justa.
+
+@04
+pt? tudo é culpa minha
+pt? sempre me culpo
+pt? sinto que estrago tudo
+pt= ~a Acreditar que tudo é culpa sua é muito peso para carregar sem ajuda. Perceba isso como um pensamento e coloque de lado por um momento. Depois se pergunte: que coisa pequena eu poderia fazer agora que combine com a pessoa que eu quero ser?
+pt= ~c Acreditar que tudo é culpa sua é muito peso para carregar sem ajuda. Desenhe um círculo e divida entre tudo que influenciou: outras pessoas, o momento, a sorte, a situação. Depois veja o tamanho real da sua parte.
+
+@05
+pt? não consigo me perdoar
+pt? ainda tô com raiva de mim pelo meu erro
+pt? como eu me perdoo
+pt= Se perdoar não quer dizer fingir que não importou. Quer dizer se permitir seguir em frente. Tente escrever uma carta para você daquela época, como uma amizade carinhosa faria: reconheça o que aconteceu e diga o que você aprendeu desde então.
+
+@06
+pt? me comparar me faz sentir que não valho nada
+pt? todo mundo é melhor do que eu
+pt? olho pros outros e me sinto um perdedor
+pt= ~a Quando a gente se compara, a mente coloca o melhor lado de alguém contra o nosso lado mais cansado. Perceba esse pensamento, depois volte e se pergunte: para onde eu quero crescer hoje, do meu jeito?
+pt= ~c Quando a gente se compara, a mente coloca o melhor lado de alguém contra o nosso lado mais cansado. Se pergunte: eu conheço mesmo a história inteira dessa pessoa? Depois tente comparar o você de hoje com o você de um ano atrás.
+
+@07
+pt? me sinto um fracasso
+pt? sou um fracasso total
+pt? fracassei em tudo
+pt= ~a Se sentir um fracasso pesa demais, e que bom que você me contou. Tente separar: "Estou tendo o pensamento de que sou um fracasso". Pensamentos vêm e vão, e você ainda pode escolher hoje uma coisinha que importa.
+pt= ~c Se sentir um fracasso pesa demais, e que bom que você me contou. "Um fracasso em tudo" é pensamento de tudo ou nada. Tente lembrar três coisas que você atravessou ou conseguiu, mesmo pequenas.
+
+@08
+pt? odeio como eu agi
+pt? não suporto o que eu fiz
+pt? tenho nojo de como me comportei
+pt= Se sentir mal pelo que fez mostra que você tem valores com os quais quer viver. Uma atitude não é tudo o que você é. Se pergunte: se eu quisesse reparar ou fazer melhor, qual é o primeiro passo pequeno? E seja gentil com você pelo caminho.
+
+@09
+pt? nunca sinto orgulho de mim
+pt? mesmo quando dá certo não sinto orgulho
+pt? nunca me dou crédito
+pt= Se a gente nunca para para se reconhecer, as conquistas passam como se nunca tivessem existido. Antes de dormir, escreva uma coisinha que você fez bem hoje e leia baixinho em voz alta. Pode parecer estranho no começo, mas seu coração vai se acostumando.
+
+@10
+pt? como ser mais gentil comigo
+pt? como parar de ser tão dura comigo mesma
+pt? quero aprender a me amar
+pt= Que bom que você quer ser mais gentil com você. Pratique três passinhos: perceba que isso está difícil, lembre que todo mundo passa por dificuldades às vezes, e fale com você como falaria com alguém muito querido. Uma vez por dia basta, e seu coração vai amolecer aos poucos.

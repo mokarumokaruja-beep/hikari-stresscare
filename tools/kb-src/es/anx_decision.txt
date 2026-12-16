@@ -1,0 +1,19 @@
+# anx_decision — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? no puedo tomar una decisión
+es? no me decido y me estoy volviendo loca
+es? no sé qué opción elegir
+es? no sé si cambiarme de trabajo o quedarme
+es= Dar vueltas entre varias opciones sin decidirte agota mucho la mente. Escribe cada opción y hazte una sola pregunta: ¿cuál se acerca más a lo que de verdad me importa? Luego ponte un plazo claro, como este viernes. Una decisión suficientemente buena ya es buena.
+
+@02
+es? me da miedo elegir mal
+es? tengo miedo de arrepentirme elija lo que elija
+es? me aterra equivocarme de opción
+es= El miedo a elegir mal nace de querer que tu vida vaya bien. La mayoría de las decisiones no son para siempre, y puedes ajustar si algo no encaja. Prueba a lanzar una moneda, no para que decida ella, sino para notar de qué lado esperas en secreto que caiga.
+
+@04
+es? me arrepiento de una decisión que tomé
+es? si pudiera volver atrás elegiría distinto
+es? no dejo de pensar en el camino que no tomé
+es= Mirar atrás con arrepentimiento pesa. Pero en ese momento decidiste con la información y la energía que tenías. Prueba a escribirle una carta corta y comprensiva a ese tú del pasado, y luego pregúntate qué quieres hacer ahora, desde donde estás hoy.

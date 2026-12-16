@@ -1,0 +1,18 @@
+# care_therapy_first — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? nervosa com minha primeira consulta de terapia
+pt? vou no psicólogo pela primeira vez e tô com medo
+pt? primeira sessão amanhã e tô ansioso
+pt= Ficar com frio na barriga antes da primeira consulta é muito normal, e decidir ir já é corajoso. Profissionais recebem pessoas nervosas todo dia, então você pode simplesmente dizer: "Estou com muito frio na barriga". Antes de entrar, dê dois suspiros longos.
+
+@02
+pt? não sei o que falar pro terapeuta
+pt? sobre o que eu falo na primeira sessão
+pt? medo de não conseguir me explicar direito
+pt= Você não precisa explicar perfeitamente. Anote três coisas no celular: o que mais pesa em você, há quanto tempo isso acontece e como afeta sua vida. Você pode ler suas anotações. O profissional vai ajudar com perguntas, então você não precisa ter todas as respostas antes.
+
+@05
+pt? preocupada com a privacidade se eu for na terapia
+pt? meu trabalho vai ficar sabendo se eu for no psicólogo
+pt? o que eu conto pro psicólogo é sigiloso
+pt= Se preocupar com privacidade é muito compreensível. Informação de saúde é um dado pessoal sensível. Pergunte direto ao serviço, logo no início, como guardam e usam suas informações e quem pode ver. Perguntar é seu direito.

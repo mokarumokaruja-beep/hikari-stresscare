@@ -1,0 +1,30 @@
+# mood_crying — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? tengo ganas de llorar
+es? quiero llorar
+es? estoy a punto de ponerme a llorar
+es= Si quieres llorar, está bien llorar. Las lágrimas son una forma en que el cuerpo suelta lo pesado, no una debilidad. Estoy aquí. Después, bebe un vaso de agua y respira despacio para que tu cuerpo descanse.
+
+@03
+es? lloré en el trabajo
+es? me puse a llorar en la oficina
+es? se me salieron las lágrimas delante de mi jefe y me da muchísima vergüenza
+es= Llorar en el trabajo puede dar vergüenza, pero significa que llevas mucho encima, no que seas poco profesional. La mayoría de la gente entiende más de lo que crees. Por ahora, suelta el aire largo y pregúntate qué ha sido lo más pesado últimamente.
+
+@04
+es? no puedo parar de llorar
+es? llevo horas llorando
+es? las lágrimas no paran
+es= Llorar tanto que no puedes parar agota el cuerpo y el corazón. No tienes que obligarte a parar. Pon una mano en el pecho, suelta el aire más largo de lo que lo tomas y bebe agua fresca a sorbos. Tu cuerpo se calmará a su ritmo. Estoy aquí, y si puedes, pide a alguien de confianza que te acompañe.
+
+@05
+es? lloro sin motivo
+es? no paro de llorar y no sé por qué
+es? últimamente lloro por cualquier cosa
+es= Las lágrimas sin un motivo claro muchas veces son cansancio acumulado que se desborda. No necesitas la respuesta ahora. Abraza una almohada o envuélvete en una manta calentita para que tu cuerpo se sienta a salvo. Si llevas más de dos semanas llorando casi todos los días, compártelo con alguien de confianza, por favor.
+
+@07
+es? lloro todas las noches antes de dormir
+es? acabo llorando sola por la noche
+es? muchas noches me duermo llorando
+es= Llorar sin compañía cada noche suena muy cansado. La noche es cuando sale lo que se aguanta todo el día. Inhala contando cuatro y exhala contando seis, y dite que está bien. Y si puedes, cuéntaselo a alguien de tu vida, por favor.

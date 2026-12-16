@@ -1,0 +1,18 @@
+# care_support_friend — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? minha amiga tá com depressão, como posso ajudar
+pt? quero ajudar um amigo que tá muito pra baixo
+pt? meu namorado tá pra baixo faz semanas e tô preocupada
+pt= Que bonito você se importar tanto. Escutar sem correr para resolver ajuda muito. Tente perguntar "Como você está de verdade? Estou aqui" e só escute. Se a pessoa está assim há muito tempo, sugira com carinho conversar com um profissional, ou se ofereça para ir junto.
+
+@03
+pt? como consolar alguém que tá chorando
+pt? sou péssimo pra consolar as pessoas
+pt? minha amiga tá chorando e não sei o que dizer
+pt= Você não precisa de palavras perfeitas. Só estar ali já ajuda muito. Tente dizer "Tudo bem chorar. Estou aqui", ofereça um lenço ou um pouco de água, e evite "não chora" ou "não é nada". Deixe a pessoa sentir sem pressa.
+
+@06
+pt? apoiar alguém tá me esgotando
+pt? tô exausta de sempre ouvir os problemas da minha amiga
+pt? todo mundo se apoia em mim mas ninguém pergunta como eu tô
+pt= Quem cuida dos outros também precisa de cuidado. Ficar sem energia não te faz uma pessoa menos boa. Diga com carinho "hoje estou sem energia e preciso de uma pausa", e procure alguém com quem dividir o que você sente.

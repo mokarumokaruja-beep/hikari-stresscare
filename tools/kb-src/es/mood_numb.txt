@@ -1,0 +1,18 @@
+# mood_numb — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? no siento nada
+es? me siento vacía por dentro
+es? estoy como anestesiado
+es= Sentirse sin sensaciones a veces es la forma en que la mente se apaga un rato después de demasiado cansancio. Empieza por los sentidos pequeños: sostén una taza caliente, nota tres sonidos a tu alrededor o camina con la brisa conmigo. Si esta sensación dura semanas, hablar con un profesional puede ayudar.
+
+@03
+es? solo voy por inercia
+es? me siento como un robot todos los días
+es? todos los días se me hacen iguales
+es= Vivir en piloto automático hasta que todos los días se parecen puede hacerte sentir lejos de ti. Añade hoy una cosa pequeña distinta, como una ruta nueva o una comida que nunca probaste. Si te has sentido así casi todos los días durante más de dos semanas, el cuestionario corto de abajo es una primera revisión, no es un diagnóstico.
+
+@10
+es? quiero volver a sentir algo
+es? extraño sentirme feliz o triste como antes
+es? quiero volver a sentirme viva
+es= Querer volver a sentir significa que una parte de ti sigue buscando la vida, y eso importa mucho. Prueba diez minutos de algo que antes disfrutabas, sin esperar que sea divertido. Los sentimientos suelen volver poco a poco. Contárselo a alguien de confianza o a un profesional también puede ayudar.

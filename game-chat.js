@@ -112,6 +112,8 @@ const HikariChat = (function () {
         if (lang === "ja") return /^(じゃない|ではない|ない|なく|ません)/.test(post);
         return false;
     }
+    // v31 kb es: English keys that are everyday words in another language ("yo" = I in Spanish, not a greeting)
+    const EN_FALSE_FRIENDS = { es: { yo: 1 } };
     function detect(text, lang) {
         const f = forms(text);
         if (!f.tight) return { intent: "unknown", score: 0 };
@@ -120,6 +122,7 @@ const HikariChat = (function () {
         const hits = {};
         langs.forEach(function (lg) {
             compile(lg).forEach(function (e) {
+                if (lg === "en" && lang !== "en" && EN_FALSE_FRIENDS[lang] && EN_FALSE_FRIENDS[lang][e.k]) return;
                 if (SHORT_ONLY[e.intent]) {
                     // ใช่/ไม่: ทั้งข้อความต้องสั้นและขึ้นต้นด้วยคำนั้น
                     const whole = e.tight ? f.tight : f.spaced;
@@ -211,7 +214,8 @@ const HikariChat = (function () {
             th: /(ตบ|ต่อย|เตะ|ทำร้าย|ฆ่า|ขู่|ชก(?!าร)|ทุบ|บีบคอ|แทง|อยากตี|ตีหัว|ตีเขา|ตีมัน|ตีแฟน|ตีลูก|ตีแม่|ตีพ่อ|ตีฉัน|ตีเรา|โดนตี|ถูกตี|ไปตี|จะตี)/,
             en: /\b(hit|hits|hitting|slap\w*|punch\w*|kick\w*|beat|beats|beating|beaten|chok\w*|strangl\w*|stab\w*|kill\w*|murder\w*|threat\w*|hurt (him|her|them|someone|somebody|people|my|his|their)|weapon|knife|gun)\b/,
             zh: /(打我|打他|打她|打人|打死|杀|揍|威胁|伤害|掐)/, ja: /(殴|叩か|叩い|殺|蹴|脅|傷つけ)/,
-            es: /\b(pegar|pego|pega|pegue|golpe\w*|matar|mato|mata|amenaz\w*|bofet\w*)\b/, fr: /\b(frapp\w*|tu(er|e|es)|menac\w*|gifl\w*|cogn\w*)\b/,
+        // v31 kb es: "no pego ojo" (= no puedo dormir) no es violencia → pego(?! ojo)
+            es: /\b(pegar|pego(?! (un )?ojo)|pega|pegue|golpe\w*|matar|mato|mata|amenaz\w*|bofet\w*)\b/, fr: /\b(frapp\w*|tu(er|e|es)|menac\w*|gifl\w*|cogn\w*)\b/,
             pt: /\b(bat(er|e|i|eu)|matar|mato|matei|ameac\w*|socar|soco|agred\w*)\b/, ru: /(бь|бить|ударь|удар|убь|убить|угрож)/,
             hi: /(मारता|मारती|मारना|मारूं|मारूँ|पीट|धमकी|maar|peet)/, ar: /(يضرب|اضرب|ضرب|اقتل|يقتل|يهدد|تهديد)/
         };

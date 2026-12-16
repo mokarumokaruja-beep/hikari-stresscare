@@ -1,0 +1,24 @@
+# life_debt — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? minha dívida do cartão de crédito só cresce
+pt? tô afogada em dívida de cartão
+pt? não tô conseguindo pagar a fatura do cartão
+pt= Uma dívida de cartão que cresce todo mês pesa muito na cabeça. Escreva todas as dívidas com saldo e juros numa folha só. Ver o quadro inteiro muitas vezes deixa tudo menos assustador. Se estiver demais, existem serviços gratuitos de orientação sobre dívidas que você pode procurar.
+
+@02
+pt? cobrador não para de me ligar
+pt? tenho medo de atender o telefone por causa da cobrança
+pt? ligação de cobrança todo dia tá me estressando
+pt= O coração aperta toda vez que o telefone toca por causa de dívida. Isso estressa demais. Solte o ar longo primeiro, depois escolha um momento em que você se sinta com forças para ligar e combinar um plano de pagamento que dê para cumprir de verdade. Se te ameaçarem ou te assediarem, você não precisa encarar isso sem apoio. Dá para pedir ajuda.
+
+@06
+pt? tenho vergonha da minha dívida
+pt? não consigo contar pra ninguém que tô endividado
+pt? estar com dívida me faz sentir um fracasso
+pt= A vergonha faz a gente esconder a dívida, e isso deixa tudo mais pesado. Dívida é uma situação, não quem você é, e muita gente está passando pelo mesmo. Fale com você como falaria com um amigo endividado, e escolha uma pessoa de confiança para quem você poderia contar.
+
+@10
+pt? quero sair das dívidas
+pt? como começo a pagar minhas dívidas
+pt? quero um plano pra ficar livre das dívidas
+pt= Querer enfrentar suas dívidas é um passo corajoso. Comece por uma coisa, como pagar todos os mínimos em dia, e tente quitar primeiro a menor dívida para sentir que está andando. Para um plano mais claro, serviços gratuitos de orientação sobre dívidas podem ajudar.

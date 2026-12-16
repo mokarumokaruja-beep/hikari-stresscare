@@ -1,0 +1,24 @@
+# soc_say_no — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? minha amiga quer dinheiro emprestado e não consigo dizer não
+pt? um amigo vive pegando dinheiro emprestado e nunca devolve
+pt? sempre empresto dinheiro porque fico sem graça de dizer não
+pt= Dinheiro entre amigos traz muita culpa. Tente uma frase suave mas clara: "Também estou guardando dinheiro agora, então dessa vez não consigo emprestar mesmo". Não precisa de explicação longa. Cuidar do seu dinheiro não faz de você uma amizade ruim.
+
+@02
+pt? não consigo dizer não pra convite
+pt? saio mesmo exausta porque não consigo recusar
+pt? medo dos meus amigos ficarem chateados se eu não for
+pt= Ir em tudo por culpa mesmo com cansaço desgasta o corpo e o coração. Tente: "Dessa vez preciso descansar, me chama na próxima". Uma frase basta. Amizades de verdade costumam entender, e na próxima você chega com mais energia para dar.
+
+@08
+pt? tanto convite de casamento e não tenho dinheiro pro presente
+pt? casamento demais esse mês e os presentes tão acabando com meu bolso
+pt? me sinto pressionada a dar dinheiro em toda festa
+pt= Vários presentes de festa num mesmo mês pesam no bolso e no coração. Defina um orçamento mensal para presentes e dê dentro dele, sem se comparar com os outros. Se não puder ir, uma mensagem carinhosa e sincera também vale muito. Relacionamentos não se medem pelo presente.
+
+@10
+pt? como dizer não sem perder amigos
+pt? quero um jeito gentil de dizer não
+pt? sou muito people pleaser e quero aprender a dizer não
+pt= Dá para dizer "não" com carinho. Tente três partes: agradeça, diga que não pode e ofereça o que pode. "Valeu pelo convite. Dessa vez não dá, mas que tal um almoço semana que vem?" Se não estiver com a resposta pronta, tudo bem pedir um tempo para pensar.

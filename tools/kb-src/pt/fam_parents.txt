@@ -1,0 +1,61 @@
+# fam_parents — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? briguei com minha mãe
+pt? tive uma briga com meu pai
+pt? acabei de discutir com meus pais
+pt= Brigar com os pais pesa de um jeito especial, porque você ama eles e quer que te entendam. Primeiro se dê um tempo para esfriar, uma expiração longa ou uma caminhada curta. Quer me contar sobre o que foi a briga?
+pt= {s} Brigar com a família e continuar vendo todo dia é muito desconfortável. Você não precisa fazer as pazes na hora. Dê tempo para os dois lados se acalmarem e depois recomece com algo pequeno que não seja o assunto da briga.
+
+@02
+pt? meus pais não me entendem
+pt? não consigo fazer minha mãe me entender
+pt? meus pais nunca escutam o meu lado
+pt= Sentir que seus pais não te entendem é solitário e cansa. Muitas vezes eles veem as coisas pela experiência da geração deles. Tente escutar primeiro os motivos deles e depois conte o seu lado como sentimento, "eu sinto…", que costuma ser mais fácil de ouvir do que um debate.
+
+@03
+pt? meus pais criticam todas as minhas escolhas
+pt? minha mãe desaprova tudo que eu decido
+pt? meus pais sempre julgam minha vida
+pt= Receber crítica em cada escolha pode abalar sua confiança. Muita crítica dos pais vem da preocupação, mesmo quando é dita com dureza demais. Tente dizer com calma: "Valeu por se preocupar, mas essa eu queria decidir por conta própria", e dê tempo para eles se acostumarem.
+
+@04
+pt? meus pais me comparam com os outros
+pt? minha mãe sempre me compara com meus primos
+pt? meus pais dizem que meu irmão é melhor
+pt= Comparação machuca fundo, porque faz você sentir que não é suficiente. Mas seu valor não se mede competindo com ninguém. Escreva três coisas em você das quais você se orgulha. Quando der, conte para seus pais como as comparações te fazem sentir.
+
+@05
+pt? sou adulta mas meus pais ainda controlam minha vida
+pt? meus pais não me deixam tomar minhas próprias decisões
+pt? minha mãe me trata como criança
+pt= Ser uma pessoa adulta e ainda sentir controle em cima sufoca. Dá para amar seus pais e querer sua própria vida ao mesmo tempo. Comece por decisões pequenas que você pode tomar, e compartilhe com eles quando derem certo. A confiança costuma crescer passo a passo.
+
+@06
+pt? minha mãe pega no meu pé todo dia
+pt? meu pai não para de reclamar de mim
+pt? toda vez que vou pra casa meus pais ficam enchendo
+pt= Ouvir reclamação todo dia esgota muito. Se dê um pequeno respiro depois, uma caminhada ou algumas expirações longas. Se o mesmo assunto volta sempre, tente perguntar num momento calmo o que realmente preocupa eles.
+
+@07
+pt? não consigo conversar abertamente com meus pais
+pt? escondo tudo da minha família
+pt? com meus pais a gente só fala de coisa superficial
+pt= Querer proximidade e não conseguir se abrir é solitário. Muitas famílias não estão acostumadas a falar de sentimentos. Comece com algo pequeno e seguro, como contar um momento bom do seu dia ou perguntar como era a vida deles quando eram jovens. A proximidade muitas vezes começa aí.
+
+@08
+pt? meus pais brigam muito entre eles
+pt? minha mãe e meu pai discutem o tempo todo
+pt? tô estressado porque meus pais não se dão bem
+pt= Ver pessoas que você ama brigando costuma deixar o coração inquieto. Não cabe a você consertar a relação dos seus pais. Cuide de você com um cantinho tranquilo ou um tempo fora de casa. Se alguém estiver se machucando fisicamente ou você não se sentir em segurança, procure ajuda agora mesmo, por favor.
+
+@09
+pt? me sinto culpada depois de brigar com minha mãe
+pt? me sinto um filho ruim por brigar com meu pai
+pt? falei coisas pesadas pros meus pais e me arrependo
+pt= Sentir culpa depois de uma briga mostra o quanto você ama e respeita seus pais. Isso não faz de você um filho ruim, nem uma filha ruim. Peça desculpas pela parte dura, talvez com uma mensagem curta ou cozinhando algo para eles. Em muitas famílias, as pazes vêm mais por gestos do que por palavras.
+
+@10
+pt? quero ter uma relação melhor com meus pais
+pt? como me aproximar mais da minha mãe
+pt? como me comunicar melhor com meus pais
+pt= Que bonito você querer cuidar dessa relação. Comece com momentos pequenos sem nada para resolver, uma refeição juntos ou uma ligação curta de vez em quando. A proximidade se constrói mais com pequenos momentos leves do que com uma grande conversa.

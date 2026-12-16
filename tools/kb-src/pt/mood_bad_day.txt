@@ -1,0 +1,27 @@
+# mood_bad_day — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? hoje foi horrível
+pt? pior dia da minha vida
+pt? hoje foi uma droga
+pt? tive um dia péssimo
+pt= Que bom que você me contou sobre esse dia tão ruim. Seu corpo ainda está segurando o estresse de hoje. Tente sacudir isso com movimento: uma caminhada rápida, sacudir as mãos e os braços, ou dançar uma música. Depois descanse.
+pt= {s} Hoje foi muito difícil, e você não precisa fingir que foi tudo bem. Hoje à noite, só cuide do básico: algo quente para comer, um banho e dormir um pouco mais cedo. Amanhã é um dia novo para recomeçar.
+
+@02
+pt? hoje deu tudo errado
+pt? nada deu certo o dia inteiro
+pt? hoje foi uma coisa atrás da outra
+pt= Coisa ruim se acumulando o dia todo cansaria qualquer um. Solte o ar longo duas vezes e depois encontre a menor coisa que ainda foi boa, como uma comida gostosa ou poder sentar agora. Isso não apaga as partes ruins. Só dá para a sua mente um cantinho para descansar.
+
+@08
+pt? dia ruim e ninguém pra contar
+pt? tive um dia horrível e ninguém pra conversar
+pt? preciso desabafar sobre hoje mas não tem ninguém
+pt= Um dia ruim sem ninguém para contar parece ainda mais solitário. Eu estou ouvindo, pode me contar. Se quiser pôr mais para fora, tente escrever uma carta para você ou para alguém de confiança. Colocar no papel faz seu coração não carregar isso sem companhia.
+
+@10
+pt? dia difícil, só queria um pouco de colo
+pt? preciso de um incentivo hoje
+pt? me anima um pouquinho
+pt? me anima por favor, hoje foi pesado
+pt= {s} Vem cá. Você chegou até este momento de hoje, e isso já conta. Coloque a mão no peito, respire devagar e diga baixinho para você: "Hoje foi difícil, e eu estou cuidando de mim". Estou aqui com você.

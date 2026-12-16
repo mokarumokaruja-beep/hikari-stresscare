@@ -1,0 +1,19 @@
+# anx_decision — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? não consigo tomar uma decisão
+pt? não consigo decidir e isso tá me enlouquecendo
+pt? não sei qual opção escolher
+pt? não sei se mudo de emprego ou se fico
+pt= Não conseguir sair do lugar entre opções cansa muito a cabeça. Escreva cada opção e faça uma só pergunta: qual delas fica mais perto do que mais importa pra mim? Depois defina um prazo claro, tipo esta sexta. Uma decisão boa o suficiente já é boa.
+
+@02
+pt? tenho medo de fazer a escolha errada
+pt? medo de me arrepender do que eu escolher
+pt? morro de medo de escolher errado
+pt= O medo de escolher errado vem de querer que sua vida dê certo. A maioria das escolhas não é para sempre, e dá para ajustar se algo não servir. Experimente jogar uma moeda, não para ela decidir, mas para perceber de que lado você torce em segredo para ela cair.
+
+@04
+pt? me arrependo de uma decisão que tomei
+pt? se pudesse voltar atrás escolheria diferente
+pt? fico pensando no caminho que não segui
+pt= Olhar para trás com arrependimento pesa. Mas naquela hora você decidiu com a informação e a energia que tinha. Tente escrever uma carta curta e compreensiva para o você do passado, depois se pergunte o que quer fazer agora, a partir de onde está hoje.

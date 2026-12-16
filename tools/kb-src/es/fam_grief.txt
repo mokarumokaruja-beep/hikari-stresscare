@@ -1,0 +1,18 @@
+# fam_grief — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? mi papá acaba de fallecer
+es? perdí a mi mamá y no lo puedo aceptar
+es? mi abuela murió hace poco y la extraño muchísimo
+es= Lo siento de verdad. Perder a alguien que quieres es un dolor que ninguna palabra puede abarcar. No hay prisa por estar bien, ni una forma correcta o incorrecta de vivir el duelo. Intenta estar cerca de otras personas que también querían a esa persona y compartir recuerdos sobre ella.
+
+@03
+es? creía que ya estaba bien pero el duelo volvió
+es? hay días que estoy bien y días que lo extraño muchísimo
+es? ya pasaron meses y sigo de duelo
+es= El duelo muchas veces llega en olas, sube y baja. No significa que estés retrocediendo. Cuando llegue una ola, respira despacio y deja que pase a través de ti. Si sigue tan pesado que el día a día cuesta durante mucho tiempo, hablar con un profesional puede ayudar mucho.
+
+@05
+es? nunca pude despedirme
+es? hay cosas que me hubiera gustado decirle
+es? me arrepiento de no haberla visitado más
+es= Las palabras no dichas suelen quedarse con nosotros, y ese sentimiento nace del amor. Prueba a escribirle una carta con todo lo que te hubiera gustado decir. Puedes guardarla o dejarla en un lugar con significado. A mucha gente escribir le ayuda a despedirse.

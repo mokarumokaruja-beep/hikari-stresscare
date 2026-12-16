@@ -1,0 +1,24 @@
+# sleep_wake_night — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? me despierto a las 3 y no me vuelvo a dormir
+es? me despierto en mitad de la noche
+es? otra vez despierta a las tres de la mañana
+es= Despertarte de noche y no volver a dormirte es muy frustrante. Intenta no mirar el reloj. Inhala contando cuatro y exhala contando ocho, despacio, unas seis veces. Si pasa mucho rato y sigues sin dormir, levántate, siéntate en un lugar con poca luz y haz algo tranquilo, y vuelve a la cama cuando tengas sueño.
+
+@02
+es? me despierto muchas veces cada noche
+es? tengo el sueño muy cortado
+es? me despierto toda la noche
+es= El sueño entrecortado puede dejarte con la sensación de no haber dormido nada. Revisa primero lo básico: ¿el cuarto está bastante oscuro y fresco, tomaste café después de comer? Cuando te despiertes de noche, prueba a tensar y soltar los músculos por zonas, empezando por los pies.
+
+@03
+es? me despierto demasiado temprano
+es? me despierto a las 4 aunque esté cansado
+es? me despierto antes de la alarma todos los días
+es= Despertarte antes de lo que quieres y con cansancio hace el día largo y agotador. Toma algo de luz por la mañana y mantén las mismas horas de acostarte y levantarte cada día. Si despertarte temprano viene con el ánimo bajo durante más de dos semanas, un pequeño autotest o hablar con alguien de confianza puede ayudar.
+
+@09
+es? me despierto de noche preocupada
+es? me despierto y enseguida empiezo a estresarme
+es? me despierto de madrugada con la cabeza a mil por el trabajo
+es= Despertarte de noche y encontrar la preocupación esperándote significa que tu mente nunca descansa del todo. Ten papel junto a la cama, escribe la preocupación en una línea y dite: "Lo miro mañana". Luego inhala contando cuatro y exhala contando ocho.

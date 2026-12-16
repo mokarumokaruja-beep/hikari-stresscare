@@ -1,0 +1,61 @@
+# life_money — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? tô estressada com dinheiro
+pt? a preocupação com grana tá me estressando
+pt? o estresse financeiro tá acabando comigo
+pt= Estresse com dinheiro pesa de um jeito especial porque mexe com nossa sensação de segurança. Você não está só, muita gente passa por isso. Comece pelo menor passo, como anotar as contas obrigatórias deste mês. Ver com clareza costuma acalmar a mente.
+pt= {s} Preocupação com dinheiro pode tirar o sono. Separe o que dá para fazer hoje do que precisa esperar, e faça só uma coisa da primeira pilha. Para o resto, solte o ar devagar e lembre que você vai resolver um passo de cada vez.
+
+@02
+pt? meu salário acaba antes do fim do mês
+pt? todo mês fico sem grana antes do pagamento
+pt? o dinheiro nunca dura até o próximo salário
+pt= Ficar sem dinheiro antes do pagamento traz a mesma preocupação todo mês. Tente ver para onde o dinheiro vai: anote seus gastos por uma semana sem se julgar, só para ter o retrato. Depois escolha uma coisa fácil de ajustar.
+
+@03
+pt? não tenho nenhuma reserva
+pt? não tenho reserva de emergência e isso me assusta
+pt? se eu perder o emprego não aguento um mês
+pt= Não ter uma reserva pode trazer muita insegurança, e não é motivo de vergonha. Muita gente está na mesma situação. Comece a guardar de um jeito bem pequeno, uma moeda por dia ou um pedacinho sempre que entra dinheiro. Pouco mas constante pode ajudar você a sentir mais estabilidade.
+
+@04
+pt? apareceu um gasto grande inesperado
+pt? meu carro quebrou e não tenho como pagar
+pt? conta de emergência e não sei como pagar
+pt= Um gasto grande de surpresa é um susto, e o estresse é natural. Solte o ar devagar primeiro, depois olhe as opções uma por uma: perguntar sobre parcelamento, comparar preços ou pedir apoio a alguém de confiança. Você não precisa decidir tudo hoje.
+
+@05
+pt? tenho medo de olhar minha conta do banco
+pt? evito ver meu saldo
+pt? não tenho coragem de olhar minhas finanças
+pt= Evitar por medo é muito comum, mas não saber costuma deixar a preocupação maior que a realidade. Sente com uma bebida quente, respire devagar e olhe por só cinco minutos. Não precisa resolver nada, só conhecer os números já é um passo corajoso.
+
+@06
+pt? dinheiro tá causando briga em casa
+pt? minha família briga por causa de dinheiro
+pt? problema com dinheiro tá estragando meu relacionamento
+pt= Dinheiro faz quem se ama discutir fácil, porque todo mundo está preocupado. Encontre um momento em que todos estejam calmos e comece com "A gente está no mesmo time" antes de entrar nos números. Sentir que é um time deixa a conversa mais leve.
+
+@07
+pt? ver a vida dos meus amigos me faz sentir pobre
+pt? gasto demais pra acompanhar meus amigos
+pt? comparar meu estilo de vida com o dos outros me estressa
+pt= Nas redes a gente costuma ver só o lado mais bonito da vida dos outros, não as dívidas ou o estresse por trás. Se pergunte com o que você quer gastar de verdade, no que importa para você. Gastar pelos seus próprios valores é mais leve do que gastar para acompanhar os outros.
+
+@08
+pt? compro quando tô estressada e depois me arrependo
+pt? compro coisas pra me sentir melhor e depois fico estressado com dinheiro
+pt? compra por estresse tá zerando minha conta
+pt= Comprar por estresse é a sua mente buscando conforto, então não precisa se dar bronca. Tente uma regrinha: antes de comprar, deixe no carrinho por vinte e quatro horas. Enquanto isso, tente outro jeito de relaxar, como uma caminhada ou algumas respirações lentas.
+
+@09
+pt? preocupada em pagar as contas este mês
+pt? aluguel, carro e cartão vencendo tudo junto
+pt? tanta conta que tenho medo de não conseguir pagar
+pt= Contas chegando juntas pesam muito. Escreva todas com as datas de vencimento e organize por necessidade. Se alguma parecer que vai atrasar, entre em contato antes do vencimento para perguntar as opções. Agir cedo costuma te dar mais escolhas.
+
+@10
+pt? como parar de me preocupar com dinheiro
+pt? como lidar com ansiedade financeira
+pt? quero ficar mais tranquila com minhas finanças
+pt= A preocupação com dinheiro diminui quando a gente se aproxima dela aos poucos em vez de fugir. Marque um encontro semanal de quinze minutos com o seu dinheiro e dê um passo pequeno a cada vez. Se as dívidas estão pesando, existem serviços oficiais e gratuitos de orientação sobre dívidas que valem a pena procurar.

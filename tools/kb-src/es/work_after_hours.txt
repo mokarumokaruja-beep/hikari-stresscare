@@ -1,0 +1,24 @@
+# work_after_hours — es translation. Brief: docs/CHAT-KB.md section 9.
+@02
+es? el grupo del trabajo no para nunca
+es? el chat del trabajo no deja de sonar fuera de horario
+es? el grupo de whatsapp del trabajo suena toda la noche
+es= Un grupo que nunca para hace sentir que el trabajo nunca termina. Prueba a silenciar el grupo fuera de horario y elegir un momento para revisarlo, como las nueve de la noche. Lo urgente de verdad suele llegar como llamada, no como mensaje en el grupo.
+
+@03
+es? siento que tengo que contestar los mensajes del trabajo al instante
+es? me da miedo no responder enseguida los mensajes del trabajo
+es? siempre contesto cosas del trabajo al momento, incluso de noche
+es= Sentir que tienes que responder al instante muchas veces viene de querer hacerlo bien y no fallarle a nadie. Prueba un pequeño experimento: espera diez minutos antes de contestar un mensaje que no es urgente. Suelta el aire largo y nota que nada se derrumba. La mayoría de las veces nadie nota la diferencia.
+
+@05
+es? de vacaciones pero sigo contestando mensajes del trabajo
+es? mi jefe me llama en mi día libre
+es? los mensajes del trabajo me arruinan las vacaciones
+es= Un día libre al que el trabajo sigue persiguiendo no es descanso de verdad. Antes de tu descanso, prueba a decirle al equipo que revisarás los mensajes una vez cada mañana, y pide a alguien que cubra lo urgente. Después de esa revisión, guarda el móvil en la mochila y deja que el resto del día sea tuyo.
+
+@10
+es? quiero poner un horario para responder cosas del trabajo
+es? cómo le digo a mi jefe que no contesto después de las seis
+es? cómo poner límites con los mensajes del trabajo
+es= Qué bien que quieras proteger tu tiempo. Prueba a decirlo suave pero claro: "Después de las seis puede que responda más tarde. Si es urgente, llámame, por favor". Luego mantenlo con constancia. La gente a tu alrededor suele adaptarse más rápido de lo que esperas.

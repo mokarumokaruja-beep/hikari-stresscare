@@ -1,0 +1,61 @@
+# love_breakup — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? acabei de terminar o namoro
+pt? a gente terminou
+pt? tô de coração partido depois do término
+pt= Sinto muito. Coração partido dói de verdade, no peito e às vezes no corpo também. Você não precisa ser forte agora. Pode chorar, pode sentir falta. Só cuide do básico: comer, dormir e ter alguém de confiança por perto. Quer me contar?
+pt= {s} Um término é uma perda real, e o coração precisa de tempo, como depois de perder qualquer coisa importante. Não existe prazo para se sentir melhor. Hoje, passar uma hora de cada vez já basta.
+
+@02
+pt? levei um pé na bunda
+pt? meu namorado terminou comigo
+pt? ele me largou
+pt= Levar um fora pode trazer muita dor e confusão. Você não vale menos porque esse relacionamento acabou. Coloque a mão no peito e diga com carinho para você: isso está doendo muito agora, e eu vou me cuidar aos pouquinhos.
+
+@03
+pt? eu terminei mas me sinto culpada
+pt? terminei com ele e ainda tô triste
+pt? fui eu que saí e me sinto péssimo
+pt= Mesmo quando a decisão foi sua, dá para sentir tristeza e culpa. Terminar algo que não estava bom não te torna cruel. Diga para você: eu decidi pelo que eu realmente sentia, e eu também tenho direito de viver o luto.
+
+@04
+pt? não paro de chorar desde o término
+pt? choro todo dia desde que a gente terminou
+pt? de coração partido e chorando o tempo todo
+pt= Chorar depois de um término é o jeito do coração ir soltando a dor aos poucos. Você não precisa se segurar. Depois, jogue uma água fresca no rosto, tome algo quente e se enrole em algo macio para o corpo se sentir acolhido. Se tiver alguém de confiança, peça para essa pessoa ficar com você.
+
+@05
+pt? sinto muita falta do meu ex
+pt? ainda sinto falta dele todo dia
+pt? quero voltar com meu ex
+pt= Sentir falta de alguém que importou é muito normal. Isso não quer dizer que você precisa voltar. Deixe a saudade ficar um pouco e depois se pergunte: sinto falta da pessoa, ou da sensação de ter alguém do lado? Às vezes o que o coração precisa também pode vir de outras pessoas ao seu redor.
+
+@06
+pt? meu ex já tá com outra pessoa
+pt? ele seguiu em frente muito rápido
+pt? vi meu ex postando com a nova namorada
+pt= Ver a pessoa com alguém novo é como apertar a ferida de novo. Essa dor faz sentido. Pense em dar um tempo das redes dela: silenciar ou deixar de seguir. Não porque você perdeu, mas porque seu coração merece espaço para se recuperar.
+
+@07
+pt? terminamos depois de anos juntos
+pt? um relacionamento longo acabou
+pt? cinco anos juntos e agora acabou
+pt= Terminar algo depois de muitos anos pode parecer reconstruir a vida inteira: rotina, amigos, o futuro que você imaginava. A confusão é natural. Vá criando pequenas rotinas suas, uma de cada vez, e deixe as pessoas que gostam de você ficarem por perto.
+
+@08
+pt? não consigo comer nem dormir desde o término
+pt? a decepção amorosa tirou meu apetite
+pt? desde que terminamos quase não durmo
+pt= A dor de um término pode mesmo afetar o corpo, inclusive o comer e o dormir. Tente comer pouquinho e várias vezes, como sopa ou fruta, e antes de dormir puxe o ar contando quatro e solte contando oito. Se passarem semanas e você ainda não conseguir comer ou dormir, converse com um médico ou um profissional, por favor.
+
+@09
+pt? tenho medo de nunca mais encontrar um amor
+pt? ninguém nunca mais vai me amar
+pt? tenho medo de ficar sozinha pra sempre
+pt= Depois de um término, o coração costuma dizer que nunca mais vai ter ninguém, porque ainda dói. Mas um sentimento de agora não é uma previsão do futuro. Pense nas pessoas que te amam agora, amigos, família. O amor tem muitas formas, e ainda tem espaço para ele na sua vida.
+
+@10
+pt? como superar meu ex
+pt? como superar um término
+pt? quero recomeçar depois do término
+pt= Superar não quer dizer esquecer. Quer dizer ir abrindo espaço para coisas novas na sua vida. Vá passo a passo: tome distância do contato, encha seus dias com pessoas e coisas de que você gosta, e se pergunte como quer que seja o seu próximo capítulo.

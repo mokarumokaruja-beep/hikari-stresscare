@@ -1,0 +1,61 @@
+# sleep_insomnia — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? não consigo dormir
+pt? não consigo pegar no sono
+pt? mais uma noite sem conseguir dormir
+pt= Não conseguir dormir é horrível. Tente comigo por um minuto: puxe o ar contando quatro e solte contando oito. Não tente dormir, só deixe o corpo descansar. Descansar assim também faz bem para o corpo.
+pt= {s} Em noites assim, tente largar a pressão de dormir. Diga para você: só ficar aqui descansando já basta. Quando a pressão diminui, o sono muitas vezes vem sozinho.
+
+@02
+pt? tô acordada na cama há horas
+pt? duas horas rolando na cama
+pt? a noite toda acordado na cama
+pt= Se já passaram uns vinte minutos sem dormir, levante e faça algo tranquilo com luz fraca, como ler um livro de papel, e volte para a cama quando sentir sono. Assim a cama volta a ser lugar de dormir, não de se preocupar.
+
+@03
+pt? tô cansada mas elétrica
+pt? exausto mas meu cérebro não desliga
+pt? com sono mas não consigo dormir
+pt= Cansaço com o corpo elétrico muitas vezes quer dizer que você ainda está no modo alerta do dia. Tente contrair e soltar os músculos uma parte de cada vez, dos dedos dos pés para cima, com expirações longas. Isso diz ao corpo que já é seguro descansar.
+
+@04
+pt? faz muitas noites que não durmo bem
+pt? uma semana de insônia toda noite
+pt? tô com insônia há semanas
+pt= Muitas noites dormindo mal desgastam o corpo e a mente. Tente acordar no mesmo horário toda manhã, mesmo depois de uma noite curta, e pegar um pouco de luz de manhã. Isso ajuda a reajustar seu relógio biológico. Se continuar por várias semanas, converse também com um médico, por favor.
+
+@05
+pt? tenho medo de não dormir de novo hoje
+pt? fico ansiosa quando vai chegando a hora de dormir
+pt? a preocupação com o sono me deixa acordado
+pt= O medo de não dormir pode por si só tirar o sono, um ciclo frustrante. Hoje, troque a meta de "preciso dormir" para "só vou descansar com conforto". Ficar em repouso também ajuda o corpo. Solte o ar devagar e deixe o sono vir quando estiver pronto.
+
+@06
+pt? meu horário de sono tá uma bagunça
+pt? durmo cada dia num horário
+pt? vou dormir às três da manhã e acordo meio-dia
+pt= Um horário de sono bagunçado pode ser ajustado aos poucos. Comece pelo horário de acordar: o mesmo todos os dias, e pegue luz do dia assim que levantar. O sono da noite vai se ajustando aos poucos. Não precisa mudar tudo de uma vez.
+
+@07
+pt? dormi quase nada e tô preocupada com amanhã
+pt? amanhã é um dia importante e não consigo dormir
+pt? dormi mal, medo de não render hoje
+pt= Dormir mal antes de um dia importante é muito comum. Uma noite curta não vai te impedir de passar pelo dia de amanhã. Diga para você: amanhã eu dou conta. Depois puxe o ar contando quatro e solte contando oito. Não precisa apressar o sono, descansar já basta.
+
+@08
+pt? trabalho de noite e não consigo dormir de dia
+pt? trabalho em turno e meu sono tá destruído
+pt? depois do plantão noturno não consigo dormir
+pt= Turno da noite quer dizer dormir contra o seu relógio biológico, então é compreensível que seja difícil. Deixe o quarto o mais escuro e fresco possível, use máscara de dormir, e use óculos escuros no caminho de casa para o corpo entender que é hora de dormir.
+
+@09
+pt? tá quente demais pra dormir
+pt? vizinho barulhento não me deixa dormir
+pt? o barulho lá fora não me deixa dormir
+pt= Barulho e calor atrapalham mesmo o sono. Tente tampões de ouvido, ou o zumbido suave de um ventilador para abafar os sons. Um banho morno uma hora antes de deitar ajuda o corpo a esfriar depois. Contrair e soltar os músculos também pode ajudar a relaxar.
+
+@10
+pt? alguma dica pra dormir mais rápido
+pt? como pegar no sono rápido
+pt? truques pra conseguir dormir
+pt= Algumas coisas ajudam: o mesmo horário de acordar todo dia, luz baixa e nada de celular na última hora, nada de café depois do começo da tarde, e levantar um pouco se não conseguir dormir. Hoje, comece só pela mais fácil.

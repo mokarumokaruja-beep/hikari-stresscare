@@ -1,0 +1,26 @@
+# study_exam — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? examen mañana y estoy en pánico
+es? tengo una prueba mañana y no terminé de estudiar
+es? final mañana y estoy histérica
+es? se viene un examen importante y estoy aterrado
+es= Tener el corazón acelerado la noche antes de un examen es muy normal. No necesitas repasarlo todo ahora. Elige los tres temas que más probablemente salgan, repasa solo esos y acuéstate a tu hora. Un cerebro descansado recuerda mucho mejor lo que estudiaste.
+
+@02
+es? en los exámenes me quedo en blanco
+es? estudié pero en el examen se me olvidó todo
+es? me bloqueo en las pruebas
+es= Quedarte en blanco en un examen pasa cuando el cuerpo está demasiado acelerado. No significa que no sepas la materia. La próxima vez, deja el bolígrafo, haz dos veces una doble inhalación y una exhalación larga, y salta primero a la pregunta más fácil. La memoria muchas veces vuelve sola.
+
+@04
+es? me da miedo reprobar el examen
+es? miedo de no aprobar la prueba
+es? me preocupa suspender
+es= ~c Tener miedo a reprobar muestra que esto te importa. Pregúntate: si de verdad no aprobara, ¿qué caminos seguirían abiertos? Un examen de recuperación, repetir la materia, pedir consejo al profe. Ver las opciones muchas veces achica el miedo.
+es= ~a El miedo a reprobar suena más fuerte justo antes de un examen. Prueba a decirte: "Mi mente me está contando otra vez la historia de que voy a reprobar", y vuelve a poner la atención en la página. Estudia solo veinticinco minutos y luego descansa cinco.
+
+@06
+es? el examen me salió fatal
+es? creo que suspendí el examen
+es? no pude contestar la mitad del examen
+es= Salir de un examen sintiendo que fue mal desinfla muchísimo. Todavía no tienes el resultado real, y la gente suele subestimarse justo después de una prueba. Date un pequeño premio por haber aguantado, como tu snack favorito o un paseo corto.

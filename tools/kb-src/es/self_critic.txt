@@ -1,0 +1,65 @@
+# self_critic — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? me siento tan estúpida
+es? soy un idiota
+es? por qué soy tan tonta
+es= ~a Parece que la voz de tu cabeza está siendo muy dura. Prueba a notarla: "ah, otra vez el crítico", y agradécele en voz baja que intente protegerte. La voz puede sonar fuerte sin ser verdad.
+es= ~c Parece que la voz de tu cabeza está siendo muy dura. "Estúpido" pone una etiqueta a todo tu ser por una sola cosa. Prueba una frase más exacta, como "esta vez me equivoqué en una cosa", y nota si se siente distinta.
+
+@02
+es? siento que no soy suficiente
+es? haga lo que haga nunca es suficiente
+es? nunca voy a ser suficiente
+es= Sentir que no eres suficiente es algo que mucha gente carga en silencio. No te pasa solo a ti. Pon una mano en el pecho y dite despacio: esto es difícil ahora, mucha gente se siente así, que pueda ser un poco amable conmigo.
+
+@03
+es? mi voz interior es muy dura
+es? me hago bullying en la cabeza todo el día
+es? soy muy cruel conmigo misma
+es= ~a El crítico interior es como una radio encendida. Quizá no puedas apagarla, pero puedes bajarle importancia. Ponle un apodo, como "la profe quisquillosa", y cuando hable, di "ah, volvió la profe", y vuelve a lo que importa.
+es= ~c El crítico interior es como una radio encendida. Escribe la frase que más repite y pregúntate: si mi mejor amiga dijera esto de sí misma, ¿le daría la razón? Escribe al lado una frase más justa.
+
+@04
+es? todo es culpa mía
+es? siempre me echo la culpa
+es? siento que lo arruino todo
+es= ~a Creer que todo es culpa tuya es mucho peso para cargar sin ayuda. Nótalo como un pensamiento y déjalo a un lado un momento. Luego pregúntate: ¿qué cosa pequeña podría hacer ahora que encaje con la persona que quiero ser?
+es= ~c Creer que todo es culpa tuya es mucho peso para cargar sin ayuda. Dibuja un círculo y divídelo entre todo lo que influyó: otras personas, el momento, la suerte, la situación. Luego mira qué tan grande es de verdad tu parte.
+
+@05
+es? no puedo perdonarme
+es? sigo enojada conmigo por mi error
+es? cómo me perdono a mí mismo
+es= Perdonarte no significa fingir que no importó. Significa permitirte seguir adelante. Prueba a escribirle una carta a tu yo de entonces, como lo haría una amistad cariñosa: reconoce lo que pasó y di lo que has aprendido desde entonces.
+
+@06
+es? compararme me hace sentir que no valgo nada
+es? todo el mundo es mejor que yo
+es? miro a los demás y me siento una perdedora
+es= ~a Cuando nos comparamos, la mente pone el mejor lado de alguien contra nuestro lado más cansado. Nota ese pensamiento, y luego vuelve y pregúntate: ¿hacia dónde quiero crecer hoy, a mi manera?
+es= ~c Cuando nos comparamos, la mente pone el mejor lado de alguien contra nuestro lado más cansado. Pregúntate: ¿de verdad conozco toda su historia? Luego prueba a compararte hoy con tu yo de hace un año.
+
+@07
+es? me siento un fracaso
+es? soy un fracaso total
+es? he fracasado en todo
+es= ~a Sentirse un fracaso pesa muchísimo, y gracias por contármelo. Prueba a separarlo: "Estoy teniendo el pensamiento de que soy un fracaso". Los pensamientos vienen y van, y aun así puedes elegir hoy una cosa pequeña que importe.
+es= ~c Sentirse un fracaso pesa muchísimo, y gracias por contármelo. "Un fracaso en todo" es pensamiento de todo o nada. Prueba a recordar tres cosas que has superado o logrado, aunque sean pequeñas.
+
+@08
+es? odio cómo actué
+es? no soporto lo que hice
+es? me da asco cómo me comporté
+es= Sentirte mal por lo que hiciste muestra que tienes valores con los que quieres vivir. Una acción no es todo lo que eres. Pregúntate: si quisiera reparar o hacerlo mejor, ¿cuál es el primer paso pequeño? Y trátate con suavidad por el camino.
+
+@09
+es? nunca me siento orgullosa de mí
+es? aunque me vaya bien no siento orgullo
+es? nunca me doy crédito
+es= Si nunca paramos a reconocernos, los logros pasan como si no hubieran existido. Antes de dormir, escribe una cosa pequeña que hiciste bien hoy y léela en voz baja. Al principio puede sentirse raro, pero tu corazón se irá acostumbrando.
+
+@10
+es? cómo puedo ser más amable conmigo
+es? cómo dejo de ser tan dura conmigo misma
+es? quiero aprender a quererme
+es= Me alegra mucho que quieras tratarte con más amabilidad. Practica tres pasos pequeños: nota que esto es difícil, recuerda que todo el mundo lo pasa mal a veces, y háblate como le hablarías a alguien muy querido. Una vez al día basta, y tu corazón se irá ablandando.

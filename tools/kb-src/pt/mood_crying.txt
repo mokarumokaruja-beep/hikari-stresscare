@@ -1,0 +1,31 @@
+# mood_crying — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? tô com vontade de chorar
+pt? quero chorar
+pt? tô quase caindo no choro
+pt= Se você quer chorar, tudo bem chorar. Lágrimas são um jeito do corpo soltar o que pesa, não uma fraqueza. Estou aqui. Depois, beba um copo de água e respire devagar para o corpo descansar.
+
+@03
+pt? chorei no trabalho
+pt? desabei chorando no escritório
+pt? chorei na frente do meu chefe e tô morrendo de vergonha
+pt= Chorar no trabalho pode dar vergonha, mas quer dizer que você está carregando muita coisa, não que falta profissionalismo. A maioria das pessoas entende mais do que você imagina. Por agora, solte o ar longo e se pergunte o que tem sido mais pesado ultimamente.
+
+@04
+pt? não consigo parar de chorar
+pt? tô chorando há horas
+pt? as lágrimas não param
+pt? não paro de chorar
+pt= Chorar tanto que não dá para parar cansa o corpo e o coração. Você não precisa se forçar a parar. Coloque a mão no peito, solte o ar mais longo do que puxa e beba água fresca devagar. Seu corpo vai se acalmar no tempo dele. Estou aqui, e se puder, peça para alguém de confiança ficar com você.
+
+@05
+pt? tô chorando sem motivo
+pt? fico chorando e não sei por quê
+pt? ultimamente choro por qualquer coisa
+pt= Lágrimas sem motivo claro muitas vezes são cansaço acumulado transbordando. Você não precisa da resposta agora. Abrace um travesseiro ou se enrole num cobertor quentinho para o corpo se sentir seguro. Se você está chorando quase todo dia há mais de duas semanas, conte para alguém de confiança, por favor.
+
+@07
+pt? choro toda noite antes de dormir
+pt? acabo chorando sozinha à noite
+pt? muitas vezes durmo chorando
+pt= Chorar sem companhia toda noite parece muito cansativo. A noite é quando sai o que ficou guardado o dia todo. Puxe o ar contando quatro e solte contando seis, e diga para você que está tudo bem. E se puder, conte isso para alguém da sua vida, por favor.

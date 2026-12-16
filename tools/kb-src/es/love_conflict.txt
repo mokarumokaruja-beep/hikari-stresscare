@@ -1,0 +1,61 @@
+# love_conflict — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? me peleé con mi pareja
+es? acabo de discutir con mi novio
+es? mi novia y yo tuvimos una pelea fuerte
+es= Pelear con alguien que quieres agota muchísimo. Todavía no hace falta saber quién tenía razón. Primero date un momento para enfriarte, una exhalación larga o un paseo corto. Hablar sale mucho mejor con más calma. ¿Quieres contarme qué pasó?
+es= {s} Después de una pelea, el calor se queda un rato. No hace falta mandar un mensaje ahora mismo. Escribe primero en tus notas lo que quieres decir, y reléelo con más calma, para decir lo que de verdad quieres decir.
+
+@02
+es? mi pareja no me entiende
+es? es como si habláramos idiomas distintos
+es? mi novio nunca me escucha
+es= Sentir que la persona más cercana no te entiende es solitario y cansa. Prueben turnarse: uno habla y el otro escucha y repite lo que entendió antes de responder. Muchas parejas notan que solo sentirse escuchados ya ayuda mucho.
+
+@03
+es? siempre tenemos la misma pelea
+es? la misma discusión una y otra vez
+es? nunca resolvemos nada, siempre vuelve
+es= Tener la misma pelea una y otra vez suele significar que hay una necesidad sin cubrir debajo. Pregúntate qué quieres de verdad: atención, ayuda, respeto. Luego prueba a decirle esa necesidad en lugar de decirle que se equivoca.
+
+@04
+es? mi pareja me está aplicando la ley del hielo
+es? no me habla después de la pelea
+es? me está ignorando y no me contesta
+es= Que te hagan el vacío te deja con ansiedad y en tensión. Algunas personas se callan porque todavía no saben manejar lo que sienten, no porque no les importe. Manda un mensaje corto como "Cuando quieras, hablamos" y dale algo de tiempo. Mientras tanto, cuídate.
+
+@05
+es? mi pareja me dijo cosas hirientes en la pelea
+es? me insultó cuando discutimos
+es? me dijo cosas muy feas
+es= Las palabras duras de alguien que quieres duelen de verdad, y tu dolor importa. No tienes que fingir que está bien. Cuando haya calma, dile qué palabras te dolieron. Si pasa a menudo, o hay amenazas, miedo o daño físico, pide ayuda enseguida, por favor.
+
+@06
+es? mi pareja no ayuda en casa
+es? hago todas las tareas de la casa sola
+es? estoy harto de hacer todo en casa yo solo
+es= Cargar sin ayuda con las tareas de casa cansa el cuerpo y el corazón. Elijan un momento en que ambos estén descansados y hagan juntos la lista de todas las tareas, para que se vea el panorama completo. Luego repártanlas con claridad. Suele funcionar mejor que sacar el tema queja por queja.
+
+@07
+es? mi pareja está siempre con el celular
+es? estamos juntos pero él solo scrollea
+es? le presta más atención al móvil que a mí
+es= Estar juntos pero en mundos separados puede hacerte sentir que no te ven. Prueba a pedir sin culpar: "¿Podemos tener veinte minutos en la cena con los dos móviles guardados?" Un pedido pequeño y concreto es más fácil de aceptar.
+
+@08
+es? peleamos por dinero
+es? mi pareja y yo discutimos por los gastos
+es? el dinero está causando peleas en nuestra relación
+es= El dinero es de las cosas por las que más discuten las parejas, porque está ligado a sentirse seguro. Busquen un momento tranquilo para hablar, empiecen con una meta que los dos quieran, y solo después entren en números. Ayuda a sentirse equipo.
+
+@09
+es? me da miedo sacarle un problema a mi pareja
+es? tengo miedo de que hablar termine en pelea
+es? me guardo lo que siento para no discutir
+es= Guardarte las cosas para evitar una pelea solo hace el corazón más pesado con el tiempo. Prueba una apertura suave: "Hay algo de lo que me gustaría hablar, porque quiero que estemos bien". Luego habla desde lo que sientes. Un comienzo suave suele llevar a un final mejor.
+
+@10
+es? cómo nos reconciliamos después de una pelea
+es? quiero arreglar las cosas con mi pareja
+es? cómo le pido perdón a mi novia
+es= Qué bonito que quieras reparar las cosas. Reconciliarse no tiene que ser algo grande. Pide perdón con sinceridad por tu parte, corto, dile que te importa y propón algo pequeño juntos, una comida o un paseo. Un poco de calidez llega lejos.

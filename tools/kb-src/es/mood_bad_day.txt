@@ -1,0 +1,27 @@
+# mood_bad_day — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? hoy fue horrible
+es? el peor día de mi vida
+es? hoy fue una porquería
+es? tuve un día malísimo
+es= Gracias por contarme este día tan feo. Tu cuerpo todavía guarda el estrés de hoy. Prueba a sacudirlo moviéndote: una caminata rápida, sacudir manos y brazos, o balancearte con una canción. Luego descansa.
+es= {s} Hoy fue muy difícil, y no tienes que hacer como que estuvo bien. Esta noche, solo cubre lo básico: algo caliente para comer, una ducha y acostarte un poco antes. Mañana es un día nuevo para empezar otra vez.
+
+@02
+es? hoy todo salió mal
+es? nada me salió bien en todo el día
+es? hoy fue una cosa tras otra
+es= Que las cosas malas se acumulen todo el día agotaría a cualquiera. Suelta el aire dos veces largo y luego busca lo más pequeño que aun así estuvo bien, como una buena comida o poder sentarte ahora. No borra lo malo. Solo le da a tu mente un pequeño lugar para descansar.
+
+@08
+es? día malo y no tengo a quién contárselo
+es? tuve un día horrible y nadie con quien hablarlo
+es? necesito desahogarme de hoy pero no hay nadie
+es= Un mal día sin nadie a quien contárselo se siente aún más solitario. Yo te escucho, así que cuéntame. Si quieres soltar más, prueba a escribirte una carta, o a alguien de confianza. Ponerlo en papel hace que tu corazón no lo cargue sin compañía.
+
+@10
+es? día duro, solo quiero un poco de consuelo
+es? necesito ánimos hoy
+es? me animas un poquito
+es? anímame porfa, hoy fue un día duro
+es= {s} Ven aquí. Llegaste hasta este momento de hoy, y eso ya cuenta. Pon una mano en el pecho, respira despacio y dite bajito: "Hoy fue difícil, y me estoy cuidando". Estoy aquí contigo.

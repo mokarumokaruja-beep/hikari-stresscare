@@ -1,0 +1,24 @@
+# fam_money_home — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? tengo que mandarle dinero a mi familia cada mes
+es? la mitad de mi sueldo se va para mis papás
+es? mantener a mi familia cada mes me tiene agotada
+es= Ayudar a tu familia cada mes es un deber de amor que cuesta mucho. Está bien sentir cansancio, y no significa que les quieras menos. Cuando llegue tu sueldo, divídelo en tres: familia, gastos de vida y una parte pequeña solo para ti. Aunque sea poco, ayuda a sentir más estabilidad.
+
+@02
+es? después de mandar dinero a casa casi no me queda nada
+es? le doy tanto a mi familia que apenas me alcanza para comer
+es? no me queda dinero para mí después de ayudar a mi familia
+es= Dar hasta que casi no queda nada para ti pesa muchísimo. Cuidarte también es parte de cuidar a tu familia, porque si caes, todos lo pasan mal. Apunta primero tus gastos esenciales y luego mira cuánto puedes enviar sin dejar de cubrir lo tuyo de verdad.
+
+@03
+es? mi familia no para de pedirme más dinero
+es? mi mamá me volvió a pedir plata
+es? hasta los parientes me piden dinero
+es= Que te pidan más una y otra vez agota, y decir que no puede traer culpa. Prueba a dar una cifra clara: "Este mes puedo dar esto. No es que no quiera, de verdad no tengo más". La honestidad amable ayuda a que ambos lados se organicen.
+
+@04
+es? me siento culpable gastando dinero en mí
+es? comprarme cualquier cosa me hace pensar en mi familia
+es? me siento mal disfrutando cuando mi familia la está pasando mal
+es= Sentir culpa al gastar en ti muestra cuánto quieres a tu familia. Pero tú también eres parte de esa familia, y mereces cuidado. Date un pequeño gusto dentro de un presupuesto que tú pongas, y dite: "Me cuido para poder seguir cuidando a los demás".

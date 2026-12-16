@@ -1,0 +1,19 @@
+# sleep_tired_day — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? tengo muchísimo sueño en el trabajo
+es? casi no puedo mantener los ojos abiertos en el escritorio
+es? me quedo dormida en las reuniones
+es? con sueño todo el día
+es= Luchar contra el sueño en el trabajo agota. Prueba a caminar un par de minutos, echarte agua fría en la cara o estirarte junto a una ventana con luz. El movimiento y la luz ayudan a despejarte. Esta noche, prueba a acostarte media hora antes.
+
+@02
+es? duermo mucho pero sigo cansado
+es? dormí diez horas y sigo agotada
+es? me despierto y no me siento descansada
+es= Dormir mucho y seguir sin energía confunde y desanima. La calidad del sueño, el estrés acumulado o un corazón cansado pueden influir. Prueba a despertarte a la misma hora cada día y tomar diez minutos de luz por la mañana. Si este cansancio dura semanas, es buena idea que te revise un médico.
+
+@04
+es? necesito tres cafés al día para funcionar
+es? no aguanto el día sin café
+es? tomo un montón de café solo para mantenerme despierta
+es= El café ayuda, pero necesitar mucho puede significar que a tu cuerpo le falta descanso. Prueba a tomar la última taza antes de las dos de la tarde, y cambia la de la tarde por agua y cinco minutos de caminar estirándote. Mira si esa noche tu sueño se siente distinto.

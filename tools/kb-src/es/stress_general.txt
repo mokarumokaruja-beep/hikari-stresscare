@@ -1,0 +1,61 @@
+# stress_general — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? estoy muy estresada
+es? me siento súper estresado ahora mismo
+es? hoy ando estresada
+es= Suena a mucho peso para cargar, y gracias por contármelo. Prueba conmigo un suspiro largo: inhala por la nariz, toma un poquito más de aire y luego suéltalo todo despacio por la boca. ¿Qué es lo que más te pesa ahora mismo?
+es= El estrés también vive en el cuerpo, {s}. No tienes que arreglarlo todo ahora. Dale primero un minuto a tu cuerpo: un estiramiento, un paseo corto o una exhalación lenta le dicen que el peligro ya pasó.
+
+@02
+es? estoy estresado pero no sé por qué
+es? me siento estresada sin motivo
+es? no sé qué es lo que me estresa
+es= A veces el estrés viene de muchas cosas pequeñas acumuladas, así que ninguna causa destaca. Es muy común. Prueba a vaciar la cabeza dos minutos: escribe todo lo que tienes dentro, sin orden, y luego mira qué es lo que más aparece.
+
+@03
+es? llevo semanas estresada
+es? el estrés no para de acumularse
+es? llevo mucho tiempo con estrés y no se me va
+es= Semanas de estrés sin una salida real desgastarían a cualquiera. El estrés necesita salir del cuerpo, no solo que se resuelva el problema. Unos minutos al día tensando y soltando los músculos, o una caminata rápida, pueden ayudar. Si quieres hacerte una idea de tu nivel de estrés, el test de abajo lleva unos minutos.
+
+@04
+es? me estresan un montón de cosas pequeñas
+es? se me juntan muchas cosas pequeñas
+es? estresada por todo a la vez, trabajo y casa
+es= Muchas cosas pequeñas pueden pesar tanto como una grande. Prueba a separarlas en dos montones: lo que puedes hacer hoy y lo que puede esperar. Luego elige solo la más pequeña del primer montón.
+
+@05
+es? tan estresada que tengo los hombros tensos
+es? siento el pecho apretado por el estrés
+es? el estrés me tiene todo el cuerpo tenso
+es= Tu cuerpo de verdad se aferra al estrés. Prueba a subir los hombros hacia las orejas, mantenlos cinco segundos y luego déjalos caer mientras sueltas el aire. Hazlo tres veces. Si la tensión es fuerte o se siente como dolor, que te revise un médico, por favor, para tener tranquilidad.
+
+@06
+es? estoy tan estresado que le salto a todo el mundo
+es? el estrés hace que le conteste mal a mi familia
+es? fui borde con alguien porque estoy estresada
+es= Cuando tu vaso de estrés está lleno, hasta lo pequeño se derrama. No te convierte en mala persona. Prueba una mini pausa antes de responder, como dos exhalaciones largas. Cuando te sientas con calma, un simple "perdón, he tenido mucho estrés" llega lejos.
+
+@07
+es? estresada y sin tiempo para descansar
+es? no tengo tiempo ni para respirar
+es? demasiado ocupado para tomarme un descanso
+es= No tener ni un hueco agota. Un descanso no tiene que ser largo. Sesenta segundos entre tareas para ponerte de pie, estirar los brazos y soltar el aire despacio también cuentan. Prueba a meter uno antes de tu próxima tarea.
+
+@08
+es? por qué me estreso tan fácil
+es? me estreso por todo, por qué
+es? cómo dejo de estresarme tan fácilmente
+es= Cuando nos falta descanso o cargamos mucho, el cuerpo se vuelve más sensible al estrés. No es una debilidad. Empieza por lo básico: ¿hoy has comido, tomado agua y descansado los ojos?
+
+@09
+es? tuve un día muy estresante
+es? hoy fue tan estresante que necesito soltarlo
+es? día estresante, solo necesito desahogarme
+es= Cuéntame, te escucho. En días tan pesados, solo decirlo en voz alta puede aligerar un poco las cosas. Cuando lo hayas soltado, ayuda a tu cuerpo a cerrar el día también, con un paseo lento o una ducha caliente.
+
+@10
+es? como por estrés
+es? cuando estoy estresada me paso horas scrolleando
+es? como comida chatarra cada vez que me estreso
+es= Mucha gente busca comida o el móvil cuando hay estrés. No hace falta regañarte, es tu mente buscando consuelo. Prueba a añadir una opción más: antes de ir por un snack o el móvil, camina dos minutos o haz unas respiraciones lentas, y luego decide.

@@ -1,0 +1,61 @@
+# life_money — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? estoy estresada por el dinero
+es? las preocupaciones de dinero me tienen estresado
+es? el estrés financiero me está afectando
+es= El estrés por dinero pesa de forma especial porque toca nuestra sensación de seguridad. No te pasa solo a ti, muchísima gente vive esto. Empieza por el paso más pequeño, como anotar los gastos obligatorios de este mes. Verlo claro suele calmar la mente.
+es= {s} Las preocupaciones de dinero pueden quitarte el sueño. Separa lo que puedes hacer hoy de lo que tiene que esperar, y haz solo una cosa del primer montón. Para lo demás, suelta el aire despacio y recuérdate que lo irás resolviendo paso a paso.
+
+@02
+es? el sueldo se me acaba antes de fin de mes
+es? cada mes me quedo sin plata antes del día de pago
+es? el dinero nunca me dura hasta la próxima quincena
+es= Quedarte sin dinero antes del día de pago trae la misma preocupación cada mes. Prueba a ver a dónde va el dinero: apunta tus gastos durante una semana sin juzgarte, solo para tener la foto. Luego elige una cosa fácil de ajustar.
+
+@03
+es? no tengo ahorros
+es? no tengo fondo de emergencia y me da miedo
+es? si me quedo sin trabajo no aguanto ni un mes
+es= No tener colchón puede hacerte sentir mucha inseguridad, y no es nada de lo que avergonzarse. Mucha gente está en la misma situación. Empieza a ahorrar de forma muy pequeña, una moneda al día o un trocito cada vez que entra dinero. Poco pero constante puede ayudarte a sentir más estabilidad.
+
+@04
+es? me salió un gasto grande inesperado
+es? se me rompió el coche y no lo puedo pagar
+es? una factura de emergencia y no sé cómo pagarla
+es= Un gasto grande por sorpresa es un susto, y el estrés es natural. Primero suelta el aire despacio y luego mira las opciones una por una: preguntar por pagos a plazos, comparar precios o pedir apoyo a alguien de confianza. No tienes que decidirlo todo hoy.
+
+@05
+es? me da miedo mirar mi cuenta del banco
+es? evito revisar mi saldo
+es? no soy capaz de mirar mis finanzas
+es= Evitarlo por miedo es muy común, pero no saber suele hacer la preocupación más grande que la realidad. Siéntate con una bebida caliente, respira despacio y mira solo cinco minutos. No hace falta arreglar nada, solo conocer los números ya es un paso valiente.
+
+@06
+es? el dinero está causando peleas en casa
+es? en mi familia discutimos por dinero
+es? los problemas de dinero están dañando mi relación
+es= El dinero hace que quienes se quieren discutan fácilmente, porque todos tienen miedo. Busca un momento en que todos estén tranquilos y empieza con "Estamos en el mismo equipo" antes de entrar en números. Sentirse equipo hace la conversación más suave.
+
+@07
+es? ver la vida de mis amigos me hace sentir pobre
+es? gasto de más para seguirles el ritmo a mis amigos
+es? comparar mi estilo de vida con el de otros me estresa
+es= En redes solemos ver solo el lado más bonito de la vida de los demás, no las deudas ni el estrés que hay detrás. Pregúntate en qué quieres gastar de verdad, en lo que te importa. Gastar según tus propios valores se siente más ligero que gastar para seguir el ritmo.
+
+@08
+es? compro cuando estoy estresada y luego me arrepiento
+es? compro cosas para sentirme mejor y luego me estresa el dinero
+es? las compras por estrés me están vaciando la cuenta
+es= Comprar por estrés es tu mente buscando consuelo, así que no hace falta regañarte. Prueba una pequeña regla: antes de comprar, déjalo en el carrito veinticuatro horas. Mientras, prueba otra forma de relajarte, como un paseo o unas respiraciones lentas.
+
+@09
+es? me preocupa pagar las facturas este mes
+es? el alquiler, el coche y la tarjeta vencen a la vez
+es? tantas facturas que me da miedo no poder pagarlas
+es= Las facturas que llegan juntas pesan mucho. Escríbelas todas con su fecha de vencimiento y ordénalas por necesidad. Si alguna parece que se va a retrasar, contacta antes del vencimiento para preguntar opciones. Moverte pronto suele darte más alternativas.
+
+@10
+es? cómo dejo de preocuparme por el dinero
+es? cómo manejar la ansiedad por el dinero
+es? quiero sentir más calma con mis finanzas
+es= La preocupación por el dinero baja cuando nos acercamos a ella poco a poco en lugar de evitarla. Fija una cita semanal de quince minutos contigo y tu dinero, y da un paso pequeño cada vez. Si las deudas te pesan, hay servicios oficiales y gratuitos de asesoría de deudas que vale la pena consultar.

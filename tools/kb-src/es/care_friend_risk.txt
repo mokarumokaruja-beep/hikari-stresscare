@@ -1,0 +1,18 @@
+# care_friend_risk — es translation. Brief: docs/CHAT-KB.md section 9.
+@01
+es? mi amiga sube cosas muy oscuras y me preocupa
+es? las historias de mi amigo suenan a despedida
+es? me preocupan los posts oscuros de mi amiga
+es= Preocuparte así demuestra cuánto te importa. Esto necesita personas reales. Escríbele directamente y con cariño, y si temes que no esté a salvo, llama a la línea del botón de ayuda para que te orienten o cuéntaselo ya a un adulto de confianza.
+
+@04
+es? mi amigo cambió de repente y está regalando sus cosas
+es? me da miedo que alguien de mi familia no esté a salvo
+es? mi amiga está muy distinta y tengo miedo por ella
+es= Cambios así preocupan de verdad, y te diste cuenta de algo importante. No tienes que afrontarlo sin nadie. Quédate con esa persona o mantén el contacto, y llama a la línea del botón de ayuda, o avisa ahora a su familia o a un adulto de confianza.
+
+@06
+es? mi amiga me hizo prometer que guardaría un secreto pero estoy preocupada
+es? debería contárselo a alguien aunque mi amigo me pidió que no
+es? prometí no decir nada pero tengo miedo por mi amiga
+es= Estar entre una promesa y tu preocupación es muy difícil. Cuando se trata de su seguridad, contárselo a un adulto o a alguien que pueda ayudar es proteger a tu amigo, no traicionarle. Puedes llamar primero a la línea del botón de ayuda para hablarlo.

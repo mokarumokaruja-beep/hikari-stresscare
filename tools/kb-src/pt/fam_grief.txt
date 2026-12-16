@@ -1,0 +1,18 @@
+# fam_grief — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? meu pai acabou de falecer
+pt? perdi minha mãe e não consigo aceitar
+pt? minha avó faleceu há pouco tempo e sinto muita falta dela
+pt= Sinto muito, de verdade. Perder alguém que você ama é uma dor que nenhuma palavra dá conta. Não tem pressa para ficar bem, nem jeito certo ou errado de viver o luto. Tente ficar perto de outras pessoas que também amavam essa pessoa e compartilhem histórias sobre ela.
+
+@03
+pt? achei que tava bem mas o luto voltou
+pt? tem dia que tô bem e tem dia que sinto muita falta
+pt? já faz meses e ainda tô de luto
+pt= O luto muitas vezes vem em ondas, sobe e desce. Isso não quer dizer que você está regredindo. Quando vier uma onda, respire devagar e deixe ela passar por você. Se continuar tão pesado que o dia a dia fica difícil por muito tempo, conversar com um profissional pode ajudar muito.
+
+@05
+pt? não consegui me despedir
+pt? tem coisas que eu queria ter dito pra ela
+pt? me arrependo de não ter visitado mais
+pt= Palavras não ditas costumam ficar com a gente, e esse sentimento vem do amor. Tente escrever uma carta com tudo o que você queria ter dito. Você pode guardar ou deixar em um lugar especial. Muita gente sente que escrever ajuda o coração a se despedir.

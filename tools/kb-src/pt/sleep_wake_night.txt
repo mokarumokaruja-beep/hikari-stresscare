@@ -1,0 +1,24 @@
+# sleep_wake_night — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? acordo às 3 e não consigo dormir de novo
+pt? fico acordando no meio da noite
+pt? acordada às três da manhã de novo
+pt= Acordar de madrugada e não conseguir voltar a dormir é muito frustrante. Tente não olhar o relógio. Puxe o ar contando quatro e solte contando oito, devagar, umas seis vezes. Se passar muito tempo e você continuar sem dormir, levante, sente num lugar com pouca luz e faça algo calmo, e volte para a cama quando sentir sono.
+
+@02
+pt? acordo várias vezes toda noite
+pt? meu sono é todo picado
+pt? fico acordando a noite inteira
+pt= Sono picado pode deixar a sensação de que você nem dormiu. Confira o básico primeiro: o quarto está escuro e fresco o suficiente, tomou café depois do almoço? Quando acordar à noite, tente contrair e soltar os músculos por partes, começando pelos pés.
+
+@03
+pt? acordo cedo demais
+pt? acordo às 4 mesmo cansado
+pt? acordo antes do despertador todo dia
+pt= Acordar antes do que você quer e ainda com cansaço deixa o dia longo e pesado. Pegue um pouco de luz de manhã e mantenha os mesmos horários de deitar e acordar todo dia. Se acordar cedo vier junto com o humor pra baixo por mais de duas semanas, um pequeno autoteste ou uma conversa com alguém de confiança pode ajudar.
+
+@09
+pt? acordo de noite preocupada
+pt? acordo e já começo a me estressar
+pt? acordo de madrugada com a cabeça a mil por causa do trabalho
+pt= Acordar à noite e encontrar a preocupação já esperando quer dizer que sua mente nunca descansa de verdade. Deixe papel do lado da cama, escreva a preocupação numa linha e diga para você: "Vejo isso amanhã". Depois puxe o ar contando quatro e solte contando oito.

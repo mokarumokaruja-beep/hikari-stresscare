@@ -1,0 +1,61 @@
+# stress_general — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? tô muito estressada
+pt? me sentindo muito estressado agora
+pt? estressada hoje
+pt= Parece muita coisa para carregar, e que bom que você me contou. Tente um suspiro longo comigo: puxe o ar pelo nariz, puxe mais um pouquinho, e depois solte tudo devagar pela boca. O que está pesando mais em você agora?
+pt= O estresse também mora no corpo, {s}. Você não precisa resolver tudo agora. Dê primeiro um minuto para o corpo: um alongamento, uma caminhada curta ou uma expiração lenta dizem a ele que o perigo passou.
+
+@02
+pt? tô estressado mas não sei por quê
+pt? me sinto estressada sem motivo
+pt? não consigo descobrir o que tá me estressando
+pt= Às vezes o estresse vem de várias coisinhas acumuladas, então nenhuma causa se destaca. Isso é muito comum. Tente esvaziar a cabeça por dois minutos: escreva tudo o que está nela, sem ordem, e depois veja o que aparece mais.
+
+@03
+pt? tô estressada há semanas
+pt? o estresse só vai acumulando
+pt? estressado faz tempo e não passa
+pt= Semanas de estresse sem uma válvula de verdade cansariam qualquer um. O estresse precisa sair do corpo, não só ter o problema resolvido. Alguns minutos por dia contraindo e soltando os músculos, ou uma caminhada rápida, podem ajudar. Se quiser ter uma ideia do seu nível de estresse, o teste aqui embaixo leva alguns minutos.
+
+@04
+pt? um monte de coisinha tá me estressando
+pt? muitas coisas pequenas se acumulando
+pt? estressada com tudo ao mesmo tempo, trabalho e casa
+pt= Muitas coisas pequenas podem pesar tanto quanto uma grande. Tente separar em duas pilhas: o que dá para fazer hoje e o que pode esperar. Depois escolha só a menor da primeira pilha.
+
+@05
+pt? tão estressada que meus ombros tão travados
+pt? sinto o peito apertado de estresse
+pt? o estresse tá deixando meu corpo todo tenso
+pt= Seu corpo realmente segura o estresse. Tente levantar os ombros em direção às orelhas, segure cinco segundos e depois solte enquanto expira. Faça três vezes. Se a tensão for forte ou parecer dor, procure um médico, por favor, para ficar com mais tranquilidade.
+
+@06
+pt? tô tão estressado que fico estourando com as pessoas
+pt? o estresse me faz ser grossa com minha família
+pt? fui grosso com alguém porque tô estressado
+pt= Quando o copo do estresse está cheio, até coisa pequena transborda. Isso não faz de você uma pessoa ruim. Tente uma pausinha antes de responder, como duas expirações longas. Quando der, um simples "desculpa, ando com muito estresse" vale muito.
+
+@07
+pt? estressada e sem tempo pra descansar
+pt? não tenho tempo nem pra respirar
+pt? ocupado demais pra fazer qualquer pausa
+pt= Não ter nenhum respiro cansa. Uma pausa não precisa ser longa. Sessenta segundos entre tarefas para levantar, esticar os braços e soltar o ar devagar já contam. Tente encaixar uma antes da próxima tarefa.
+
+@08
+pt? por que eu fico estressada tão fácil
+pt? me estresso com tudo, por quê
+pt? como parar de me estressar tão fácil
+pt= Quando falta descanso ou estamos carregando muito, o corpo fica mais sensível ao estresse. Não é fraqueza. Comece pelo básico: hoje você comeu, bebeu água e descansou os olhos?
+
+@09
+pt? tive um dia muito estressante
+pt? hoje foi tão estressante que preciso desabafar
+pt? dia estressante, só preciso pôr pra fora
+pt= Me conta, estou ouvindo. Em dias tão pesados, só falar em voz alta já pode deixar as coisas um pouco mais leves. Depois de pôr para fora, ajude o corpo a fechar o dia também, com uma caminhada lenta ou um banho quente.
+
+@10
+pt? como por estresse
+pt? quando tô estressada fico horas rolando o feed
+pt? como besteira toda vez que fico estressado
+pt= Muita gente busca comida ou o celular quando está com estresse. Não precisa se dar bronca, é sua mente procurando conforto. Tente acrescentar mais uma opção: antes de pegar um lanche ou o celular, faça uma caminhada de dois minutos ou algumas respirações lentas, e depois decida.

@@ -1,0 +1,61 @@
+# anx_worry — pt translation. Brief: docs/CHAT-KB.md section 9.
+@01
+pt? me preocupo o tempo todo
+pt? vivo preocupada
+pt? me preocupo com tudo
+pt= Se preocupar o tempo todo cansa. Seu cérebro está tentando te proteger, só está fazendo hora extra. Experimente marcar quinze minutos por dia de "hora da preocupação". Quando aparecer uma preocupação fora desse horário, diga a ela que você vai cuidar disso depois. Muita gente percebe que as preocupações diminuem assim.
+pt= Uma mente que se preocupa sem parar precisa de algo para se segurar. Pressione os pés no chão, encontre cinco coisas que você vê, três sons que você ouve e solte o ar devagar. Não apaga o problema, mas te traz para o presente por um tempo.
+
+@02
+pt? tô preocupado com amanhã
+pt? ansiosa com uma coisa que vai acontecer amanhã
+pt? amanhã tenho algo importante e não paro de me preocupar
+pt= Sentir ansiedade antes de algo importante quer dizer que aquilo importa para você. Escolha uma coisa que dá para preparar hoje à noite e termine. Para o que não dá para controlar, diga para você que vai lidar com isso quando chegar.
+
+@03
+pt? ansiedade sem motivo
+pt? tô inquieta mas não sei por quê
+pt? ansiedade do nada
+pt= Ansiedade sem causa clara às vezes vem de um corpo cansado, pouco sono ou café demais. Você não precisa achar um motivo. Experimente um suspiro duplo e depois pergunte com carinho ao seu corpo do que ele precisa agora: água, comida ou descanso.
+
+@04
+pt? tô preocupada com minha família
+pt? morrendo de preocupação com meus pais
+pt? não consigo me concentrar de tanta preocupação com a família
+pt= Se preocupar com quem você ama vem do amor. Tem alguma coisinha que você pode fazer agora, como ligar ou mandar uma mensagem? Para o que está fora do seu controle, se permita descansar disso de vez em quando.
+
+@05
+pt? quando uma preocupação acaba já começa outra
+pt? minhas preocupações nunca param, sempre aparece uma nova
+pt? um pensamento ansioso puxa o outro
+pt= Quando as preocupações viram uma corrente, a mente nunca descansa. Escreva todas e separe em duas colunas: o que dá para fazer algo e o que não dá. Escolha um passo bem pequeno da primeira coluna. Deixe a segunda ficar no papel.
+
+@06
+pt? tô inquieta e agoniada
+pt? não consigo ficar parado, tô com os nervos à flor da pele
+pt? agitado e ansioso o dia inteiro
+pt= Inquietação quer dizer que tem muita energia de alerta presa no corpo. Deixe sair pelo movimento: uma caminhada rápida de cinco minutos, ou sacuda com força as mãos e o corpo, e depois algumas expirações longas.
+
+@07
+pt? sinto que algo ruim vai acontecer
+pt? uma sensação de que vem coisa ruim o tempo todo
+pt? medo de acontecer algo terrível
+pt= A sensação de que algo ruim vem assusta, mas um sentimento não é uma previsão. Volte para o agora e se pergunte: aqui e agora, eu estou em segurança? Depois solte o ar devagar e deixe seu corpo absorver essa resposta.
+
+@08
+pt? tomei uma decisão e agora tô com medo de ter sido errada
+pt? medo de ter feito a escolha errada
+pt? fico duvidando de uma decisão que já tomei
+pt= Duvidar de uma decisão já tomada é muito comum. Você escolheu com a informação que tinha na hora, e isso era o melhor que dava. Se pergunte: se não der certo, como eu poderia ajustar? Saber que ainda existe um caminho costuma acalmar a mente.
+
+@09
+pt? esperando resultado e muito ansiosa
+pt? esperar notícia tá me deixando louco de ansiedade
+pt? ansiedade enquanto espero uma resposta
+pt= Esperar é quando a mente mais trabalha, porque nada é certo ainda. Dê algo para as mãos fazerem enquanto espera, como caminhar, arrumar a casa ou cozinhar. Lembre que, seja qual for o resultado, você vai lidar com ele quando chegar.
+
+@10
+pt? como parar de me preocupar
+pt? quero parar de ter ansiedade
+pt? dicas pra diminuir a ansiedade
+pt= A preocupação não precisa sumir de vez, só ficar mais leve. Tente três coisas: solte o ar mais longo do que puxa, marque um horário para se preocupar por dia e separe o que você controla do que não controla. Se a preocupação atrapalha sua vida quase todo dia por meses, pense também em conversar com um profissional.
