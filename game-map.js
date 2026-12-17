@@ -160,18 +160,65 @@ var HikariMap = (function () {
                 map.on("error", function () { if (!styled) fail(); });     // สไตล์โหลดไม่ได้ = ใช้แผนสำรอง · ไทล์บางแผ่นพลาดไม่เป็นไร
                 function line(coords) { return { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: coords.map(function (c) { return [c[1], c[0]]; }) } }; }
                 function setData(id, coords) { const s = map.getSource(id); if (s) s.setData(line(coords)); }
-                let pins = [], pet = null;
+                let pins = [], pet = null, extra = [], current = [], revision = 0;
+                async function localPins() {
+                    const token = ++revision;
+                    if (!current.length || map.getZoom() < 7 || walkState) return;
+                    const thai = current[0].region === "th";
+                    const z = map.getZoom(), bounds = map.getBounds();
+                    const rows = thai ? await loadProv() : [];
+                    if (token !== revision) return;
+                    const add = (loc, name, type, action) => {
+                        if (!bounds.contains(loc) || extra.length >= 48) return;
+                        const p = map.project(loc);
+                        if (pins.concat(extra).some(m => map.project(m.getLngLat()).dist(p) < 46)) return;
+                        const b = btn("", "hm-local", e => { e.stopPropagation(); if (!walkState) action(); });
+                        b.title = name;
+                        b.setAttribute("aria-label",name);
+                        b.append(pinArt(type));
+                        extra.push(new ml.Marker({element:b,anchor:"bottom"}).setLngLat(loc).addTo(map));
+                    };
+                    for (const item of HikariStreet.features(map,lang,thai)) {
+                        add(item.loc,item.name,item.type,() => {
+                            if (leaveExplore) return;
+                            const local = {id:item.loc.join(","),lng:item.loc[0],lat:item.loc[1],region:thai?"th":"world",name:{en:item.name}};
+                            explorePlace(true,local);
+                        });
+                    }
+                    if (!thai) return;
+                    const pin = (r,type,action) => add([r[4],r[3]],thN(r[1],r[2]),type,action);
+                    if (z < 9) return rows.forEach(r => pin(r,"landmark",() => pickDest(destProv(r))));
+                    const boxes = await getJSON("th/bounds.json");
+                    if (token !== revision) return;
+                    await Promise.all(rows.filter(r => bounds.intersects(boxes[r[0]])).map(async r => {
+                        const data = await loadP(r[0]);
+                        if (token !== revision) return;
+                        for (const d of data.d) {
+                            if (z < 11) pin(d,"historic",() => pickDest(destDist(r[0],d,data.b)));
+                            else for (const sub of d[5]) pin(sub,"garden",() => pickDest(destSub(r[0],d,sub,data.b)));
+                        }
+                    }));
+                }
+                function refreshNearby() {
+                    extra.forEach(m => m.remove());
+                    extra = nearbyPins(map, ml, current);
+                    localPins().catch(() => {});
+                }
+                map.on("moveend", refreshNearby);
+                map.on("idle", refreshNearby);
                 return {
                     kind: "osm",
                     setPins: function (list, onTap) {
                         pins.forEach(function (m) { m.remove(); });
+                        current = list;
+                        refreshNearby();
                         pins = list.map(function (p) {
                             const b = el("button", "hm-pin" + (visited(p) ? " got" : ""));
                             b.type = "button";
                             b.dataset.id = p.id;
                             b.setAttribute("aria-label", pname(p) + " · " + mt(visited(p) ? "visited" : "notYet"));
                             b.title = pname(p);
-                            b.appendChild(el("span", "hm-pin-dot"));
+                            b.appendChild(pinArt(sceneTypes[p.id] || "curated"));
                             if (visited(p)) { const s = el("span", "hm-pin-stamp"); const im = el("img"); im.src = img("icon_check"); im.alt = ""; s.appendChild(im); b.appendChild(s); }
                             b.addEventListener("click", function (e) { e.stopPropagation(); onTap(p); });
                             return new ml.Marker({ element: b, anchor: "bottom" }).setLngLat([p.lng, p.lat]).addTo(map);
@@ -207,7 +254,7 @@ var HikariMap = (function () {
                         else map.easeTo({ center: [lng, lat], duration: ms || 1200, easing: function (x) { return x; }, essential: false });
                     },
                     resize: function () { try { map.resize(); } catch (e) { /* ไม่เป็นไร */ } },
-                    destroy: function () { clearTimeout(timer); pins.forEach(function (m) { m.remove(); }); pins = []; if (pet) pet.remove(); pet = null; try { map.remove(); } catch (e) { /* ไม่เป็นไร */ } }
+                    destroy: function () { clearTimeout(timer); ++revision; map.off("idle",refreshNearby); map.off("moveend", refreshNearby); pins.concat(extra).forEach(function (m) { m.remove(); }); pins = []; if (pet) pet.remove(); pet = null; try { map.remove(); } catch (e) { /* ไม่เป็นไร */ } }
                 };
             }
         },
@@ -322,7 +369,7 @@ var HikariMap = (function () {
         const help = document.getElementById("helpSheet");
         if (help && help.parentNode) help.parentNode.insertBefore(sheet, help); else document.body.appendChild(sheet);
         sheet.addEventListener("keydown", function (e) {
-            if (e.key === "Escape" && (!document.getElementById("helpSheet") || document.getElementById("helpSheet").hidden)) { e.preventDefault(); close(); }
+            if (e.key === "Escape" && (!document.getElementById("helpSheet") || document.getElementById("helpSheet").hidden)) { e.preventDefault(); if (leaveExplore) leaveExplore(); else close(); }
         });
     }
     function chip(text, fn) { const b = el("button", "hm-chip", text); b.type = "button"; b.addEventListener("click", fn); return b; }
@@ -403,7 +450,9 @@ var HikariMap = (function () {
         ui.bReal = btn("👟 " + mt("real"), "btn-small hm-real-btn", openRealIntro);
         ui.bEnter = btn("✨ " + mt("enter"), "btn-small", enterScene);
         ui.cActs.append(ui.bGo, ui.bWalk, ui.bReal, ui.bEnter);
-        c.append(ui.cardX, ui.cName, ui.cStatus, ui.cFact, ui.cInfo, ui.cNote, ui.pace, ui.cActs);
+        ui.street = btn("🧭 " + HikariStreet.label(lang), "hm-street", () => explorePlace(true));
+        ui.explore = btn("🐾 " + HikariExplore.label(lang), "hm-explore", () => explorePlace());
+        c.append(ui.cardX, ui.cName, ui.cStatus, ui.cFact, ui.street, ui.explore, ui.cInfo, ui.cNote, ui.pace, ui.cActs);
     }
     function renderPace() {
         Object.keys(ui.paceBtns).forEach(function (k) {
@@ -420,7 +469,7 @@ var HikariMap = (function () {
         ui.msg.hidden = true;
         renderCard();
         ui.card.hidden = false;
-        ui.bGo.focus();
+        ui.bGo.focus({ preventScroll: true }); ui.card.scrollTop = 0;
     }
     function renderCard() {
         const p = sel;
@@ -454,7 +503,8 @@ var HikariMap = (function () {
             view.setPet(p.route[0][0], p.route[0][1]);
             view.fitRoute(p.route);
         }
-        ui.bWalk.focus();
+        if (p.dyn) { ui.cardX.focus({ preventScroll: true }); ui.card.scrollTop = 0; }
+        else ui.bWalk.focus();
     }
     function enterScene() {
         const p = sel, i = p ? tripIdx(p.id) : -1;
@@ -507,6 +557,11 @@ var HikariMap = (function () {
         ui.card.hidden = true; ui.real.hidden = true;
         ui.chips.hidden = true;
         ui.walk.hidden = false;
+        if (!ui.scene) {
+            ui.scene = el("div", "hm-scene");
+            ui.walk.prepend(ui.scene);
+        }
+        ui.scene.replaceChildren(illustration(sceneFor(artFor(p)), "hm-landscape"), illustration(petImg(), "hm-hiker"));
         ui.spot.hidden = true;
         ui.bGame.hidden = true;
         ui.wNote.textContent = "";
@@ -609,7 +664,7 @@ var HikariMap = (function () {
         if (w.mode === "real") msg += " · " + mt("realPraise", { m: num(Math.round(realM)) });
         if (regionMsg) msg += " · " + regionMsg;                    // v31 regions
         toast(msg);
-        try { window.dispatchEvent(new CustomEvent("hikari:place-arrived", { detail: { id: p.id, mode: w.mode === "real" ? "real" : "walk", first: first } })); } catch (e) { /* เบราว์เซอร์เก่า */ }
+        try { window.dispatchEvent(new CustomEvent("hikari:place-arrived", { detail: { id: p.id, regionKey: regionKeyOf(p), mode: w.mode === "real" ? "real" : "walk", first: first } })); } catch (e) { /* เบราว์เซอร์เก่า */ }
         endWalkUi();
         renderTopbar();
         renderList();
@@ -789,6 +844,7 @@ var HikariMap = (function () {
         if (sel && arrived) view.drawRoute(sel.route);
     }
     function open(id, from) {
+        if (leaveExplore) leaveExplore();
         build();
         if (!sheet.hidden) { const q = id && byId(id); if (q && !walkState) select(q); return; }
         openFrom = from || document.activeElement;
@@ -807,7 +863,41 @@ var HikariMap = (function () {
         startView(PROVIDER === "google" ? "google" : "osm");
         if (p) select(p); else ui.close.focus();
     }
+    // ===== v32 map design · manual exploration is separate from route/GPS tracking =====
+    let leaveExplore = null;
+    async function explorePlace(street = false, local = null) {
+        const place = local || sel;
+        if (!place || walkState || leaveExplore) return;
+        await loadAttr(true).catch(() => {});
+        if ((!local && (place !== sel || ui.card.hidden)) || sheet.hidden || walkState || leaveExplore) return;
+        const lead = artFor(place);
+        const nearby = recsFor(regionKeyOf(place)).filter(a => a !== lead);
+        const stage = ui.card.parentElement;
+        const hidden = [ui.chips, ui.chipDest, ...stage.children].filter(e => !e.hidden);
+        const pet = (WORLDS[S.world] || WORLDS.cat).pet;
+        const stop = (street ? HikariStreet : HikariExplore).start(stage, {
+            center: [place.lng, place.lat], thai: place.region === "th", loadMapLibre, style: OSM_STYLE,
+            credit: ui.attr, reduced, petImg, pinArt, attractions: G.attr || [],
+            world: S.world, avatars: Object.fromEntries(Object.entries(WORLDS).map(([k,w]) => [k,img(w.pet.happy)])),
+            id: place.id, name: pname(place), lang, back: mt("back"),
+            pet, type: lead ? kind(lead) : "nature", lead, nearby, kind, aN,
+            exit(next) {
+                leaveExplore();
+                if (next) pickAttr(next);
+            }
+        });
+        hidden.forEach(e => e.inert = true);
+        sheet.classList.add("hm-exploring");
+        leaveExplore = function () {
+            leaveExplore = null;
+            stop();
+            hidden.forEach(e => e.inert = false);
+            sheet.classList.remove("hm-exploring");
+            (local ? ui.chipDest : street ? ui.street : ui.explore).focus({ preventScroll: true });
+        };
+    }
     function close() {
+        if (leaveExplore) leaveExplore();
         if (!sheet || sheet.hidden) return;
         if (walkState) stopWalk(true);
         loadToken++;
@@ -927,7 +1017,101 @@ var HikariMap = (function () {
     function thN(th, en) { return lang === "th" ? (th || en) : (en || th); }
     function wN(o) { return (o && (o[lang] || o.en || o.n)) || ""; }
     function cN(row) { return (row && row[1] && (row[1][LIDX[lang]] || row[1][1])) || (row && row[0]) || ""; }
-    function aN(a) { return lang === "th" ? (a[1] || a[2]) : (a[2] || a[1]); }
+    // ===== v32 map design =====
+    // The 40 original routes have a shared "curated" type in the data.
+    const sceneTypes = {
+        "doi-inthanon": "mountain",
+        "krabi": "beach",
+        "erawan-waterfall": "waterfall",
+        "lopburi-sunflower": "garden",
+        "floating-market": "market",
+        "phu-chi-fa": "viewpoint",
+        "chiang-mai-yi-peng": "temple",
+        "ayutthaya": "historic",
+        "khao-yai": "park",
+        "phang-nga": "island",
+        "bangkok-chao-phraya": "river",
+        "bangkok-lumphini": "park",
+        "chiang-rai-white-temple": "temple",
+        "sukhothai": "historic",
+        "pai": "mountain",
+        "koh-samui": "island",
+        "hua-hin": "beach",
+        "nan": "oldtown",
+        "khao-sok": "lake",
+        "phuket-old-town": "oldtown",
+        "kyoto-philosophers-path": "river",
+        "tokyo-shinjuku-gyoen": "garden",
+        "seoul-namsan": "viewpoint",
+        "taipei-elephant-mountain": "mountain",
+        "singapore-gardens-by-the-bay": "garden",
+        "bali-ubud-rice-terraces": "nature",
+        "hanoi-hoan-kiem": "lake",
+        "luang-prabang": "temple",
+        "sydney-bondi-coogee": "beach",
+        "queenstown": "lake",
+        "paris-seine": "river",
+        "london-hyde-park": "park",
+        "lucerne": "lake",
+        "santorini": "island",
+        "thingvellir": "nature",
+        "new-york-central-park": "park",
+        "lake-louise": "lake",
+        "rio-copacabana": "beach",
+        "cape-town-table-mountain": "mountain",
+        "marrakech": "market"
+    };
+    function kind(a) { return sceneTypes[a[0]] || a[3]; }
+    function artFor(p) {
+        const id = p.dyn ? p.dyn.aid : p.id;
+        return (G.attr || []).find(a => a[0] === id) || recsFor(regionKeyOf(p))[0];
+    }
+    function illustration(src, cls) {
+        const im = el("img", cls);
+        im.alt = "";
+        im.loading = "lazy";
+        im.src = src;
+        im.onerror = function () { im.remove(); };
+        return im;
+    }
+    function sceneFor(a) {
+        return img("bg_type_" + (a ? kind(a) : "nature"));
+    }
+    function drawCover(box, a) {
+        if (!a) return;
+        const cover = illustration(a[9] ? img("attr/" + a[0]) : sceneFor(a), "hm-cover");
+        box.prepend(cover);
+    }
+    function pinArt(type) {
+        const icon = el("span", "hm-pin-art");
+        icon.style.setProperty("--pin", HikariStreet.color(type));
+        icon.appendChild(illustration(img("attr/type_" + type), "hm-symbol"));
+        icon.setAttribute("aria-hidden", "true");
+        return icon;
+    }
+    // Keep the overview light. Reserve space for the original routes first.
+    function nearbyPins(map, ml, list) {
+        if (!list.length || map.getZoom() < 7 || !G.attr) return [];
+        const thai = list[0].region === "th", bounds = map.getBounds();
+        const occupied = list.map(p => map.project([p.lng, p.lat]));
+        const markers = [];
+        G.attr.forEach(a => {
+            const loc = [a[5], a[4]];
+            if (a[8] || a[6].startsWith("th-") !== thai || !bounds.contains(loc)) return;
+            const pt = map.project(loc);
+            if (occupied.some(q => Math.abs(pt.x - q.x) < 44 && Math.abs(pt.y - q.y) < 44)) return;
+            occupied.push(pt);
+            const b = el("button", "hm-pin hm-near" + (RS().a[a[0]] ? " got" : ""));
+            b.type = "button";
+            b.dataset.id = a[0];
+            b.setAttribute("aria-label", aN(a) + " · " + typeLabel(a[3]));
+            b.appendChild(pinArt(kind(a)));
+            b.addEventListener("click", e => { e.stopPropagation(); if (!walkState) pickAttr(a); });
+            markers.push(new ml.Marker({ element: b, anchor: "bottom" }).setLngLat(loc).addTo(map));
+        });
+        return markers;
+    }
+    function aN(a) { return (lang === "th" && a[1]) || (G.names[a[0]] || {})[lang] || a[2] || a[1]; }
     function coll(a, b) { try { return a.localeCompare(b, lang); } catch (e) { return a < b ? -1 : 1; } }
 
     // ---------- โหลดข้อมูล (fetch ครั้งเดียว เก็บไว้ในหน่วยความจำ · พลาดแล้วลองใหม่ได้) ----------
@@ -939,7 +1123,7 @@ var HikariMap = (function () {
         p.catch(function () { delete cache[path]; });
         return p;
     }
-    const G = { prov: null, provById: {}, countries: null, cById: {}, attr: null, thIdx: null, wIdx: null, prov2: {}, cc2: {}, distPid: {} };
+    const G = { names: {}, prov: null, provById: {}, countries: null, cById: {}, attr: null, thIdx: null, wIdx: null, prov2: {}, cc2: {}, distPid: {} };
     function loadProv() {
         return getJSON("th/provinces.json").then(function (d) {
             if (!G.prov) {
@@ -953,7 +1137,14 @@ var HikariMap = (function () {
         });
     }
     function loadCountries() { return getJSON("world/countries.json").then(function (d) { if (!G.countries) { G.countries = d.c; d.c.forEach(function (r) { G.cById[r[0]] = r; }); } return G.countries; }); }
-    function loadAttr() { return getJSON("attractions.json").then(function (d) { if (!G.attr) G.attr = d.a; return G.attr; }); }
+    function loadAttr(searching) {
+        return Promise.all([getJSON("attractions.json"), searching || (lang !== "th" && lang !== "en") ? getJSON("attractions-i18n.json").catch(() => ({})) : G.names])
+            .then(function ([d, names]) {
+                if (!G.attr) G.attr = d.a;
+                G.names = names;
+                return G.attr;
+            });
+    }
     function loadP(pid) { return getJSON("th/p" + pid + ".json").then(function (d) { G.prov2[pid] = d; return d; }); }
     function loadCC(cc) {
         return getJSON("world/" + cc + ".json").then(function (d) {
@@ -962,7 +1153,7 @@ var HikariMap = (function () {
         });
     }
     function loadSearch() {
-        return Promise.all([loadProv(), loadCountries(), loadAttr(), getJSON("th/search.json"), getJSON("world/search.json")]).then(function (r) {
+        return Promise.all([loadProv(), loadCountries(), loadAttr(true), getJSON("th/search.json"), getJSON("world/search.json")]).then(function (r) {
             if (!G.thIdx) buildIndex(r[3], r[4]);
             return true;
         });
@@ -988,7 +1179,7 @@ var HikariMap = (function () {
         ths.s.forEach(function (r) { idx.push(entry("ts", r[0], [r[2], r[3]], { did: r[1], th: r[2], en: r[3] })); });
         G.countries.forEach(function (r) { idx.push(entry("wc", r[0], r[1].concat([r[0]]), { row: r })); });
         ws.s.forEach(function (r) { const ns = []; for (const k in r[2]) ns.push(r[2][k]); idx.push(entry("ws", r[0], ns, { cc: r[1], nm: r[2] })); });
-        G.attr.forEach(function (a) { idx.push(entry("a", a[0], [a[1], a[2]], { a: a })); });
+        G.attr.forEach(function (a) { idx.push(entry("a", a[0], [a[1], a[2]].concat(Object.values(G.names[a[0]] || {})), { a: a })); });
         G.thIdx = idx;
         Object.keys(G.cc2).forEach(function (cc) { addCitiesToIndex(cc, G.cc2[cc]); });
     }
@@ -1148,7 +1339,9 @@ var HikariMap = (function () {
         const head = el("div", "hm-dest-head");
         ui.q = el("input", "hm-q"); ui.q.type = "search"; ui.q.placeholder = rt("searchPh"); ui.q.setAttribute("aria-label", rt("searchPh"));
         ui.q.autocomplete = "off"; ui.q.spellcheck = false; ui.q.setAttribute("enterkeyhint", "search");
-        ui.q.addEventListener("input", function () { clearTimeout(qTimer); qTimer = setTimeout(renderDest, 160); });
+        ui.q.addEventListener("input", function () { clearTimeout(qTimer);
+            ui.destBody.replaceChildren(el("p", "hm-dload", rt("loadingData")));
+            qTimer = setTimeout(renderDest, 160); });
         ui.q.addEventListener("keydown", function (e) { if (e.key === "Escape") { e.stopPropagation(); if (ui.q.value) { ui.q.value = ""; renderDest(); } else closeDest(); } });
         ui.destX = el("button", "hm-dest-x", "×"); ui.destX.type = "button"; ui.destX.setAttribute("aria-label", mt("back"));
         ui.destX.addEventListener("click", closeDest);
@@ -1237,14 +1430,21 @@ var HikariMap = (function () {
             later(loadProv(), function (prov) {
                 body.appendChild(passportBox(true));
                 const grid = el("div", "hm-pp-grid");
+                let page;
                 const r = RS();
-                prov.slice().sort(function (a, b) { return coll(thN(a[1], a[2]), thN(b[1], b[2])); }).forEach(function (p) {
+                prov.slice().sort(function (a, b) { return coll(thN(a[1], a[2]), thN(b[1], b[2])); }).forEach(function (p, i) {
+                    if (i % 9 === 0) {
+                        page = el("div", "hm-page");
+                        page.appendChild(el("small", "hm-folio", num(1 + i / 9) + " / " + num(Math.ceil(prov.length / 9))));
+                        grid.appendChild(page);
+                    }
                     const got = !!r.th.p[p[0]];
                     const b = el("button", "hm-pp-st" + (got ? " got" : ""), (got ? "🏅 " : "") + thN(p[1], p[2]));
                     b.type = "button";
                     b.setAttribute("aria-label", thN(p[1], p[2]) + " · " + mt(got ? "visited" : "notYet"));
                     b.addEventListener("click", function () { go({ lv: "thd", pid: p[0] }); });
-                    grid.appendChild(b);
+                    b.prepend(illustration(img("stamp/" + (got ? "p" + p[0] : "empty")), "hm-seal"));
+                    page.appendChild(b);
                 });
                 body.appendChild(grid);
             });
@@ -1329,6 +1529,7 @@ var HikariMap = (function () {
     // หัวข้อของจังหวัด/อำเภอ/รัฐ: ชื่อ + ปุ่ม "เดินเล่นที่นี่" + ที่เที่ยวแนะนำ
     function headCard(dest, recs) {
         const box = el("div", "hm-dhead");
+        drawCover(box, recs && recs[0]);
         box.append(el("b", "hm-dhead-n", (regionVisited(dest) ? "🏅 " : "") + pname(dest)), el("small", "", pfact(dest)));
         box.appendChild(btn("🐾 " + rt("walkHere"), "btn-primary btn-small hm-walkhere", function () { pickDest(dest); }));
         if (recs) box.appendChild(recs.length ? recBox(recs) : el("p", "hm-note", rt("noRec")));
@@ -1343,6 +1544,7 @@ var HikariMap = (function () {
             const b = el("button", "hm-rec-b" + (got ? " got" : ""));
             b.type = "button";
             b.dataset.id = a[0];
+            drawCover(b, a);
             b.append(el("span", "", (got ? "🏅 " : "") + aN(a)), el("small", "", typeLabel(a[3])));
             b.addEventListener("click", function () { pickAttr(a); });
             row.appendChild(b);
@@ -1418,8 +1620,11 @@ var HikariMap = (function () {
     }
     // เติมการ์ด (เรียกท้าย renderCard)
     function regionCard(p) {
-        if (!ui.cRec) { ui.cRec = el("div", "hm-crec"); ui.cFact.after(ui.cRec); ui.cCredit = el("p", "hm-note hm-ccredit"); ui.cNote.after(ui.cCredit); }
+        if (!ui.cRec) { ui.cRec = el("div", "hm-crec"); ui.explore.after(ui.cRec); ui.cCredit = el("p", "hm-note hm-ccredit"); ui.cNote.after(ui.cCredit); }
         ui.cRec.textContent = "";
+        const oldCover = ui.card.querySelector(":scope > .hm-cover");
+        if (oldCover) oldCover.remove();
+        drawCover(ui.card, artFor(p));
         ui.cCredit.textContent = "";
         ui.bWalk.textContent = "🐾 " + (p && p.dyn ? rt("walkHere") : mt("walk"));
         if (!p) return;
@@ -1429,8 +1634,20 @@ var HikariMap = (function () {
         const recs = recsFor(key).filter(function (a) { return a[0] !== (p.dyn && p.dyn.aid) && a[0] !== p.id; }).slice(0, 8);
         if (recs.length) ui.cRec.appendChild(recBox(recs));
     }
-    function preload() { loadProv().catch(function () { }); loadAttr().catch(function () { }); }
+    function preload() {
+        loadProv().catch(function () { });
+        loadAttr().then(function () {
+            if (sel && !ui.card.hidden) regionCard(sel);
+        }).catch(function () { });
+    }
 
-    return { open: function (id) { open(id || null); }, close: close, provider: PROVIDER, openDest: function () { if (sheet && !sheet.hidden) openDest(); } };   // v31 regions: openDest
+    function provinceArt(key) {
+        return loadAttr().then(function () {
+            const a = recsFor(key)[0];
+            return a && a[9] ? img("attr/" + a[0]) : sceneFor(a);
+        }).catch(() => "");
+    }
+
+    return { provinceArt: provinceArt, open: function (id) { open(id || null); }, close: close, provider: PROVIDER, openDest: function () { if (sheet && !sheet.hidden) openDest(); } };   // v31 regions: openDest
 })();
 window.HikariMap = HikariMap;

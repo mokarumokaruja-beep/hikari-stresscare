@@ -12,7 +12,7 @@
 
 - Repo: `mokarumokaruja-beep/hikari-stresscare`. The latest code is **v31** (branch `v31`). If `main` is still v30, work from `v31`.
 - Read these first: `README.md`, `docs/MAPS.md`, `docs/CHAT-KB.md` (only to know what NOT to touch), `NOTICE`, `game-map.js` (section `// ===== v31 regions =====`), `game-places.js`, `game-souvenirs.js`, `geo/attractions.json`.
-- Stack: static HTML/CSS/JS, **no build step, no framework, no npm runtime deps**, GitHub Pages, data in `localStorage`. Keep it that way.
+- Stack: static HTML/CSS/JS, **no build step, no framework**, GitHub Pages, data in `localStorage`. Owner update: runtime dependencies are permitted for exploration and multiplayer. Pin versions and document licensing, loading, privacy and fallback. See [STREETS.md](STREETS.md).
 - 10 languages everywhere: `th en zh hi es fr ar pt ru ja`. Arabic is RTL. Every new piece of UI text needs all 10. Fallback chain for names: user language → en → th/native.
 - Work on branch **`codex/v32-map-design`**, open a Pull Request into `v31`, and **do not merge**. Claude will review, integrate and finish.
 
@@ -105,3 +105,15 @@ Add screenshots at 390×844 (th, en, ar) of the map with pins, an attraction car
 - [ ] Anything that needs the owner's decision
 
 Claude will then merge, re-run all tests, check the safety and chat paths, and release.
+
+## Owner update for Claude · Free exploration
+
+**ข้อกำหนดจากเจ้าของเกม** ผู้เล่นต้องพาตัวละครเดิมเข้าไปเดินสำรวจรอบสถานที่ได้ด้วยตัวเอง เมื่อเห็นทางแยก สะพาน หรือสิ่งที่น่าสนใจ ควรเดินไปหาได้จริง กล้องต้องตามตัวละครออกไปไกลกว่าหน้าจอแรก และมีสิ่งมีชีวิตที่ผู้เล่นโต้ตอบได้ การขยับตัวละครอยู่บนภาพพื้นหลังหรือเลื่อนไปตามเส้นทางตายตัวอย่างเดียวไม่ผ่านเกณฑ์นี้ โปรดคงทางเข้า “เดินสำรวจ” ไว้เมื่อรวมงานและพัฒนาสถานที่ต่อไป
+
+### Integration and acceptance
+
+- Keep game-explore.js after game-map.js. On any destination card, choose Explore freely. Use the stick, arrows/WASD or tap to route around obstacles. The original timed walk and opt-in real walk remain separate.
+- On Wat Arun, walk east across the bridge for more than one screen. The next named stop opens the related destination card. Return home with the house button, approach the central landmark to inspect its illustration, greet a nearby animal, and try resting. Back or Escape returns to the map card. The help button remains available.
+- This is a 2.5D fictional game world with deterministic repeating terrain sectors. The landmarks use a combination of individual and type-based sprites. There are no real street layouts, GPS lookups or navigation instructions. Other recommendations in the same region appear east in data order, not compass order. Expand the individual environments in future art passes.
+- Preserve this mode without automatic arrival events, new save keys, rewards or ticket changes. Walk positions and temporary companions are session-only.
+- Run BASE=http://localhost:8940/ node tests/explore-test.js with the section 6 setup. The dedicated test exercises four existing companion worlds, RTL, reduced motion, obstacle routing, camera travel, controls, return and re-entry.
