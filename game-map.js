@@ -452,7 +452,10 @@ var HikariMap = (function () {
         ui.cActs.append(ui.bGo, ui.bWalk, ui.bReal, ui.bEnter);
         ui.street = btn("🧭 " + HikariStreet.label(lang), "hm-street", () => explorePlace(true));
         ui.explore = btn("🐾 " + HikariExplore.label(lang), "hm-explore", () => explorePlace());
-        c.append(ui.cardX, ui.cName, ui.cStatus, ui.cFact, ui.street, ui.explore, ui.cInfo, ui.cNote, ui.pace, ui.cActs);
+        // ===== v33 3D places =====
+        ui.e3d = btn("🏛️ " + (typeof HikariScene3D !== "undefined" ? HikariScene3D.label(lang) : "3D"), "hm-e3d", () => explorePlace(false, null, true));
+        ui.e3d.hidden = true;
+        c.append(ui.cardX, ui.cName, ui.cStatus, ui.cFact, ui.e3d, ui.street, ui.explore, ui.cInfo, ui.cNote, ui.pace, ui.cActs);
     }
     function renderPace() {
         Object.keys(ui.paceBtns).forEach(function (k) {
@@ -475,6 +478,7 @@ var HikariMap = (function () {
         const p = sel;
         if (!p) return;
         ui.cName.textContent = pname(p);
+        if (ui.e3d) ui.e3d.hidden = !(typeof HikariScene3D !== "undefined" && HikariScene3D.has(p.id));
         ui.cStatus.textContent = (visited(p) ? "🏅 " : "") + mt(visited(p) ? "visited" : "notYet");
         ui.cStatus.className = "hm-status" + (visited(p) ? " got" : "");
         ui.cFact.textContent = pfact(p);
@@ -865,7 +869,7 @@ var HikariMap = (function () {
     }
     // ===== v32 map design · manual exploration is separate from route/GPS tracking =====
     let leaveExplore = null;
-    async function explorePlace(street = false, local = null) {
+    async function explorePlace(street = false, local = null, three = false) {
         const place = local || sel;
         if (!place || walkState || leaveExplore) return;
         await loadAttr(true).catch(() => {});
@@ -875,7 +879,7 @@ var HikariMap = (function () {
         const stage = ui.card.parentElement;
         const hidden = [ui.chips, ui.chipDest, ...stage.children].filter(e => !e.hidden);
         const pet = (WORLDS[S.world] || WORLDS.cat).pet;
-        const stop = (street ? HikariStreet : HikariExplore).start(stage, {
+        const stop = (three ? HikariScene3D : street ? HikariStreet : HikariExplore).start(stage, {
             center: [place.lng, place.lat], thai: place.region === "th", loadMapLibre, style: OSM_STYLE,
             credit: ui.attr, reduced, petImg, pinArt, attractions: G.attr || [],
             world: S.world, avatars: Object.fromEntries(Object.entries(WORLDS).map(([k,w]) => [k,img(w.pet.happy)])),
@@ -893,7 +897,7 @@ var HikariMap = (function () {
             stop();
             hidden.forEach(e => e.inert = false);
             sheet.classList.remove("hm-exploring");
-            (local ? ui.chipDest : street ? ui.street : ui.explore).focus({ preventScroll: true });
+            (local ? ui.chipDest : three ? ui.e3d : street ? ui.street : ui.explore).focus({ preventScroll: true });
         };
     }
     function close() {

@@ -20,3 +20,5 @@ Country names in geo/world/countries.json and tools/country-names.json come from
 Map display: OpenFreeMap, (c) OpenMapTiles, data (c) OpenStreetMap contributors (ODbL) - https://www.openstreetmap.org/copyright
 
 geo/attractions.json: list of well-known places curated by Hikari (names and approximate coordinates only).
+
+three.js r170 (vendor/three/) — MIT License, Copyright 2010-2024 three.js authors. Used for the 3D place scenes (game-3d.js). The Wat Arun 3D scene is modelled in code by Mokaru; no Google or third-party imagery or 3D data is used.
