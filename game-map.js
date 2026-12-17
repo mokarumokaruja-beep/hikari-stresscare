@@ -160,12 +160,52 @@ var HikariMap = (function () {
                 map.on("error", function () { if (!styled) fail(); });     // สไตล์โหลดไม่ได้ = ใช้แผนสำรอง · ไทล์บางแผ่นพลาดไม่เป็นไร
                 function line(coords) { return { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: coords.map(function (c) { return [c[1], c[0]]; }) } }; }
                 function setData(id, coords) { const s = map.getSource(id); if (s) s.setData(line(coords)); }
-                let pins = [], pet = null, extra = [], current = [];
+                let pins = [], pet = null, extra = [], current = [], revision = 0;
+                async function localPins() {
+                    const token = ++revision;
+                    if (!current.length || map.getZoom() < 7 || walkState) return;
+                    const thai = current[0].region === "th";
+                    const z = map.getZoom(), bounds = map.getBounds();
+                    const rows = thai ? await loadProv() : [];
+                    if (token !== revision) return;
+                    const add = (loc, name, type, action) => {
+                        if (!bounds.contains(loc) || extra.length >= 48) return;
+                        const p = map.project(loc);
+                        if (pins.concat(extra).some(m => map.project(m.getLngLat()).dist(p) < 46)) return;
+                        const b = btn("", "hm-local", e => { e.stopPropagation(); if (!walkState) action(); });
+                        b.title = name;
+                        b.setAttribute("aria-label",name);
+                        b.append(pinArt(type));
+                        extra.push(new ml.Marker({element:b,anchor:"bottom"}).setLngLat(loc).addTo(map));
+                    };
+                    for (const item of HikariStreet.features(map,lang,thai)) {
+                        add(item.loc,item.name,item.type,() => {
+                            if (leaveExplore) return;
+                            const local = {id:item.loc.join(","),lng:item.loc[0],lat:item.loc[1],region:thai?"th":"world",name:{en:item.name}};
+                            explorePlace(true,local);
+                        });
+                    }
+                    if (!thai) return;
+                    const pin = (r,type,action) => add([r[4],r[3]],thN(r[1],r[2]),type,action);
+                    if (z < 9) return rows.forEach(r => pin(r,"landmark",() => pickDest(destProv(r))));
+                    const boxes = await getJSON("th/bounds.json");
+                    if (token !== revision) return;
+                    await Promise.all(rows.filter(r => bounds.intersects(boxes[r[0]])).map(async r => {
+                        const data = await loadP(r[0]);
+                        if (token !== revision) return;
+                        for (const d of data.d) {
+                            if (z < 11) pin(d,"historic",() => pickDest(destDist(r[0],d,data.b)));
+                            else for (const sub of d[5]) pin(sub,"garden",() => pickDest(destSub(r[0],d,sub,data.b)));
+                        }
+                    }));
+                }
                 function refreshNearby() {
                     extra.forEach(m => m.remove());
                     extra = nearbyPins(map, ml, current);
+                    localPins().catch(() => {});
                 }
                 map.on("moveend", refreshNearby);
+                map.on("idle", refreshNearby);
                 return {
                     kind: "osm",
                     setPins: function (list, onTap) {
@@ -214,7 +254,7 @@ var HikariMap = (function () {
                         else map.easeTo({ center: [lng, lat], duration: ms || 1200, easing: function (x) { return x; }, essential: false });
                     },
                     resize: function () { try { map.resize(); } catch (e) { /* ไม่เป็นไร */ } },
-                    destroy: function () { clearTimeout(timer); map.off("moveend", refreshNearby); pins.concat(extra).forEach(function (m) { m.remove(); }); pins = []; if (pet) pet.remove(); pet = null; try { map.remove(); } catch (e) { /* ไม่เป็นไร */ } }
+                    destroy: function () { clearTimeout(timer); ++revision; map.off("idle",refreshNearby); map.off("moveend", refreshNearby); pins.concat(extra).forEach(function (m) { m.remove(); }); pins = []; if (pet) pet.remove(); pet = null; try { map.remove(); } catch (e) { /* ไม่เป็นไร */ } }
                 };
             }
         },
@@ -410,8 +450,9 @@ var HikariMap = (function () {
         ui.bReal = btn("👟 " + mt("real"), "btn-small hm-real-btn", openRealIntro);
         ui.bEnter = btn("✨ " + mt("enter"), "btn-small", enterScene);
         ui.cActs.append(ui.bGo, ui.bWalk, ui.bReal, ui.bEnter);
-        ui.explore = btn("🐾 " + HikariExplore.label(lang), "hm-explore", explorePlace);
-        c.append(ui.cardX, ui.cName, ui.cStatus, ui.cFact, ui.explore, ui.cInfo, ui.cNote, ui.pace, ui.cActs);
+        ui.street = btn("🧭 " + HikariStreet.label(lang), "hm-street", () => explorePlace(true));
+        ui.explore = btn("🐾 " + HikariExplore.label(lang), "hm-explore", () => explorePlace());
+        c.append(ui.cardX, ui.cName, ui.cStatus, ui.cFact, ui.street, ui.explore, ui.cInfo, ui.cNote, ui.pace, ui.cActs);
     }
     function renderPace() {
         Object.keys(ui.paceBtns).forEach(function (k) {
@@ -824,17 +865,20 @@ var HikariMap = (function () {
     }
     // ===== v32 map design · manual exploration is separate from route/GPS tracking =====
     let leaveExplore = null;
-    async function explorePlace() {
-        const place = sel;
+    async function explorePlace(street = false, local = null) {
+        const place = local || sel;
         if (!place || walkState || leaveExplore) return;
         await loadAttr(true).catch(() => {});
-        if (place !== sel || sheet.hidden || walkState || leaveExplore || ui.card.hidden) return;
+        if ((!local && (place !== sel || ui.card.hidden)) || sheet.hidden || walkState || leaveExplore) return;
         const lead = artFor(place);
         const nearby = recsFor(regionKeyOf(place)).filter(a => a !== lead);
         const stage = ui.card.parentElement;
         const hidden = [ui.chips, ui.chipDest, ...stage.children].filter(e => !e.hidden);
         const pet = (WORLDS[S.world] || WORLDS.cat).pet;
-        const stop = HikariExplore.start(stage, {
+        const stop = (street ? HikariStreet : HikariExplore).start(stage, {
+            center: [place.lng, place.lat], thai: place.region === "th", loadMapLibre, style: OSM_STYLE,
+            credit: ui.attr, reduced, petImg, pinArt, attractions: G.attr || [],
+            world: S.world, avatars: Object.fromEntries(Object.entries(WORLDS).map(([k,w]) => [k,img(w.pet.happy)])),
             id: place.id, name: pname(place), lang, back: mt("back"),
             pet, type: lead ? kind(lead) : "nature", lead, nearby, kind, aN,
             exit(next) {
@@ -849,7 +893,7 @@ var HikariMap = (function () {
             stop();
             hidden.forEach(e => e.inert = false);
             sheet.classList.remove("hm-exploring");
-            ui.explore.focus({ preventScroll: true });
+            (local ? ui.chipDest : street ? ui.street : ui.explore).focus({ preventScroll: true });
         };
     }
     function close() {
@@ -1040,6 +1084,7 @@ var HikariMap = (function () {
     }
     function pinArt(type) {
         const icon = el("span", "hm-pin-art");
+        icon.style.setProperty("--pin", HikariStreet.color(type));
         icon.appendChild(illustration(img("attr/type_" + type), "hm-symbol"));
         icon.setAttribute("aria-hidden", "true");
         return icon;

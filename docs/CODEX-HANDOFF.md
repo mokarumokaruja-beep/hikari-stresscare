@@ -12,7 +12,7 @@
 
 - Repo: `mokarumokaruja-beep/hikari-stresscare`. The latest code is **v31** (branch `v31`). If `main` is still v30, work from `v31`.
 - Read these first: `README.md`, `docs/MAPS.md`, `docs/CHAT-KB.md` (only to know what NOT to touch), `NOTICE`, `game-map.js` (section `// ===== v31 regions =====`), `game-places.js`, `game-souvenirs.js`, `geo/attractions.json`.
-- Stack: static HTML/CSS/JS, **no build step, no framework, no npm runtime deps**, GitHub Pages, data in `localStorage`. Keep it that way.
+- Stack: static HTML/CSS/JS, **no build step, no framework**, GitHub Pages, data in `localStorage`. Owner update: runtime dependencies are permitted for exploration and multiplayer. Pin versions and document licensing, loading, privacy and fallback. See [STREETS.md](STREETS.md).
 - 10 languages everywhere: `th en zh hi es fr ar pt ru ja`. Arabic is RTL. Every new piece of UI text needs all 10. Fallback chain for names: user language → en → th/native.
 - Work on branch **`codex/v32-map-design`**, open a Pull Request into `v31`, and **do not merge**. Claude will review, integrate and finish.
 
