@@ -1603,3 +1603,25 @@ html.hm-open, html.hm-open body { overflow: hidden; }
 .h3d .h3d-breath { bottom: 45%; font-size: 20px; font-weight: 700; background: #fffaf0cc; border-radius: 999px; padding: 8px 14px; }
 .h3d .hx-hint[hidden], .h3d .h3d-info[hidden] { display: none; }
 @media (prefers-reduced-motion: reduce) { .h3d .hx-bar button { transition: none; } }
+
+/* ===== v34 tickets ===== */
+.htk { margin: 8px 0; padding: 10px 12px; border-radius: 14px; background: #fff7ea; border: 1px solid #f1dcc0; }
+.htk[hidden] { display: none; }
+.htk-free, .htk-ticket, .htk-pass, .htk-grand { background: #eef8ee; border-color: #cfe8cf; }
+.htk-area, .htk-world { background: #eef4fb; border-color: #d3e2f2; }
+.htk-head { margin: 0 0 6px; font-weight: 700; }
+.htk-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.htk-row[hidden] { display: none; }
+.htk button { border: 0; border-radius: 999px; padding: 8px 12px; font: inherit; font-size: 14px; cursor: pointer; background: #fff; box-shadow: 0 1px 4px #5a443630; color: #47382c; }
+.htk button:disabled { opacity: .55; cursor: default; }
+.htk .htk-free { background: #d9f0d6; }
+.htk .htk-light { background: #fff0c2; }
+.htk .htk-pass { background: #e4e7ff; }
+.htk .htk-yes { background: #d9f0d6; font-weight: 700; }
+.htk-confirm p { margin: 6px 0; }
+.htk-confirm { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.htk-confirm p { flex-basis: 100%; }
+.htk small { display: block; margin-top: 6px; color: #7a6656; }
+.htk .htk-done { color: #2f7a3e; font-weight: 700; }
+.htk-note[hidden] { display: none; }
+.hm-card button[aria-disabled="true"] { opacity: .5; }

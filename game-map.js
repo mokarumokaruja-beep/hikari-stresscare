@@ -455,7 +455,8 @@ var HikariMap = (function () {
         // ===== v33 3D places =====
         ui.e3d = btn("🏛️ " + (typeof HikariScene3D !== "undefined" ? HikariScene3D.label(lang) : "3D"), "hm-e3d", () => explorePlace(false, null, true));
         ui.e3d.hidden = true;
-        c.append(ui.cardX, ui.cName, ui.cStatus, ui.cFact, ui.e3d, ui.street, ui.explore, ui.cInfo, ui.cNote, ui.pace, ui.cActs);
+        ui.tix = el("div", "htk"); ui.tix.hidden = true;          // v34 ตั๋วเที่ยวไทย
+        c.append(ui.cardX, ui.cName, ui.cStatus, ui.cFact, ui.tix, ui.e3d, ui.street, ui.explore, ui.cInfo, ui.cNote, ui.pace, ui.cActs);
     }
     function renderPace() {
         Object.keys(ui.paceBtns).forEach(function (k) {
@@ -491,7 +492,17 @@ var HikariMap = (function () {
         ui.bEnter.hidden = !(ti >= 0 && (S.world === "trip" || typeof HikariWorld !== "undefined") && typeof goPlace === "function");
         renderPace();
         regionCard(p);                                             // v31 regions: ที่เที่ยวแนะนำ + ปุ่ม "เดินเล่นที่นี่"
+        // v34 ตั๋วเที่ยวไทย: เดินทางได้เฉพาะสถานที่ที่เลือกฟรี/มีตั๋ว/มี Pass
+        if (typeof HikariTickets !== "undefined" && ui.tix) {
+            const ok = HikariTickets.render(ui.tix, p, pname(p), function (msg) {
+                renderCard();
+                const n = ui.tix.querySelector(".htk-head"); if (n) { const m = document.createElement("small"); m.className = "htk-done"; m.setAttribute("role", "status"); m.textContent = msg; ui.tix.append(m); }
+                (arrived ? ui.bWalk : ui.bGo).focus();
+            });
+            [ui.bGo, ui.bWalk, ui.bReal, ui.explore, ui.street, ui.e3d, ui.bEnter].forEach(function (b) { if (b) { b.disabled = !ok; b.setAttribute("aria-disabled", String(!ok)); } });
+        }
     }
+    function travelOK(p) { return typeof HikariTickets === "undefined" || HikariTickets.allows(p); }
     function hideCard() {
         ui.card.hidden = true; ui.real.hidden = true; sel = null; arrived = false;
         if (view) { view.drawRoute([]); view.clearPet(); }
@@ -512,7 +523,7 @@ var HikariMap = (function () {
     }
     function enterScene() {
         const p = sel, i = p ? tripIdx(p.id) : -1;
-        if (i < 0) return;
+        if (i < 0 || !travelOK(p)) return;
         close();
         goPlace(i);
     }
@@ -552,7 +563,7 @@ var HikariMap = (function () {
     }
     function startWalk(mode, keepOn) {
         const p = sel;
-        if (!p || walkState) return;
+        if (!p || walkState || !travelOK(p)) return;
         const info = routeInfo(p.route);
         walkState = {
             p: p, mode: mode, info: info, f: 0, raf: 0, last: 0, followAt: 0, stepI: -1,
@@ -871,7 +882,7 @@ var HikariMap = (function () {
     let leaveExplore = null;
     async function explorePlace(street = false, local = null, three = false) {
         const place = local || sel;
-        if (!place || walkState || leaveExplore) return;
+        if (!place || walkState || leaveExplore || !travelOK(place)) return;
         await loadAttr(true).catch(() => {});
         if ((!local && (place !== sel || ui.card.hidden)) || sheet.hidden || walkState || leaveExplore) return;
         const lead = artFor(place);

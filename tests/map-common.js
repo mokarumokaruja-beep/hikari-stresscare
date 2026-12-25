@@ -47,7 +47,7 @@ async function newPage(browser, opts) {
   const page = await ctx.newPage();
   page.on('pageerror', (e) => log.errors.push(String(e && e.stack || e)));
   page.on('console', (m) => { if (m.type() === 'error') log.console.push(m.text()); });
-  const seed = Object.assign({ world: 'cat', onboarded: true, light: 40, day: '2020-01-01' }, opts.seed || {});
+  const seed = Object.assign({ world: 'cat', onboarded: true, light: 40, day: '2020-01-01', tix: { free: [], own: {}, pass: true } }, opts.seed || {});   // v34: older suites test travel mechanics with a Pass
   await page.addInitScript(([lang, seed]) => {
     if (!sessionStorage.getItem('seeded')) {
       localStorage.clear();
