@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hikari StressCare - ความเครียด ไม่ต้องเผชิญคนเดียว</title>
+    <!-- ข้อมูลสำหรับแชร์ลิงก์ (LINE / Facebook / X) ถ้าย้ายเว็บ ให้แก้ที่อยู่ให้ตรงกับ https://mokarumokaruja-beep.github.io/hikari-stresscare/_URL ใน config.js -->
+    <meta name="description" content="สำหรับคนทำงานที่เหนื่อยสะสม: เช็กความเครียด ภาวะหมดไฟ และร่างกาย พักสั้น 1–5 นาที ฝึกรับมือที่ต้นเหตุ และเกมสวนแสง ใช้ฟรี ข้อมูลอยู่ในเครื่องคุณเท่านั้น">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Hikari StressCare">
+    <meta property="og:title" content="Hikari StressCare - ความเครียด ไม่ต้องเผชิญคนเดียว">
+    <meta property="og:description" content="เช็กความเครียดและภาวะหมดไฟ พักสั้น 1–5 นาที ฝึกรับมือที่ต้นเหตุ และเกมสวนแสง ใช้ฟรี">
+    <meta property="og:url" content="https://mokarumokaruja-beep.github.io/hikari-stresscare/">
+    <meta property="og:image" content="https://mokarumokaruja-beep.github.io/hikari-stresscare/images/og-site.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Hikari StressCare: ความเครียด... ไม่ต้องเผชิญคนเดียว">
+    <meta property="og:locale" content="th_TH">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hikari StressCare - ความเครียด ไม่ต้องเผชิญคนเดียว">
+    <meta name="twitter:description" content="ประเมินความเครียด ฝึกหายใจ และภารกิจ 60 วัน ใช้ฟรี">
+    <meta name="twitter:image" content="https://mokarumokaruja-beep.github.io/hikari-stresscare/images/og-site.jpg">
+    <meta name="theme-color" content="#3e6ee0">
+    <link rel="icon" type="image/png" sizes="64x64" href="images/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== แถบเมนู (sticky) ===== -->
+    <header class="topbar">
+        <a href="#home" class="brand">
+            <span class="brand-sun">☀</span>
+            <span>Hikari<small>StressCare</small></span>
+        </a>
+        <div class="top-actions">
+            <select id="langSelect" class="lang-select" aria-label="เลือกภาษา" data-i18n-aria="header.lang">
+                <option value="th">🌐 ไทย</option>
+                <option value="en">🌐 English</option>
+                <option value="zh">🌐 中文</option>
+                <option value="hi">🌐 हिन्दी</option>
+                <option value="es">🌐 Español</option>
+                <option value="fr">🌐 Français</option>
+                <option value="ar">🌐 العربية</option>
+                <option value="pt">🌐 Português</option>
+                <option value="ru">🌐 Русский</option>
+                <option value="ja">🌐 日本語</option>
+            </select>
+            <button id="accountButton" class="btn btn-primary btn-small" data-dynamic>เข้าสู่ระบบ</button>
+        </div>
+        <!-- v19: แถบแท็บเมนู แสดงตลอด เลื่อนซ้าย–ขวาได้ กดแล้วแสดงเฉพาะหน้านั้น (script.js ส่วนที่ 4) -->
+        <nav id="navLinks" class="tabbar" data-i18n-aria="header.nav" aria-label="เมนูหลัก">
+            <a data-i18n="header.h" href="#home" data-tab="home">หน้าแรก</a>
+            <a data-i18n="header.t" href="#today" data-tab="today">ภารกิจวันนี้</a>
+            <a data-i18n="header.r" href="#reset" data-tab="reset">พักสั้น</a>
+            <a data-i18n="header.s" href="#assessment" data-tab="assessment">ประเมินความเครียด</a>
+            <a data-i18n="header.b" href="#burnout" data-tab="burnout">เช็กภาวะหมดไฟ</a>
+            <a data-i18n="header.c" href="#check" data-tab="check">เช็กร่างกาย</a>
+            <a data-i18n="header.3" href="#selfcare" data-tab="selfcare">ดูแลตัวเอง</a>
+            <a data-i18n="header.4" href="#breathe" data-tab="breathe">ฝึกหายใจ</a>
+            <a data-i18n="header.v" href="#videos" data-tab="videos">วิดีโอ</a>
+            <a data-i18n="header.5" href="#research" data-tab="research">งานวิจัย</a>
+            <a data-i18n="header.7" href="#mylog" data-tab="mylog">บันทึกของฉัน</a>
+            <a data-i18n="header.8" href="#plans" data-tab="plans">แผนบริการ</a>
+            <a data-i18n="header.9" href="#help" data-tab="help" class="nav-help">ขอความช่วยเหลือ</a>
+            <a data-i18n="header.g" href="game.html" class="nav-game">เกมสวนแสง</a>
+        </nav>
+    </header>
+
+    <!-- ===== หน้าต่างเข้าสู่ระบบ / สมัครสมาชิก ===== -->
+    <div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+        <div class="card modal-box">
+            <button data-i18n-aria="auth.1" id="authClose" class="modal-close" aria-label="ปิดหน้าต่าง">×</button>
+            <h2 id="authTitle" data-dynamic>เข้าสู่ระบบ</h2>
+            <div class="chip-row">
+                <button data-i18n="auth.2" id="tabLogin" class="chip selected">เข้าสู่ระบบ</button>
+                <button data-i18n="auth.3" id="tabRegister" class="chip">สมัครสมาชิก</button>
+            </div>
+            <form id="authForm">
+                <div class="field">
+                    <div class="field-head">
+                        <label for="authUser" data-i18n="auth.4">ชื่อผู้ใช้</label>
+                        <!-- ชี้เมาส์ที่ ⓘ (หรือกด Tab มาที่ ⓘ) จึงแสดงเงื่อนไข -->
+                        <div class="info-wrap" tabindex="0" aria-describedby="userRules">ⓘ
+                            <ul id="userRules" class="rule-tip" role="tooltip">
+                                <li data-rule="uchars" data-i18n="auth.r1">ใช้ได้เฉพาะ a–z และ 0–9</li>
+                                <li data-rule="ulen" data-i18n="auth.r2">ยาว 5–30 ตัวอักษร</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <input id="authUser" type="text" autocomplete="username" maxlength="30" aria-describedby="userRules">
+                </div>
+                <div class="field">
+                    <div class="field-head">
+                        <label for="authPass" data-i18n="auth.5">รหัสผ่าน</label>
+                        <!-- ชี้เมาส์ที่ ⓘ (หรือกด Tab มาที่ ⓘ) จึงแสดงเงื่อนไข -->
+                        <div class="info-wrap" tabindex="0" aria-describedby="passRules">ⓘ
+                            <ul id="passRules" class="rule-tip" role="tooltip">
+                                <li data-rule="plen" data-i18n="auth.r3">อย่างน้อย 8 ตัวอักษร</li>
+                                <li data-rule="plower" data-i18n="auth.r4">มีตัวพิมพ์เล็ก (a–z)</li>
+                                <li data-rule="pupper" data-i18n="auth.r5">มีตัวพิมพ์ใหญ่ (A–Z)</li>
+                                <li data-rule="pdigit" data-i18n="auth.r6">มีตัวเลข (0–9)</li>
+                                <li data-rule="pspecial" data-i18n="auth.r7">มีอักขระพิเศษ เช่น ! @ # $ %</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <input id="authPass" type="password" autocomplete="current-password" maxlength="64" aria-describedby="passRules">
+                </div>
+                <p id="authMessage" class="quiz-message" data-dynamic></p>
+                <button id="authSubmit" type="submit" class="btn btn-primary" data-dynamic>เข้าสู่ระบบ</button>
+            </form>
+            <!-- เข้าสู่ระบบด้วย Google (แสดงเมื่อใส่ GOOGLE_CLIENT_ID ใน script.js แล้ว) -->
+            <div id="googleArea" class="google-area hidden">
+                <p class="or-line"><span data-i18n="auth.or">หรือ</span></p>
+                <div id="googleButton"></div>
+            </div>
+            <p data-i18n="auth.6" class="disclaimer">ต้นแบบ: บัญชีและบันทึกเก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น รหัสผ่านถูกแปลงเป็นค่า hash ก่อนเก็บ แต่ไม่ควรใช้รหัสเดียวกับบัญชีจริง</p>
+        </div>
+    </div>
+
+    <!-- ป้ายเตือนเมื่อเปิดจากในแอป LINE / Facebook / Instagram (script.js ส่วนที่ 15) -->
+    <div id="inAppNotice" class="inapp-notice hidden" role="status">
+        <p><strong id="inAppName" data-dynamic></strong> <span data-i18n="inapp.1">เบราว์เซอร์ในแอปนี้เก็บความคืบหน้าแยกจาก Safari / Chrome ถ้าวันหลังเปิดลิงก์จากที่อื่น ข้อมูลจะไม่ตามไปนะ เปิดในเบราว์เซอร์ปกติ และเปิดจากที่เดิมทุกครั้งจะดีที่สุด</span></p>
+        <div class="inapp-actions">
+            <button id="inAppOpen" class="btn btn-primary btn-small" type="button" data-i18n="inapp.2">เปิดในเบราว์เซอร์</button>
+            <button id="inAppClose" class="btn btn-outline btn-small" type="button" data-i18n="inapp.3">ปิด</button>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- ===== 01 Hero ===== -->
+        <section id="home" data-page="home" class="hero">
+            <div class="hero-text">
+                <p class="script">Small Steps, Brighter Days</p>
+                <h1 data-i18n="home.1">เหนื่อยสะสมจากงาน?<br>เริ่มแก้ที่ต้นเหตุได้ทีละก้าว</h1>
+                <p data-i18n="home.2" class="hero-lead">ถ้าช่วงนี้งานหรือการเรียนเริ่มหนัก ลองเช็กใจตัวเองดูก่อน พักสั้น ๆ ที่โต๊ะสัก 1–3 นาที แล้วค่อย ๆ ฝึกรับมือกับต้นเหตุไปทีละนิดนะ</p>
+                <div class="hero-actions">
+                    <a data-i18n="home.3" href="#assessment" class="btn btn-primary btn-large">ลองเช็กความเครียดดู →</a>
+                    <a data-i18n="home.r" id="heroReset" href="#reset" class="btn btn-outline btn-large">⏱ พักสั้น 1 นาที</a>
+                    <a data-i18n="home.t" href="#today" class="btn btn-outline btn-large">▶ ภารกิจวันนี้</a>
+                </div>
+                <p data-i18n="home.4" class="hero-note">✅ ใช้แค่ 4–6 นาที • ไม่ต้องสมัครสมาชิก</p>
+                <p data-i18n="trust.1" class="trust-line">🔒 ข้อมูลอยู่ในเครื่องคุณเท่านั้น บริษัทหรือหัวหน้าของคุณมองไม่เห็น</p>
+                <!-- ทางเข้าเกมสวนแสง (game.html) -->
+                <a href="game.html" class="game-entry">
+                    <span class="game-entry-icon" aria-hidden="true">🐾</span>
+                    <span class="game-entry-text">
+                        <strong data-i18n="home.g1">เล่นกับน้องในสวนแสง →</strong>
+                        <small data-i18n="home.g2">หายใจ 1 นาทีกับน้องแมว หมา กระต่าย หรือฮิคาริ เก็บแสงทุกวัน</small>
+                    </span>
+                </a>
+            </div>
+            <img data-i18n-alt="home.5" src="images/hero-girl.webp" alt="หญิงสาวนั่งพักผ่อนริมทะเลสาบท่ามกลางดอกไม้" class="hero-image" width="525" height="535" fetchpriority="high">
+        </section>
+
+        <!-- ===== v19: ทางลัดไปแต่ละหน้า (หน้าแรกเป็นศูนย์รวม) ===== -->
+        <section class="features hub" data-page="home" aria-labelledby="hubTitle">
+            <h2 id="hubTitle" class="hub-title" data-i18n="hub.t">เลือกสิ่งที่อยากทำวันนี้</h2>
+            <!-- แสดงเฉพาะเมื่อมีการ์ดแนะนำพบแพทย์ หรือชวนทำ 2Q อยู่ (script.js renderHomeAlert) ลิงก์ไปที่ภาพรวมในหน้าภารกิจวันนี้ -->
+            <div id="homeAlert" class="home-alert hidden" role="status"></div>
+            <a class="feature feature-today" href="#today">
+                <span class="icon-circle green" aria-hidden="true">▶</span>
+                <div><h3><span data-i18n="header.t">ภารกิจวันนี้</span> <small id="hubDay" class="hub-day" data-dynamic></small></h3><p data-i18n="hub.d">คลิปวันละ 1 คลิป + ภารกิจ 3 ข้อ + ภาพรวมของฉัน</p></div>
+            </a>
+            <a class="feature" href="#reset">
+                <span class="icon-circle orange" aria-hidden="true">⏱</span>
+                <div><h3 data-i18n="header.r">พักสั้น</h3><p data-i18n="hub.r">1–3 นาที ทำได้ที่โต๊ะทำงาน</p></div>
+            </a>
+            <a class="feature" href="#assessment">
+                <span class="icon-circle pink" aria-hidden="true">♥</span>
+                <div><h3 data-i18n="header.s">ประเมินความเครียด</h3><p data-i18n="hub.s">18 ข้อ รู้ต้นเหตุของความเครียด</p></div>
+            </a>
+            <a class="feature" href="#burnout">
+                <span class="icon-circle purple" aria-hidden="true">🔋</span>
+                <div><h3 data-i18n="header.b">เช็กภาวะหมดไฟ</h3><p data-i18n="hub.b">เหนื่อยจากงานแค่ไหน</p></div>
+            </a>
+            <a class="feature" href="#check">
+                <span class="icon-circle blue" aria-hidden="true">🩺</span>
+                <div><h3 data-i18n="header.c">เช็กร่างกาย</h3><p data-i18n="hub.c">การนอน ปวดหัว ท้องไส้ และอารมณ์</p></div>
+            </a>
+            <a class="feature" href="#selfcare">
+                <span class="icon-circle green" aria-hidden="true">❦</span>
+                <div><h3 data-i18n="header.3">ดูแลตัวเอง</h3><p data-i18n="hub.sc">รับมือที่ต้นเหตุ ด้วยวิธีที่เหมาะกับคุณ</p></div>
+            </a>
+            <a class="feature" href="#breathe">
+                <span class="icon-circle blue" aria-hidden="true">🫁</span>
+                <div><h3 data-i18n="header.4">ฝึกหายใจ</h3><p data-i18n="hub.br">ตัวจับเวลา 1–5 นาที</p></div>
+            </a>
+            <a class="feature" href="#mylog">
+                <span class="icon-circle purple" aria-hidden="true">▥</span>
+                <div><h3 data-i18n="header.7">บันทึกของฉัน</h3><p data-i18n="features.6">ติดตามความรู้สึกและผลลัพธ์</p></div>
+            </a>
+            <a class="feature feature-help" href="#help">
+                <span class="icon-circle pink" aria-hidden="true">☎</span>
+                <div><h3 data-i18n="header.9">ขอความช่วยเหลือ</h3><p data-i18n="hub.h">สายด่วนสุขภาพจิต โทรฟรี 24 ชั่วโมง</p></div>
+            </a>
+        </section>
+
+        <!-- ===== พักสั้น 1–3 นาที: 6 การ์ด มีตัวจับเวลาในตัว (ข้อมูลใน content.js RESETS, การทำงานใน script.js ส่วนที่ 16) ===== -->
+        <section id="reset" data-page="reset" class="section reset-section">
+            <div class="section-heading">
+                <h2 data-i18n="reset.1">พักสั้น 1–3 นาที ทำได้ที่โต๊ะทำงาน</h2>
+                <p data-i18n="reset.2">ประชุมติดกัน งานด่วน หรือนั่งรถไฟฟ้าอยู่ก็ทำได้ เลือกการ์ดที่ชอบ กดเริ่ม แล้วทำตามไปทีละขั้น ครบเวลาแล้วจะบอกเอง</p>
+                <p id="resetCount" class="reset-count" data-dynamic></p>
+            </div>
+            <div id="resetGrid" class="reset-grid"></div>
+            <p data-i18n="reset.3" class="disclaimer reset-note">ทำทุกท่าเบา ๆ ถ้าเจ็บ ชา หรือเวียนหัว ให้หยุดทันที · ข้อความที่เขียนในการ์ดอยู่แค่ในหน้านี้ จะถูกบันทึกเมื่อคุณกด “บันทึก” เท่านั้น</p>
+        </section>
+
+        <!-- ===== ภารกิจ 60 วัน: คลิปวันละ 1 คลิป + ภารกิจ 3 ข้อ + กล่องรางวัล (ข้อมูลใน content.js, การทำงานใน script.js ส่วนที่ 13) ===== -->
+        <section id="today" data-page="today" class="section today-section">
+            <div class="section-heading">
+                <h2 data-i18n="today.1">ภารกิจ 60 วัน ใจสบายขึ้นทีละวัน</h2>
+                <p data-i18n="today.2">วันละไม่กี่นาที ช่วงพักเที่ยงหรือก่อนนอนก็ได้ มีคลิปใหม่ทุกวันตลอด 60 วัน สลับเสียงฟังสบายกับคลิปพักใจ ทำภารกิจ 3 ข้อเพื่อรับแสง ครบ 7 วันเลือกของรางวัลได้ 1 ชิ้น 🎁</p>
+            </div>
+            <div class="card today-card">
+                <button id="todayThumb" class="today-thumb" type="button">
+                    <img id="todayImg" alt="" width="480" height="360" decoding="async">
+                    <span class="video-play" aria-hidden="true">▶</span>
+                </button>
+                <div class="today-body">
+                    <div class="today-top">
+                        <span id="todayDay" class="today-day" data-dynamic></span>
+                        <span id="todayCat" class="today-cat" data-dynamic></span>
+                        <span id="todayStreak" class="today-streak" data-dynamic></span>
+                        <span id="todayLight" class="today-light" data-dynamic></span>
+                    </div>
+                    <h3 id="todayTitle" class="today-title" data-dynamic></h3>
+                    <p id="todaySource" class="today-source" data-dynamic></p>
+
+                    <div class="task-list">
+                        <p class="task-head"><strong data-i18n="today.3">🎯 ภารกิจวันนี้</strong> <span id="taskCount" data-dynamic></span></p>
+                        <div class="task" id="taskCheckin">
+                            <span class="task-mark" aria-hidden="true"></span>
+                            <div class="task-main">
+                                <span data-i18n="today.t1">📝 เช็กอินอารมณ์ (หรือทำแบบประเมิน)</span>
+                                <div class="mood-row checkin-row today-moods">
+                                    <button class="mood-button" data-mood="great">😄<small data-dynamic></small></button>
+                                    <button class="mood-button" data-mood="good">🙂<small data-dynamic></small></button>
+                                    <button class="mood-button" data-mood="ok">😐<small data-dynamic></small></button>
+                                    <button class="mood-button" data-mood="stressed">😟<small data-dynamic></small></button>
+                                    <button class="mood-button" data-mood="very">😣<small data-dynamic></small></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="task" id="taskLearn">
+                            <span class="task-mark" aria-hidden="true"></span>
+                            <div class="task-main">
+                                <span data-i18n="today.t2">🎧 ฟังคลิปวันนี้ หรือ 📖 อ่านงานวิจัยวันนี้ (เลือก 1 อย่าง)</span>
+                                <div class="task-actions">
+                                    <button id="taskPlay" class="btn btn-outline btn-small" type="button" data-i18n="today.b1">▶ ฟังคลิป</button>
+                                    <button id="taskRead" class="btn btn-outline btn-small" type="button" data-i18n="today.b2">📖 อ่านงานวิจัย</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="task" id="taskBreathe">
+                            <span class="task-mark" aria-hidden="true"></span>
+                            <div class="task-main">
+                                <span data-i18n="today.t3">🌬️ ฝึกหายใจ หรือพักสั้น ให้ครบ 1 รอบ</span>
+                                <div class="task-actions">
+                                    <a href="#breathe" class="btn btn-outline btn-small" data-i18n="today.b3">ไปฝึกหายใจ →</a>
+                                    <a href="#reset" class="btn btn-outline btn-small" data-i18n="today.b4">⏱ พักสั้น 1–3 นาที</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="today-bonus"><strong data-i18n="today.5">💡 ภารกิจเสริม (ไม่บังคับ)</strong> <span id="todayMission" data-dynamic></span></p>
+                    <!-- เคล็ดลับวันนี้: วนตามต้นเหตุที่เลือกใน "รับมือที่ต้นเหตุ" (script.js ส่วนที่ 18) -->
+                    <p class="today-tip"><strong data-i18n="today.tip">🎯 เคล็ดลับวันนี้</strong> <span id="todayTip" data-dynamic></span> <a id="todayTipLink" href="#rootcause" class="today-tip-link" data-i18n="today.tipLink">ดูวิธีทำ →</a></p>
+                    <!-- ทักษะที่กด "ลองทำวันนี้" (เลือกเอง ไม่นับเป็นภารกิจ 3 ข้อ) -->
+                    <div id="todaySelf" class="today-self hidden">
+                        <p class="task-head"><strong data-i18n="today.self">✍️ ที่ฉันเลือกทำวันนี้</strong></p>
+                        <ul id="todaySelfList" class="today-self-list"></ul>
+                    </div>
+                    <p id="todayMsg" class="today-msg" role="status" data-dynamic></p>
+                    <!-- แสดงเมื่อเช็กอินว่า "เครียด" หรือ "เครียดมาก" -->
+                    <div id="todayCare" class="today-care hidden">
+                        <p id="todayCareText" data-i18n="today.c1">วันนี้หนักหน่อยใช่ไหม ไม่เป็นไรนะ ลองหายใจช้า ๆ ไปด้วยกัน 1 นาที หรือโทรคุยกับสายด่วนสุขภาพจิตได้ฟรีตลอด 24 ชั่วโมง คุณไม่ได้อยู่คนเดียว</p>
+                        <div class="today-care-actions">
+                            <a class="btn btn-primary btn-small" href="tel:1323" data-i18n="help.call">📞 โทร 1323 (ฟรี 24 ชม.)</a>
+                            <button id="todayCareBreathe" class="btn btn-outline btn-small" type="button" data-i18n="today.c2">🌬️ หายใจ 1 นาที</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="researchPanel" class="card research-today hidden">
+                <p class="research-label" data-i18n="today.6">📖 งานวิจัยวันนี้</p>
+                <h3 id="resTitle" data-dynamic></h3>
+                <p id="resFinding" data-dynamic></p>
+                <p class="research-tip"><strong data-i18n="today.7">ลองทำ:</strong> <span id="resTip" data-dynamic></span></p>
+                <p class="research-cite"><a id="resLink" target="_blank" rel="noopener" data-dynamic></a></p>
+                <button id="resDone" class="btn btn-primary btn-small" type="button" data-dynamic></button>
+            </div>
+
+            <!-- ===== v18 ภาพรวมของฉัน: วันที่ทำแต่ละแบบเช็กล่าสุด + สถานะการ์ดแนะนำพบแพทย์ + ชวนเช็กประจำสัปดาห์ (script.js ส่วนที่ 19) ===== -->
+            <div id="overview" class="card overview-card" aria-labelledby="ovTitle">
+                <h3 id="ovTitle" data-i18n="ov.1">🧭 ภาพรวมของฉัน</h3>
+                <div id="ovNudges" class="ov-nudges"></div>
+                <ul id="ovList" class="ov-list"></ul>
+                <div id="ovDoctor" class="ov-doctor"></div>
+            </div>
+
+            <div class="today-progress">
+                <p id="todayProgressLabel" class="today-progress-label" data-dynamic></p>
+                <div id="todayDots" class="today-dots"></div>
+            </div>
+
+            <div class="card reward-box">
+                <div class="reward-head">
+                    <strong data-i18n="today.r1">🎁 กล่องรางวัล</strong>
+                    <span id="rewardProgress" data-dynamic></span>
+                </div>
+                <div class="reward-bar"><span id="rewardBar"></span></div>
+                <p id="rewardHint" class="reward-hint" data-dynamic></p>
+                <div id="rewardPicker" class="reward-grid hidden"></div>
+                <p class="reward-sub" data-i18n="today.r2">ของที่ได้แล้ว (เก็บในหน้าเว็บนี้ · เกมสวนแสงมีกล่องรางวัลของตัวเอง)</p>
+                <div id="rewardInventory" class="reward-inventory"></div>
+                <p class="reward-sub" data-i18n="today.r3">ของพิเศษราคาสูงยังต้องซื้อ · สมาชิกได้ส่วนลด</p>
+                <div id="shopPreview" class="shop-preview"></div>
+                <p id="orderTitle" class="reward-sub hidden" data-i18n="pay.o1">คำสั่งซื้อของฉัน</p>
+                <div id="orderList" class="order-list"></div>
+            </div>
+            <p id="todayGuest" class="disclaimer today-guest" data-i18n="today.4">ยังไม่ได้เข้าสู่ระบบก็ไม่เป็นไร ความคืบหน้าเก็บไว้ในเครื่องนี้ ถ้าเข้าสู่ระบบจะดูวันต่อเนื่องได้ใน “บันทึกของฉัน”</p>
+            <p class="disclaimer today-guest" data-i18n="today.8">เสียงความถี่ต่าง ๆ เช่น 432/528Hz หรือ binaural beats เป็นแค่เสียงฟังสบายเพื่อผ่อนคลาย งานวิจัยยังมีน้อย และไม่ใช่การรักษา · binaural beats ฟังผ่านหูฟังเสียงเบา ๆ นะ</p>
+        </section>
+
+
+        <!-- ===== 03 ทำไมต้องดูแลใจ ===== -->
+        <section class="why" data-page="home">
+            <div class="why-text">
+                <h2 data-i18n="why.1">ทำไมต้องดูแลความเครียด</h2>
+                <p data-i18n="why.2">ความเหนื่อยจากงานที่สะสมนาน ๆ กระทบทั้งการนอน สมาธิ ความสัมพันธ์ และร่างกาย ถ้ารู้ทันเร็ว เราก็เลือกดูแลตัวเองได้ก่อนที่มันจะหนักขึ้น</p>
+                <a data-i18n="why.3" href="#selfcare" class="btn btn-outline">ดูวิธีดูแลตัวเอง →</a>
+            </div>
+            <div class="why-image">
+                <img data-i18n-alt="why.4" src="images/plants.webp" alt="กระถางต้นไม้ริมหน้าต่างในแสงยามเช้า" width="335" height="250" loading="lazy" decoding="async">
+                <p data-i18n="why.5" class="bubble">“สุขภาพดีขึ้น<br>เริ่มจากการดูแล<br>ใจของเรา”</p>
+            </div>
+        </section>
+
+        <!-- ===== 02 แบบประเมิน + 09–11 ผลประเมิน ===== -->
+        <section id="assessment" data-page="assessment" class="section">
+            <div class="section-heading">
+                <h2 data-i18n="assessment.1">แบบประเมินความเครียด</h2>
+                <p data-i18n="assessment.2">มี 18 ข้อ ตอบตามที่รู้สึกใน 2 สัปดาห์ที่ผ่านมา ไม่มีถูกผิดนะ</p>
+            </div>
+
+            <div class="assessment-layout">
+                <div class="card assessment-card">
+
+                    <!-- ส่วนคำถาม -->
+                    <div id="quiz">
+                        <div class="progress-row">
+                            <div class="progress-track">
+                                <div id="progressFill" class="progress-fill"></div>
+                            </div>
+                            <span id="progressText" data-dynamic>1/18</span>
+                        </div>
+                        <h3 id="questionText" data-dynamic class="question"></h3>
+                        <div id="options" class="options" role="radiogroup" aria-labelledby="questionText"></div>
+                        <div class="quiz-buttons">
+                            <button data-i18n="assessment.3" id="backButton" class="btn btn-outline">← ย้อนกลับ</button>
+                            <button id="nextButton" data-dynamic class="btn btn-primary">ถัดไป →</button>
+                        </div>
+                        <p id="quizMessage" data-dynamic class="quiz-message"></p>
+                    </div>
+
+                    <!-- ส่วนผลลัพธ์ (ซ่อนไว้จนกว่าจะตอบครบ) -->
+                    <div id="result" class="result hidden">
+                        <div class="result-top">
+                            <div id="scoreRing" class="score-ring">
+                                <div class="score-inner">
+                                    <strong><span id="scoreNumber">0</span><small>/15</small></strong>
+                                    <span id="scoreLevel" data-dynamic>-</span>
+                                </div>
+                            </div>
+                            <div>
+                                <p id="resultSummary" data-dynamic class="result-summary"></p>
+                                <a data-i18n="assessment.4" href="#selfcare" class="btn btn-primary btn-small">ดูคำแนะนำเฉพาะคุณ →</a>
+                            </div>
+                        </div>
+
+                        <h3 data-i18n="assessment.5" class="small-heading">ปัจจัยที่ส่งผลต่อความเครียด</h3>
+                        <div id="factorBars" data-dynamic class="factor-bars"></div>
+
+                        <h3 data-i18n="assessment.6" class="small-heading">คำแนะนำเบื้องต้น</h3>
+                        <div id="quickTips" data-dynamic class="quick-tips"></div>
+
+                        <h3 data-i18n="assessment.7" class="small-heading">ผลย้อนหลังของคุณ</h3>
+                        <div id="historyBox" data-dynamic class="history"></div>
+
+                        <div id="helpNote" class="help-note hidden" role="note">
+                            <p data-i18n="assessment.8">ช่วงนี้คุณแบกอะไรไว้เยอะนะ ไม่ต้องรับไว้คนเดียว ลองเล่าให้คนที่ไว้ใจหรือผู้เชี่ยวชาญฟัง สายด่วนสุขภาพจิตโทรฟรีตลอด 24 ชั่วโมง</p>
+                            <div class="help-note-actions">
+                                <a class="btn btn-primary btn-small" href="tel:1323" data-i18n="help.call">📞 โทร 1323 (ฟรี 24 ชม.)</a>
+                                <a class="btn btn-outline btn-small" href="#help" data-i18n="help.see">ดูช่องทางช่วยเหลือ</a>
+                            </div>
+                        </div>
+                        <a href="game.html" class="game-entry game-entry-result">
+                            <span class="game-entry-icon" aria-hidden="true">🐾</span>
+                            <span class="game-entry-text">
+                                <strong data-i18n="assessment.g1">พักใจต่อกับน้องในสวนแสง →</strong>
+                                <small data-i18n="home.g2">หายใจ 1 นาทีกับน้องแมว หมา กระต่าย หรือฮิคาริ เก็บแสงทุกวัน</small>
+                            </span>
+                        </a>
+                        <p data-i18n="assessment.9" class="disclaimer">ผลนี้เป็นการเช็กเบื้องต้นเพื่อให้รู้จักตัวเอง ไม่ใช่การวินิจฉัยทางการแพทย์ ผลย้อนหลังเก็บไว้ในเบราว์เซอร์เครื่องนี้ ไม่ได้ส่งไปที่เซิร์ฟเวอร์ของ Hikari · <a href="#privacy">ความเป็นส่วนตัว</a></p>
+                        <button data-i18n="assessment.10" id="restartButton" class="btn btn-outline">ทำแบบประเมินใหม่</button>
+                    </div>
+                </div>
+
+                <aside class="assessment-aside">
+                    <p data-i18n="assessment.11" class="bubble">“การเข้าใจความรู้สึกของตัวเอง คือจุดเริ่มต้นของการเปลี่ยนแปลง”</p>
+                    <img data-i18n-alt="assessment.12" src="images/survey-girl.webp" alt="หญิงสาวนั่งจดบันทึกความรู้สึกข้างกระถางต้นไม้" width="280" height="343" loading="lazy" decoding="async">
+                </aside>
+            </div>
+        </section>
+
+        <!-- ===== เช็กภาวะหมดไฟ: Copenhagen Burnout Inventory 13 ข้อ (script.js ส่วนที่ 17) ===== -->
+        <section id="burnout" data-page="burnout" class="section tinted">
+            <div class="section-heading">
+                <h2 data-i18n="burnout.1">เช็กภาวะหมดไฟ (Burnout)</h2>
+                <p data-i18n="burnout.2">13 ข้อ ใช้เวลา 2–3 นาที จากแบบวัด Copenhagen Burnout Inventory (CBI): ภาวะหมดไฟส่วนบุคคล 6 ข้อ และภาวะหมดไฟจากงาน 7 ข้อ</p>
+                <p id="burnoutLast" class="burnout-last" data-dynamic></p>
+            </div>
+            <div class="card burnout-card">
+                <div id="bquiz">
+                    <div class="progress-row">
+                        <div class="progress-track">
+                            <div id="bProgressFill" class="progress-fill"></div>
+                        </div>
+                        <span id="bProgressText" data-dynamic>1/13</span>
+                    </div>
+                    <p id="bSubLabel" class="burnout-sub" data-dynamic></p>
+                    <h3 id="bQuestion" class="question" data-dynamic></h3>
+                    <div id="bOptions" class="options" role="radiogroup" aria-labelledby="bQuestion"></div>
+                    <div class="quiz-buttons">
+                        <button data-i18n="assessment.3" id="bBack" class="btn btn-outline" type="button">← ย้อนกลับ</button>
+                        <button id="bNext" class="btn btn-primary" type="button" data-dynamic>ถัดไป →</button>
+                    </div>
+                    <p id="bMessage" class="quiz-message" role="status" data-dynamic></p>
+                    <p data-i18n="burnout.3" class="disclaimer">ถ้าคุณเป็นนักศึกษา ให้นึกถึง “การเรียน” แทน “งาน” (แนวเดียวกับ CBI ฉบับนักศึกษา)</p>
+                </div>
+
+                <div id="bResult" class="hidden" tabindex="-1" aria-labelledby="bResultTitle">
+                    <h3 id="bResultTitle" data-i18n="burnout.r1">ผลเช็กภาวะหมดไฟของคุณ</h3>
+                    <div class="burnout-scores">
+                        <div class="burnout-score" id="bScorePersonal">
+                            <p class="burnout-score-head"><span class="bs-name" data-dynamic></span> <b class="bs-num" data-dynamic></b><small>/100</small> <span class="bs-band" data-dynamic></span></p>
+                            <div class="bar-track"><div class="bar-fill"></div></div>
+                            <p class="bs-meaning" data-dynamic></p>
+                        </div>
+                        <div class="burnout-score" id="bScoreWork">
+                            <p class="burnout-score-head"><span class="bs-name" data-dynamic></span> <b class="bs-num" data-dynamic></b><small>/100</small> <span class="bs-band" data-dynamic></span></p>
+                            <div class="bar-track"><div class="bar-fill"></div></div>
+                            <p class="bs-meaning" data-dynamic></p>
+                        </div>
+                    </div>
+
+                    <div id="bHelp" class="help-note hidden" role="note">
+                        <p data-i18n="burnout.r4">ความเหนื่อยระดับนี้ไม่ใช่ความอ่อนแอ และคุณไม่ต้องแบกไว้คนเดียวนะ ลองคุยกับคนที่ไว้ใจ แพทย์ หรือนักจิตวิทยา และพักให้ได้จริง ถ้ารู้สึกไม่ไหว โทรสายด่วนสุขภาพจิต 1323 ได้ฟรีตลอด 24 ชั่วโมง</p>
+                        <div class="help-note-actions">
+                            <a class="btn btn-primary btn-small" href="tel:1323" data-i18n="help.call">📞 โทร 1323 (ฟรี 24 ชม.)</a>
+                            <a class="btn btn-outline btn-small" href="#help" data-i18n="help.see">ดูช่องทางช่วยเหลือ</a>
+                        </div>
+                    </div>
+
+                    <h3 data-i18n="burnout.r2" class="small-heading">ทักษะที่ตรงกับคุณ ลองทำวันนี้ได้เลย</h3>
+                    <div id="bSkills" class="skill-grid skill-grid-2"></div>
+                    <p id="bPickCause" data-i18n="burnout.r3" class="disclaimer">ยังไม่ได้เลือกต้นเหตุ? <a href="#rootcause">เลือกเรื่องที่ทำให้เครียด</a> เพื่อให้ทักษะตรงกับคุณมากขึ้น</p>
+
+                    <h3 data-i18n="burnout.h" class="small-heading">ผลย้อนหลัง</h3>
+                    <div id="bHistory" class="history"></div>
+
+                    <p data-i18n="burnout.r5" class="disclaimer">นี่เป็นการเช็กด้วยตัวเองเบื้องต้น ไม่ใช่การวินิจฉัยทางการแพทย์ · คะแนนแต่ละส่วน 0–100: ต่ำกว่า 50 = ต่ำ, 50–74 = ปานกลาง, 75–99 = สูง, 100 = รุนแรง (งานวิจัยนิยมใช้ 50 ขึ้นไปเป็นจุดตัดของภาวะหมดไฟ) · ที่มา: Kristensen et al., 2005 · ผลเก็บไว้ในเครื่องนี้เท่านั้น</p>
+                    <button data-i18n="burnout.r6" id="bRestart" class="btn btn-outline" type="button">ทำใหม่อีกครั้ง</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== v18 เช็กร่างกายและพฤติกรรม 1 นาที: สัปดาห์ละครั้ง (content.js CHECK_AREAS, script.js ส่วนที่ 19) ===== -->
+        <section id="check" data-page="check" class="section">
+            <div class="section-heading">
+                <h2 data-i18n="check.1">เช็กร่างกายและพฤติกรรม 1 นาที</h2>
+                <p data-i18n="check.2">ความเครียดสะสมมักบอกเราผ่านร่างกายและพฤติกรรม ตอบสั้น ๆ เรื่อง 7 วันที่ผ่านมา แล้วดูว่าด้านไหนอาจเกี่ยวกับความเครียด พร้อมวิธีดูแลที่ตรงกัน ทำสัปดาห์ละครั้งเพื่อเทียบกับครั้งก่อน</p>
+                <p id="checkLast" class="burnout-last" data-dynamic></p>
+            </div>
+            <div class="card burnout-card check-card">
+                <!-- หน้าแรก -->
+                <div id="checkIntro">
+                    <ul class="check-preview">
+                        <li data-i18n="check.p1">😴 การนอน · 🤕 ปวดหัว คอ บ่า ไหล่ · 🌀 ท้องไส้ · 💓 ใจสั่น</li>
+                        <li data-i18n="check.p2">🍽️ การกิน · 🚪 การเจอผู้คน</li>
+                    </ul>
+                    <button id="checkStart" class="btn btn-primary" type="button" data-i18n="check.start">เริ่มเช็ก (1 นาที)</button>
+                </div>
+
+                <!-- ถามครั้งเดียวก่อนเช็กครั้งแรก: คนที่ไม่ใช้จะไม่เห็นคำถามเรื่องนี้อีกเลย -->
+                <div id="checkProfile" class="hidden" tabindex="-1" aria-labelledby="profTitle">
+                    <h3 id="profTitle" class="profile-title" data-i18n="prof.1">ช่วงนี้คุณใช้สิ่งเหล่านี้บ้างไหม</h3>
+                    <p class="profile-sub" data-i18n="prof.2">คำตอบอยู่ในเครื่องคุณเท่านั้น ไม่มีใครตัดสินนะ · ถามแค่ครั้งเดียว เพื่อให้คำถามต่อไปตรงกับคุณ</p>
+                    <button id="profNone" class="btn btn-primary btn-large profile-none" type="button" data-i18n="prof.none">ไม่ใช้เลย</button>
+                    <fieldset class="profile-boxes">
+                        <legend data-i18n="prof.3">หรือเลือกสิ่งที่ใช้ (เลือกได้หลายข้อ)</legend>
+                        <label class="profile-box"><input type="checkbox" id="profSmoke" value="smoke"> <span data-i18n="prof.smoke">บุหรี่ / บุหรี่ไฟฟ้า</span></label>
+                        <label class="profile-box"><input type="checkbox" id="profAlcohol" value="alcohol"> <span data-i18n="prof.alcohol">เครื่องดื่มแอลกอฮอล์</span></label>
+                        <label class="profile-box"><input type="checkbox" id="profOther" value="other"> <span data-i18n="prof.other">สารอื่น ๆ</span></label>
+                    </fieldset>
+                    <div class="profile-actions">
+                        <button id="profSave" class="btn btn-outline" type="button" data-i18n="prof.save">บันทึกแล้วไปต่อ →</button>
+                        <button id="profSkip" class="link-button" type="button" data-i18n="prof.skip">ข้ามไปก่อน</button>
+                    </div>
+                </div>
+
+                <!-- คำถามทีละข้อ -->
+                <div id="checkQuiz" class="hidden">
+                    <div class="progress-row">
+                        <div class="progress-track">
+                            <div id="cProgressFill" class="progress-fill"></div>
+                        </div>
+                        <span id="cProgressText" data-dynamic>1/6</span>
+                    </div>
+                    <p class="burnout-sub" data-i18n="check.q">ใน 7 วันที่ผ่านมา คุณมีอาการนี้กี่วัน</p>
+                    <h3 id="cQuestion" class="question" data-dynamic></h3>
+                    <div id="cOptions" class="options" role="radiogroup" aria-labelledby="cQuestion"></div>
+                    <p id="cRedflag" class="redflag-inline hidden" data-i18n="check.rf">⚠️ เจ็บแน่นหน้าอก หายใจไม่ออก ใจสั่นร่วมกับเป็นลม ปวดหัวรุนแรงทันที แขนขาอ่อนแรง → โทร 1669 หรือไปห้องฉุกเฉินทันที อย่าคิดว่าเป็นแค่ความเครียด</p>
+                    <div class="quiz-buttons">
+                        <button data-i18n="assessment.3" id="cBack" class="btn btn-outline" type="button">← ย้อนกลับ</button>
+                        <button id="cNext" class="btn btn-primary" type="button" data-dynamic>ถัดไป →</button>
+                    </div>
+                    <p id="cMessage" class="quiz-message" role="status" data-dynamic></p>
+                </div>
+
+                <!-- ผลลัพธ์ -->
+                <div id="checkResult" class="hidden" tabindex="-1" aria-labelledby="cResultTitle">
+                    <h3 id="cResultTitle" data-i18n="check.r1">ผลเช็กของคุณ: เทียบกับครั้งก่อน</h3>
+                    <div id="cChart" class="check-chart"></div>
+                    <p id="cSummary" class="check-summary" data-dynamic></p>
+                    <div id="cActions" class="check-actions"></div>
+                    <div id="cDoctor"></div>
+                    <p data-i18n="check.r2" class="check-note">🩺 อาการทางกายที่เป็นต่อเนื่อง ควรตรวจกับแพทย์เพื่อหาสาเหตุอื่นด้วย</p>
+                    <p data-i18n="check.r3" class="disclaimer">ผลนี้ใช้ดูแลตัวเองเบื้องต้น ไม่ใช่การวินิจฉัย คำว่า “อาจเกี่ยวกับความเครียด” แปลว่ายังมีสาเหตุอื่นได้ · ผลเก็บไว้ในเครื่องนี้เท่านั้น</p>
+                    <div class="check-again">
+                        <button id="cRestart" class="btn btn-outline" type="button" data-i18n="check.again">เช็กใหม่อีกครั้ง</button>
+                    </div>
+                </div>
+
+                <!-- สัญญาณอันตราย: แสดงตลอดในส่วนนี้ -->
+                <div class="redflag-box" role="note">
+                    <p data-i18n="check.rf">⚠️ เจ็บแน่นหน้าอก หายใจไม่ออก ใจสั่นร่วมกับเป็นลม ปวดหัวรุนแรงทันที แขนขาอ่อนแรง → โทร 1669 หรือไปห้องฉุกเฉินทันที อย่าคิดว่าเป็นแค่ความเครียด</p>
+                </div>
+                <p id="checkProfileLine" class="profile-line hidden"><span data-i18n="prof.line">คำถามเพิ่มเติมที่ตั้งไว้ตอนเริ่ม:</span> <button id="checkEditProfile" class="link-button" type="button" data-i18n="prof.edit">แก้ไขข้อมูลนี้</button></p>
+                <p id="profMsg" class="profile-msg" role="status" data-dynamic></p>
+            </div>
+        </section>
+
+        <!-- ===== v18 คัดกรองภาวะซึมเศร้า 2Q → 9Q (กรมสุขภาพจิต) (content.js DEP_*, script.js ส่วนที่ 20) ===== -->
+        <section id="mood-screen" data-page="check" class="section tinted">
+            <div class="section-heading">
+                <h2 data-i18n="dep.1">คัดกรองภาวะซึมเศร้า</h2>
+                <p data-i18n="dep.2">แบบคัดกรองโรคซึมเศร้า 2 คำถาม (2Q) และแบบประเมินโรคซึมเศร้า 9 คำถาม (9Q) ของกรมสุขภาพจิต ถ้าตอบ “มี” ข้อใดข้อหนึ่งใน 2Q จะทำ 9Q ต่อ ใช้เวลา 1–3 นาที</p>
+                <p data-i18n="dep.3" class="dep-badge">คัดกรองเบื้องต้น ไม่ใช่การวินิจฉัย</p>
+                <p id="depLast" class="burnout-last" data-dynamic></p>
+            </div>
+            <div class="card burnout-card dep-card">
+                <div id="depQuiz">
+                    <div class="progress-row">
+                        <div class="progress-track">
+                            <div id="dProgressFill" class="progress-fill"></div>
+                        </div>
+                        <span id="dProgressText" data-dynamic>1/2</span>
+                    </div>
+                    <p id="dSubLabel" class="burnout-sub" data-dynamic></p>
+                    <h3 id="dQuestion" class="question" data-dynamic></h3>
+                    <div id="dOptions" class="options" role="radiogroup" aria-labelledby="dQuestion"></div>
+                    <div class="quiz-buttons">
+                        <button data-i18n="assessment.3" id="dBack" class="btn btn-outline" type="button">← ย้อนกลับ</button>
+                        <button id="dNext" class="btn btn-primary" type="button" data-dynamic>ถัดไป →</button>
+                    </div>
+                    <p id="dMessage" class="quiz-message" role="status" data-dynamic></p>
+                </div>
+
+                <div id="depResult" class="hidden" tabindex="-1" aria-labelledby="dResultTitle">
+                    <!-- ข้อ 9 ตอบตั้งแต่ "เป็นบางวัน" ขึ้นไป: การ์ดช่วยเหลืออยู่บนสุด -->
+                    <div id="depCrisis" class="crisis-card hidden" aria-labelledby="crisisTitle">
+                        <h3 id="crisisTitle" data-i18n="crisis.1">ตอนนี้คุณไม่ต้องผ่านเรื่องนี้คนเดียว</h3>
+                        <p data-i18n="crisis.2">ขอบคุณที่ตอบตรง ๆ นะ ความคิดแบบนี้บอกว่าช่วงนี้ใจคุณเจ็บมาก และมันดีขึ้นได้เมื่อมีคนช่วย ถ้าตอนนี้รู้สึกไม่ปลอดภัย โทรได้เลย ฟรี</p>
+                        <div class="crisis-actions">
+                            <a class="btn btn-primary" href="tel:1323" data-i18n="crisis.1323">📞 โทร 1323 สายด่วนสุขภาพจิต (24 ชม.)</a>
+                            <a class="btn btn-danger-solid" href="tel:1669" data-i18n="crisis.1669">🚑 โทร 1669 เหตุฉุกเฉิน</a>
+                        </div>
+                        <ul class="crisis-list">
+                            <li data-i18n="crisis.er">🏥 ไปห้องฉุกเฉินของโรงพยาบาลใกล้บ้าน</li>
+                            <li><a href="#talk" data-i18n="crisis.tell">💬 บอกคนที่ไว้ใจตอนนี้ ให้มาอยู่ด้วยกัน</a></li>
+                        </ul>
+                    </div>
+                    <h3 id="dResultTitle" data-i18n="dep.r1">ผลคัดกรองของคุณ</h3>
+                    <div id="dScoreBox" class="burnout-score dep-score">
+                        <p class="burnout-score-head"><span class="bs-name" data-dynamic></span> <b class="bs-num" data-dynamic></b><small id="dOutOf">/27</small> <span class="bs-band" data-dynamic></span></p>
+                        <div class="bar-track"><div class="bar-fill"></div></div>
+                        <p class="bs-meaning" data-dynamic></p>
+                    </div>
+                    <div id="dSelfCare" class="dep-selfcare hidden">
+                        <p data-i18n="dep.ok">จากคำตอบตอนนี้ ยังไม่พบความเสี่ยงซึมเศร้า ดูแลตัวเองแบบนี้ต่อไปนะ ถ้าความรู้สึกเปลี่ยนไป กลับมาทำใหม่ได้เสมอ</p>
+                        <div class="skill-links">
+                            <a class="btn btn-outline btn-small" href="#reset" data-i18n="dep.s1">⏱ พักสั้น 1–3 นาที</a>
+                            <a class="btn btn-outline btn-small" href="#selfcare" data-i18n="dep.s2">🌱 วิธีดูแลตัวเอง</a>
+                            <a class="btn btn-outline btn-small" href="#talk" data-i18n="dep.s3">💬 ชวนคนที่ไว้ใจคุย</a>
+                        </div>
+                    </div>
+                    <div id="dDoctor"></div>
+                    <h3 data-i18n="burnout.h" class="small-heading">ผลย้อนหลัง</h3>
+                    <div id="dHistory" class="history"></div>
+                    <p data-i18n="dep.r2" class="disclaimer">คัดกรองเบื้องต้น ไม่ใช่การวินิจฉัย การวินิจฉัยทำได้โดยแพทย์เท่านั้น · 9Q: น้อยกว่า 7 = ไม่มีอาการหรือมีอาการระดับน้อยมาก, 7–12 = ระดับน้อย, 13–18 = ระดับปานกลาง, 19 ขึ้นไป = ระดับรุนแรง · ผลเก็บไว้ในเครื่องนี้เท่านั้น</p>
+                    <p class="disclaimer dep-source"><span data-i18n="dep.src">ที่มา: แบบคัดกรองโรคซึมเศร้า 2Q และแบบประเมินโรคซึมเศร้า 9Q กรมสุขภาพจิต กระทรวงสาธารณสุข</span> · <a href="https://www.krph.go.th/mh_test/9q/index.php" target="_blank" rel="noopener">krph.go.th ↗</a></p>
+                    <button data-i18n="burnout.r6" id="dRestart" class="btn btn-outline" type="button">ทำใหม่อีกครั้ง</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 08–11 การ์ดดูแลตัวเอง ===== -->
+        <section id="selfcare" data-page="selfcare" class="section tinted">
+            <div class="section-heading">
+                <h2 data-i18n="selfcare.1">วิธีดูแลตัวเองที่เริ่มได้วันนี้</h2>
+                <p data-i18n="selfcare.2">กดลูกศรเพื่อดูวิธีทำ แต่ละอย่างใช้ไม่เกิน 10 นาที ทำที่ทำงาน ที่บ้าน หรือที่หอก็ได้</p>
+            </div>
+            <div class="care-grid">
+                <article class="card care-card">
+                    <img data-i18n-alt="selfcare.3" src="images/care-breathe.webp" alt="หญิงสาวหลับตาฝึกหายใจ" width="268" height="151" loading="lazy" decoding="async">
+                    <h3 data-i18n="selfcare.4">ฝึกหายใจผ่อนคลาย</h3>
+                    <p data-i18n="selfcare.5">ลดความตึงเครียดใน 5 นาที</p>
+                    <button data-i18n-aria="selfcare.6" class="arrow-button" aria-label="ดูขั้นตอนฝึกหายใจ">→</button>
+                    <p data-i18n="selfcare.7" class="care-steps hidden">หายใจเข้าทางจมูก 4 วินาที กลั้นไว้ 4 วินาที หายใจออกช้า ๆ ทางปาก 6 วินาที ทำซ้ำ 5–10 รอบ</p>
+                </article>
+                <article class="card care-card">
+                    <img data-i18n-alt="selfcare.8" src="images/care-grounding.webp" alt="กระถางต้นไม้บนพื้นหลังสีพาสเทล" width="271" height="150" loading="lazy" decoding="async">
+                    <h3 data-i18n="selfcare.9">เทคนิค Grounding</h3>
+                    <p data-i18n="selfcare.10">กลับมาอยู่กับปัจจุบัน</p>
+                    <button data-i18n-aria="selfcare.11" class="arrow-button" aria-label="ดูขั้นตอน Grounding">→</button>
+                    <p data-i18n="selfcare.12" class="care-steps hidden">มองหาสิ่งที่เห็น 5 อย่าง สัมผัสได้ 4 อย่าง ได้ยิน 3 อย่าง ได้กลิ่น 2 อย่าง และรับรส 1 อย่าง</p>
+                </article>
+                <article class="card care-card">
+                    <img data-i18n-alt="selfcare.13" src="images/care-plan.webp" alt="กระดานจดรายการงานข้างต้นไม้" width="262" height="152" loading="lazy" decoding="async">
+                    <h3 data-i18n="selfcare.14">จัดลำดับงาน</h3>
+                    <p data-i18n="selfcare.15">หัวโล่งขึ้น ทำทีละเรื่อง</p>
+                    <button data-i18n-aria="selfcare.16" class="arrow-button" aria-label="ดูขั้นตอนจัดลำดับงาน">→</button>
+                    <p data-i18n="selfcare.17" class="care-steps hidden">จดงานทั้งหมดลงกระดาษ เลือก 3 งานที่สำคัญที่สุด แล้วแบ่งงานแรกเป็นขั้นเล็ก ๆ ที่ทำเสร็จได้ใน 25 นาที</p>
+                </article>
+                <article class="card care-card">
+                    <img data-i18n-alt="selfcare.18" src="images/care-sleep.webp" alt="หญิงสาวนอนหลับสบายบนหมอน" width="266" height="168" loading="lazy" decoding="async">
+                    <h3 data-i18n="selfcare.19">นอนหลับให้ดีขึ้น</h3>
+                    <p data-i18n="selfcare.20">ให้ร่างกายได้พักจริง ๆ</p>
+                    <button data-i18n-aria="selfcare.21" class="arrow-button" aria-label="ดูขั้นตอนนอนหลับให้ดีขึ้น">→</button>
+                    <p data-i18n="selfcare.22" class="care-steps hidden">เข้านอนและตื่นเวลาเดิมทุกวัน งดหน้าจอก่อนนอน 30 นาที และเลี่ยงกาแฟหลังบ่ายสองโมง</p>
+                </article>
+                <article class="card care-card">
+                    <div class="care-icon yellow">📝</div>
+                    <h3 data-i18n="selfcare.23">บันทึกเรื่องดี ๆ</h3>
+                    <p data-i18n="selfcare.24">ให้ใจได้เห็นเรื่องดี ๆ</p>
+                    <button data-i18n-aria="selfcare.25" class="arrow-button" aria-label="ดูขั้นตอนบันทึกเรื่องดี ๆ">→</button>
+                    <p data-i18n="selfcare.26" class="care-steps hidden">ก่อนนอน เขียนเรื่องดี ๆ ที่เกิดขึ้นวันนี้ 3 เรื่อง และเขียนว่าเพราะอะไรมันจึงเกิดขึ้น ใช้เวลา 5–10 นาที</p>
+                </article>
+                <article class="card care-card">
+                    <div class="care-icon green">🚶</div>
+                    <h3 data-i18n="selfcare.27">ขยับร่างกาย</h3>
+                    <p data-i18n="selfcare.28">คลายความตึงในตัว</p>
+                    <button data-i18n-aria="selfcare.29" class="arrow-button" aria-label="ดูขั้นตอนขยับร่างกาย">→</button>
+                    <p data-i18n="selfcare.30" class="care-steps hidden">เดินเร็ว ปั่นจักรยาน หรือเต้น 10–30 นาที อย่างน้อย 3 วันต่อสัปดาห์ เริ่มจากน้อย ๆ ก่อน แล้วค่อยเพิ่ม</p>
+                </article>
+                <article class="card care-card">
+                    <div class="care-icon blue">🌳</div>
+                    <h3 data-i18n="selfcare.31">ออกไปพบธรรมชาติ</h3>
+                    <p data-i18n="selfcare.32">พักสมองจากหน้าจอ</p>
+                    <button data-i18n-aria="selfcare.33" class="arrow-button" aria-label="ดูขั้นตอนออกไปพบธรรมชาติ">→</button>
+                    <p data-i18n="selfcare.34" class="care-steps hidden">ใช้เวลา 20 นาทีในสวนหรือที่ที่มีต้นไม้ ปิดเสียงโทรศัพท์ แล้วสังเกตสี เสียง และกลิ่นรอบตัว</p>
+                </article>
+                <article class="card care-card">
+                    <div class="care-icon pink">💬</div>
+                    <h3 data-i18n="selfcare.35">คุยกับคนที่ไว้ใจ</h3>
+                    <p data-i18n="selfcare.36">ไม่ต้องแบกไว้คนเดียว</p>
+                    <button data-i18n-aria="selfcare.37" class="arrow-button" aria-label="ดูขั้นตอนคุยกับคนที่ไว้ใจ">→</button>
+                    <p data-i18n="selfcare.38" class="care-steps hidden">เลือกคน 1 คนที่รู้สึกปลอดภัย เล่าสิ่งที่กังวลสั้น ๆ และบอกว่าอยากให้เขาแค่ฟัง หรืออยากได้คำแนะนำ</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== รับมือที่ต้นเหตุ: เลือกเรื่องที่เครียดที่สุด (สูงสุด 3) แล้วฝึกทักษะสั้น ๆ (script.js ส่วนที่ 18) ===== -->
+        <section id="rootcause" data-page="selfcare" class="section">
+            <div class="section-heading">
+                <h2 data-i18n="root.1">รับมือที่ต้นเหตุ</h2>
+                <p data-i18n="root.2">ความเครียดมักเบาลงเมื่อเราเริ่มดูแลที่ต้นเหตุ เลือกเรื่องที่หนักใจที่สุด แล้วลองฝึกทักษะสั้น ๆ ดู ถ้าอยากคุยกับนักจิตวิทยา ไปได้ทุกเมื่อ ไม่ต้องรอให้หนักก่อน</p>
+            </div>
+            <div class="card cause-card">
+                <p id="causeHead" class="small-heading" data-i18n="root.3">เรื่องไหนทำให้คุณเครียดที่สุด? (เลือกได้สูงสุด 3 เรื่อง)</p>
+                <div id="causeChips" class="chip-row cause-chips" role="group" aria-labelledby="causeHead"></div>
+                <p id="causeMsg" class="cause-msg" role="status" data-dynamic></p>
+            </div>
+            <p id="causeEmpty" data-i18n="root.5" class="cause-empty">ลองเลือกสักเรื่องด้านบน แล้ววิธีที่ช่วยได้จะขึ้นมาตรงนี้</p>
+            <div id="causeSkills" class="cause-skills"></div>
+            <!-- v18 ชวนคนที่ไว้ใจคุย: แก้ข้อความได้ ส่งทาง LINE (ไม่เก็บข้อความไว้ที่ไหน) -->
+            <div id="talk" class="card talk-card" tabindex="-1" aria-labelledby="talkTitle">
+                <h3 id="talkTitle" data-i18n="talk.1">💬 ชวนคนที่ไว้ใจคุย</h3>
+                <p data-i18n="talk.2">ไม่ต้องรอให้หนักก่อนถึงจะคุยได้ เลือกข้อความ แก้ให้เป็นคำของคุณ แล้วส่งผ่านแอปแชตที่ใช้ · ข้อความไม่ถูกเก็บไว้ที่ไหน</p>
+                <div id="talkList" class="talk-list"></div>
+            </div>
+            <p data-i18n="root.4" class="disclaimer cause-note">ทักษะเหล่านี้เป็นความรู้ทั่วไป ไม่ใช่คำแนะนำทางการแพทย์หรือการเงินเฉพาะบุคคล ถ้าลองแล้ว 2–4 สัปดาห์ยังไม่ดีขึ้น หรือกระทบงานและชีวิตมาก ควรปรึกษาผู้เชี่ยวชาญ</p>
+        </section>
+
+        <!-- ===== ตัวจับเวลาฝึกหายใจ ===== -->
+        <section id="breathe" data-page="breathe" class="section">
+            <div class="section-heading">
+                <h2 data-i18n="breathe.1">ฝึกหายใจไปพร้อมกัน</h2>
+                <p data-i18n="breathe.2">เลือกรูปแบบและเวลา แล้วหายใจตามวงกลม: วงกลมขยาย = หายใจเข้า วงกลมหด = หายใจออก</p>
+            </div>
+            <div class="card breathe-card">
+                <div class="breathe-controls">
+                    <p data-i18n="breathe.3" class="small-heading">รูปแบบการหายใจ</p>
+                    <div class="chip-row" id="patternButtons">
+                        <button data-i18n="breathe.4" class="chip selected" data-pattern="relax">ผ่อนคลาย 4-4-6</button>
+                        <button class="chip" data-pattern="box">Box 4-4-4-4</button>
+                        <button data-i18n="breathe.5" class="chip" data-pattern="slow">ช้า 5-5</button>
+                    </div>
+                    <p data-i18n="breathe.6" class="small-heading">ระยะเวลา</p>
+                    <div class="chip-row" id="timeButtons">
+                        <button data-i18n="breathe.7" class="chip selected" data-minutes="1">1 นาที</button>
+                        <button data-i18n="breathe.8" class="chip" data-minutes="3">3 นาที</button>
+                        <button data-i18n="breathe.9" class="chip" data-minutes="5">5 นาที</button>
+                    </div>
+                    <button id="breatheButton" data-dynamic class="btn btn-primary">▶ เริ่มฝึก</button>
+                    <p id="breatheCount" data-dynamic class="disclaimer">วันนี้คุณฝึกไปแล้ว 0 ครั้ง</p>
+                </div>
+                <div class="breathe-stage">
+                    <div id="breatheCircle" class="breathe-circle">
+                        <span id="breathePhase" data-dynamic>พร้อมไหม?</span>
+                        <strong id="breatheSeconds" data-dynamic></strong>
+                    </div>
+                    <p id="breatheLeft" data-dynamic class="breathe-left">เหลือเวลา 1:00</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== วิดีโอคลายเครียด (ฝังจาก YouTube) ===== -->
+        <section id="videos" data-page="videos" class="section">
+            <div class="section-heading">
+                <h2 data-i18n="videos.1">วิดีโอคลายเครียด</h2>
+                <p data-i18n="videos.2">คลิปของภารกิจ 60 วัน มีทั้งเสียงฟังสบาย เสียงธรรมชาติ ดนตรี การหายใจ สมาธิ และข้อคิดดี ๆ ทั้งไทยและอังกฤษ เปิดให้ดูวันละ 1 คลิป</p>
+                <p id="videoUnlocked" class="video-unlocked" data-dynamic></p>
+            </div>
+            <div id="videoGrid" class="video-grid"></div>
+            <!-- แบนเนอร์แนะนำ Premium: แสดงในหน้าเว็บ (ไม่ทับหรือคั่นวิดีโอ YouTube) ซ่อนเมื่อเป็น Premium / Care+ -->
+            <div id="videoPromo" class="card video-promo">
+                <div>
+                    <span class="promo-tag" data-i18n="videos.p1">จาก Hikari</span>
+                    <p class="promo-head" data-i18n="videos.p2">อยากเห็นว่าความเครียดลดลงจริงไหม?</p>
+                    <p class="promo-text" data-i18n="videos.p3">Hikari Premium มีกราฟเปรียบเทียบไม่จำกัด แผนดูแลตัวเองเฉพาะคน และรายงานสรุปรายเดือน</p>
+                </div>
+                <a href="#plans" class="btn btn-primary" data-i18n="videos.p4">ดูแผน Premium</a>
+            </div>
+            <p class="disclaimer video-note" data-i18n="videos.3">วิดีโอเป็นของเจ้าของช่องแต่ละช่อง เล่นผ่านเครื่องเล่น YouTube และดูได้ฟรีทุกคน · โฆษณาที่อาจปรากฏในวิดีโอเป็นของ YouTube</p>
+        </section>
+
+        <!-- ===== 12–14 งานวิจัย ===== -->
+        <section id="research" data-page="research" class="section tinted">
+            <div class="section-heading">
+                <h2 data-i18n="research.1">ข้อมูลอ้างอิงจากงานวิจัย</h2>
+                <p data-i18n="research.2">คำแนะนำในเว็บนี้มาจากงานวิจัยและแบบวัดเหล่านี้ แตะการ์ดเพื่ออ่านต้นฉบับได้เลย</p>
+            </div>
+            <div class="research-grid">
+                <a class="card research-card" href="https://pubmed.ncbi.nlm.nih.gov/24395196/" target="_blank" rel="noopener">
+                    <img data-i18n-alt="research.3" src="images/research-1.webp" alt="หญิงสาวนั่งทำสมาธิ" width="148" height="156" loading="lazy" decoding="async">
+                    <div>
+                        <span data-i18n="research.4" class="tag">สติและสมาธิ</span>
+                        <h3 data-i18n="research.5">การฝึกสติช่วยลดความเครียด</h3>
+                        <p data-i18n="research.6">รวบรวม 47 งานวิจัย พบว่าโปรแกรมฝึกสมาธิแบบมีสติช่วยลดความวิตกกังวลและอาการซึมเศร้าได้ในระดับปานกลาง</p>
+                        <span class="source">Goyal et al., JAMA Internal Medicine, 2014</span>
+                    </div>
+                </a>
+                <a class="card research-card" href="https://pubmed.ncbi.nlm.nih.gov/30245619/" target="_blank" rel="noopener">
+                    <div class="research-icon blue">🌬️</div>
+                    <div>
+                        <span data-i18n="research.7" class="tag">การหายใจ</span>
+                        <h3 data-i18n="research.8">หายใจช้าช่วยให้ใจสงบ</h3>
+                        <p data-i18n="research.9">การหายใจช้าประมาณ 6 ครั้งต่อนาที สัมพันธ์กับความผ่อนคลายที่เพิ่มขึ้นและความวิตกกังวลที่ลดลง</p>
+                        <span class="source">Zaccaro et al., Frontiers in Human Neuroscience, 2018</span>
+                    </div>
+                </a>
+                <a class="card research-card" href="https://www.who.int/publications/i/item/9789240003927" target="_blank" rel="noopener">
+                    <img data-i18n-alt="research.10" src="images/research-2.webp" alt="หญิงสาวนั่งพักกลางธรรมชาติ" width="148" height="156" loading="lazy" decoding="async">
+                    <div>
+                        <span data-i18n="research.11" class="tag">ทักษะรับมือ</span>
+                        <h3 data-i18n="research.12">คู่มือรับมือความเครียดขององค์การอนามัยโลก</h3>
+                        <p data-i18n="research.13">คู่มือ Doing What Matters in Times of Stress สอนทักษะ 5 ข้อ เช่น Grounding การกลับมาอยู่กับสิ่งที่ให้คุณค่า และการปล่อยวางความคิด</p>
+                        <span class="source">World Health Organization, 2020</span>
+                    </div>
+                </a>
+                <a class="card research-card" href="https://pubmed.ncbi.nlm.nih.gov/34607184/" target="_blank" rel="noopener">
+                    <img data-i18n-alt="research.14" src="images/research-3.webp" alt="หญิงสาวนั่งผ่อนคลายในสวน" width="148" height="156" loading="lazy" decoding="async">
+                    <div>
+                        <span data-i18n="research.15" class="tag">การนอน</span>
+                        <h3 data-i18n="research.16">นอนดีขึ้น สุขภาพจิตดีขึ้น</h3>
+                        <p data-i18n="research.17">รวบรวม 65 การทดลอง พบว่าเมื่อคุณภาพการนอนดีขึ้น ความเครียด ความวิตกกังวล และอาการซึมเศร้าลดลงตามไปด้วย</p>
+                        <span class="source">Scott et al., Sleep Medicine Reviews, 2021</span>
+                    </div>
+                </a>
+                <a class="card research-card" href="https://bjsm.bmj.com/content/bjsports/early/2023/07/11/bjsports-2022-106195.full.pdf" target="_blank" rel="noopener">
+                    <div class="research-icon green">🏃</div>
+                    <div>
+                        <span data-i18n="research.18" class="tag">การออกกำลังกาย</span>
+                        <h3 data-i18n="research.19">ขยับร่างกายลดความเครียดได้จริง</h3>
+                        <p data-i18n="research.20">รวบรวมงานวิจัยกว่า 1,000 ชิ้น พบว่ากิจกรรมทางกายช่วยลดอาการซึมเศร้า ความวิตกกังวล และความทุกข์ใจได้ชัดเจน</p>
+                        <span class="source">Singh et al., British Journal of Sports Medicine, 2023</span>
+                    </div>
+                </a>
+                <a class="card research-card" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7799745/" target="_blank" rel="noopener">
+                    <div class="research-icon purple">🗂️</div>
+                    <div>
+                        <span data-i18n="research.21" class="tag">การจัดการเวลา</span>
+                        <h3 data-i18n="research.22">จัดการเวลาช่วยให้ทุกข์ใจน้อยลง</h3>
+                        <p data-i18n="research.23">รวบรวม 158 งานวิจัย พบว่าการจัดการเวลาสัมพันธ์กับความพึงพอใจในชีวิตที่สูงขึ้นและความทุกข์ใจที่ลดลง</p>
+                        <span class="source">Aeon et al., PLOS ONE, 2021</span>
+                    </div>
+                </a>
+                <a class="card research-card" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6305886/" target="_blank" rel="noopener">
+                    <div class="research-icon yellow">📝</div>
+                    <div>
+                        <span data-i18n="research.24" class="tag">การเขียนบันทึก</span>
+                        <h3 data-i18n="research.25">บันทึกเรื่องดี ๆ วันละไม่กี่นาที</h3>
+                        <p data-i18n="research.26">ผู้ที่เขียนบันทึกอารมณ์ด้านบวกออนไลน์ 15 นาที 3 ครั้งต่อสัปดาห์ เป็นเวลา 12 สัปดาห์ มีความทุกข์ใจและความวิตกกังวลลดลง</p>
+                        <span class="source">Smyth et al., JMIR Mental Health, 2018</span>
+                    </div>
+                </a>
+                <a class="card research-card" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6562165/" target="_blank" rel="noopener">
+                    <div class="research-icon pink">🌳</div>
+                    <div>
+                        <span data-i18n="research.27" class="tag">ธรรมชาติ</span>
+                        <h3 data-i18n="research.28">ใช้เวลากับพื้นที่สีเขียว</h3>
+                        <p data-i18n="research.29">รวบรวม 143 งานวิจัย พบว่าการอยู่ใกล้พื้นที่สีเขียวสัมพันธ์กับระดับฮอร์โมนความเครียด (cortisol) ที่ลดลง</p>
+                        <span class="source">Twohig-Bennett & Jones, Environmental Research, 2018</span>
+                    </div>
+                </a>
+                <a class="card research-card" href="https://doi.org/10.1080/02678370500297720" target="_blank" rel="noopener">
+                    <div class="research-icon blue">🔋</div>
+                    <div>
+                        <span data-i18n="research.30" class="tag">ภาวะหมดไฟ</span>
+                        <h3 data-i18n="research.31">แบบวัดภาวะหมดไฟ Copenhagen (CBI)</h3>
+                        <p data-i18n="research.32">แบบวัดที่ใช้ได้ฟรี พัฒนาจากการศึกษาคนทำงานในเดนมาร์ก วัดความเหนื่อยล้าส่วนบุคคลและจากงาน ใช้ในส่วน “เช็กภาวะหมดไฟ” ของเว็บนี้</p>
+                        <span class="source">Kristensen et al., Work &amp; Stress, 2005</span>
+                    </div>
+                </a>
+                <a class="card research-card" href="https://www.krph.go.th/mh_test/9q/index.php" target="_blank" rel="noopener">
+                    <div class="research-icon blue">🩺</div>
+                    <div>
+                        <span data-i18n="research.40" class="tag">คัดกรองซึมเศร้า</span>
+                        <h3 data-i18n="research.41">แบบคัดกรอง 2Q และแบบประเมิน 9Q</h3>
+                        <p data-i18n="research.42">เครื่องมือคัดกรองโรคซึมเศร้าของกรมสุขภาพจิต ใช้ในโรงพยาบาลและหน่วยบริการทั่วประเทศ ใช้ในส่วน “คัดกรองภาวะซึมเศร้า” ของเว็บนี้ ข้อความคำถามภาษาไทยตามต้นฉบับ</p>
+                        <span class="source">Department of Mental Health, Thailand · Kongsuk et al., 2018</span>
+                    </div>
+                </a>
+                <a class="card research-card" href="https://doi.org/10.1016/j.xcrm.2022.100895" target="_blank" rel="noopener">
+                    <div class="research-icon green">🌬️</div>
+                    <div>
+                        <span data-i18n="research.7" class="tag">การหายใจ</span>
+                        <h3 data-i18n="research.33">หายใจแบบถอนใจ 5 นาทีต่อวัน</h3>
+                        <p data-i18n="research.34">การทดลองแบบสุ่ม พบว่าการหายใจแบบถอนใจ (สูดเข้า 2 จังหวะ ผ่อนออกยาว) วันละ 5 นาที ช่วยให้อารมณ์ดีขึ้นและลดอัตราการหายใจขณะพักได้มากกว่าการทำสมาธิแบบมีสติ</p>
+                        <span class="source">Balban et al., Cell Reports Medicine, 2023</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- ===== บันทึกของฉัน (ต้องเข้าสู่ระบบ) ===== -->
+        <section id="mylog" data-page="mylog" class="section tinted">
+            <div class="section-heading">
+                <h2 data-i18n="mylog.1">บันทึกของฉัน</h2>
+                <p data-i18n="mylog.2">เข้าสู่ระบบแล้วจะเห็นว่าความเครียดและอารมณ์ของคุณเปลี่ยนไปยังไง พร้อมสิ่งที่คุณทำมาทั้งหมด</p>
+            </div>
+            <div id="logGuest" class="card log-card">
+                <p data-i18n="mylog.3">ตอนนี้ยังไม่ได้เข้าสู่ระบบ เลยยังไม่มีการบันทึกสิ่งที่คุณทำนะ</p>
+                <ul class="guest-perks">
+                    <li data-i18n="mylog.g1">📈 กราฟคะแนนความเครียดย้อนหลัง 10 ครั้ง</li>
+                    <li data-i18n="mylog.g2">😊 กราฟอารมณ์ 7 วันล่าสุด</li>
+                    <li data-i18n="mylog.g3">🗂️ ประวัติการเข้าสู่ระบบและทุกกิจกรรม ดาวน์โหลดเป็น CSV ได้</li>
+                </ul>
+                <button data-i18n="mylog.4" class="btn btn-primary open-auth">เข้าสู่ระบบ / สมัครสมาชิก</button>
+            </div>
+            <div id="logUser" class="card log-card hidden">
+                <div class="log-head">
+                    <div>
+                        <h3 id="logHello" data-dynamic></h3>
+                        <p id="logSub" class="disclaimer" data-dynamic></p>
+                    </div>
+                    <div class="log-buttons">
+                        <button data-i18n="mylog.5" id="downloadLog" class="btn btn-outline btn-small">⬇ ดาวน์โหลด (CSV)</button>
+                        <button id="clearLog" class="btn btn-outline btn-small" data-dynamic>ลบบันทึก</button>
+                        <button data-i18n="mylog.6" id="logoutButton" class="btn btn-primary btn-small">ออกจากระบบ</button>
+                    </div>
+                </div>
+                <p class="disclaimer log-clear-note" data-i18n="mylog.c1">“ลบบันทึก” ลบประวัติกิจกรรมและผลประเมินย้อนหลังของบัญชีนี้ (กราฟจะว่าง) ส่วนบัญชี ภารกิจ 60 วัน ของรางวัล และคำสั่งซื้อยังอยู่ · ลบทุกอย่างได้ที่ <a href="#privacy">ความเป็นส่วนตัว</a></p>
+                <div class="log-stats">
+                    <div class="stat"><b id="statAssess">0</b><span data-i18n="mylog.7">ครั้งที่ประเมิน</span></div>
+                    <div class="stat"><b id="statBreathe">0</b><span data-i18n="mylog.8">ครั้งที่ฝึกหายใจครบ</span></div>
+                    <div class="stat"><b id="statMood">0</b><span data-i18n="mylog.9">ครั้งที่บันทึกอารมณ์</span></div>
+                    <div class="stat"><b id="statPlan" data-dynamic>Free</b><span data-i18n="mylog.10">สถานะสมาชิก</span></div>
+                </div>
+
+                <!-- ===== ความเปลี่ยนแปลงของฉัน (กราฟ) ===== -->
+                <div id="progress" class="progress-area">
+                    <h3 data-i18n="mylog.p1">📈 ความเปลี่ยนแปลงของฉัน</h3>
+                    <div class="progress-grid">
+                        <div class="chart-card">
+                            <p class="small-heading" data-i18n="mylog.p2">คะแนนความเครียด (10 ครั้งล่าสุด ยิ่งต่ำยิ่งดี)</p>
+                            <svg id="scoreChart" class="chart" viewBox="0 0 320 170" role="img"></svg>
+                            <p id="scoreSummary" class="chart-summary" data-dynamic></p>
+                        </div>
+                        <div class="chart-card">
+                            <p class="small-heading" data-i18n="mylog.p3">อารมณ์ 7 วันล่าสุด</p>
+                            <svg id="moodChart" class="chart" viewBox="0 0 320 170" role="img"></svg>
+                            <p id="moodSummary" class="chart-summary" data-dynamic></p>
+                            <p class="checkin-title" data-i18n="mylog.p4">วันนี้รู้สึกอย่างไร? แตะเพื่อบันทึก</p>
+                            <div class="mood-row checkin-row">
+                                <button class="mood-button" data-mood="great">😄<small data-dynamic></small></button>
+                                <button class="mood-button" data-mood="good">🙂<small data-dynamic></small></button>
+                                <button class="mood-button" data-mood="ok">😐<small data-dynamic></small></button>
+                                <button class="mood-button" data-mood="stressed">😟<small data-dynamic></small></button>
+                                <button class="mood-button" data-mood="very">😣<small data-dynamic></small></button>
+                            </div>
+                            <p id="checkinMessage" class="mood-message" data-dynamic></p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 data-i18n="mylog.p5">🗂️ ประวัติกิจกรรม</h3>
+                <div id="logFilters" class="chip-row"></div>
+                <div class="table-wrap">
+                    <table class="log-table">
+                        <thead>
+                            <tr><th data-i18n="mylog.11">เวลา</th><th data-i18n="mylog.u1">ผู้ใช้</th><th data-i18n="mylog.u2">สถานะ</th><th data-i18n="mylog.12">กิจกรรม</th><th data-i18n="mylog.13">รายละเอียด</th></tr>
+                        </thead>
+                        <tbody id="logBody"></tbody>
+                    </table>
+                </div>
+                <p data-i18n="mylog.14" id="logEmpty" class="disclaimer">ยังไม่มีบันทึก ลองทำแบบประเมินหรือฝึกหายใจดูนะ</p>
+            </div>
+        </section>
+
+        <!-- ===== แผนบริการ Free / Premium (ต้นแบบ) ===== -->
+        <section id="plans" data-page="plans" class="section">
+            <div class="section-heading">
+                <h2 data-i18n="plans.1">แผนบริการในอนาคต</h2>
+                <p data-i18n="plans.2">ใช้ฟรีได้ทุกวัน แผน Premium และ Care+ ด้านล่างเป็นตัวอย่างแผนในอนาคต ยังไม่เปิดให้บริการ</p>
+            </div>
+            <div class="plan-switch">
+                <button data-i18n="plans.3" class="chip selected" data-billing="month">รายเดือน</button>
+                <button data-i18n="plans.4" class="chip" data-billing="year">รายปี (ประหยัด 33%)</button>
+                <label class="student-check"><input type="checkbox" id="studentCheck"> <span data-i18n="plans.5">ฉันเป็นนักเรียน/นักศึกษา (ลด 50%)</span></label>
+            </div>
+            <div class="plan-grid">
+                <article class="card plan-card">
+                    <h3>Free</h3>
+                    <p class="price">฿0</p>
+                    <ul>
+                        <li data-i18n="plans.6">✅ แบบประเมินความเครียด 18 ข้อ</li>
+                        <li data-i18n="plans.7">✅ ฝึกหายใจ 3 รูปแบบ</li>
+                        <li data-i18n="plans.8">✅ กิจกรรมดูแลตัวเอง 8 แบบ</li>
+                        <li data-i18n="plans.9">✅ บันทึกอารมณ์ย้อนหลัง 7 วัน</li>
+                        <li data-i18n="plans.v1">✅ วิดีโอคลายเครียดจากแหล่งที่เชื่อถือได้</li>
+                        <li data-i18n="plans.10">✅ สายด่วนช่วยเหลือ ฟรีเสมอ</li>
+                    </ul>
+                    <button class="btn btn-outline plan-button" data-plan="free" data-dynamic>สนใจแผนนี้</button>
+                </article>
+                <article class="card plan-card featured">
+                    <span data-i18n="plans.12" class="plan-badge">แนะนำ</span>
+                    <h3>Premium</h3>
+                    <p class="price"><span id="premiumPrice" data-dynamic>฿99</span><small id="premiumUnit" data-dynamic>/เดือน</small></p>
+                    <ul>
+                        <li data-i18n="plans.13">⭐ ทุกอย่างในแผน Free</li>
+                        <li data-i18n="plans.14">⭐ กราฟเปรียบเทียบรายสัปดาห์/รายเดือน</li>
+                        <li data-i18n="plans.15">⭐ แผนดูแลตัวเองเฉพาะคนทุกสัปดาห์</li>
+                        <li data-i18n="plans.16">⭐ โปรแกรม 14 วัน: นอนดี, รับมือสอบ, เครียดเรื่องเงิน</li>
+                        <li data-i18n="plans.17">⭐ เสียงนำหายใจและนิทานก่อนนอนภาษาไทย</li>
+                        <li data-i18n="plans.18">⭐ รายงานสรุปรายเดือน (PDF)</li>
+                        <li data-i18n="plans.g1">⭐ เกมสวนแสง: ลดของในเกม 10% · จดหมาย 10 ฉบับ/วัน · ส่งของขวัญได้</li>
+                    </ul>
+                    <button class="btn btn-primary plan-button" data-plan="premium" data-dynamic>สนใจแผนนี้</button>
+                </article>
+                <article class="card plan-card">
+                    <h3 data-i18n="plans.cp1">Care+ <small>(กำลังออกแบบราคา)</small></h3>
+                    <p class="plan-desc" data-i18n="plans.cp2">ทุกอย่างใน Premium + โปรแกรมดูแลตัวเองแบบมีโค้ชติดตาม และส่วนลดเมื่อจองนักจิตวิทยา</p>
+                    <ul>
+                        <li data-i18n="plans.23">💜 แชร์ผลประเมินให้ผู้เชี่ยวชาญ (เมื่อคุณยินยอม)</li>
+                        <li data-i18n="plans.24">💜 เกมสวนแสง: ลดของในเกม 20% · จดหมาย 20 ฉบับ/วัน</li>
+                    </ul>
+                    <button class="btn btn-outline plan-button" data-plan="careplus" data-dynamic>สนใจแผนนี้</button>
+                </article>
+            </div>
+            <p id="planMessage" data-dynamic class="interest-message"></p>
+            <p class="disclaimer plan-note" data-i18n="plans.note">ตัวอย่างเท่านั้น: แผนเหล่านี้ยังไม่เปิดให้บริการ กด “สนใจแผนนี้” เพื่อบอกเราว่าคุณสนใจ และดูตัวอย่างสิทธิ์ของแผนในหน้าเว็บ ไม่มีการเก็บเงินหรือชำระเงินใด ๆ</p>
+        </section>
+
+        <!-- ===== 15–20 ตัวอย่างแอปพลิเคชัน ===== -->
+        <section id="app" data-page="plans" class="section">
+            <div class="section-heading">
+                <h2>Hikari Mobile Application</h2>
+                <p data-i18n="app.1">ต่อไปเราอยากทำเป็นแอป ให้คุณจดและดูความเครียดของตัวเองได้ง่าย ๆ ทุกวัน (ต้นแบบ)</p>
+            </div>
+            <div class="phones">
+
+                <!-- จอที่ 1: หน้าแรก + เลือกอารมณ์ (ใช้งานได้จริง) -->
+                <div class="phone">
+                    <p data-i18n="app.2" class="phone-hello">สวัสดี ☀<br><strong>วันนี้เป็นยังไงบ้าง</strong></p>
+                    <div class="mood-row">
+                        <button class="mood-button" data-mood="great">😄<small data-i18n="app.3">ดีมาก</small></button>
+                        <button class="mood-button" data-mood="good">🙂<small data-i18n="app.4">ดี</small></button>
+                        <button class="mood-button" data-mood="ok">😐<small data-i18n="app.5">ปกติ</small></button>
+                        <button class="mood-button" data-mood="stressed">😟<small data-i18n="app.6">เครียด</small></button>
+                        <button class="mood-button" data-mood="very">😣<small data-i18n="app.7">มาก</small></button>
+                    </div>
+                    <p id="moodMessage" data-dynamic class="mood-message">แตะอารมณ์เพื่อลองใช้งาน</p>
+                    <ul class="phone-menu">
+                        <li data-i18n="app.8">📋 แบบประเมินความเครียด</li>
+                        <li data-i18n="app.9">🌿 กิจกรรมแนะนำวันนี้</li>
+                        <li data-i18n="app.10">📝 บันทึกความรู้สึก</li>
+                        <li data-i18n="app.11">📚 บทความน่ารู้</li>
+                    </ul>
+                </div>
+
+                <!-- จอที่ 2: กิจกรรมแนะนำ -->
+                <div class="phone">
+                    <p data-i18n="app.12" class="phone-title">กิจกรรมแนะนำ</p>
+                    <div class="phone-activity"><img src="images/care-breathe.webp" alt="" width="268" height="151" loading="lazy" decoding="async"><span data-i18n="app.13">ฝึกหายใจ<br><small>5 นาที</small></span></div>
+                    <div class="phone-activity"><img src="images/care-grounding.webp" alt="" width="271" height="150" loading="lazy" decoding="async"><span data-i18n="app.14">Grounding<br><small>3 นาที</small></span></div>
+                    <div class="phone-activity"><img src="images/care-plan.webp" alt="" width="262" height="152" loading="lazy" decoding="async"><span data-i18n="app.15">จัดลำดับงาน<br><small>7 นาที</small></span></div>
+                    <div class="phone-activity"><img src="images/care-sleep.webp" alt="" width="266" height="168" loading="lazy" decoding="async"><span data-i18n="app.16">เตรียมนอน<br><small>10 นาที</small></span></div>
+                </div>
+
+                <!-- จอที่ 3: กราฟติดตามความรู้สึก -->
+                <div class="phone">
+                    <p data-i18n="app.17" class="phone-title">ติดตามความรู้สึก</p>
+                    <svg class="phone-chart" viewBox="0 0 220 120" aria-label="กราฟตัวอย่างความเครียด 7 วัน" data-i18n-aria="app.chart">
+                        <polyline points="10,90 42,80 74,70 106,45 138,30 170,55 202,40" fill="none" stroke="#f29b5c" stroke-width="3"/>
+                        <circle cx="10" cy="90" r="4" fill="#f29b5c"/>
+                        <circle cx="42" cy="80" r="4" fill="#f29b5c"/>
+                        <circle cx="74" cy="70" r="4" fill="#f29b5c"/>
+                        <circle cx="106" cy="45" r="4" fill="#f29b5c"/>
+                        <circle cx="138" cy="30" r="4" fill="#f29b5c"/>
+                        <circle cx="170" cy="55" r="4" fill="#f29b5c"/>
+                        <circle cx="202" cy="40" r="4" fill="#f29b5c"/>
+                    </svg>
+                    <p data-i18n="app.18" class="phone-small">ข้อมูลตัวอย่าง 7 วัน</p>
+                    <p class="phone-small"><strong data-i18n="app.19">สิ่งที่แอปจะช่วยได้</strong></p>
+                    <ul class="phone-menu">
+                        <li data-i18n="app.20">📈 เห็นแนวโน้มรายสัปดาห์</li>
+                        <li data-i18n="app.21">🔎 รู้ช่วงเวลาที่เครียดบ่อย</li>
+                        <li data-i18n="app.22">🎯 แนะนำกิจกรรมเฉพาะคน</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== แบบสอบถามหลังทดลองใช้ (ซ่อนไว้ถ้ายังไม่ได้ใส่ลิงก์ใน script.js) ===== -->
+        <section id="feedback" data-page="home" class="section feedback hidden">
+            <div class="card feedback-card">
+                <h2 data-i18n="feedback.1">ลองใช้แล้วเป็นอย่างไรบ้าง?</h2>
+                <p data-i18n="feedback.2">ขอเวลาสัก 5–7 นาทีตอบแบบสอบถามหน่อยนะ คำตอบของคุณช่วยให้เรารู้ว่าควรทำ Hikari เป็นแอปไหม และควรมีอะไรบ้าง</p>
+                <a id="surveyLink" class="btn btn-primary btn-large" href="#" target="_blank" rel="noopener" data-i18n="feedback.3">📝 ทำแบบสอบถาม</a>
+            </div>
+        </section>
+
+        <!-- ===== ขอความช่วยเหลือ ===== -->
+        <section id="help" data-page="help" class="section tinted">
+            <div class="section-heading">
+                <h2 data-i18n="help.1">ต้องการความช่วยเหลือตอนนี้?</h2>
+                <p data-i18n="help.2">ถ้ารู้สึกไม่ไหวหรือไม่ปลอดภัย ไม่ต้องรอนะ โทรได้เลยตอนนี้ ฟรี</p>
+            </div>
+            <div class="hotline-grid">
+                <a class="card hotline-card" href="tel:1323">
+                    <strong>1323</strong>
+                    <span data-i18n="help.3">สายด่วนสุขภาพจิต กรมสุขภาพจิต<br>ตลอด 24 ชั่วโมง</span>
+                </a>
+                <a class="card hotline-card red" href="tel:1669">
+                    <strong>1669</strong>
+                    <span data-i18n="help.4">เจ็บป่วยฉุกเฉิน / อันตรายต่อชีวิต<br>ตลอด 24 ชั่วโมง</span>
+                </a>
+                <a class="card hotline-card purple" href="tel:1300">
+                    <strong>1300</strong>
+                    <span data-i18n="help.5">ศูนย์ช่วยเหลือสังคม กระทรวง พม.<br>ตลอด 24 ชั่วโมง</span>
+                </a>
+            </div>
+            <!-- v18 สมุดสายด่วน: แสดงทุกสายให้ทุกคนแบบเป็นกลาง -->
+            <div class="card directory-card">
+                <h3 data-i18n="dir.1">📒 สมุดสายด่วน (โทรฟรี)</h3>
+                <ul class="directory-list">
+                    <li><a href="tel:1669"><b>1669</b> <span data-i18n="dir.1669">เจ็บป่วยฉุกเฉิน (24 ชม.)</span></a></li>
+                    <li><a href="tel:1323"><b>1323</b> <span data-i18n="dir.1323">สายด่วนสุขภาพจิต กรมสุขภาพจิต (24 ชม.)</span></a></li>
+                    <li><a href="tel:1387"><b>1387</b> <span data-i18n="dir.1387">สายเด็ก สำหรับเด็กและเยาวชน</span></a></li>
+                    <li><a href="tel:1600"><b>1600</b> <span data-i18n="dir.1600">ศูนย์บริการเลิกบุหรี่ทางโทรศัพท์แห่งชาติ</span></a></li>
+                    <li><a href="tel:1413"><b>1413</b> <span data-i18n="dir.1413">สายด่วนเลิกเหล้า</span></a></li>
+                    <li><a href="tel:1165"><b>1165</b> <span data-i18n="dir.1165">สายด่วนบำบัดยาเสพติด สถาบันบำบัดรักษาและฟื้นฟูผู้ติดยาเสพติดแห่งชาติบรมราชชนนี (24 ชม.)</span></a></li>
+                </ul>
+                <p class="dir-more"><a href="#mood-screen" class="btn btn-outline btn-small" data-i18n="dir.dep">คัดกรองภาวะซึมเศร้า (2Q / 9Q) →</a> <a href="#check" class="btn btn-outline btn-small" data-i18n="dir.check">เช็กร่างกายและพฤติกรรม →</a></p>
+            </div>
+            <div class="help-grid">
+                <div class="card help-card">
+                    <h3 data-i18n="help.6">🚩 สัญญาณที่ควรขอความช่วยเหลือ</h3>
+                    <ul>
+                        <li data-i18n="help.7">นอนไม่หลับหรือกินไม่ได้ติดต่อกันหลายสัปดาห์</li>
+                        <li data-i18n="help.8">รู้สึกสิ้นหวัง ไม่อยากทำสิ่งที่เคยชอบ</li>
+                        <li data-i18n="help.9">ความเครียดกระทบการเรียน การงาน หรือความสัมพันธ์</li>
+                        <li data-i18n="help.10">มีความคิดอยากทำร้ายตัวเอง → โทร 1323 หรือ 1669 ได้เลยตอนนี้</li>
+                    </ul>
+                </div>
+                <div class="card help-card">
+                    <h3 data-i18n="help.11">🤝 ถ้าเพื่อนกำลังเครียด ช่วยอย่างไร</h3>
+                    <ul>
+                        <li data-i18n="help.12">ฟังให้จบ โดยไม่ตัดสินหรือรีบแนะนำ</li>
+                        <li data-i18n="help.13">ถามตรง ๆ ว่า “ตอนนี้เธอปลอดภัยไหม?”</li>
+                        <li data-i18n="help.14">ชวนกันหาความช่วยเหลือ เช่น โทร 1323 ด้วยกัน</li>
+                        <li data-i18n="help.15">ติดต่อกลับไปถามไถ่อีกครั้งในวันถัดไป</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ความเป็นส่วนตัว: ข้อมูลอะไรเก็บที่ไหน + ลบข้อมูลทั้งหมด (script.js ส่วนที่ 15) ===== -->
+        <section id="privacy" data-page="help" class="section">
+            <div class="section-heading">
+                <h2 data-i18n="privacy.1">ความเป็นส่วนตัวและข้อมูลของคุณ</h2>
+                <p data-i18n="privacy.2">สรุปสั้น ๆ ว่าเว็บนี้เก็บอะไร เก็บที่ไหน และติดต่อใครบ้าง</p>
+            </div>
+            <div class="card privacy-card">
+                <p data-i18n="trust.1" class="trust-line trust-box">🔒 ข้อมูลอยู่ในเครื่องคุณเท่านั้น บริษัทหรือหัวหน้าของคุณมองไม่เห็น</p>
+                <ul class="privacy-list">
+                    <li data-i18n="privacy.3">📱 <b>เก็บในเครื่องนี้ (localStorage ของเบราว์เซอร์):</b> บัญชี (ชื่อผู้ใช้และรหัสผ่านที่แปลงเป็น hash) ผลประเมิน อารมณ์ที่เช็กอิน บันทึกกิจกรรม ภารกิจ 60 วัน ของรางวัล คำสั่งซื้อ ภาษา และข้อมูลเกมสวนแสง</li>
+                    <li data-i18n="privacy.12">🩺 <b>เช็กร่างกาย คัดกรองซึมเศร้า และคำตอบเรื่องการใช้สาร (ถ้าตอบ):</b> เก็บในเครื่องนี้เท่านั้น ไม่ส่งไปที่ไหน แก้ไขได้ในส่วนเช็กร่างกาย และลบได้ทั้งหมดด้วยปุ่มด้านล่าง</li>
+                    <li data-i18n="privacy.4">🔒 <b>ไม่ส่งไปที่เซิร์ฟเวอร์ของ Hikari:</b> เว็บนี้ยังไม่มีเซิร์ฟเวอร์เก็บข้อมูลผู้ใช้ ทีมงานจึงมองไม่เห็นผลประเมินหรืออารมณ์ของคุณ เปลี่ยนเครื่องหรือล้างข้อมูลเบราว์เซอร์ = ข้อมูลหาย</li>
+                    <li data-i18n="privacy.5">🌐 <b>บริการภายนอกที่หน้าเว็บติดต่อ:</b> Google Fonts (ตัวอักษร), jsDelivr (ไลบรารีสร้าง QR), YouTube (รูปตัวอย่าง และวิดีโอผ่าน youtube-nocookie.com เมื่อกดเล่น), Google Sign-In (เฉพาะเมื่อเปิดใช้ปุ่ม Google) และ Google Forms เมื่อคุณกดทำแบบสอบถาม บริการเหล่านี้อาจเห็นที่อยู่ IP และข้อมูลเบราว์เซอร์ของคุณ</li>
+                    <li data-i18n="privacy.6">🩺 <b>ไม่ใช่การวินิจฉัยหรือการรักษา:</b> ผลประเมินและคำแนะนำมีไว้ให้รู้จักและดูแลตัวเองเบื้องต้นเท่านั้น ถ้ารู้สึกไม่ไหว โทร 1323 (24 ชั่วโมง) หรือเหตุฉุกเฉิน 1669</li>
+                    <li data-i18n="privacy.7">✉️ <b>ผู้ให้บริการ:</b> บริษัท โมคารุ เอนเตอร์เทนเมนท์ จำกัด</li>
+                </ul>
+                <p id="privacyContact" class="privacy-contact hidden"><a id="privacyContactLink" target="_blank" rel="noopener" data-i18n="footer.c">ติดต่อเรา</a> <span class="contact-line">LINE @833aevlx</span><span id="privacyEmailWrap" class="hidden"> · <a id="privacyEmail"></a></span></p>
+                <div class="privacy-delete">
+                    <button id="deleteAll" class="btn btn-outline btn-danger" type="button" data-i18n="privacy.8">🗑️ ลบข้อมูลทั้งหมดบนเครื่องนี้</button>
+                    <div id="deleteConfirm" class="delete-confirm hidden" role="alertdialog" aria-labelledby="deleteConfirmText">
+                        <p id="deleteConfirmText" data-i18n="privacy.9">ลบบัญชี ผลประเมิน อารมณ์ บันทึก ภารกิจ ของรางวัล คำสั่งซื้อ และข้อมูลเกมทั้งหมดบนเครื่องนี้? ลบแล้วกู้คืนไม่ได้</p>
+                        <div class="delete-actions">
+                            <button id="deleteYes" class="btn btn-danger-solid btn-small" type="button" data-i18n="privacy.10">ลบทั้งหมด</button>
+                            <button id="deleteNo" class="btn btn-outline btn-small" type="button" data-i18n="privacy.11">ยกเลิก</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><strong>☀ Hikari StressCare</strong> · Small Steps, Brighter Days</p>
+        <p data-i18n="footer.1">หากรู้สึกเครียดมากหรือไม่ปลอดภัย โทรสายด่วนสุขภาพจิต 1323 (24 ชั่วโมง) · เหตุฉุกเฉิน 1669</p>
+        <p data-i18n="footer.2" class="footer-small">Hikari โดย บริษัท โมคารุ เอนเตอร์เทนเมนท์ จำกัด · ไม่ใช่การวินิจฉัยหรือการรักษาทางการแพทย์</p>
+        <p class="footer-links">
+            <a href="#privacy" data-i18n="footer.p">ความเป็นส่วนตัว</a>
+            <a id="footerContact" class="hidden" target="_blank" rel="noopener" data-i18n="footer.c">ติดต่อเรา</a>
+            <a id="footerEmail" class="hidden"></a>
+            <a href="game.html" data-i18n="header.g">เกมสวนแสง</a>
+        </p>
+        <p data-i18n="footer.3" class="footer-small">เริ่มต้นจากโปรเจกต์ที่ 42 Bangkok</p>
+    </footer>
+
+    <!-- ไฟล์ภาษา: แต่ละไฟล์เพิ่มข้อความของ 1 ภาษาเข้าไปในตัวแปร LANG -->
+    <!-- หน้าต่างเล่นวิดีโอ: กดแล้วเล่นทันที ไม่มีอะไรคั่น (ตามเงื่อนไขของ YouTube) -->
+    <div id="videoModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="videoTitle">
+        <div class="card modal-box video-box">
+            <button data-i18n-aria="auth.1" id="videoClose" class="modal-close" aria-label="ปิดหน้าต่าง">×</button>
+            <h3 id="videoTitle" class="video-title" data-dynamic></h3>
+            <div class="video-frame">
+                <div id="videoPlayer"></div>
+            </div>
+            <a id="videoSource" class="video-source" target="_blank" rel="noopener" data-i18n="videos.yt">เปิดใน YouTube ↗</a>
+        </div>
+    </div>
+
+    <!-- หน้าต่างชำระเงินด้วย PromptPay (สร้าง QR ในเครื่อง ไม่ส่งข้อมูลออก) -->
+    <div id="payModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="payTitle">
+        <div class="card modal-box pay-box">
+            <button data-i18n-aria="auth.1" id="payClose" class="modal-close" aria-label="ปิดหน้าต่าง">×</button>
+            <p class="pay-label" data-i18n="pay.1">ชำระเงินด้วย PromptPay</p>
+            <h3 id="payTitle" class="pay-title" data-dynamic></h3>
+            <p class="pay-amount"><span id="payAmount" data-dynamic></span> <small id="payPlan" data-dynamic></small></p>
+            <div id="payQr" class="pay-qr" role="img" aria-label="PromptPay QR"></div>
+            <p class="pay-meta"><span data-i18n="pay.2">ผู้รับเงิน:</span> <b id="payName" data-dynamic></b></p>
+            <p class="pay-meta"><span data-i18n="pay.3">ข้อความคำสั่งซื้อ (ส่งพร้อมสลิป):</span> <b id="payOrder" data-dynamic></b> · <span id="payTimer" data-dynamic></span></p>
+            <ol class="pay-steps">
+                <li data-i18n="pay.4">เปิดแอปธนาคาร เลือก “สแกน” แล้วสแกน QR นี้</li>
+                <li data-i18n="pay.5">ตรวจชื่อผู้รับและยอดเงินให้ตรง แล้วกดโอน</li>
+                <li data-i18n="pay.6">ส่งสลิปพร้อมข้อความคำสั่งซื้อ ทีมงานจะส่ง “รหัสรับของ” ภายใน 24 ชั่วโมง ใส่รหัสได้ที่เกมสวนแสง แท็บ “ฉัน”</li>
+            </ol>
+            <div class="pay-actions">
+                <a id="paySlip" class="btn btn-outline" target="_blank" rel="noopener" data-i18n="pay.7">ส่งสลิป</a>
+                <button id="payDone" class="btn btn-primary" type="button" data-i18n="pay.8">ฉันโอนแล้ว</button>
+            </div>
+            <p id="payMsg" class="pay-msg" role="status" data-dynamic></p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js" integrity="sha384-8FWZA6BGMXhsfO+BLtrJK0We6gg5o1JyO8xQm6peWDEUs17ACA5ziE/NIAkl9z2k" crossorigin="anonymous"></script>
+    <script src="config.js"></script>
+    <script src="safety.js"></script>
+    <script src="share.js"></script>
+    <script src="pay.js"></script>
+    <script src="lang/th.js"></script>
+    <script src="lang/en.js"></script>
+    <script src="lang/zh.js"></script>
+    <script src="lang/hi.js"></script>
+    <script src="lang/es.js"></script>
+    <script src="lang/fr.js"></script>
+    <script src="lang/ar.js"></script>
+    <script src="lang/pt.js"></script>
+    <script src="lang/ru.js"></script>
+    <script src="lang/ja.js"></script>
+    <script src="content.js"></script>
+    <script src="soundscape.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

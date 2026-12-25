@@ -1,0 +1,2016 @@
+{
+  "doi-inthanon": {
+    "zh": "茵他侬山",
+    "hi": "डोई इंथानॉन",
+    "es": "Doi Inthanon",
+    "fr": "Doi Inthanon",
+    "ar": "دوي إنثانون",
+    "pt": "Doi Inthanon",
+    "ru": "Дой Интханон",
+    "ja": "ドイ・インタノン"
+  },
+  "krabi": {
+    "zh": "甲米",
+    "hi": "क्राबी",
+    "es": "Krabi",
+    "fr": "Krabi",
+    "ar": "كرابي",
+    "pt": "Krabi",
+    "ru": "Краби",
+    "ja": "クラビ"
+  },
+  "erawan-waterfall": {
+    "zh": "伊拉旺瀑布",
+    "hi": "एरावन जलप्रपात",
+    "es": "Cascadas de Erawan",
+    "fr": "Chutes d'Erawan",
+    "ar": "شلالات إيراوان",
+    "pt": "Cachoeira de Erawan",
+    "ru": "Водопад Эраван",
+    "ja": "エラワンの滝"
+  },
+  "lopburi-sunflower": {
+    "zh": "华富里向日葵花田",
+    "hi": "लोपबुरी के सूरजमुखी",
+    "es": "Girasoles de Lopburi",
+    "fr": "Tournesols de Lopburi",
+    "ar": "عباد الشمس في لوبوري",
+    "pt": "Girassóis de Lopburi",
+    "ru": "Подсолнухи Лопбури",
+    "ja": "ロッブリーのひまわり畑"
+  },
+  "floating-market": {
+    "zh": "水上市场",
+    "hi": "तैरता बाज़ार",
+    "es": "Mercado flotante",
+    "fr": "Marché flottant",
+    "ar": "السوق العائم",
+    "pt": "Mercado flutuante",
+    "ru": "Плавучий рынок",
+    "ja": "水上マーケット"
+  },
+  "phu-chi-fa": {
+    "zh": "普芝法山",
+    "hi": "फू ची फा",
+    "es": "Phu Chi Fa",
+    "fr": "Phu Chi Fa",
+    "ar": "فو تشي فا",
+    "pt": "Phu Chi Fa",
+    "ru": "Пху Чи Фа",
+    "ja": "プーチーファー"
+  },
+  "chiang-mai-yi-peng": {
+    "zh": "清迈天灯节",
+    "hi": "यी पेंग, चियांग माई",
+    "es": "Yi Peng, Chiang Mai",
+    "fr": "Yi Peng, Chiang Mai",
+    "ar": "يي بينغ، شيانغ ماي",
+    "pt": "Yi Peng, Chiang Mai",
+    "ru": "Йи Пенг, Чиангмай",
+    "ja": "チェンマイのイーペン祭り"
+  },
+  "ayutthaya": {
+    "zh": "大城",
+    "hi": "अयुत्थया",
+    "es": "Ayutthaya",
+    "fr": "Ayutthaya",
+    "ar": "أيوتهايا",
+    "pt": "Ayutthaya",
+    "ru": "Аюттхая",
+    "ja": "アユタヤ"
+  },
+  "khao-yai": {
+    "zh": "考艾",
+    "hi": "खाओ याई",
+    "es": "Khao Yai",
+    "fr": "Khao Yai",
+    "ar": "خاو ياي",
+    "pt": "Khao Yai",
+    "ru": "Кхао Яй",
+    "ja": "カオヤイ"
+  },
+  "phang-nga": {
+    "zh": "攀牙湾",
+    "hi": "फांग न्गा खाड़ी",
+    "es": "Bahía de Phang Nga",
+    "fr": "Baie de Phang Nga",
+    "ar": "خليج فانغ نغا",
+    "pt": "Baía de Phang Nga",
+    "ru": "Залив Пхангнга",
+    "ja": "パンガー湾"
+  },
+  "bangkok-chao-phraya": {
+    "zh": "曼谷湄南河畔",
+    "hi": "चाओ फ्राया नदी तट, बैंकॉक",
+    "es": "Orilla del Chao Phraya, Bangkok",
+    "fr": "Bords du Chao Phraya, Bangkok",
+    "ar": "ضفاف نهر تشاو فرايا، بانكوك",
+    "pt": "Margem do Chao Phraya, Bangkok",
+    "ru": "Набережная Чао Прайи, Бангкок",
+    "ja": "チャオプラヤー川沿い（バンコク）"
+  },
+  "bangkok-lumphini": {
+    "zh": "曼谷伦披尼公园",
+    "hi": "लुम्फिनी पार्क, बैंकॉक",
+    "es": "Parque Lumphini, Bangkok",
+    "fr": "Parc Lumphini, Bangkok",
+    "ar": "حديقة لومفيني، بانكوك",
+    "pt": "Parque Lumphini, Bangkok",
+    "ru": "Парк Люмпини, Бангкок",
+    "ja": "ルンピニー公園（バンコク）"
+  },
+  "chiang-rai-white-temple": {
+    "zh": "清莱白庙",
+    "hi": "श्वेत मंदिर, चियांग राय",
+    "es": "Templo Blanco, Chiang Rai",
+    "fr": "Temple blanc, Chiang Rai",
+    "ar": "المعبد الأبيض، شيانغ راي",
+    "pt": "Templo Branco, Chiang Rai",
+    "ru": "Белый храм, Чианграй",
+    "ja": "白い寺院（チェンライ）"
+  },
+  "sukhothai": {
+    "zh": "素可泰",
+    "hi": "सुखोथाई",
+    "es": "Sukhothai",
+    "fr": "Sukhothaï",
+    "ar": "سوكوتاي",
+    "pt": "Sukhothai",
+    "ru": "Сукхотхай",
+    "ja": "スコータイ"
+  },
+  "pai": {
+    "zh": "拜县",
+    "hi": "पाई",
+    "es": "Pai",
+    "fr": "Pai",
+    "ar": "باي",
+    "pt": "Pai",
+    "ru": "Пай",
+    "ja": "パーイ"
+  },
+  "koh-samui": {
+    "zh": "苏梅岛",
+    "hi": "को समुई",
+    "es": "Koh Samui",
+    "fr": "Koh Samui",
+    "ar": "كو ساموي",
+    "pt": "Koh Samui",
+    "ru": "Самуи",
+    "ja": "サムイ島"
+  },
+  "hua-hin": {
+    "zh": "华欣",
+    "hi": "हुआ हिन",
+    "es": "Hua Hin",
+    "fr": "Hua Hin",
+    "ar": "هوا هين",
+    "pt": "Hua Hin",
+    "ru": "Хуахин",
+    "ja": "ホアヒン"
+  },
+  "nan": {
+    "zh": "难府",
+    "hi": "नान",
+    "es": "Nan",
+    "fr": "Nan",
+    "ar": "نان",
+    "pt": "Nan",
+    "ru": "Нан",
+    "ja": "ナーン"
+  },
+  "khao-sok": {
+    "zh": "考索",
+    "hi": "खाओ सोक",
+    "es": "Khao Sok",
+    "fr": "Khao Sok",
+    "ar": "خاو سوك",
+    "pt": "Khao Sok",
+    "ru": "Кхао Сок",
+    "ja": "カオソック"
+  },
+  "phuket-old-town": {
+    "zh": "普吉老城",
+    "hi": "फुकेत ओल्ड टाउन",
+    "es": "Casco antiguo de Phuket",
+    "fr": "Vieille ville de Phuket",
+    "ar": "البلدة القديمة في بوكيت",
+    "pt": "Cidade velha de Phuket",
+    "ru": "Старый город Пхукета",
+    "ja": "プーケット旧市街"
+  },
+  "kyoto-philosophers-path": {
+    "zh": "京都哲学之道",
+    "hi": "दार्शनिक पथ, क्योटो",
+    "es": "Camino del Filósofo, Kioto",
+    "fr": "Chemin de la Philosophie, Kyoto",
+    "ar": "درب الفلاسفة، كيوتو",
+    "pt": "Caminho do Filósofo, Quioto",
+    "ru": "Тропа философа, Киото",
+    "ja": "哲学の道（京都）"
+  },
+  "tokyo-shinjuku-gyoen": {
+    "zh": "东京新宿御苑",
+    "hi": "शिंजुकु ग्योएन, टोक्यो",
+    "es": "Shinjuku Gyoen, Tokio",
+    "fr": "Shinjuku Gyoen, Tokyo",
+    "ar": "حديقة شينجوكو غيوين، طوكيو",
+    "pt": "Shinjuku Gyoen, Tóquio",
+    "ru": "Синдзюку-гёэн, Токио",
+    "ja": "新宿御苑（東京）"
+  },
+  "seoul-namsan": {
+    "zh": "首尔南山",
+    "hi": "नामसान, सियोल",
+    "es": "Namsan, Seúl",
+    "fr": "Namsan, Séoul",
+    "ar": "جبل نامسان، سيول",
+    "pt": "Namsan, Seul",
+    "ru": "Намсан, Сеул",
+    "ja": "南山（ソウル）"
+  },
+  "taipei-elephant-mountain": {
+    "zh": "台北象山",
+    "hi": "एलिफेंट माउंटेन, ताइपे",
+    "es": "Montaña del Elefante, Taipéi",
+    "fr": "Mont de l'Éléphant, Taipei",
+    "ar": "جبل الفيل، تايبيه",
+    "pt": "Montanha do Elefante, Taipé",
+    "ru": "Слоновья гора, Тайбэй",
+    "ja": "象山（台北）"
+  },
+  "singapore-gardens-by-the-bay": {
+    "zh": "新加坡滨海湾花园",
+    "hi": "गार्डन्स बाय द बे, सिंगापुर",
+    "es": "Gardens by the Bay, Singapur",
+    "fr": "Gardens by the Bay, Singapour",
+    "ar": "حدائق الخليج، سنغافورة",
+    "pt": "Gardens by the Bay, Singapura",
+    "ru": "Сады у залива, Сингапур",
+    "ja": "ガーデンズ・バイ・ザ・ベイ（シンガポール）"
+  },
+  "bali-ubud-rice-terraces": {
+    "zh": "巴厘岛乌布梯田",
+    "hi": "उबुद के सीढ़ीदार धान खेत, बाली",
+    "es": "Terrazas de arroz de Ubud, Bali",
+    "fr": "Rizières en terrasses d'Ubud, Bali",
+    "ar": "مدرجات الأرز في أوبود، بالي",
+    "pt": "Terraços de arroz de Ubud, Bali",
+    "ru": "Рисовые террасы Убуда, Бали",
+    "ja": "ウブドの棚田（バリ島）"
+  },
+  "hanoi-hoan-kiem": {
+    "zh": "河内还剑湖",
+    "hi": "होआन कीम झील, हनोई",
+    "es": "Lago Hoan Kiem, Hanói",
+    "fr": "Lac Hoan Kiem, Hanoï",
+    "ar": "بحيرة هوان كيم، هانوي",
+    "pt": "Lago Hoan Kiem, Hanói",
+    "ru": "Озеро Хоанкьем, Ханой",
+    "ja": "ホアンキエム湖（ハノイ）"
+  },
+  "luang-prabang": {
+    "zh": "琅勃拉邦",
+    "hi": "लुआंग प्राबांग",
+    "es": "Luang Prabang",
+    "fr": "Luang Prabang",
+    "ar": "لوانغ برابانغ",
+    "pt": "Luang Prabang",
+    "ru": "Луангпхабанг",
+    "ja": "ルアンパバーン"
+  },
+  "sydney-bondi-coogee": {
+    "zh": "悉尼邦迪至库吉海岸步道",
+    "hi": "बोंडी से कूजी तटीय पथ, सिडनी",
+    "es": "Paseo de Bondi a Coogee, Sídney",
+    "fr": "Sentier de Bondi à Coogee, Sydney",
+    "ar": "ممشى بوندي إلى كوجي، سيدني",
+    "pt": "Trilha de Bondi a Coogee, Sydney",
+    "ru": "Тропа Бонди — Куги, Сидней",
+    "ja": "ボンダイ〜クージー海岸遊歩道（シドニー）"
+  },
+  "queenstown": {
+    "zh": "皇后镇",
+    "hi": "क्वींसटाउन",
+    "es": "Queenstown",
+    "fr": "Queenstown",
+    "ar": "كوينزتاون",
+    "pt": "Queenstown",
+    "ru": "Куинстаун",
+    "ja": "クイーンズタウン"
+  },
+  "paris-seine": {
+    "zh": "巴黎塞纳河畔",
+    "hi": "सीन नदी के किनारे, पेरिस",
+    "es": "Orillas del Sena, París",
+    "fr": "Quais de Seine, Paris",
+    "ar": "ضفاف نهر السين، باريس",
+    "pt": "Margens do Sena, Paris",
+    "ru": "Набережные Сены, Париж",
+    "ja": "セーヌ河岸（パリ）"
+  },
+  "london-hyde-park": {
+    "zh": "伦敦海德公园",
+    "hi": "हाइड पार्क, लंदन",
+    "es": "Hyde Park, Londres",
+    "fr": "Hyde Park, Londres",
+    "ar": "هايد بارك، لندن",
+    "pt": "Hyde Park, Londres",
+    "ru": "Гайд-парк, Лондон",
+    "ja": "ハイド・パーク（ロンドン）"
+  },
+  "lucerne": {
+    "zh": "卢塞恩",
+    "hi": "ल्यूसर्न",
+    "es": "Lucerna",
+    "fr": "Lucerne",
+    "ar": "لوتسيرن",
+    "pt": "Lucerna",
+    "ru": "Люцерн",
+    "ja": "ルツェルン"
+  },
+  "santorini": {
+    "zh": "圣托里尼",
+    "hi": "सेंटोरिनी",
+    "es": "Santorini",
+    "fr": "Santorin",
+    "ar": "سانتوريني",
+    "pt": "Santorini",
+    "ru": "Санторини",
+    "ja": "サントリーニ島"
+  },
+  "thingvellir": {
+    "zh": "冰岛辛格维利尔",
+    "hi": "थिंगवेलिर, आइसलैंड",
+    "es": "Þingvellir, Islandia",
+    "fr": "Þingvellir, Islande",
+    "ar": "ثينغفيلير، آيسلندا",
+    "pt": "Þingvellir, Islândia",
+    "ru": "Тингвеллир, Исландия",
+    "ja": "シンクヴェトリル（アイスランド）"
+  },
+  "new-york-central-park": {
+    "zh": "纽约中央公园",
+    "hi": "सेंट्रल पार्क, न्यूयॉर्क",
+    "es": "Central Park, Nueva York",
+    "fr": "Central Park, New York",
+    "ar": "سنترال بارك، نيويورك",
+    "pt": "Central Park, Nova York",
+    "ru": "Центральный парк, Нью-Йорк",
+    "ja": "セントラルパーク（ニューヨーク）"
+  },
+  "lake-louise": {
+    "zh": "加拿大路易斯湖",
+    "hi": "लेक लुईस, कनाडा",
+    "es": "Lago Louise, Canadá",
+    "fr": "Lac Louise, Canada",
+    "ar": "بحيرة لويز، كندا",
+    "pt": "Lago Louise, Canadá",
+    "ru": "Озеро Луиз, Канада",
+    "ja": "レイク・ルイーズ（カナダ）"
+  },
+  "rio-copacabana": {
+    "zh": "里约科帕卡巴纳海滩",
+    "hi": "कोपाकबाना, रियो डी जनेरियो",
+    "es": "Copacabana, Río de Janeiro",
+    "fr": "Copacabana, Rio de Janeiro",
+    "ar": "كوباكابانا، ريو دي جانيرو",
+    "pt": "Copacabana, Rio de Janeiro",
+    "ru": "Копакабана, Рио-де-Жанейро",
+    "ja": "コパカバーナ（リオデジャネイロ）"
+  },
+  "cape-town-table-mountain": {
+    "zh": "开普敦桌山",
+    "hi": "टेबल माउंटेन, केप टाउन",
+    "es": "Montaña de la Mesa, Ciudad del Cabo",
+    "fr": "Montagne de la Table, Le Cap",
+    "ar": "جبل الطاولة، كيب تاون",
+    "pt": "Montanha da Mesa, Cidade do Cabo",
+    "ru": "Столовая гора, Кейптаун",
+    "ja": "テーブルマウンテン（ケープタウン）"
+  },
+  "marrakech": {
+    "zh": "马拉喀什",
+    "hi": "मराकेश",
+    "es": "Marrakech",
+    "fr": "Marrakech",
+    "ar": "مراكش",
+    "pt": "Marrakech",
+    "ru": "Марракеш",
+    "ja": "マラケシュ"
+  },
+  "wat-arun": {
+    "zh": "郑王庙",
+    "hi": "वाट अरुण",
+    "es": "Wat Arun",
+    "fr": "Wat Arun",
+    "ar": "وات آرون",
+    "pt": "Wat Arun",
+    "ru": "Ват-Арун",
+    "ja": "ワット・アルン"
+  },
+  "ko-kret": {
+    "ja": "クレット島"
+  },
+  "wat-chaiwatthanaram": {
+    "zh": "柴瓦塔那兰寺",
+    "ja": "ワット・チャイワッタナラーム"
+  },
+  "sanctuary-of-truth": {
+    "zh": "真理寺",
+    "es": "Santuario de la Verdad",
+    "fr": "Sanctuaire de la Vérité",
+    "ar": "ملاذ الحقيقة",
+    "pt": "Santuário da Verdade",
+    "ru": "Храм Истины",
+    "ja": "サンクチュアリ・オブ・トゥルース"
+  },
+  "ko-samet": {
+    "zh": "沙美岛",
+    "hi": "को समेट",
+    "es": "Ko Samet",
+    "fr": "Ko Samet",
+    "ar": "كو سامت",
+    "pt": "Ko Samet",
+    "ru": "Самет",
+    "ja": "サメット島"
+  },
+  "ko-chang": {
+    "zh": "象岛",
+    "hi": "को चांग",
+    "es": "Ko Chang",
+    "fr": "Ko Chang",
+    "ar": "كو تشانغ",
+    "pt": "Ko Chang",
+    "ru": "Ко Чанг",
+    "ja": "チャーン島"
+  },
+  "phimai": {
+    "zh": "披迈历史公园",
+    "es": "Parque histórico de Phimai",
+    "fr": "Parc historique de Phimai",
+    "pt": "Parque Histórico de Phimai",
+    "ru": "Исторический парк Пхимай",
+    "ja": "ピマーイ歴史公園"
+  },
+  "red-lotus-sea": {
+    "zh": "红莲湖",
+    "es": "Mar de los Lotos Rojos",
+    "fr": "Mer de lotus rouges",
+    "pt": "Mar de Lótus Vermelhos",
+    "ru": "Озеро красных лотосов",
+    "ja": "紅い睡蓮の海"
+  },
+  "doi-suthep": {
+    "zh": "双龙寺",
+    "es": "Wat Phra That Doi Suthep",
+    "fr": "Wat Phra That Doi Suthep",
+    "pt": "Wat Phra That Doi Suthep",
+    "ru": "Ват Пхра Тхат Дой Сутхеп",
+    "ja": "ワット・プラタート・ドイステープ"
+  },
+  "river-kwai-bridge": {
+    "zh": "桂河大桥",
+    "hi": "क्वाई नदी का पुल",
+    "es": "Puente sobre el río Kwai",
+    "fr": "Pont de la rivière Kwaï",
+    "ar": "جسر نهر كواي",
+    "pt": "Ponte sobre o rio Kwai",
+    "ru": "Мост через реку Квай",
+    "ja": "クウェー川鉄橋"
+  },
+  "amphawa": {
+    "zh": "安帕瓦水上市场",
+    "es": "Mercado flotante de Amphawa",
+    "fr": "Marché flottant d’Amphawa",
+    "pt": "Mercado flutuante de Amphawa",
+    "ru": "Плавучий рынок Ампхава",
+    "ja": "アンパワー水上マーケット"
+  },
+  "railay": {
+    "zh": "莱利海滩",
+    "hi": "रेले बीच",
+    "es": "Playa de Railay",
+    "fr": "Plage de Railay",
+    "ar": "شاطئ رايلي",
+    "pt": "Praia de Railay",
+    "ru": "Пляж Рейли",
+    "ja": "ライレイビーチ"
+  },
+  "similan": {
+    "zh": "斯米兰群岛",
+    "hi": "सिमिलन द्वीपसमूह",
+    "es": "Islas Similan",
+    "fr": "Îles Similan",
+    "ar": "جزر سيميلان",
+    "pt": "Ilhas Similan",
+    "ru": "Симиланские острова",
+    "ja": "シミラン諸島"
+  },
+  "promthep-cape": {
+    "zh": "神仙半岛",
+    "es": "Cabo Promthep",
+    "fr": "Cap Promthep",
+    "pt": "Cabo Promthep",
+    "ru": "Мыс Промтеп",
+    "ja": "プロンテップ岬"
+  },
+  "ko-lipe": {
+    "zh": "丽贝岛",
+    "es": "Ko Lipe",
+    "fr": "Ko Lipe",
+    "ar": "كو ليبي",
+    "pt": "Ko Lipe",
+    "ru": "Ко Липе",
+    "ja": "リペ島"
+  },
+  "wat-phra-kaew": {
+    "zh": "玉佛寺",
+    "hi": "वाट फ्रा केव",
+    "es": "Templo del Buda de Esmeralda",
+    "fr": "Temple du Bouddha d’émeraude",
+    "ar": "معبد بوذا الزمردي",
+    "pt": "Templo do Buda de Esmeralda",
+    "ru": "Храм Изумрудного Будды",
+    "ja": "ワット・プラケオ"
+  },
+  "chatuchak-market": {
+    "zh": "乍都乍周末市场",
+    "hi": "चतुचक वीकेंड मार्केट",
+    "es": "Mercado de Chatuchak",
+    "fr": "Marché de Chatuchak",
+    "ar": "سوق تشاتوشاك",
+    "pt": "Mercado de Chatuchak",
+    "ru": "Рынок Чатучак",
+    "ja": "チャトゥチャック・ウィークエンド・マーケット"
+  },
+  "ko-lan": {
+    "zh": "格兰岛",
+    "es": "Ko Lan",
+    "fr": "Ko Lan",
+    "ar": "كو لان",
+    "pt": "Ko Lan",
+    "ru": "Ко Лан",
+    "ja": "ラン島"
+  },
+  "ban-chiang": {
+    "zh": "班清",
+    "es": "Ban Chiang",
+    "fr": "Ban Chiang",
+    "pt": "Ban Chiang",
+    "ru": "Банчианг",
+    "ja": "バーンチエン"
+  },
+  "golden-triangle": {
+    "zh": "金三角",
+    "hi": "स्वर्ण त्रिभुज",
+    "es": "Triángulo de Oro",
+    "fr": "Triangle d’or",
+    "ar": "المثلث الذهبي",
+    "pt": "Triângulo Dourado",
+    "ru": "Золотой треугольник",
+    "ja": "ゴールデントライアングル"
+  },
+  "phuket-big-buddha": {
+    "zh": "普吉大佛",
+    "es": "Gran Buda de Phuket",
+    "fr": "Grand Bouddha de Phuket",
+    "pt": "Grande Buda de Phuket",
+    "ru": "Большой Будда Пхукета",
+    "ja": "プーケット大仏"
+  },
+  "fushimi-inari": {
+    "zh": "伏见稻荷大社",
+    "hi": "फ़ुशिमी इनारी ताइशा",
+    "es": "Santuario Fushimi Inari",
+    "fr": "Fushimi Inari-taisha",
+    "ar": "ضريح فوشيمي إناري",
+    "pt": "Santuário Fushimi Inari",
+    "ru": "Фусими Инари-тайся",
+    "ja": "伏見稲荷大社"
+  },
+  "kinkaku-ji": {
+    "zh": "金阁寺",
+    "hi": "किंकाकु-जी",
+    "es": "Pabellón Dorado",
+    "fr": "Pavillon d’or",
+    "ar": "الجناح الذهبي",
+    "pt": "Pavilhão Dourado",
+    "ru": "Кинкаку-дзи",
+    "ja": "金閣寺"
+  },
+  "arashiyama": {
+    "zh": "岚山竹林",
+    "hi": "अराशियामा बाँस वन",
+    "es": "Bosque de bambú de Arashiyama",
+    "fr": "Bambouseraie d’Arashiyama",
+    "ar": "غابة أراشيياما للخيزران",
+    "pt": "Bosque de bambu de Arashiyama",
+    "ru": "Бамбуковая роща Арасияма",
+    "ja": "嵐山の竹林"
+  },
+  "mount-fuji": {
+    "zh": "富士山",
+    "hi": "फ़ूजी पर्वत",
+    "es": "Monte Fuji",
+    "fr": "Mont Fuji",
+    "ar": "جبل فوجي",
+    "pt": "Monte Fuji",
+    "ru": "Фудзияма",
+    "ja": "富士山"
+  },
+  "itsukushima": {
+    "zh": "严岛神社",
+    "es": "Santuario de Itsukushima",
+    "fr": "Sanctuaire d’Itsukushima",
+    "ar": "ضريح إيتسوكوشيما",
+    "pt": "Santuário de Itsukushima",
+    "ru": "Ицукусима",
+    "ja": "厳島神社"
+  },
+  "nara-park": {
+    "zh": "奈良公园",
+    "hi": "नारा पार्क",
+    "es": "Parque de Nara",
+    "fr": "Parc de Nara",
+    "ar": "حديقة نارا",
+    "pt": "Parque de Nara",
+    "ru": "Парк Нара",
+    "ja": "奈良公園"
+  },
+  "senso-ji": {
+    "zh": "浅草寺",
+    "hi": "सेंसो-जी",
+    "es": "Templo Sensō-ji",
+    "fr": "Sensō-ji",
+    "ar": "معبد سينسوجي",
+    "pt": "Templo Sensō-ji",
+    "ru": "Сэнсо-дзи",
+    "ja": "浅草寺"
+  },
+  "shibuya-crossing": {
+    "zh": "涩谷十字路口",
+    "hi": "शिबुया क्रॉसिंग",
+    "es": "Cruce de Shibuya",
+    "fr": "Carrefour de Shibuya",
+    "ar": "تقاطع شيبويا",
+    "pt": "Cruzamento de Shibuya",
+    "ru": "Перекрёсток Сибуя",
+    "ja": "渋谷スクランブル交差点"
+  },
+  "himeji-castle": {
+    "zh": "姬路城",
+    "hi": "हिमेजी किला",
+    "es": "Castillo de Himeji",
+    "fr": "Château de Himeji",
+    "ar": "قلعة هيميجي",
+    "pt": "Castelo de Himeji",
+    "ru": "Замок Химэдзи",
+    "ja": "姫路城"
+  },
+  "gyeongbokgung": {
+    "zh": "景福宫",
+    "hi": "ग्योंगबोकगुंग महल",
+    "es": "Palacio Gyeongbokgung",
+    "fr": "Palais de Gyeongbokgung",
+    "ar": "قصر غيونغبوك",
+    "pt": "Palácio Gyeongbokgung",
+    "ru": "Кёнбоккун",
+    "ja": "景福宮"
+  },
+  "bukchon": {
+    "zh": "北村韩屋村",
+    "ja": "北村韓屋村"
+  },
+  "seongsan-ilchulbong": {
+    "zh": "城山日出峰",
+    "ja": "城山日出峰"
+  },
+  "haeundae": {
+    "zh": "海云台海水浴场",
+    "es": "Playa de Haeundae",
+    "fr": "Plage de Haeundae",
+    "ar": "شاطئ هايونداي",
+    "pt": "Praia de Haeundae",
+    "ru": "Пляж Хэундэ",
+    "ja": "海雲台海水浴場"
+  },
+  "gamcheon": {
+    "zh": "甘川文化村",
+    "ja": "甘川文化村"
+  },
+  "great-wall-mutianyu": {
+    "zh": "慕田峪长城",
+    "es": "Gran Muralla de Mutianyu",
+    "fr": "Grande Muraille de Mutianyu",
+    "pt": "Grande Muralha de Mutianyu",
+    "ru": "Мутяньюй",
+    "ja": "慕田峪長城"
+  },
+  "forbidden-city": {
+    "zh": "故宫",
+    "hi": "निषिद्ध नगर",
+    "es": "Ciudad Prohibida",
+    "fr": "Cité interdite",
+    "ar": "المدينة المحرمة",
+    "pt": "Cidade Proibida",
+    "ru": "Запретный город",
+    "ja": "紫禁城"
+  },
+  "west-lake": {
+    "zh": "杭州西湖",
+    "hi": "पश्चिमी झील",
+    "es": "Lago del Oeste",
+    "fr": "Lac de l’Ouest",
+    "ar": "البحيرة الغربية",
+    "pt": "Lago do Oeste",
+    "ru": "Озеро Сиху",
+    "ja": "西湖"
+  },
+  "the-bund": {
+    "zh": "上海外滩",
+    "es": "El Bund",
+    "fr": "Le Bund",
+    "ar": "البوند",
+    "pt": "Bund de Xangai",
+    "ru": "Набережная Вайтань",
+    "ja": "外灘"
+  },
+  "li-river": {
+    "zh": "漓江",
+    "hi": "ली नदी",
+    "es": "Río Li",
+    "fr": "Rivière Li",
+    "ar": "نهر لي",
+    "pt": "Rio Li",
+    "ru": "Река Лицзян",
+    "ja": "漓江"
+  },
+  "zhangjiajie": {
+    "zh": "张家界",
+    "hi": "झांगजियाजी",
+    "es": "Zhangjiajie",
+    "fr": "Zhangjiajie",
+    "ar": "تشانغجياجيه",
+    "pt": "Zhangjiajie",
+    "ru": "Чжанцзяцзе",
+    "ja": "張家界"
+  },
+  "terracotta-army": {
+    "zh": "兵马俑",
+    "hi": "टेराकोटा सेना",
+    "es": "Guerreros de terracota",
+    "fr": "Armée de terre cuite",
+    "ar": "جيش التيراكوتا",
+    "pt": "Exército de Terracota",
+    "ru": "Терракотовая армия",
+    "ja": "兵馬俑"
+  },
+  "taroko": {
+    "zh": "太鲁阁峡谷",
+    "es": "Garganta de Taroko",
+    "fr": "Gorges de Taroko",
+    "pt": "Garganta de Taroko",
+    "ru": "Ущелье Тароко",
+    "ja": "太魯閣峡谷"
+  },
+  "jiufen": {
+    "zh": "九份",
+    "es": "Jiufen",
+    "fr": "Jiufen",
+    "pt": "Jiufen",
+    "ru": "Цзюфэнь",
+    "ja": "九份"
+  },
+  "sun-moon-lake": {
+    "zh": "日月潭",
+    "ja": "日月潭"
+  },
+  "victoria-peak": {
+    "zh": "太平山顶",
+    "hi": "विक्टोरिया पीक",
+    "es": "Pico Victoria",
+    "fr": "Pic Victoria",
+    "ar": "قمة فيكتوريا",
+    "pt": "Pico Victoria",
+    "ru": "Пик Виктория",
+    "ja": "ビクトリア・ピーク"
+  },
+  "singapore-botanic": {
+    "zh": "新加坡植物园",
+    "es": "Jardín Botánico de Singapur",
+    "fr": "Jardin botanique de Singapour",
+    "ar": "حدائق سنغافورة النباتية",
+    "pt": "Jardim Botânico de Singapura",
+    "ru": "Сингапурский ботанический сад",
+    "ja": "シンガポール植物園"
+  },
+  "petronas-towers": {
+    "zh": "双子塔",
+    "hi": "पेट्रोनास ट्विन टावर्स",
+    "es": "Torres Petronas",
+    "fr": "Tours Petronas",
+    "ar": "برجا بتروناس",
+    "pt": "Torres Petronas",
+    "ru": "Башни Петронас",
+    "ja": "ペトロナスツインタワー"
+  },
+  "batu-caves": {
+    "zh": "黑风洞",
+    "hi": "बाटू गुफाएँ",
+    "es": "Cuevas de Batu",
+    "fr": "Grottes de Batu",
+    "ar": "كهوف باتو",
+    "pt": "Cavernas de Batu",
+    "ru": "Пещеры Бату",
+    "ja": "バトゥ洞窟"
+  },
+  "george-town": {
+    "zh": "槟城乔治市",
+    "ja": "ジョージタウン"
+  },
+  "langkawi-sky-bridge": {
+    "zh": "兰卡威天空之桥",
+    "ja": "ランカウイ・スカイブリッジ"
+  },
+  "borobudur": {
+    "zh": "婆罗浮屠",
+    "hi": "बोरोबुदुर",
+    "es": "Borobudur",
+    "fr": "Borobudur",
+    "ar": "بوروبودور",
+    "pt": "Borobudur",
+    "ru": "Боробудур",
+    "ja": "ボロブドゥール"
+  },
+  "prambanan": {
+    "zh": "普兰巴南",
+    "hi": "प्रम्बानन",
+    "es": "Prambanan",
+    "fr": "Prambanan",
+    "ar": "برامبانان",
+    "pt": "Prambanan",
+    "ru": "Прамбанан",
+    "ja": "プランバナン寺院"
+  },
+  "mount-bromo": {
+    "zh": "布罗莫火山",
+    "hi": "ब्रोमो पर्वत",
+    "es": "Monte Bromo",
+    "fr": "Mont Bromo",
+    "ar": "جبل برومو",
+    "pt": "Monte Bromo",
+    "ru": "Бромо",
+    "ja": "ブロモ山"
+  },
+  "tanah-lot": {
+    "zh": "海神庙",
+    "es": "Tanah Lot",
+    "fr": "Tanah Lot",
+    "ar": "تاناه لوط",
+    "pt": "Tanah Lot",
+    "ru": "Танах Лот",
+    "ja": "タナロット寺院"
+  },
+  "komodo": {
+    "zh": "科莫多岛",
+    "hi": "कोमोडो द्वीप",
+    "es": "Isla de Komodo",
+    "fr": "Île de Komodo",
+    "ar": "جزيرة كومودو",
+    "pt": "Ilha de Komodo",
+    "ru": "Остров Комодо",
+    "ja": "コモド島"
+  },
+  "ha-long-bay": {
+    "zh": "下龙湾",
+    "hi": "हा लॉन्ग खाड़ी",
+    "es": "Bahía de Ha Long",
+    "fr": "Baie d’Along",
+    "ar": "خليج ها لونغ",
+    "pt": "Baía de Ha Long",
+    "ru": "Бухта Халонг",
+    "ja": "ハロン湾"
+  },
+  "hoi-an": {
+    "zh": "会安古城",
+    "es": "Ciudad antigua de Hoi An",
+    "fr": "Vieille ville de Hội An",
+    "pt": "Cidade antiga de Hoi An",
+    "ru": "Старый город Хойана",
+    "ja": "ホイアン旧市街"
+  },
+  "hue-citadel": {
+    "zh": "顺化皇城",
+    "ja": "フエ王宮"
+  },
+  "sapa": {
+    "zh": "沙巴",
+    "es": "Sa Pa",
+    "fr": "Sa Pa",
+    "pt": "Sa Pa",
+    "ru": "Сапа",
+    "ja": "サパ"
+  },
+  "angkor-wat": {
+    "zh": "吴哥窟",
+    "hi": "अंकोरवाट",
+    "es": "Angkor Wat",
+    "fr": "Angkor Vat",
+    "ar": "أنغكور وات",
+    "pt": "Angkor Wat",
+    "ru": "Ангкор-Ват",
+    "ja": "アンコール・ワット"
+  },
+  "kuang-si": {
+    "zh": "光西瀑布",
+    "es": "Cataratas de Kuang Si",
+    "fr": "Chutes de Kuang Si",
+    "pt": "Cachoeiras de Kuang Si",
+    "ru": "Водопад Куанг Си",
+    "ja": "クアンシーの滝"
+  },
+  "vang-vieng": {
+    "zh": "万荣",
+    "ja": "バンビエン"
+  },
+  "bagan": {
+    "zh": "蒲甘",
+    "hi": "बगान",
+    "es": "Bagan",
+    "fr": "Bagan",
+    "ar": "باغان",
+    "pt": "Bagan",
+    "ru": "Баган",
+    "ja": "バガン"
+  },
+  "shwedagon": {
+    "zh": "仰光大金塔",
+    "es": "Pagoda Shwedagon",
+    "fr": "Pagode Shwedagon",
+    "pt": "Pagode Shwedagon",
+    "ru": "Пагода Шведагон",
+    "ja": "シュエダゴン・パゴダ"
+  },
+  "chocolate-hills": {
+    "zh": "巧克力山",
+    "es": "Colinas de Chocolate",
+    "fr": "Collines de chocolat",
+    "ar": "تلال الشوكولاتة",
+    "pt": "Colinas de Chocolate",
+    "ru": "Шоколадные холмы",
+    "ja": "チョコレートヒルズ"
+  },
+  "el-nido": {
+    "zh": "爱妮岛",
+    "ja": "エルニド"
+  },
+  "boracay": {
+    "zh": "长滩岛白沙滩",
+    "ja": "ボラカイ島ホワイトビーチ"
+  },
+  "taj-mahal": {
+    "zh": "泰姬陵",
+    "hi": "ताजमहल",
+    "es": "Taj Mahal",
+    "fr": "Taj Mahal",
+    "ar": "تاج محل",
+    "pt": "Taj Mahal",
+    "ru": "Тадж-Махал",
+    "ja": "タージ・マハル"
+  },
+  "amber-fort": {
+    "zh": "琥珀堡",
+    "hi": "आमेर का किला",
+    "es": "Fuerte Amber",
+    "fr": "Fort d’Amber",
+    "ar": "قلعة عامر",
+    "pt": "Forte de Amber",
+    "ru": "Форт Амбер",
+    "ja": "アンベール城"
+  },
+  "varanasi-ghats": {
+    "zh": "瓦拉纳西河坛",
+    "hi": "वाराणसी के घाट",
+    "es": "Ghats de Benarés",
+    "fr": "Ghats de Bénarès",
+    "pt": "Ghats de Varanasi",
+    "ru": "Гхаты Варанаси",
+    "ja": "バラナシのガート"
+  },
+  "alleppey": {
+    "hi": "आलप्पुषा के बैकवाटर"
+  },
+  "golden-temple": {
+    "zh": "阿姆利则金庙",
+    "hi": "स्वर्ण मंदिर",
+    "es": "Templo Dorado",
+    "fr": "Temple d’Or",
+    "ar": "المعبد الذهبي",
+    "pt": "Templo Dourado",
+    "ru": "Золотой храм",
+    "ja": "黄金寺院"
+  },
+  "phewa-lake": {
+    "zh": "费瓦湖",
+    "hi": "फेवा झील",
+    "es": "Lago Phewa",
+    "fr": "Lac Phewa",
+    "ar": "بحيرة فيوا",
+    "pt": "Lago Phewa",
+    "ru": "Озеро Фева",
+    "ja": "フェワ湖"
+  },
+  "kathmandu-durbar": {
+    "zh": "加德满都杜巴广场",
+    "hi": "काठमांडू दरबार स्क्वायर",
+    "es": "Plaza Durbar de Katmandú",
+    "fr": "Place du Darbâr de Katmandou",
+    "ja": "カトマンズ・ダルバール広場"
+  },
+  "sigiriya": {
+    "zh": "狮子岩",
+    "hi": "सिगिरिया",
+    "es": "Sigiriya",
+    "fr": "Sigiriya",
+    "ar": "سيجيريا",
+    "pt": "Sigiriya",
+    "ru": "Сигирия",
+    "ja": "シギリヤ"
+  },
+  "burj-khalifa": {
+    "zh": "哈利法塔",
+    "hi": "बुर्ज ख़लीफ़ा",
+    "es": "Burj Khalifa",
+    "fr": "Burj Khalifa",
+    "ar": "برج خليفة",
+    "pt": "Burj Khalifa",
+    "ru": "Бурдж-Халифа",
+    "ja": "ブルジュ・ハリファ"
+  },
+  "sheikh-zayed-mosque": {
+    "zh": "谢赫扎耶德大清真寺",
+    "hi": "शेख ज़ायद मस्जिद",
+    "es": "Gran Mezquita Sheikh Zayed",
+    "fr": "Grande Mosquée Cheikh Zayed",
+    "ar": "جامع الشيخ زايد الكبير",
+    "pt": "Grande Mesquita Sheikh Zayed",
+    "ru": "Мечеть шейха Зайда",
+    "ja": "シェイク・ザイード・グランド・モスク"
+  },
+  "cappadocia": {
+    "zh": "卡帕多奇亚",
+    "hi": "कप्पादोकिया",
+    "es": "Capadocia",
+    "fr": "Cappadoce",
+    "ar": "كابادوكيا",
+    "pt": "Capadócia",
+    "ru": "Каппадокия",
+    "ja": "カッパドキア"
+  },
+  "hagia-sophia": {
+    "zh": "圣索菲亚大教堂",
+    "hi": "हागिया सोफिया",
+    "es": "Santa Sofía",
+    "fr": "Sainte-Sophie",
+    "ar": "آيا صوفيا",
+    "pt": "Santa Sofia",
+    "ru": "Айя-София",
+    "ja": "アヤソフィア"
+  },
+  "pamukkale": {
+    "zh": "棉花堡",
+    "hi": "पामुक्कले",
+    "es": "Pamukkale",
+    "fr": "Pamukkale",
+    "ar": "باموق قلعة",
+    "pt": "Pamukkale",
+    "ru": "Памуккале",
+    "ja": "パムッカレ"
+  },
+  "petra": {
+    "zh": "佩特拉",
+    "hi": "पेट्रा",
+    "es": "Petra",
+    "fr": "Pétra",
+    "ar": "البتراء",
+    "pt": "Petra",
+    "ru": "Петра",
+    "ja": "ペトラ"
+  },
+  "giza-pyramids": {
+    "zh": "吉萨金字塔群",
+    "hi": "गीज़ा के पिरामिड",
+    "es": "Pirámides de Guiza",
+    "fr": "Pyramides de Gizeh",
+    "ar": "أهرامات الجيزة",
+    "pt": "Pirâmides de Gizé",
+    "ru": "Пирамиды Гизы",
+    "ja": "ギザのピラミッド"
+  },
+  "karnak": {
+    "zh": "卡纳克神庙",
+    "hi": "कर्नाक मंदिर",
+    "es": "Templo de Karnak",
+    "fr": "Temple de Karnak",
+    "ar": "معبد الكرنك",
+    "pt": "Templo de Karnak",
+    "ru": "Карнакский храм",
+    "ja": "カルナック神殿"
+  },
+  "chefchaouen": {
+    "zh": "舍夫沙万",
+    "es": "Chauen",
+    "fr": "Chefchaouen",
+    "ar": "شفشاون",
+    "pt": "Chefchaouen",
+    "ru": "Шефшауэн",
+    "ja": "シャウエン"
+  },
+  "eiffel-tower": {
+    "zh": "埃菲尔铁塔",
+    "hi": "एफ़िल टॉवर",
+    "es": "Torre Eiffel",
+    "fr": "Tour Eiffel",
+    "ar": "برج إيفل",
+    "pt": "Torre Eiffel",
+    "ru": "Эйфелева башня",
+    "ja": "エッフェル塔"
+  },
+  "louvre": {
+    "zh": "卢浮宫",
+    "hi": "लूव्र संग्रहालय",
+    "es": "Museo del Louvre",
+    "fr": "Musée du Louvre",
+    "ar": "متحف اللوفر",
+    "pt": "Museu do Louvre",
+    "ru": "Лувр",
+    "ja": "ルーヴル美術館"
+  },
+  "nice-promenade": {
+    "zh": "英国人散步大道",
+    "es": "Paseo de los Ingleses",
+    "fr": "Promenade des Anglais",
+    "pt": "Promenade des Anglais",
+    "ru": "Английская набережная",
+    "ja": "プロムナード・デ・ザングレ"
+  },
+  "colosseum": {
+    "zh": "罗马斗兽场",
+    "hi": "कोलोसियम",
+    "es": "Coliseo",
+    "fr": "Colisée",
+    "ar": "الكولوسيوم",
+    "pt": "Coliseu",
+    "ru": "Колизей",
+    "ja": "コロッセオ"
+  },
+  "venice-grand-canal": {
+    "zh": "威尼斯大运河",
+    "hi": "ग्रैंड कैनाल",
+    "es": "Gran Canal de Venecia",
+    "fr": "Grand Canal de Venise",
+    "ar": "القناة الكبرى",
+    "pt": "Grande Canal de Veneza",
+    "ru": "Гранд-канал",
+    "ja": "カナル・グランデ"
+  },
+  "florence-duomo": {
+    "zh": "圣母百花大教堂",
+    "hi": "फ्लोरेंस कैथेड्रल",
+    "es": "Catedral de Florencia",
+    "fr": "Cathédrale de Florence",
+    "ar": "كاتدرائية فلورنسا",
+    "pt": "Catedral de Florença",
+    "ru": "Санта-Мария-дель-Фьоре",
+    "ja": "サンタ・マリア・デル・フィオーレ大聖堂"
+  },
+  "pisa-tower": {
+    "zh": "比萨斜塔",
+    "hi": "पीसा की झुकी मीनार",
+    "es": "Torre inclinada de Pisa",
+    "fr": "Tour de Pise",
+    "ar": "برج بيزا المائل",
+    "pt": "Torre de Pisa",
+    "ru": "Пизанская башня",
+    "ja": "ピサの斜塔"
+  },
+  "cinque-terre": {
+    "zh": "五渔村",
+    "es": "Cinque Terre",
+    "fr": "Cinque Terre",
+    "ar": "تشينكوي تيري",
+    "pt": "Cinque Terre",
+    "ru": "Чинкве-Терре",
+    "ja": "チンクエ・テッレ"
+  },
+  "amalfi": {
+    "zh": "阿马尔菲",
+    "es": "Amalfi",
+    "fr": "Amalfi",
+    "ar": "أمالفي",
+    "pt": "Amalfi",
+    "ru": "Амальфи",
+    "ja": "アマルフィ"
+  },
+  "tre-cime": {
+    "zh": "拉瓦雷多三峰",
+    "es": "Tres Cimas de Lavaredo",
+    "fr": "Tre Cime di Lavaredo",
+    "pt": "Tre Cime di Lavaredo",
+    "ru": "Тре-Чиме-ди-Лаваредо",
+    "ja": "トレ・チーメ・ディ・ラヴァレード"
+  },
+  "sagrada-familia": {
+    "zh": "圣家堂",
+    "hi": "सग्रादा फ़मिलिया",
+    "es": "Sagrada Familia",
+    "fr": "Sagrada Família",
+    "ar": "ساغرادا فاميليا",
+    "pt": "Sagrada Família",
+    "ru": "Саграда Фамилия",
+    "ja": "サグラダ・ファミリア"
+  },
+  "park-guell": {
+    "zh": "古埃尔公园",
+    "hi": "गुएल पार्क",
+    "es": "Parque Güell",
+    "fr": "Parc Güell",
+    "ar": "حديقة غويل",
+    "pt": "Parque Güell",
+    "ru": "Парк Гуэль",
+    "ja": "グエル公園"
+  },
+  "alhambra": {
+    "zh": "阿尔罕布拉宫",
+    "hi": "अल्हाम्ब्रा",
+    "es": "Alhambra",
+    "fr": "Alhambra",
+    "ar": "قصر الحمراء",
+    "pt": "Alhambra",
+    "ru": "Альгамбра",
+    "ja": "アルハンブラ宮殿"
+  },
+  "plaza-de-espana": {
+    "zh": "塞维利亚西班牙广场",
+    "es": "Plaza de España de Sevilla",
+    "fr": "Place d’Espagne de Séville",
+    "ar": "ساحة إسبانيا في إشبيلية",
+    "pt": "Praça de Espanha de Sevilha",
+    "ru": "Площадь Испании в Севилье",
+    "ja": "セビリアのスペイン広場"
+  },
+  "belem-tower": {
+    "zh": "贝伦塔",
+    "hi": "बेलेम टॉवर",
+    "es": "Torre de Belém",
+    "fr": "Tour de Belém",
+    "ar": "برج بيليم",
+    "pt": "Torre de Belém",
+    "ru": "Башня Белен",
+    "ja": "ベレンの塔"
+  },
+  "pena-palace": {
+    "zh": "佩纳宫",
+    "es": "Palacio da Pena",
+    "fr": "Palais de Pena",
+    "ar": "قصر بينا",
+    "pt": "Palácio da Pena",
+    "ru": "Дворец Пена",
+    "ja": "ペーナ宮殿"
+  },
+  "porto-ribeira": {
+    "zh": "波尔图里贝拉区",
+    "es": "Ribeira de Oporto",
+    "fr": "Ribeira de Porto",
+    "pt": "Ribeira do Porto",
+    "ja": "リベイラ地区"
+  },
+  "big-ben": {
+    "zh": "大本钟",
+    "hi": "बिग बेन",
+    "es": "Big Ben",
+    "fr": "Big Ben",
+    "ar": "بيغ بن",
+    "pt": "Big Ben",
+    "ru": "Биг-Бен",
+    "ja": "ビッグ・ベン"
+  },
+  "stonehenge": {
+    "zh": "巨石阵",
+    "hi": "स्टोनहेंज",
+    "es": "Stonehenge",
+    "fr": "Stonehenge",
+    "ar": "ستونهنج",
+    "pt": "Stonehenge",
+    "ru": "Стоунхендж",
+    "ja": "ストーンヘンジ"
+  },
+  "edinburgh-castle": {
+    "zh": "爱丁堡城堡",
+    "hi": "एडिनबर्ग किला",
+    "es": "Castillo de Edimburgo",
+    "fr": "Château d’Édimbourg",
+    "ar": "قلعة إدنبرة",
+    "pt": "Castelo de Edimburgo",
+    "ru": "Эдинбургский замок",
+    "ja": "エディンバラ城"
+  },
+  "windermere": {
+    "zh": "温德米尔湖",
+    "es": "Lago Windermere",
+    "fr": "Lac Windermere",
+    "ar": "بحيرة ويندرمير",
+    "pt": "Lago Windermere",
+    "ru": "Озеро Уиндермир",
+    "ja": "ウィンダミア湖"
+  },
+  "cliffs-of-moher": {
+    "zh": "莫赫悬崖",
+    "es": "Acantilados de Moher",
+    "fr": "Falaises de Moher",
+    "ar": "منحدرات موهير",
+    "pt": "Falésias de Moher",
+    "ru": "Утёсы Мохер",
+    "ja": "モハーの断崖"
+  },
+  "keukenhof": {
+    "zh": "库肯霍夫公园",
+    "es": "Keukenhof",
+    "fr": "Keukenhof",
+    "ar": "كوكنهوف",
+    "pt": "Keukenhof",
+    "ru": "Кёкенхоф",
+    "ja": "キューケンホフ公園"
+  },
+  "amsterdam-canals": {
+    "zh": "阿姆斯特丹运河",
+    "hi": "एम्स्टर्डम की नहरें",
+    "es": "Canales de Ámsterdam",
+    "fr": "Canaux d’Amsterdam",
+    "ar": "قنوات أمستردام",
+    "pt": "Canais de Amsterdã",
+    "ru": "Каналы Амстердама",
+    "ja": "アムステルダムの運河"
+  },
+  "grand-place": {
+    "zh": "布鲁塞尔大广场",
+    "es": "Grand Place de Bruselas",
+    "fr": "Grand-Place de Bruxelles",
+    "pt": "Grand-Place de Bruxelas",
+    "ru": "Гран-Плас",
+    "ja": "グランプラス"
+  },
+  "bruges": {
+    "zh": "布鲁日",
+    "hi": "ब्रूज",
+    "es": "Brujas",
+    "fr": "Bruges",
+    "ar": "بروج",
+    "pt": "Bruges",
+    "ru": "Брюгге",
+    "ja": "ブルージュ"
+  },
+  "neuschwanstein": {
+    "zh": "新天鹅堡",
+    "hi": "नॉयश्वानश्टाइन किला",
+    "es": "Castillo de Neuschwanstein",
+    "fr": "Château de Neuschwanstein",
+    "ar": "قلعة نويشفانشتاين",
+    "pt": "Castelo de Neuschwanstein",
+    "ru": "Замок Нойшванштайн",
+    "ja": "ノイシュヴァンシュタイン城"
+  },
+  "brandenburg-gate": {
+    "zh": "勃兰登堡门",
+    "hi": "ब्रांडेनबर्ग गेट",
+    "es": "Puerta de Brandeburgo",
+    "fr": "Porte de Brandebourg",
+    "ar": "بوابة براندنبورغ",
+    "pt": "Portão de Brandemburgo",
+    "ru": "Бранденбургские ворота",
+    "ja": "ブランデンブルク門"
+  },
+  "cologne-cathedral": {
+    "zh": "科隆大教堂",
+    "hi": "कोलोन कैथेड्रल",
+    "es": "Catedral de Colonia",
+    "fr": "Cathédrale de Cologne",
+    "ar": "كاتدرائية كولونيا",
+    "pt": "Catedral de Colônia",
+    "ru": "Кёльнский собор",
+    "ja": "ケルン大聖堂"
+  },
+  "hallstatt": {
+    "zh": "哈尔施塔特",
+    "es": "Hallstatt",
+    "fr": "Hallstatt",
+    "ar": "هالشتات",
+    "pt": "Hallstatt",
+    "ru": "Гальштат",
+    "ja": "ハルシュタット"
+  },
+  "schonbrunn": {
+    "zh": "美泉宫",
+    "es": "Palacio de Schönbrunn",
+    "fr": "Château de Schönbrunn",
+    "ar": "قصر شونبرون",
+    "pt": "Palácio de Schönbrunn",
+    "ru": "Шёнбрунн",
+    "ja": "シェーンブルン宮殿"
+  },
+  "matterhorn": {
+    "zh": "马特洪峰",
+    "hi": "मैटरहॉर्न",
+    "es": "Cervino",
+    "fr": "Cervin",
+    "ar": "ماترهورن",
+    "pt": "Matterhorn",
+    "ru": "Маттерхорн",
+    "ja": "マッターホルン"
+  },
+  "jungfraujoch": {
+    "zh": "少女峰山坳",
+    "es": "Jungfraujoch",
+    "fr": "Jungfraujoch",
+    "pt": "Jungfraujoch",
+    "ru": "Юнгфрауйох",
+    "ja": "ユングフラウヨッホ"
+  },
+  "charles-bridge": {
+    "zh": "查理大桥",
+    "hi": "चार्ल्स ब्रिज",
+    "es": "Puente de Carlos",
+    "fr": "Pont Charles",
+    "ar": "جسر تشارلز",
+    "pt": "Ponte Carlos",
+    "ru": "Карлов мост",
+    "ja": "カレル橋"
+  },
+  "cesky-krumlov": {
+    "zh": "捷克克鲁姆洛夫",
+    "es": "Český Krumlov",
+    "fr": "Český Krumlov",
+    "pt": "Český Krumlov",
+    "ru": "Чески-Крумлов",
+    "ja": "チェスキー・クルムロフ"
+  },
+  "budapest-parliament": {
+    "zh": "匈牙利国会大厦",
+    "hi": "हंगरी का संसद भवन",
+    "es": "Parlamento de Hungría",
+    "fr": "Parlement hongrois",
+    "ar": "مبنى البرلمان المجري",
+    "pt": "Parlamento da Hungria",
+    "ru": "Здание венгерского парламента",
+    "ja": "ハンガリー国会議事堂"
+  },
+  "krakow-main-square": {
+    "zh": "克拉科夫中央集市广场",
+    "es": "Plaza del Mercado de Cracovia",
+    "fr": "Place du Marché de Cracovie",
+    "pt": "Praça do Mercado de Cracóvia",
+    "ru": "Рыночная площадь Кракова",
+    "ja": "クラクフ中央市場広場"
+  },
+  "plitvice": {
+    "zh": "普利特维采湖群",
+    "es": "Lagos de Plitvice",
+    "fr": "Lacs de Plitvice",
+    "ar": "بحيرات بليتفيتش",
+    "pt": "Lagos de Plitvice",
+    "ru": "Плитвицкие озёра",
+    "ja": "プリトヴィツェ湖群"
+  },
+  "dubrovnik": {
+    "zh": "杜布罗夫尼克老城",
+    "es": "Ciudad vieja de Dubrovnik",
+    "fr": "Vieille ville de Dubrovnik",
+    "pt": "Cidade velha de Dubrovnik",
+    "ru": "Старый город Дубровника",
+    "ja": "ドゥブロヴニク旧市街"
+  },
+  "acropolis": {
+    "zh": "雅典卫城",
+    "hi": "एथेंस का एक्रोपोलिस",
+    "es": "Acrópolis de Atenas",
+    "fr": "Acropole d’Athènes",
+    "ar": "أكروبوليس أثينا",
+    "pt": "Acrópole de Atenas",
+    "ru": "Афинский Акрополь",
+    "ja": "アテネのアクロポリス"
+  },
+  "meteora": {
+    "zh": "梅特奥拉",
+    "es": "Meteora",
+    "fr": "Météores",
+    "ar": "ميتيورا",
+    "pt": "Meteora",
+    "ru": "Метеоры",
+    "ja": "メテオラ"
+  },
+  "geirangerfjord": {
+    "zh": "盖朗厄尔峡湾",
+    "es": "Fiordo de Geiranger",
+    "fr": "Geirangerfjord",
+    "pt": "Fiorde de Geiranger",
+    "ru": "Гейрангер-фьорд",
+    "ja": "ガイランゲルフィヨルド"
+  },
+  "reine-lofoten": {
+    "zh": "雷讷",
+    "es": "Reine",
+    "fr": "Reine",
+    "pt": "Reine",
+    "ru": "Рейне",
+    "ja": "レイネ"
+  },
+  "gamla-stan": {
+    "zh": "斯德哥尔摩老城",
+    "es": "Gamla Stan",
+    "fr": "Gamla Stan",
+    "pt": "Gamla Stan",
+    "ru": "Гамла-Стан",
+    "ja": "ガムラスタン"
+  },
+  "suomenlinna": {
+    "zh": "芬兰堡",
+    "es": "Fortaleza de Suomenlinna",
+    "fr": "Forteresse de Suomenlinna",
+    "pt": "Fortaleza de Suomenlinna",
+    "ru": "Свеаборг",
+    "ja": "スオメンリンナ"
+  },
+  "nyhavn": {
+    "zh": "新港",
+    "es": "Nyhavn",
+    "fr": "Nyhavn",
+    "pt": "Nyhavn",
+    "ru": "Нюхавн",
+    "ja": "ニューハウン"
+  },
+  "blue-lagoon": {
+    "zh": "蓝湖",
+    "hi": "ब्लू लैगून",
+    "es": "Laguna Azul",
+    "fr": "Lagon bleu",
+    "ar": "البحيرة الزرقاء",
+    "pt": "Lagoa Azul",
+    "ru": "Голубая лагуна",
+    "ja": "ブルーラグーン"
+  },
+  "jokulsarlon": {
+    "zh": "杰古沙龙冰河湖",
+    "es": "Jökulsárlón",
+    "fr": "Jökulsárlón",
+    "pt": "Jökulsárlón",
+    "ru": "Йёкюльсаурлоун",
+    "ja": "ヨークルスアゥルロゥン"
+  },
+  "red-square": {
+    "zh": "红场",
+    "hi": "लाल चौक",
+    "es": "Plaza Roja",
+    "fr": "Place Rouge",
+    "ar": "الساحة الحمراء",
+    "pt": "Praça Vermelha",
+    "ru": "Красная площадь",
+    "ja": "赤の広場"
+  },
+  "hermitage": {
+    "zh": "艾尔米塔什博物馆",
+    "hi": "हर्मिटेज संग्रहालय",
+    "es": "Museo del Hermitage",
+    "fr": "Musée de l’Ermitage",
+    "ar": "متحف الإرميتاج",
+    "pt": "Museu Hermitage",
+    "ru": "Эрмитаж",
+    "ja": "エルミタージュ美術館"
+  },
+  "lake-baikal": {
+    "zh": "贝加尔湖",
+    "hi": "बैकाल झील",
+    "es": "Lago Baikal",
+    "fr": "Lac Baïkal",
+    "ar": "بحيرة بايكال",
+    "pt": "Lago Baikal",
+    "ru": "Озеро Байкал",
+    "ja": "バイカル湖"
+  },
+  "grand-canyon": {
+    "zh": "大峡谷",
+    "hi": "ग्रैंड कैन्यन",
+    "es": "Gran Cañón",
+    "fr": "Grand Canyon",
+    "ar": "الأخدود العظيم",
+    "pt": "Grand Canyon",
+    "ru": "Большой каньон",
+    "ja": "グランドキャニオン"
+  },
+  "golden-gate": {
+    "zh": "金门大桥",
+    "hi": "गोल्डन गेट ब्रिज",
+    "es": "Puente Golden Gate",
+    "fr": "Pont du Golden Gate",
+    "ar": "جسر البوابة الذهبية",
+    "pt": "Ponte Golden Gate",
+    "ru": "Мост Золотые Ворота",
+    "ja": "ゴールデンゲートブリッジ"
+  },
+  "yosemite": {
+    "zh": "优胜美地山谷",
+    "hi": "योसेमिटी घाटी",
+    "es": "Valle de Yosemite",
+    "fr": "Vallée de Yosemite",
+    "ar": "وادي يوسيميتي",
+    "pt": "Vale de Yosemite",
+    "ru": "Йосемитская долина",
+    "ja": "ヨセミテ渓谷"
+  },
+  "statue-of-liberty": {
+    "zh": "自由女神像",
+    "hi": "स्टैच्यू ऑफ़ लिबर्टी",
+    "es": "Estatua de la Libertad",
+    "fr": "Statue de la Liberté",
+    "ar": "تمثال الحرية",
+    "pt": "Estátua da Liberdade",
+    "ru": "Статуя Свободы",
+    "ja": "自由の女神像"
+  },
+  "waikiki": {
+    "zh": "威基基海滩",
+    "hi": "वाइकीकी बीच",
+    "es": "Playa de Waikiki",
+    "fr": "Plage de Waikiki",
+    "ar": "شاطئ وايكيكي",
+    "pt": "Praia de Waikiki",
+    "ru": "Пляж Вайкики",
+    "ja": "ワイキキビーチ"
+  },
+  "lincoln-memorial": {
+    "zh": "林肯纪念堂",
+    "hi": "लिंकन स्मारक",
+    "es": "Monumento a Lincoln",
+    "fr": "Mémorial de Lincoln",
+    "ar": "نصب لنكولن التذكاري",
+    "pt": "Memorial Lincoln",
+    "ru": "Мемориал Линкольна",
+    "ja": "リンカーン記念堂"
+  },
+  "banff": {
+    "zh": "班夫",
+    "hi": "बैंफ़",
+    "es": "Banff",
+    "fr": "Banff",
+    "ar": "بانف",
+    "pt": "Banff",
+    "ru": "Банф",
+    "ja": "バンフ"
+  },
+  "cn-tower": {
+    "zh": "加拿大国家电视塔",
+    "hi": "सीएन टावर",
+    "es": "Torre CN",
+    "fr": "Tour CN",
+    "ar": "برج سي إن",
+    "pt": "Torre CN",
+    "ru": "Си-Эн Тауэр",
+    "ja": "CNタワー"
+  },
+  "old-quebec": {
+    "zh": "魁北克老城",
+    "es": "Viejo Quebec",
+    "fr": "Vieux-Québec",
+    "ar": "كيبيك القديمة",
+    "pt": "Velha Quebec",
+    "ru": "Старый Квебек",
+    "ja": "ケベック旧市街"
+  },
+  "chichen-itza": {
+    "zh": "奇琴伊察",
+    "hi": "चिचेन इत्ज़ा",
+    "es": "Chichén Itzá",
+    "fr": "Chichén Itzá",
+    "ar": "تشيتشن إيتزا",
+    "pt": "Chichén Itzá",
+    "ru": "Чичен-Ица",
+    "ja": "チチェン・イッツァ"
+  },
+  "teotihuacan": {
+    "zh": "特奥蒂瓦坎",
+    "es": "Teotihuacán",
+    "fr": "Teotihuacan",
+    "ar": "تيوتيهواكان",
+    "pt": "Teotihuacán",
+    "ru": "Теотиуакан",
+    "ja": "テオティワカン"
+  },
+  "tulum": {
+    "zh": "图卢姆",
+    "es": "Tulum",
+    "fr": "Tulum",
+    "ar": "تولوم",
+    "pt": "Tulum",
+    "ru": "Тулум",
+    "ja": "トゥルム"
+  },
+  "old-havana": {
+    "zh": "哈瓦那老城",
+    "hi": "पुराना हवाना",
+    "es": "La Habana Vieja",
+    "fr": "Vieille Havane",
+    "ar": "هافانا القديمة",
+    "pt": "Havana Velha",
+    "ru": "Старая Гавана",
+    "ja": "ハバナ旧市街"
+  },
+  "machu-picchu": {
+    "zh": "马丘比丘",
+    "hi": "माचू पिच्चू",
+    "es": "Machu Picchu",
+    "fr": "Machu Picchu",
+    "ar": "ماتشو بيتشو",
+    "pt": "Machu Picchu",
+    "ru": "Мачу-Пикчу",
+    "ja": "マチュピチュ"
+  },
+  "lake-titicaca": {
+    "zh": "的的喀喀湖",
+    "hi": "टिटिकाका झील",
+    "es": "Lago Titicaca",
+    "fr": "Lac Titicaca",
+    "ar": "بحيرة تيتيكاكا",
+    "pt": "Lago Titicaca",
+    "ru": "Озеро Титикака",
+    "ja": "チチカカ湖"
+  },
+  "christ-the-redeemer": {
+    "zh": "里约热内卢基督像",
+    "hi": "क्राइस्ट द रिडीमर",
+    "es": "Cristo Redentor",
+    "fr": "Christ Rédempteur",
+    "ar": "تمثال المسيح الفادي",
+    "pt": "Cristo Redentor",
+    "ru": "Статуя Христа-Искупителя",
+    "ja": "コルコバードのキリスト像"
+  },
+  "iguazu-falls": {
+    "zh": "伊瓜苏瀑布",
+    "hi": "इगुआज़ू जलप्रपात",
+    "es": "Cataratas del Iguazú",
+    "fr": "Chutes d’Iguazú",
+    "ar": "شلالات إجوازو",
+    "pt": "Cataratas do Iguaçu",
+    "ru": "Водопады Игуасу",
+    "ja": "イグアスの滝"
+  },
+  "perito-moreno": {
+    "zh": "佩里托莫雷诺冰川",
+    "es": "Glaciar Perito Moreno",
+    "fr": "Glacier Perito Moreno",
+    "ar": "نهر بيريتو مورينو الجليدي",
+    "pt": "Glaciar Perito Moreno",
+    "ru": "Ледник Перито-Морено",
+    "ja": "ペリト・モレノ氷河"
+  },
+  "caminito": {
+    "zh": "卡米尼托街",
+    "es": "Caminito",
+    "fr": "Caminito",
+    "pt": "Caminito",
+    "ru": "Каминито",
+    "ja": "カミニート"
+  },
+  "torres-del-paine": {
+    "zh": "百内国家公园",
+    "es": "Torres del Paine",
+    "fr": "Torres del Paine",
+    "pt": "Torres del Paine",
+    "ru": "Торрес-дель-Пайне",
+    "ja": "トーレス・デル・パイネ"
+  },
+  "ahu-tongariki": {
+    "es": "Ahu Tongariki",
+    "fr": "Ahu Tongariki",
+    "pt": "Ahu Tongariki",
+    "ru": "Аху Тонгарики",
+    "ja": "アフ・トンガリキ"
+  },
+  "salar-de-uyuni": {
+    "zh": "乌尤尼盐沼",
+    "es": "Salar de Uyuni",
+    "fr": "Salar d’Uyuni",
+    "ar": "سالار دي أويوني",
+    "pt": "Salar de Uyuni",
+    "ru": "Солончак Уюни",
+    "ja": "ウユニ塩湖"
+  },
+  "cartagena": {
+    "zh": "卡塔赫纳老城",
+    "es": "Centro histórico de Cartagena",
+    "fr": "Vieille ville de Carthagène",
+    "pt": "Centro histórico de Cartagena",
+    "ru": "Старый город Картахены",
+    "ja": "カルタヘナ旧市街"
+  },
+  "sydney-opera-house": {
+    "zh": "悉尼歌剧院",
+    "hi": "सिडनी ओपेरा हाउस",
+    "es": "Ópera de Sídney",
+    "fr": "Opéra de Sydney",
+    "ar": "دار أوبرا سيدني",
+    "pt": "Ópera de Sydney",
+    "ru": "Сиднейский оперный театр",
+    "ja": "シドニー・オペラハウス"
+  },
+  "uluru": {
+    "zh": "乌鲁鲁",
+    "hi": "उलुरु",
+    "es": "Uluru",
+    "fr": "Uluru",
+    "ar": "أولورو",
+    "pt": "Uluru",
+    "ru": "Улуру",
+    "ja": "ウルル"
+  },
+  "whitehaven-beach": {
+    "zh": "白天堂海滩",
+    "es": "Playa de Whitehaven",
+    "fr": "Plage de Whitehaven",
+    "ar": "شاطئ وايتهيفن",
+    "pt": "Praia de Whitehaven",
+    "ru": "Пляж Уайтхейвен",
+    "ja": "ホワイトヘブンビーチ"
+  },
+  "twelve-apostles": {
+    "zh": "十二使徒岩",
+    "es": "Doce Apóstoles",
+    "fr": "Douze Apôtres",
+    "pt": "Doze Apóstolos",
+    "ru": "Двенадцать апостолов",
+    "ja": "十二使徒"
+  },
+  "milford-sound": {
+    "zh": "米尔福德峡湾",
+    "es": "Milford Sound",
+    "fr": "Milford Sound",
+    "ar": "ميلفورد ساوند",
+    "pt": "Milford Sound",
+    "ru": "Милфорд-Саунд",
+    "ja": "ミルフォード・サウンド"
+  },
+  "hobbiton": {
+    "zh": "霍比屯",
+    "es": "Hobbiton",
+    "fr": "Hobbiton",
+    "pt": "Hobbiton",
+    "ru": "Хоббитон",
+    "ja": "ホビット村"
+  },
+  "kruger": {
+    "zh": "克鲁格国家公园",
+    "hi": "क्रूगर राष्ट्रीय उद्यान",
+    "es": "Parque nacional Kruger",
+    "fr": "Parc national Kruger",
+    "ar": "متنزه كروغر الوطني",
+    "pt": "Parque Nacional Kruger",
+    "ru": "Национальный парк Крюгер",
+    "ja": "クルーガー国立公園"
+  },
+  "cape-point": {
+    "zh": "开普角",
+    "es": "Cape Point",
+    "fr": "Cape Point",
+    "ar": "كيب بوينت",
+    "pt": "Cape Point",
+    "ru": "Кейп-Пойнт",
+    "ja": "ケープポイント"
+  },
+  "maasai-mara": {
+    "zh": "马赛马拉",
+    "hi": "मसाई मारा",
+    "es": "Masái Mara",
+    "fr": "Masaï Mara",
+    "ar": "ماساي مارا",
+    "pt": "Masai Mara",
+    "ru": "Масаи-Мара",
+    "ja": "マサイマラ"
+  },
+  "kilimanjaro": {
+    "zh": "乞力马扎罗山",
+    "hi": "किलिमंजारो पर्वत",
+    "es": "Kilimanjaro",
+    "fr": "Kilimandjaro",
+    "ar": "جبل كليمنجارو",
+    "pt": "Quilimanjaro",
+    "ru": "Килиманджаро",
+    "ja": "キリマンジャロ"
+  },
+  "stone-town": {
+    "zh": "桑给巴尔石头城",
+    "es": "Ciudad de Piedra de Zanzíbar",
+    "fr": "Ville de pierre de Zanzibar",
+    "ar": "مدينة زنجبار الحجرية",
+    "pt": "Cidade de Pedra de Zanzibar",
+    "ru": "Каменный город Занзибара",
+    "ja": "ザンジバルのストーン・タウン"
+  },
+  "victoria-falls": {
+    "zh": "维多利亚瀑布",
+    "hi": "विक्टोरिया जलप्रपात",
+    "es": "Cataratas Victoria",
+    "fr": "Chutes Victoria",
+    "ar": "شلالات فيكتوريا",
+    "pt": "Cataratas Vitória",
+    "ru": "Водопад Виктория",
+    "ja": "ビクトリアの滝"
+  },
+  "registan": {
+    "zh": "雷吉斯坦广场",
+    "es": "Plaza del Registán",
+    "fr": "Place du Régistan",
+    "ar": "ساحة ريجستان",
+    "pt": "Praça do Registão",
+    "ru": "Площадь Регистан",
+    "ja": "レギスタン広場"
+  },
+  "ulaanbaatar-gandan": {
+    "zh": "甘丹寺",
+    "es": "Monasterio de Gandantegchinlin",
+    "fr": "Monastère de Gandantegchinlin",
+    "ru": "Монастырь Гандан",
+    "ja": "ガンダン寺"
+  },
+  "wat-xieng-thong": {
+    "zh": "香通寺",
+    "es": "Wat Xieng Thong",
+    "fr": "Vat Xieng Thong",
+    "pt": "Wat Xieng Thong",
+    "ru": "Ват Сиенгтхонг",
+    "ja": "ワット・シェントーン"
+  },
+  "mekong-delta-cai-rang": {
+    "zh": "丐冷水上市场",
+    "es": "Mercado flotante de Cái Răng",
+    "fr": "Marché flottant de Cái Răng",
+    "pt": "Mercado flutuante de Cái Răng",
+    "ru": "Плавучий рынок Кайранг",
+    "ja": "カイラン水上マーケット"
+  },
+  "siem-reap-tonle-sap": {
+    "zh": "洞里萨湖",
+    "hi": "टोनले साप",
+    "es": "Lago Tonlé Sap",
+    "fr": "Lac Tonlé Sap",
+    "ar": "بحيرة تونلي ساب",
+    "pt": "Lago Tonlé Sap",
+    "ru": "Озеро Тонлесап",
+    "ja": "トンレサップ湖"
+  },
+  "bali-uluwatu": {
+    "zh": "乌鲁瓦图寺",
+    "es": "Templo de Uluwatu",
+    "fr": "Temple d’Uluwatu",
+    "ar": "معبد أولواتو",
+    "pt": "Templo de Uluwatu",
+    "ru": "Храм Улувату",
+    "ja": "ウルワツ寺院"
+  },
+  "jeju-hallasan": {
+    "zh": "汉拿山",
+    "es": "Monte Halla",
+    "fr": "Mont Halla",
+    "ar": "جبل هالا",
+    "pt": "Monte Halla",
+    "ru": "Халласан",
+    "ja": "漢拏山"
+  },
+  "kiyomizu-dera": {
+    "zh": "清水寺",
+    "es": "Templo Kiyomizu-dera",
+    "fr": "Kiyomizu-dera",
+    "ar": "معبد كيوميزو",
+    "pt": "Templo Kiyomizu-dera",
+    "ru": "Киёмидзу-дэра",
+    "ja": "清水寺"
+  },
+  "osaka-castle": {
+    "zh": "大阪城",
+    "hi": "ओसाका किला",
+    "es": "Castillo de Osaka",
+    "fr": "Château d’Osaka",
+    "ar": "قلعة أوساكا",
+    "pt": "Castelo de Osaka",
+    "ru": "Осакский замок",
+    "ja": "大阪城"
+  },
+  "hokkaido-furano": {
+    "zh": "富良野",
+    "es": "Furano",
+    "fr": "Furano",
+    "ar": "فورانو",
+    "pt": "Furano",
+    "ru": "Фурано",
+    "ja": "富良野"
+  }
+}
